@@ -1,0 +1,4672 @@
+{
+  "chars": [
+    {
+      "char": "あ",
+      "script": "hiragana",
+      "romaji": "a",
+      "koPron": "아",
+      "row": "あ행",
+      "group": "basic",
+      "mnemonic": "安(편안 안)을 흘려 쓴 글자. 十자에 고리를 크게 감아요 — '아'",
+      "confusables": [
+        "お",
+        "め"
+      ]
+    },
+    {
+      "char": "い",
+      "script": "hiragana",
+      "romaji": "i",
+      "koPron": "이",
+      "row": "あ행",
+      "group": "basic",
+      "mnemonic": "나란히 선 두 획, 이빨 두 개 — '이'",
+      "confusables": [
+        "り",
+        "こ"
+      ]
+    },
+    {
+      "char": "う",
+      "script": "hiragana",
+      "romaji": "u",
+      "koPron": "우",
+      "row": "あ행",
+      "group": "basic",
+      "mnemonic": "점 하나 아래 둥글게 굽은 등 — 宇(집 우)에서 온 '우'",
+      "confusables": [
+        "ら",
+        "つ"
+      ]
+    },
+    {
+      "char": "え",
+      "script": "hiragana",
+      "romaji": "e",
+      "koPron": "에",
+      "row": "あ행",
+      "group": "basic",
+      "mnemonic": "점 아래 Z자로 꺾인 몸과 꼬리 — 衣(옷 의)에서 온 '에'",
+      "confusables": [
+        "そ"
+      ]
+    },
+    {
+      "char": "お",
+      "script": "hiragana",
+      "romaji": "o",
+      "koPron": "오",
+      "row": "あ행",
+      "group": "basic",
+      "mnemonic": "あ와 닮았지만 오른쪽 위에 점이 하나 — '오'",
+      "confusables": [
+        "あ",
+        "む"
+      ]
+    },
+    {
+      "char": "か",
+      "script": "hiragana",
+      "romaji": "ka",
+      "koPron": "카",
+      "row": "か행",
+      "group": "basic",
+      "mnemonic": "力(힘 력) 옆에 점 하나 — 힘껏 '카'",
+      "confusables": [
+        "が"
+      ]
+    },
+    {
+      "char": "き",
+      "script": "hiragana",
+      "romaji": "ki",
+      "koPron": "키",
+      "row": "か행",
+      "group": "basic",
+      "mnemonic": "가로줄 둘에 세로줄, 열쇠(key) 모양 — '키'",
+      "confusables": [
+        "さ",
+        "ち",
+        "ぎ"
+      ]
+    },
+    {
+      "char": "く",
+      "script": "hiragana",
+      "romaji": "ku",
+      "koPron": "쿠",
+      "row": "か행",
+      "group": "basic",
+      "mnemonic": "새 부리처럼 벌어진 < 모양 — 쿡 찌르는 '쿠'",
+      "confusables": [
+        "へ",
+        "ぐ"
+      ]
+    },
+    {
+      "char": "け",
+      "script": "hiragana",
+      "romaji": "ke",
+      "koPron": "케",
+      "row": "か행",
+      "group": "basic",
+      "mnemonic": "왼쪽 기둥 옆에 十 — 케이크 옆의 포크 '케'",
+      "confusables": [
+        "は",
+        "に",
+        "げ"
+      ]
+    },
+    {
+      "char": "こ",
+      "script": "hiragana",
+      "romaji": "ko",
+      "koPron": "코",
+      "row": "か행",
+      "group": "basic",
+      "mnemonic": "위아래로 나란한 짧은 두 획, 콧구멍 둘 — '코'",
+      "confusables": [
+        "に",
+        "い",
+        "ご"
+      ]
+    },
+    {
+      "char": "さ",
+      "script": "hiragana",
+      "romaji": "sa",
+      "koPron": "사",
+      "row": "さ행",
+      "group": "basic",
+      "mnemonic": "가로줄 하나 아래 c자 획 — '사'(가로줄이 둘이면 き)",
+      "confusables": [
+        "き",
+        "ち",
+        "ざ"
+      ]
+    },
+    {
+      "char": "し",
+      "script": "hiragana",
+      "romaji": "shi",
+      "koPron": "시",
+      "row": "さ행",
+      "group": "basic",
+      "mnemonic": "J를 좌우로 뒤집은 낚싯바늘 모양 — 낚시의 '시'",
+      "confusables": [
+        "つ",
+        "も",
+        "じ"
+      ]
+    },
+    {
+      "char": "す",
+      "script": "hiragana",
+      "romaji": "su",
+      "koPron": "스",
+      "row": "さ행",
+      "group": "basic",
+      "mnemonic": "세로획이 고리를 한 바퀴 돌고 내려와요 — 스르륵 '스'",
+      "confusables": [
+        "む",
+        "お",
+        "ず"
+      ]
+    },
+    {
+      "char": "せ",
+      "script": "hiragana",
+      "romaji": "se",
+      "koPron": "세",
+      "row": "さ행",
+      "group": "basic",
+      "mnemonic": "世(인간 세)를 흘려 쓴 모양 — '세'",
+      "confusables": [
+        "ぜ"
+      ]
+    },
+    {
+      "char": "そ",
+      "script": "hiragana",
+      "romaji": "so",
+      "koPron": "소",
+      "row": "さ행",
+      "group": "basic",
+      "mnemonic": "지그재그로 내려오는 한 획 — 소용돌이 '소'",
+      "confusables": [
+        "ろ",
+        "ぞ"
+      ]
+    },
+    {
+      "char": "た",
+      "script": "hiragana",
+      "romaji": "ta",
+      "koPron": "타",
+      "row": "た행",
+      "group": "basic",
+      "mnemonic": "十 옆에 こ를 붙인 모양 — 타코(たこ, 문어)의 '타'",
+      "confusables": [
+        "な",
+        "だ"
+      ]
+    },
+    {
+      "char": "ち",
+      "script": "hiragana",
+      "romaji": "chi",
+      "koPron": "치",
+      "row": "た행",
+      "group": "basic",
+      "mnemonic": "さ를 좌우로 뒤집은 모양, 오른쪽이 불룩 — '치'",
+      "confusables": [
+        "さ",
+        "ら"
+      ]
+    },
+    {
+      "char": "つ",
+      "script": "hiragana",
+      "romaji": "tsu",
+      "koPron": "츠",
+      "row": "た행",
+      "group": "basic",
+      "mnemonic": "옆으로 누운 파도 한 줄 — 쓰나미(つなみ)의 '츠'",
+      "confusables": [
+        "し",
+        "っ",
+        "ちゅ"
+      ]
+    },
+    {
+      "char": "て",
+      "script": "hiragana",
+      "romaji": "te",
+      "koPron": "테",
+      "row": "た행",
+      "group": "basic",
+      "mnemonic": "가로줄 끝이 아래로 휘어 내려와요 — 손(て)을 내민 '테'",
+      "confusables": [
+        "で"
+      ]
+    },
+    {
+      "char": "と",
+      "script": "hiragana",
+      "romaji": "to",
+      "koPron": "토",
+      "row": "た행",
+      "group": "basic",
+      "mnemonic": "작은 가시가 박힌 발가락(toe) — '토'",
+      "confusables": [
+        "ど"
+      ]
+    },
+    {
+      "char": "な",
+      "script": "hiragana",
+      "romaji": "na",
+      "koPron": "나",
+      "row": "な행",
+      "group": "basic",
+      "mnemonic": "十자와 점, 아래에 고리 매듭 — 나비 매듭 '나'",
+      "confusables": [
+        "た",
+        "ま"
+      ]
+    },
+    {
+      "char": "に",
+      "script": "hiragana",
+      "romaji": "ni",
+      "koPron": "니",
+      "row": "な행",
+      "group": "basic",
+      "mnemonic": "기둥 옆에 こ를 붙인 모양 — 仁(어질 인)에서 온 '니'",
+      "confusables": [
+        "こ",
+        "け"
+      ]
+    },
+    {
+      "char": "ぬ",
+      "script": "hiragana",
+      "romaji": "nu",
+      "koPron": "누",
+      "row": "な행",
+      "group": "basic",
+      "mnemonic": "짧은 사선 위로 긴 획이 크게 감아 돌고, 끝에 작은 고리를 말아요(고리가 없으면 め) — 꼬불꼬불 누들 '누'",
+      "confusables": [
+        "め",
+        "ね"
+      ]
+    },
+    {
+      "char": "ね",
+      "script": "hiragana",
+      "romaji": "ne",
+      "koPron": "네",
+      "row": "な행",
+      "group": "basic",
+      "mnemonic": "ねこ(고양이)의 ね, 끝에 둥글게 말린 고양이 꼬리 — '네'",
+      "confusables": [
+        "れ",
+        "わ",
+        "ぬ"
+      ]
+    },
+    {
+      "char": "の",
+      "script": "hiragana",
+      "romaji": "no",
+      "koPron": "노",
+      "row": "な행",
+      "group": "basic",
+      "mnemonic": "한 획으로 빙 돌린 금지 표시 — No!의 '노'",
+      "confusables": [
+        "め"
+      ]
+    },
+    {
+      "char": "は",
+      "script": "hiragana",
+      "romaji": "ha",
+      "koPron": "하",
+      "row": "は행",
+      "group": "basic",
+      "mnemonic": "기둥 옆에 고리 매듭 — 하하 '하'(조사일 땐 '와')",
+      "confusables": [
+        "ほ",
+        "け",
+        "ば"
+      ]
+    },
+    {
+      "char": "ひ",
+      "script": "hiragana",
+      "romaji": "hi",
+      "koPron": "히",
+      "row": "は행",
+      "group": "basic",
+      "mnemonic": "히죽 웃는 입 모양 — '히'",
+      "confusables": [
+        "び",
+        "ぴ"
+      ]
+    },
+    {
+      "char": "ふ",
+      "script": "hiragana",
+      "romaji": "fu",
+      "koPron": "후",
+      "row": "は행",
+      "group": "basic",
+      "mnemonic": "흩날리는 네 획 — 후~ 불면 날아가는 '후'",
+      "confusables": [
+        "ぶ",
+        "ぷ"
+      ]
+    },
+    {
+      "char": "へ",
+      "script": "hiragana",
+      "romaji": "he",
+      "koPron": "헤",
+      "row": "は행",
+      "group": "basic",
+      "mnemonic": "산봉우리 하나 — 산꼭대기에서 '헤이~' 외치는 '헤'(조사일 땐 '에')",
+      "confusables": [
+        "く",
+        "べ",
+        "ぺ"
+      ]
+    },
+    {
+      "char": "ほ",
+      "script": "hiragana",
+      "romaji": "ho",
+      "koPron": "호",
+      "row": "は행",
+      "group": "basic",
+      "mnemonic": "は 오른쪽에 가로줄이 하나 더 — '호'",
+      "confusables": [
+        "は",
+        "ま",
+        "ぼ"
+      ]
+    },
+    {
+      "char": "ま",
+      "script": "hiragana",
+      "romaji": "ma",
+      "koPron": "마",
+      "row": "ま행",
+      "group": "basic",
+      "mnemonic": "가로줄 둘 아래 고리 — 末(끝 말)에서 온 '마'",
+      "confusables": [
+        "ほ",
+        "よ",
+        "も"
+      ]
+    },
+    {
+      "char": "み",
+      "script": "hiragana",
+      "romaji": "mi",
+      "koPron": "미",
+      "row": "ま행",
+      "group": "basic",
+      "mnemonic": "고리를 한 번 돌고 꼬리를 뻗어요 — 美(아름다울 미)의 '미'"
+    },
+    {
+      "char": "む",
+      "script": "hiragana",
+      "romaji": "mu",
+      "koPron": "무",
+      "row": "ま행",
+      "group": "basic",
+      "mnemonic": "고리를 감은 몸통에 오른쪽 위 점 하나 — 소 울음소리 '무~'(moo)",
+      "confusables": [
+        "す",
+        "お"
+      ]
+    },
+    {
+      "char": "め",
+      "script": "hiragana",
+      "romaji": "me",
+      "koPron": "메",
+      "row": "ま행",
+      "group": "basic",
+      "mnemonic": "눈(目)처럼 생긴 글자, 끝에 고리가 없어요 — '메'",
+      "confusables": [
+        "ぬ",
+        "あ"
+      ]
+    },
+    {
+      "char": "も",
+      "script": "hiragana",
+      "romaji": "mo",
+      "koPron": "모",
+      "row": "ま행",
+      "group": "basic",
+      "mnemonic": "낚싯바늘에 가로줄 두 개 — 毛(털 모)의 '모'",
+      "confusables": [
+        "し",
+        "ま"
+      ]
+    },
+    {
+      "char": "や",
+      "script": "hiragana",
+      "romaji": "ya",
+      "koPron": "야",
+      "row": "や행",
+      "group": "basic",
+      "mnemonic": "휘어진 획에 점과 세로획 — 야자수 '야'"
+    },
+    {
+      "char": "ゆ",
+      "script": "hiragana",
+      "romaji": "yu",
+      "koPron": "유",
+      "row": "や행",
+      "group": "basic",
+      "mnemonic": "물고기처럼 둥근 몸통 — 유유히 헤엄치는 '유'"
+    },
+    {
+      "char": "よ",
+      "script": "hiragana",
+      "romaji": "yo",
+      "koPron": "요",
+      "row": "や행",
+      "group": "basic",
+      "mnemonic": "줄에 매달린 고리 — 요요(yo-yo)의 '요'",
+      "confusables": [
+        "ま"
+      ]
+    },
+    {
+      "char": "ら",
+      "script": "hiragana",
+      "romaji": "ra",
+      "koPron": "라",
+      "row": "ら행",
+      "group": "basic",
+      "mnemonic": "점 아래로 굽어 내려오는 몸 — 良(어질 량)에서 온 '라'",
+      "confusables": [
+        "う",
+        "ち"
+      ]
+    },
+    {
+      "char": "り",
+      "script": "hiragana",
+      "romaji": "ri",
+      "koPron": "리",
+      "row": "ら행",
+      "group": "basic",
+      "mnemonic": "나란한 두 획, 오른쪽이 길어요 — 리본 두 가닥 '리'",
+      "confusables": [
+        "い"
+      ]
+    },
+    {
+      "char": "る",
+      "script": "hiragana",
+      "romaji": "ru",
+      "koPron": "루",
+      "row": "ら행",
+      "group": "basic",
+      "mnemonic": "ろ 끝에 동그란 고리 — 루프(loop)의 '루'",
+      "confusables": [
+        "ろ"
+      ]
+    },
+    {
+      "char": "れ",
+      "script": "hiragana",
+      "romaji": "re",
+      "koPron": "레",
+      "row": "ら행",
+      "group": "basic",
+      "mnemonic": "ね와 비슷하지만 끝이 바깥으로 쭉 뻗어요 — '레'",
+      "confusables": [
+        "ね",
+        "わ"
+      ]
+    },
+    {
+      "char": "ろ",
+      "script": "hiragana",
+      "romaji": "ro",
+      "koPron": "로",
+      "row": "ら행",
+      "group": "basic",
+      "mnemonic": "る에서 고리를 뗀 모양 — '로'",
+      "confusables": [
+        "る",
+        "そ"
+      ]
+    },
+    {
+      "char": "わ",
+      "script": "hiragana",
+      "romaji": "wa",
+      "koPron": "와",
+      "row": "わ행",
+      "group": "basic",
+      "mnemonic": "기둥 옆을 둥글게 감싸 닫아요 — 와! 하고 벌린 입 '와'",
+      "confusables": [
+        "ね",
+        "れ"
+      ]
+    },
+    {
+      "char": "を",
+      "script": "hiragana",
+      "romaji": "o",
+      "koPron": "오",
+      "row": "わ행",
+      "group": "basic",
+      "mnemonic": "조사 '~을/를'에만 쓰는 글자 — お와 같은 '오'(입력은 wo)"
+    },
+    {
+      "char": "ん",
+      "script": "hiragana",
+      "romaji": "n",
+      "koPron": "응",
+      "row": "ん",
+      "group": "basic",
+      "mnemonic": "n을 닮은 글자. 혼자 한 박자를 차지하고, 뒤 소리에 따라 받침 ㄴ·ㅁ·ㅇ처럼 소리 나요. 단어 끝에서는 'ㅇ'에 가까워요(にほん 니홍)"
+    },
+    {
+      "char": "が",
+      "script": "hiragana",
+      "romaji": "ga",
+      "koPron": "가",
+      "row": "が행",
+      "group": "dakuten",
+      "mnemonic": "か + ゛(탁점) — 첫머리에서도 성대를 울려 '(응)가'",
+      "confusables": [
+        "か"
+      ]
+    },
+    {
+      "char": "ぎ",
+      "script": "hiragana",
+      "romaji": "gi",
+      "koPron": "기",
+      "row": "が행",
+      "group": "dakuten",
+      "mnemonic": "き + ゛ — '기'(かぎ 카기)",
+      "confusables": [
+        "き"
+      ]
+    },
+    {
+      "char": "ぐ",
+      "script": "hiragana",
+      "romaji": "gu",
+      "koPron": "구",
+      "row": "が행",
+      "group": "dakuten",
+      "mnemonic": "く + ゛ — '구'(すぐ 스구)",
+      "confusables": [
+        "く"
+      ]
+    },
+    {
+      "char": "げ",
+      "script": "hiragana",
+      "romaji": "ge",
+      "koPron": "게",
+      "row": "が행",
+      "group": "dakuten",
+      "mnemonic": "け + ゛ — '게'(げんき 겡키)",
+      "confusables": [
+        "け"
+      ]
+    },
+    {
+      "char": "ご",
+      "script": "hiragana",
+      "romaji": "go",
+      "koPron": "고",
+      "row": "が행",
+      "group": "dakuten",
+      "mnemonic": "こ + ゛ — '고'(ごご 고고)",
+      "confusables": [
+        "こ"
+      ]
+    },
+    {
+      "char": "ざ",
+      "script": "hiragana",
+      "romaji": "za",
+      "koPron": "자",
+      "row": "ざ행",
+      "group": "dakuten",
+      "mnemonic": "さ + ゛ — 'ㅈ'보다 부드러운 [z]로 '자'",
+      "confusables": [
+        "さ",
+        "じゃ"
+      ]
+    },
+    {
+      "char": "じ",
+      "script": "hiragana",
+      "romaji": "ji",
+      "koPron": "지",
+      "row": "ざ행",
+      "group": "dakuten",
+      "mnemonic": "し + ゛ — '지'(ぢ와 같은 소리)",
+      "confusables": [
+        "し",
+        "ち"
+      ]
+    },
+    {
+      "char": "ず",
+      "script": "hiragana",
+      "romaji": "zu",
+      "koPron": "즈",
+      "row": "ざ행",
+      "group": "dakuten",
+      "mnemonic": "す + ゛ — [z]로 '즈'(づ와 같은 소리)",
+      "confusables": [
+        "す",
+        "じゅ"
+      ]
+    },
+    {
+      "char": "ぜ",
+      "script": "hiragana",
+      "romaji": "ze",
+      "koPron": "제",
+      "row": "ざ행",
+      "group": "dakuten",
+      "mnemonic": "せ + ゛ — [z]로 '제'",
+      "confusables": [
+        "せ"
+      ]
+    },
+    {
+      "char": "ぞ",
+      "script": "hiragana",
+      "romaji": "zo",
+      "koPron": "조",
+      "row": "ざ행",
+      "group": "dakuten",
+      "mnemonic": "そ + ゛ — [z]로 '조'(かぞく 카조쿠)",
+      "confusables": [
+        "そ",
+        "じょ"
+      ]
+    },
+    {
+      "char": "だ",
+      "script": "hiragana",
+      "romaji": "da",
+      "koPron": "다",
+      "row": "だ행",
+      "group": "dakuten",
+      "mnemonic": "た + ゛ — 첫머리에서도 성대를 울려 '(응)다'",
+      "confusables": [
+        "た"
+      ]
+    },
+    {
+      "char": "ぢ",
+      "script": "hiragana",
+      "romaji": "ji",
+      "koPron": "지",
+      "row": "だ행",
+      "group": "dakuten",
+      "mnemonic": "ち + ゛ — じ와 같은 '지'. はなぢ(코피)처럼 드물게 써요(입력은 di)",
+      "confusables": [
+        "ち"
+      ]
+    },
+    {
+      "char": "づ",
+      "script": "hiragana",
+      "romaji": "zu",
+      "koPron": "즈",
+      "row": "だ행",
+      "group": "dakuten",
+      "mnemonic": "つ + ゛ — ず와 같은 '즈'. つづく(계속되다)처럼 드물게 써요(입력은 du)",
+      "confusables": [
+        "つ"
+      ]
+    },
+    {
+      "char": "で",
+      "script": "hiragana",
+      "romaji": "de",
+      "koPron": "데",
+      "row": "だ행",
+      "group": "dakuten",
+      "mnemonic": "て + ゛ — '데'(でんわ 뎅와)",
+      "confusables": [
+        "て"
+      ]
+    },
+    {
+      "char": "ど",
+      "script": "hiragana",
+      "romaji": "do",
+      "koPron": "도",
+      "row": "だ행",
+      "group": "dakuten",
+      "mnemonic": "と + ゛ — '도'(どこ 도코)",
+      "confusables": [
+        "と"
+      ]
+    },
+    {
+      "char": "ば",
+      "script": "hiragana",
+      "romaji": "ba",
+      "koPron": "바",
+      "row": "ば행",
+      "group": "dakuten",
+      "mnemonic": "は + ゛ — 첫머리에서도 성대를 울려 '바'",
+      "confusables": [
+        "は",
+        "ぱ"
+      ]
+    },
+    {
+      "char": "び",
+      "script": "hiragana",
+      "romaji": "bi",
+      "koPron": "비",
+      "row": "ば행",
+      "group": "dakuten",
+      "mnemonic": "ひ + ゛ — '비'",
+      "confusables": [
+        "ひ",
+        "ぴ"
+      ]
+    },
+    {
+      "char": "ぶ",
+      "script": "hiragana",
+      "romaji": "bu",
+      "koPron": "부",
+      "row": "ば행",
+      "group": "dakuten",
+      "mnemonic": "ふ + ゛ — '부'",
+      "confusables": [
+        "ふ",
+        "ぷ"
+      ]
+    },
+    {
+      "char": "べ",
+      "script": "hiragana",
+      "romaji": "be",
+      "koPron": "베",
+      "row": "ば행",
+      "group": "dakuten",
+      "mnemonic": "へ + ゛ — '베'",
+      "confusables": [
+        "へ",
+        "ぺ"
+      ]
+    },
+    {
+      "char": "ぼ",
+      "script": "hiragana",
+      "romaji": "bo",
+      "koPron": "보",
+      "row": "ば행",
+      "group": "dakuten",
+      "mnemonic": "ほ + ゛ — '보'",
+      "confusables": [
+        "ほ",
+        "ぽ"
+      ]
+    },
+    {
+      "char": "ぱ",
+      "script": "hiragana",
+      "romaji": "pa",
+      "koPron": "파",
+      "row": "ぱ행",
+      "group": "handakuten",
+      "mnemonic": "は + ゜(반탁점) — 'ㅍ'과 'ㅃ' 사이의 '파'",
+      "confusables": [
+        "ば",
+        "は"
+      ]
+    },
+    {
+      "char": "ぴ",
+      "script": "hiragana",
+      "romaji": "pi",
+      "koPron": "피",
+      "row": "ぱ행",
+      "group": "handakuten",
+      "mnemonic": "ひ + ゜ — '피'",
+      "confusables": [
+        "び",
+        "ひ"
+      ]
+    },
+    {
+      "char": "ぷ",
+      "script": "hiragana",
+      "romaji": "pu",
+      "koPron": "푸",
+      "row": "ぱ행",
+      "group": "handakuten",
+      "mnemonic": "ふ + ゜ — '푸'",
+      "confusables": [
+        "ぶ",
+        "ふ"
+      ]
+    },
+    {
+      "char": "ぺ",
+      "script": "hiragana",
+      "romaji": "pe",
+      "koPron": "페",
+      "row": "ぱ행",
+      "group": "handakuten",
+      "mnemonic": "へ + ゜ — '페'",
+      "confusables": [
+        "べ",
+        "へ"
+      ]
+    },
+    {
+      "char": "ぽ",
+      "script": "hiragana",
+      "romaji": "po",
+      "koPron": "포",
+      "row": "ぱ행",
+      "group": "handakuten",
+      "mnemonic": "ほ + ゜ — '포'",
+      "confusables": [
+        "ぼ",
+        "ほ"
+      ]
+    },
+    {
+      "char": "きゃ",
+      "script": "hiragana",
+      "romaji": "kya",
+      "koPron": "캬",
+      "row": "きゃ행",
+      "group": "youon",
+      "mnemonic": "き + 작은 ゃ = 한 박자 '캬'(きゃく 캬쿠). 크게 쓴 きや는 두 박자",
+      "confusables": [
+        "ぎゃ"
+      ]
+    },
+    {
+      "char": "きゅ",
+      "script": "hiragana",
+      "romaji": "kyu",
+      "koPron": "큐",
+      "row": "きゃ행",
+      "group": "youon",
+      "mnemonic": "き + 작은 ゅ = 한 박자 '큐'(きゅう 큐-)",
+      "confusables": [
+        "ぎゅ"
+      ]
+    },
+    {
+      "char": "きょ",
+      "script": "hiragana",
+      "romaji": "kyo",
+      "koPron": "쿄",
+      "row": "きゃ행",
+      "group": "youon",
+      "mnemonic": "き + 작은 ょ = 한 박자 '쿄'(きょねん 쿄넹)",
+      "confusables": [
+        "ぎょ"
+      ]
+    },
+    {
+      "char": "しゃ",
+      "script": "hiragana",
+      "romaji": "sha",
+      "koPron": "샤",
+      "row": "しゃ행",
+      "group": "youon",
+      "mnemonic": "し + 작은 ゃ = '샤'(しゃしん 샤싱)",
+      "confusables": [
+        "じゃ"
+      ]
+    },
+    {
+      "char": "しゅ",
+      "script": "hiragana",
+      "romaji": "shu",
+      "koPron": "슈",
+      "row": "しゃ행",
+      "group": "youon",
+      "mnemonic": "し + 작은 ゅ = '슈'(しゅくだい 슈쿠다이)",
+      "confusables": [
+        "じゅ"
+      ]
+    },
+    {
+      "char": "しょ",
+      "script": "hiragana",
+      "romaji": "sho",
+      "koPron": "쇼",
+      "row": "しゃ행",
+      "group": "youon",
+      "mnemonic": "し + 작은 ょ = '쇼'(としょかん 토쇼캉)",
+      "confusables": [
+        "じょ"
+      ]
+    },
+    {
+      "char": "ちゃ",
+      "script": "hiragana",
+      "romaji": "cha",
+      "koPron": "챠",
+      "row": "ちゃ행",
+      "group": "youon",
+      "mnemonic": "ち + 작은 ゃ = '챠'(おちゃ 오챠)",
+      "confusables": [
+        "じゃ"
+      ]
+    },
+    {
+      "char": "ちゅ",
+      "script": "hiragana",
+      "romaji": "chu",
+      "koPron": "츄",
+      "row": "ちゃ행",
+      "group": "youon",
+      "mnemonic": "ち + 작은 ゅ = '츄'(ちゅうい 츄-이). つ '츠'와 구분해요",
+      "confusables": [
+        "つ",
+        "じゅ"
+      ]
+    },
+    {
+      "char": "ちょ",
+      "script": "hiragana",
+      "romaji": "cho",
+      "koPron": "쵸",
+      "row": "ちゃ행",
+      "group": "youon",
+      "mnemonic": "ち + 작은 ょ = '쵸'",
+      "confusables": [
+        "じょ"
+      ]
+    },
+    {
+      "char": "にゃ",
+      "script": "hiragana",
+      "romaji": "nya",
+      "koPron": "냐",
+      "row": "にゃ행",
+      "group": "youon",
+      "mnemonic": "に + 작은 ゃ = '냐'(고양이 울음 にゃあ)",
+      "confusables": [
+        "な"
+      ]
+    },
+    {
+      "char": "にゅ",
+      "script": "hiragana",
+      "romaji": "nyu",
+      "koPron": "뉴",
+      "row": "にゃ행",
+      "group": "youon",
+      "mnemonic": "に + 작은 ゅ = '뉴'",
+      "confusables": [
+        "ぬ"
+      ]
+    },
+    {
+      "char": "にょ",
+      "script": "hiragana",
+      "romaji": "nyo",
+      "koPron": "뇨",
+      "row": "にゃ행",
+      "group": "youon",
+      "mnemonic": "に + 작은 ょ = '뇨'",
+      "confusables": [
+        "の"
+      ]
+    },
+    {
+      "char": "ひゃ",
+      "script": "hiragana",
+      "romaji": "hya",
+      "koPron": "햐",
+      "row": "ひゃ행",
+      "group": "youon",
+      "mnemonic": "ひ + 작은 ゃ = '햐'(ひゃく 햐쿠)",
+      "confusables": [
+        "びゃ",
+        "ぴゃ"
+      ]
+    },
+    {
+      "char": "ひゅ",
+      "script": "hiragana",
+      "romaji": "hyu",
+      "koPron": "휴",
+      "row": "ひゃ행",
+      "group": "youon",
+      "mnemonic": "ひ + 작은 ゅ = '휴'",
+      "confusables": [
+        "びゅ",
+        "ぴゅ"
+      ]
+    },
+    {
+      "char": "ひょ",
+      "script": "hiragana",
+      "romaji": "hyo",
+      "koPron": "효",
+      "row": "ひゃ행",
+      "group": "youon",
+      "mnemonic": "ひ + 작은 ょ = '효'",
+      "confusables": [
+        "びょ",
+        "ぴょ"
+      ]
+    },
+    {
+      "char": "みゃ",
+      "script": "hiragana",
+      "romaji": "mya",
+      "koPron": "먀",
+      "row": "みゃ행",
+      "group": "youon",
+      "mnemonic": "み + 작은 ゃ = '먀'",
+      "confusables": [
+        "ま"
+      ]
+    },
+    {
+      "char": "みゅ",
+      "script": "hiragana",
+      "romaji": "myu",
+      "koPron": "뮤",
+      "row": "みゃ행",
+      "group": "youon",
+      "mnemonic": "み + 작은 ゅ = '뮤'",
+      "confusables": [
+        "む"
+      ]
+    },
+    {
+      "char": "みょ",
+      "script": "hiragana",
+      "romaji": "myo",
+      "koPron": "묘",
+      "row": "みゃ행",
+      "group": "youon",
+      "mnemonic": "み + 작은 ょ = '묘'",
+      "confusables": [
+        "も"
+      ]
+    },
+    {
+      "char": "りゃ",
+      "script": "hiragana",
+      "romaji": "rya",
+      "koPron": "랴",
+      "row": "りゃ행",
+      "group": "youon",
+      "mnemonic": "り + 작은 ゃ = '랴'",
+      "confusables": [
+        "ら"
+      ]
+    },
+    {
+      "char": "りゅ",
+      "script": "hiragana",
+      "romaji": "ryu",
+      "koPron": "류",
+      "row": "りゃ행",
+      "group": "youon",
+      "mnemonic": "り + 작은 ゅ = '류'",
+      "confusables": [
+        "る"
+      ]
+    },
+    {
+      "char": "りょ",
+      "script": "hiragana",
+      "romaji": "ryo",
+      "koPron": "료",
+      "row": "りゃ행",
+      "group": "youon",
+      "mnemonic": "り + 작은 ょ = '료'(りょこう 료코-)",
+      "confusables": [
+        "ろ"
+      ]
+    },
+    {
+      "char": "ぎゃ",
+      "script": "hiragana",
+      "romaji": "gya",
+      "koPron": "갸",
+      "row": "ぎゃ행",
+      "group": "youon",
+      "mnemonic": "ぎ + 작은 ゃ = '갸'",
+      "confusables": [
+        "きゃ"
+      ]
+    },
+    {
+      "char": "ぎゅ",
+      "script": "hiragana",
+      "romaji": "gyu",
+      "koPron": "규",
+      "row": "ぎゃ행",
+      "group": "youon",
+      "mnemonic": "ぎ + 작은 ゅ = '규'(ぎゅうにく 규-니쿠)",
+      "confusables": [
+        "きゅ"
+      ]
+    },
+    {
+      "char": "ぎょ",
+      "script": "hiragana",
+      "romaji": "gyo",
+      "koPron": "교",
+      "row": "ぎゃ행",
+      "group": "youon",
+      "mnemonic": "ぎ + 작은 ょ = '교'(にんぎょう 닝교-)",
+      "confusables": [
+        "きょ"
+      ]
+    },
+    {
+      "char": "じゃ",
+      "script": "hiragana",
+      "romaji": "ja",
+      "koPron": "쟈",
+      "row": "じゃ행",
+      "group": "youon",
+      "mnemonic": "じ + 작은 ゃ = '쟈'(じゃあ 쟈-). ざ[za]와 구분해요",
+      "confusables": [
+        "ざ",
+        "ちゃ"
+      ]
+    },
+    {
+      "char": "じゅ",
+      "script": "hiragana",
+      "romaji": "ju",
+      "koPron": "쥬",
+      "row": "じゃ행",
+      "group": "youon",
+      "mnemonic": "じ + 작은 ゅ = '쥬'(じゅぎょう 쥬교-). ず[zu]와 구분해요",
+      "confusables": [
+        "ず",
+        "ちゅ"
+      ]
+    },
+    {
+      "char": "じょ",
+      "script": "hiragana",
+      "romaji": "jo",
+      "koPron": "죠",
+      "row": "じゃ행",
+      "group": "youon",
+      "mnemonic": "じ + 작은 ょ = '죠'(じょうず 죠-즈). ぞ[zo]와 구분해요",
+      "confusables": [
+        "ぞ",
+        "ちょ"
+      ]
+    },
+    {
+      "char": "びゃ",
+      "script": "hiragana",
+      "romaji": "bya",
+      "koPron": "뱌",
+      "row": "びゃ행",
+      "group": "youon",
+      "mnemonic": "び + 작은 ゃ = '뱌'(さんびゃく 삼뱌쿠)",
+      "confusables": [
+        "ぴゃ",
+        "ひゃ"
+      ]
+    },
+    {
+      "char": "びゅ",
+      "script": "hiragana",
+      "romaji": "byu",
+      "koPron": "뷰",
+      "row": "びゃ행",
+      "group": "youon",
+      "mnemonic": "び + 작은 ゅ = '뷰'",
+      "confusables": [
+        "ぴゅ",
+        "ひゅ"
+      ]
+    },
+    {
+      "char": "びょ",
+      "script": "hiragana",
+      "romaji": "byo",
+      "koPron": "뵤",
+      "row": "びゃ행",
+      "group": "youon",
+      "mnemonic": "び + 작은 ょ = '뵤'(びょういん 뵤-잉 ↔ びよういん 비요-잉)",
+      "confusables": [
+        "ぴょ",
+        "ひょ"
+      ]
+    },
+    {
+      "char": "ぴゃ",
+      "script": "hiragana",
+      "romaji": "pya",
+      "koPron": "퍄",
+      "row": "ぴゃ행",
+      "group": "youon",
+      "mnemonic": "ぴ + 작은 ゃ = '퍄'(はっぴゃく 합퍄쿠)",
+      "confusables": [
+        "びゃ",
+        "ひゃ"
+      ]
+    },
+    {
+      "char": "ぴゅ",
+      "script": "hiragana",
+      "romaji": "pyu",
+      "koPron": "퓨",
+      "row": "ぴゃ행",
+      "group": "youon",
+      "mnemonic": "ぴ + 작은 ゅ = '퓨'",
+      "confusables": [
+        "びゅ",
+        "ひゅ"
+      ]
+    },
+    {
+      "char": "ぴょ",
+      "script": "hiragana",
+      "romaji": "pyo",
+      "koPron": "표",
+      "row": "ぴゃ행",
+      "group": "youon",
+      "mnemonic": "ぴ + 작은 ょ = '표'",
+      "confusables": [
+        "びょ",
+        "ひょ"
+      ]
+    },
+    {
+      "char": "っ",
+      "script": "hiragana",
+      "romaji": "kk·ss·tt·pp",
+      "koPron": "한 박자 쉼",
+      "row": "촉음",
+      "group": "sokuon",
+      "mnemonic": "작게 쓴 つ — 다음 자음을 받침처럼 막고 한 박자 쉬어요(きって 킷·테)",
+      "confusables": [
+        "つ"
+      ]
+    },
+    {
+      "char": "ああ",
+      "script": "hiragana",
+      "romaji": "ā",
+      "koPron": "아-",
+      "row": "장음",
+      "group": "long",
+      "mnemonic": "あ단 뒤의 あ — '아' 소리를 한 박자 더 끌어요(おかあさん 오카-상)",
+      "confusables": [
+        "あ"
+      ]
+    },
+    {
+      "char": "いい",
+      "script": "hiragana",
+      "romaji": "ii",
+      "koPron": "이-",
+      "row": "장음",
+      "group": "long",
+      "mnemonic": "い단 뒤의 い — '이' 소리를 한 박자 더(おにいさん 오니-상)",
+      "confusables": [
+        "い"
+      ]
+    },
+    {
+      "char": "うう",
+      "script": "hiragana",
+      "romaji": "ū",
+      "koPron": "우-",
+      "row": "장음",
+      "group": "long",
+      "mnemonic": "う단 뒤의 う — '우' 소리를 한 박자 더(くうこう 쿠-코-)",
+      "confusables": [
+        "う"
+      ]
+    },
+    {
+      "char": "えい",
+      "script": "hiragana",
+      "romaji": "ei",
+      "koPron": "에-",
+      "row": "장음",
+      "group": "long",
+      "mnemonic": "え단 뒤의 い는 보통 '에-'로 길게 읽어요(せんせい 센세-, とけい 토케-)",
+      "confusables": [
+        "え"
+      ]
+    },
+    {
+      "char": "ええ",
+      "script": "hiragana",
+      "romaji": "ē",
+      "koPron": "에-",
+      "row": "장음",
+      "group": "long",
+      "mnemonic": "え단 뒤의 え — '에-'(おねえさん 오네-상). えい보다 드물어요",
+      "confusables": [
+        "え"
+      ]
+    },
+    {
+      "char": "おう",
+      "script": "hiragana",
+      "romaji": "ō",
+      "koPron": "오-",
+      "row": "장음",
+      "group": "long",
+      "mnemonic": "お단 뒤의 う는 '오-'로 길게 읽어요(こうえん 코-엥)",
+      "confusables": [
+        "お"
+      ]
+    },
+    {
+      "char": "おお",
+      "script": "hiragana",
+      "romaji": "ō",
+      "koPron": "오-",
+      "row": "장음",
+      "group": "long",
+      "mnemonic": "お단 뒤의 お — '오-'(おおきい 오-키-, とおい 토-이). おう보다 드문 예외 표기",
+      "confusables": [
+        "お"
+      ]
+    },
+    {
+      "char": "ア",
+      "script": "katakana",
+      "romaji": "a",
+      "koPron": "아",
+      "row": "ア행",
+      "group": "basic",
+      "mnemonic": "阿(언덕 아)의 언덕 변(阝)에서 온 모양 — '아'",
+      "confusables": [
+        "マ"
+      ]
+    },
+    {
+      "char": "イ",
+      "script": "katakana",
+      "romaji": "i",
+      "koPron": "이",
+      "row": "ア행",
+      "group": "basic",
+      "mnemonic": "사람 인 변(亻) 그대로 — 伊(저 이)의 '이'"
+    },
+    {
+      "char": "ウ",
+      "script": "katakana",
+      "romaji": "u",
+      "koPron": "우",
+      "row": "ア행",
+      "group": "basic",
+      "mnemonic": "점 하나 얹은 지붕(宀) — 宇(집 우)의 '우'",
+      "confusables": [
+        "ワ",
+        "フ"
+      ]
+    },
+    {
+      "char": "エ",
+      "script": "katakana",
+      "romaji": "e",
+      "koPron": "에",
+      "row": "ア행",
+      "group": "basic",
+      "mnemonic": "工(장인 공)과 같은 모양 — 엘리베이터(エレベーター)의 '에'"
+    },
+    {
+      "char": "オ",
+      "script": "katakana",
+      "romaji": "o",
+      "koPron": "오",
+      "row": "ア행",
+      "group": "basic",
+      "mnemonic": "才(재주 재)를 닮은 모양 — 오! 재주꾼 '오'",
+      "confusables": [
+        "ホ"
+      ]
+    },
+    {
+      "char": "カ",
+      "script": "katakana",
+      "romaji": "ka",
+      "koPron": "카",
+      "row": "カ행",
+      "group": "basic",
+      "mnemonic": "力(힘 력) 모양 그대로 — か에서 점을 뺀 '카'",
+      "confusables": [
+        "ガ"
+      ]
+    },
+    {
+      "char": "キ",
+      "script": "katakana",
+      "romaji": "ki",
+      "koPron": "키",
+      "row": "カ행",
+      "group": "basic",
+      "mnemonic": "가로줄 둘에 세로줄 하나 — き에서 아래 획을 뺀 '키'",
+      "confusables": [
+        "チ",
+        "ギ"
+      ]
+    },
+    {
+      "char": "ク",
+      "script": "katakana",
+      "romaji": "ku",
+      "koPron": "쿠",
+      "row": "カ행",
+      "group": "basic",
+      "mnemonic": "짧은 삐침 + 7자 획 — 久(오랠 구)에서 온 '쿠'",
+      "confusables": [
+        "ケ",
+        "タ",
+        "グ"
+      ]
+    },
+    {
+      "char": "ケ",
+      "script": "katakana",
+      "romaji": "ke",
+      "koPron": "케",
+      "row": "カ행",
+      "group": "basic",
+      "mnemonic": "삐침 + 오른쪽으로 쭉 뻗은 가로줄 + 긴 삐침 — 介(낄 개)에서 온 '케'",
+      "confusables": [
+        "ク",
+        "タ",
+        "ゲ"
+      ]
+    },
+    {
+      "char": "コ",
+      "script": "katakana",
+      "romaji": "ko",
+      "koPron": "코",
+      "row": "カ행",
+      "group": "basic",
+      "mnemonic": "모서리(코너) ⊐ 모양 — '코'",
+      "confusables": [
+        "ユ",
+        "ロ",
+        "ゴ"
+      ]
+    },
+    {
+      "char": "サ",
+      "script": "katakana",
+      "romaji": "sa",
+      "koPron": "사",
+      "row": "サ행",
+      "group": "basic",
+      "mnemonic": "가로줄에 기둥 둘, 사다리처럼 — '사'",
+      "confusables": [
+        "セ",
+        "ザ"
+      ]
+    },
+    {
+      "char": "シ",
+      "script": "katakana",
+      "romaji": "shi",
+      "koPron": "시",
+      "row": "サ행",
+      "group": "basic",
+      "mnemonic": "점 둘이 왼쪽에 위아래로, 긴 획은 아래에서 위로 — 웃는 옆얼굴 '시'",
+      "confusables": [
+        "ツ",
+        "ン",
+        "ジ"
+      ]
+    },
+    {
+      "char": "ス",
+      "script": "katakana",
+      "romaji": "su",
+      "koPron": "스",
+      "row": "サ행",
+      "group": "basic",
+      "mnemonic": "フ 아래로 뻗은 다리 하나 — 스케이트 타는 다리 '스'",
+      "confusables": [
+        "ヌ",
+        "フ",
+        "ズ"
+      ]
+    },
+    {
+      "char": "セ",
+      "script": "katakana",
+      "romaji": "se",
+      "koPron": "세",
+      "row": "サ행",
+      "group": "basic",
+      "mnemonic": "せ와 닮은 모양 — 世(인간 세)의 '세'",
+      "confusables": [
+        "サ",
+        "ゼ"
+      ]
+    },
+    {
+      "char": "ソ",
+      "script": "katakana",
+      "romaji": "so",
+      "koPron": "소",
+      "row": "サ행",
+      "group": "basic",
+      "mnemonic": "점과 긴 획 모두 위에서 아래로 — 쏟아지는 소나기 '소'",
+      "confusables": [
+        "ン",
+        "ツ",
+        "ゾ"
+      ]
+    },
+    {
+      "char": "タ",
+      "script": "katakana",
+      "romaji": "ta",
+      "koPron": "타",
+      "row": "タ행",
+      "group": "basic",
+      "mnemonic": "夕(저녁 석) 모양 — 타오르는 저녁노을 '타'",
+      "confusables": [
+        "ク",
+        "ケ",
+        "ダ"
+      ]
+    },
+    {
+      "char": "チ",
+      "script": "katakana",
+      "romaji": "chi",
+      "koPron": "치",
+      "row": "タ행",
+      "group": "basic",
+      "mnemonic": "千(일천 천)을 닮은 모양 — '치'",
+      "confusables": [
+        "テ",
+        "キ"
+      ]
+    },
+    {
+      "char": "ツ",
+      "script": "katakana",
+      "romaji": "tsu",
+      "koPron": "츠",
+      "row": "タ행",
+      "group": "basic",
+      "mnemonic": "점 둘이 위쪽에 나란히, 긴 획은 위에서 아래로 — '츠'",
+      "confusables": [
+        "シ",
+        "ソ",
+        "ッ"
+      ]
+    },
+    {
+      "char": "テ",
+      "script": "katakana",
+      "romaji": "te",
+      "koPron": "테",
+      "row": "タ행",
+      "group": "basic",
+      "mnemonic": "가로줄 둘 아래로 다리 하나 — 테이블(テーブル)의 '테'",
+      "confusables": [
+        "チ",
+        "デ"
+      ]
+    },
+    {
+      "char": "ト",
+      "script": "katakana",
+      "romaji": "to",
+      "koPron": "토",
+      "row": "タ행",
+      "group": "basic",
+      "mnemonic": "세로 기둥 옆에 작은 가지 — 卜(점 복) 모양의 '토'",
+      "confusables": [
+        "ド"
+      ]
+    },
+    {
+      "char": "ナ",
+      "script": "katakana",
+      "romaji": "na",
+      "koPron": "나",
+      "row": "ナ행",
+      "group": "basic",
+      "mnemonic": "十자의 세로획이 왼쪽으로 휜 모양 — 나이프(ナイフ)의 '나'",
+      "confusables": [
+        "メ"
+      ]
+    },
+    {
+      "char": "ニ",
+      "script": "katakana",
+      "romaji": "ni",
+      "koPron": "니",
+      "row": "ナ행",
+      "group": "basic",
+      "mnemonic": "二(두 이)와 똑같은 모양 — '니'",
+      "confusables": [
+        "コ"
+      ]
+    },
+    {
+      "char": "ヌ",
+      "script": "katakana",
+      "romaji": "nu",
+      "koPron": "누",
+      "row": "ナ행",
+      "group": "basic",
+      "mnemonic": "又(또 우)를 닮은 모양 — 奴(종 노)에서 온 '누'",
+      "confusables": [
+        "ス",
+        "メ"
+      ]
+    },
+    {
+      "char": "ネ",
+      "script": "katakana",
+      "romaji": "ne",
+      "koPron": "네",
+      "row": "ナ행",
+      "group": "basic",
+      "mnemonic": "礻(보일 시 변) 모양 — 넥타이(ネクタイ)의 '네'",
+      "confusables": [
+        "ホ"
+      ]
+    },
+    {
+      "char": "ノ",
+      "script": "katakana",
+      "romaji": "no",
+      "koPron": "노",
+      "row": "ナ행",
+      "group": "basic",
+      "mnemonic": "비스듬한 사선 한 획 — No! 하고 긋는 '노'"
+    },
+    {
+      "char": "ハ",
+      "script": "katakana",
+      "romaji": "ha",
+      "koPron": "하",
+      "row": "ハ행",
+      "group": "basic",
+      "mnemonic": "八(여덟 팔) 모양 — 입을 벌리고 하하 '하'",
+      "confusables": [
+        "ル",
+        "バ"
+      ]
+    },
+    {
+      "char": "ヒ",
+      "script": "katakana",
+      "romaji": "hi",
+      "koPron": "히",
+      "row": "ハ행",
+      "group": "basic",
+      "mnemonic": "匕(비수 비) 모양 — 比(견줄 비)에서 온 '히'",
+      "confusables": [
+        "ビ",
+        "ピ"
+      ]
+    },
+    {
+      "char": "フ",
+      "script": "katakana",
+      "romaji": "fu",
+      "koPron": "후",
+      "row": "ハ행",
+      "group": "basic",
+      "mnemonic": "ㄱ을 둥글게 꺾은 한 획 — 후~ 부는 입 '후'",
+      "confusables": [
+        "ワ",
+        "ウ",
+        "ブ"
+      ]
+    },
+    {
+      "char": "ヘ",
+      "script": "katakana",
+      "romaji": "he",
+      "koPron": "헤",
+      "row": "ハ행",
+      "group": "basic",
+      "mnemonic": "히라가나 へ와 거의 같은 산 모양 — '헤'",
+      "confusables": [
+        "ベ",
+        "ペ"
+      ]
+    },
+    {
+      "char": "ホ",
+      "script": "katakana",
+      "romaji": "ho",
+      "koPron": "호",
+      "row": "ハ행",
+      "group": "basic",
+      "mnemonic": "木(나무 목)의 양쪽에 점 — 保(지킬 보)에서 온 '호'",
+      "confusables": [
+        "オ",
+        "ボ"
+      ]
+    },
+    {
+      "char": "マ",
+      "script": "katakana",
+      "romaji": "ma",
+      "koPron": "마",
+      "row": "マ행",
+      "group": "basic",
+      "mnemonic": "フ 안쪽에 점 하나 — 末(끝 말)에서 온 '마'",
+      "confusables": [
+        "ア",
+        "ム"
+      ]
+    },
+    {
+      "char": "ミ",
+      "script": "katakana",
+      "romaji": "mi",
+      "koPron": "미",
+      "row": "マ행",
+      "group": "basic",
+      "mnemonic": "비스듬한 줄 셋 — 三(석 삼)에서 온 '미'"
+    },
+    {
+      "char": "ム",
+      "script": "katakana",
+      "romaji": "mu",
+      "koPron": "무",
+      "row": "マ행",
+      "group": "basic",
+      "mnemonic": "세모처럼 꺾인 획에 점 하나 — 소 울음 '무~'",
+      "confusables": [
+        "マ"
+      ]
+    },
+    {
+      "char": "メ",
+      "script": "katakana",
+      "romaji": "me",
+      "koPron": "메",
+      "row": "マ행",
+      "group": "basic",
+      "mnemonic": "X 표시 — 메모(メモ)에 X 표 '메'",
+      "confusables": [
+        "ナ",
+        "ヌ"
+      ]
+    },
+    {
+      "char": "モ",
+      "script": "katakana",
+      "romaji": "mo",
+      "koPron": "모",
+      "row": "マ행",
+      "group": "basic",
+      "mnemonic": "毛(털 모)를 닮은 모양 — '모'"
+    },
+    {
+      "char": "ヤ",
+      "script": "katakana",
+      "romaji": "ya",
+      "koPron": "야",
+      "row": "ヤ행",
+      "group": "basic",
+      "mnemonic": "히라가나 や와 닮은 모양 — 也(어조사 야)의 '야'"
+    },
+    {
+      "char": "ユ",
+      "script": "katakana",
+      "romaji": "yu",
+      "koPron": "유",
+      "row": "ヤ행",
+      "group": "basic",
+      "mnemonic": "옆으로 누운 U자 모양에 아랫줄이 길게 삐져나와요(コ와 구분) — 유턴(U-turn)의 '유'",
+      "confusables": [
+        "コ",
+        "ヨ"
+      ]
+    },
+    {
+      "char": "ヨ",
+      "script": "katakana",
+      "romaji": "yo",
+      "koPron": "요",
+      "row": "ヤ행",
+      "group": "basic",
+      "mnemonic": "E를 좌우로 뒤집은 모양 — 요요(ヨーヨー)의 '요'",
+      "confusables": [
+        "ユ",
+        "コ"
+      ]
+    },
+    {
+      "char": "ラ",
+      "script": "katakana",
+      "romaji": "ra",
+      "koPron": "라",
+      "row": "ラ행",
+      "group": "basic",
+      "mnemonic": "フ 위에 뚜껑 하나 — 라면(ラーメン) 뚜껑 '라'",
+      "confusables": [
+        "フ",
+        "ヲ"
+      ]
+    },
+    {
+      "char": "リ",
+      "script": "katakana",
+      "romaji": "ri",
+      "koPron": "리",
+      "row": "ラ행",
+      "group": "basic",
+      "mnemonic": "히라가나 り와 거의 같은 두 획 — '리'"
+    },
+    {
+      "char": "ル",
+      "script": "katakana",
+      "romaji": "ru",
+      "koPron": "루",
+      "row": "ラ행",
+      "group": "basic",
+      "mnemonic": "두 다리, 오른쪽 다리 끝이 위로 올라가요 — 룰루 걷는 '루'",
+      "confusables": [
+        "レ",
+        "ハ"
+      ]
+    },
+    {
+      "char": "レ",
+      "script": "katakana",
+      "romaji": "re",
+      "koPron": "레",
+      "row": "ラ행",
+      "group": "basic",
+      "mnemonic": "L자를 기울인 한 획 — 레몬(レモン)의 '레'",
+      "confusables": [
+        "ル"
+      ]
+    },
+    {
+      "char": "ロ",
+      "script": "katakana",
+      "romaji": "ro",
+      "koPron": "로",
+      "row": "ラ행",
+      "group": "basic",
+      "mnemonic": "口(입 구) 같은 네모 — 로봇(ロボット) 얼굴 '로'",
+      "confusables": [
+        "コ"
+      ]
+    },
+    {
+      "char": "ワ",
+      "script": "katakana",
+      "romaji": "wa",
+      "koPron": "와",
+      "row": "ワ행",
+      "group": "basic",
+      "mnemonic": "ウ에서 맨 위 점을 뺀 모양 — '와'",
+      "confusables": [
+        "ウ",
+        "フ"
+      ]
+    },
+    {
+      "char": "ヲ",
+      "script": "katakana",
+      "romaji": "o",
+      "koPron": "오",
+      "row": "ワ행",
+      "group": "basic",
+      "mnemonic": "조사 を의 가타카나 — '오'(실제로는 거의 쓰지 않아요)",
+      "confusables": [
+        "ラ"
+      ]
+    },
+    {
+      "char": "ン",
+      "script": "katakana",
+      "romaji": "n",
+      "koPron": "응",
+      "row": "ン",
+      "group": "basic",
+      "mnemonic": "점 하나에 긴 획은 아래에서 위로(ソ는 위에서 아래로) — 받침처럼 ㄴ·ㅁ·ㅇ 소리, 단어 끝에서는 'ㅇ'에 가까워요(パン 팡)",
+      "confusables": [
+        "ソ",
+        "シ"
+      ]
+    },
+    {
+      "char": "ガ",
+      "script": "katakana",
+      "romaji": "ga",
+      "koPron": "가",
+      "row": "ガ행",
+      "group": "dakuten",
+      "mnemonic": "カ + ゛ — 첫머리에서도 성대를 울려 '(응)가'(ガイド)",
+      "confusables": [
+        "カ"
+      ]
+    },
+    {
+      "char": "ギ",
+      "script": "katakana",
+      "romaji": "gi",
+      "koPron": "기",
+      "row": "ガ행",
+      "group": "dakuten",
+      "mnemonic": "キ + ゛ — '기'",
+      "confusables": [
+        "キ"
+      ]
+    },
+    {
+      "char": "グ",
+      "script": "katakana",
+      "romaji": "gu",
+      "koPron": "구",
+      "row": "ガ행",
+      "group": "dakuten",
+      "mnemonic": "ク + ゛ — '구'",
+      "confusables": [
+        "ク"
+      ]
+    },
+    {
+      "char": "ゲ",
+      "script": "katakana",
+      "romaji": "ge",
+      "koPron": "게",
+      "row": "ガ행",
+      "group": "dakuten",
+      "mnemonic": "ケ + ゛ — '게'(ゲーム 게-무)",
+      "confusables": [
+        "ケ"
+      ]
+    },
+    {
+      "char": "ゴ",
+      "script": "katakana",
+      "romaji": "go",
+      "koPron": "고",
+      "row": "ガ행",
+      "group": "dakuten",
+      "mnemonic": "コ + ゛ — '고'",
+      "confusables": [
+        "コ"
+      ]
+    },
+    {
+      "char": "ザ",
+      "script": "katakana",
+      "romaji": "za",
+      "koPron": "자",
+      "row": "ザ행",
+      "group": "dakuten",
+      "mnemonic": "サ + ゛ — 'ㅈ'보다 부드러운 [z]로 '자'",
+      "confusables": [
+        "サ",
+        "ジャ"
+      ]
+    },
+    {
+      "char": "ジ",
+      "script": "katakana",
+      "romaji": "ji",
+      "koPron": "지",
+      "row": "ザ행",
+      "group": "dakuten",
+      "mnemonic": "シ + ゛ — '지'(ヂ와 같은 소리)",
+      "confusables": [
+        "シ",
+        "チ"
+      ]
+    },
+    {
+      "char": "ズ",
+      "script": "katakana",
+      "romaji": "zu",
+      "koPron": "즈",
+      "row": "ザ행",
+      "group": "dakuten",
+      "mnemonic": "ス + ゛ — [z]로 '즈'(サイズ 사이즈)",
+      "confusables": [
+        "ス",
+        "ジュ"
+      ]
+    },
+    {
+      "char": "ゼ",
+      "script": "katakana",
+      "romaji": "ze",
+      "koPron": "제",
+      "row": "ザ행",
+      "group": "dakuten",
+      "mnemonic": "セ + ゛ — [z]로 '제'",
+      "confusables": [
+        "セ",
+        "ジェ"
+      ]
+    },
+    {
+      "char": "ゾ",
+      "script": "katakana",
+      "romaji": "zo",
+      "koPron": "조",
+      "row": "ザ행",
+      "group": "dakuten",
+      "mnemonic": "ソ + ゛ — [z]로 '조'",
+      "confusables": [
+        "ソ",
+        "ジョ"
+      ]
+    },
+    {
+      "char": "ダ",
+      "script": "katakana",
+      "romaji": "da",
+      "koPron": "다",
+      "row": "ダ행",
+      "group": "dakuten",
+      "mnemonic": "タ + ゛ — 첫머리에서도 성대를 울려 '(응)다'",
+      "confusables": [
+        "タ"
+      ]
+    },
+    {
+      "char": "ヂ",
+      "script": "katakana",
+      "romaji": "ji",
+      "koPron": "지",
+      "row": "ダ행",
+      "group": "dakuten",
+      "mnemonic": "チ + ゛ — ジ와 같은 '지'. 거의 쓰지 않아요",
+      "confusables": [
+        "チ"
+      ]
+    },
+    {
+      "char": "ヅ",
+      "script": "katakana",
+      "romaji": "zu",
+      "koPron": "즈",
+      "row": "ダ행",
+      "group": "dakuten",
+      "mnemonic": "ツ + ゛ — ズ와 같은 '즈'. 거의 쓰지 않아요",
+      "confusables": [
+        "ツ"
+      ]
+    },
+    {
+      "char": "デ",
+      "script": "katakana",
+      "romaji": "de",
+      "koPron": "데",
+      "row": "ダ행",
+      "group": "dakuten",
+      "mnemonic": "テ + ゛ — '데'(デパート 데파-토)",
+      "confusables": [
+        "テ"
+      ]
+    },
+    {
+      "char": "ド",
+      "script": "katakana",
+      "romaji": "do",
+      "koPron": "도",
+      "row": "ダ행",
+      "group": "dakuten",
+      "mnemonic": "ト + ゛ — '도'(ドア 도아)",
+      "confusables": [
+        "ト"
+      ]
+    },
+    {
+      "char": "バ",
+      "script": "katakana",
+      "romaji": "ba",
+      "koPron": "바",
+      "row": "バ행",
+      "group": "dakuten",
+      "mnemonic": "ハ + ゛ — '바'. 영어 v도 보통 バ행으로 옮겨요",
+      "confusables": [
+        "ハ",
+        "パ"
+      ]
+    },
+    {
+      "char": "ビ",
+      "script": "katakana",
+      "romaji": "bi",
+      "koPron": "비",
+      "row": "バ행",
+      "group": "dakuten",
+      "mnemonic": "ヒ + ゛ — '비'(テレビ 테레비)",
+      "confusables": [
+        "ヒ",
+        "ピ"
+      ]
+    },
+    {
+      "char": "ブ",
+      "script": "katakana",
+      "romaji": "bu",
+      "koPron": "부",
+      "row": "バ행",
+      "group": "dakuten",
+      "mnemonic": "フ + ゛ — '부'",
+      "confusables": [
+        "フ",
+        "プ"
+      ]
+    },
+    {
+      "char": "ベ",
+      "script": "katakana",
+      "romaji": "be",
+      "koPron": "베",
+      "row": "バ행",
+      "group": "dakuten",
+      "mnemonic": "ヘ + ゛ — '베'",
+      "confusables": [
+        "ヘ",
+        "ペ"
+      ]
+    },
+    {
+      "char": "ボ",
+      "script": "katakana",
+      "romaji": "bo",
+      "koPron": "보",
+      "row": "バ행",
+      "group": "dakuten",
+      "mnemonic": "ホ + ゛ — '보'(ボタン 보탕)",
+      "confusables": [
+        "ホ",
+        "ポ"
+      ]
+    },
+    {
+      "char": "パ",
+      "script": "katakana",
+      "romaji": "pa",
+      "koPron": "파",
+      "row": "パ행",
+      "group": "handakuten",
+      "mnemonic": "ハ + ゜(반탁점) — 'ㅍ'과 'ㅃ' 사이의 '파'(パン 팡)",
+      "confusables": [
+        "バ",
+        "ハ"
+      ]
+    },
+    {
+      "char": "ピ",
+      "script": "katakana",
+      "romaji": "pi",
+      "koPron": "피",
+      "row": "パ행",
+      "group": "handakuten",
+      "mnemonic": "ヒ + ゜ — '피'(ピザ 피자)",
+      "confusables": [
+        "ビ",
+        "ヒ"
+      ]
+    },
+    {
+      "char": "プ",
+      "script": "katakana",
+      "romaji": "pu",
+      "koPron": "푸",
+      "row": "パ행",
+      "group": "handakuten",
+      "mnemonic": "フ + ゜ — '푸'",
+      "confusables": [
+        "ブ",
+        "フ"
+      ]
+    },
+    {
+      "char": "ペ",
+      "script": "katakana",
+      "romaji": "pe",
+      "koPron": "페",
+      "row": "パ행",
+      "group": "handakuten",
+      "mnemonic": "ヘ + ゜ — '페'(ペン 펭)",
+      "confusables": [
+        "ベ",
+        "ヘ"
+      ]
+    },
+    {
+      "char": "ポ",
+      "script": "katakana",
+      "romaji": "po",
+      "koPron": "포",
+      "row": "パ행",
+      "group": "handakuten",
+      "mnemonic": "ホ + ゜ — '포'",
+      "confusables": [
+        "ボ",
+        "ホ"
+      ]
+    },
+    {
+      "char": "キャ",
+      "script": "katakana",
+      "romaji": "kya",
+      "koPron": "캬",
+      "row": "キャ행",
+      "group": "youon",
+      "mnemonic": "キ + 작은 ャ = 한 박자 '캬'(キャンセル 캰세루)",
+      "confusables": [
+        "ギャ"
+      ]
+    },
+    {
+      "char": "キュ",
+      "script": "katakana",
+      "romaji": "kyu",
+      "koPron": "큐",
+      "row": "キャ행",
+      "group": "youon",
+      "mnemonic": "キ + 작은 ュ = '큐'",
+      "confusables": [
+        "ギュ"
+      ]
+    },
+    {
+      "char": "キョ",
+      "script": "katakana",
+      "romaji": "kyo",
+      "koPron": "쿄",
+      "row": "キャ행",
+      "group": "youon",
+      "mnemonic": "キ + 작은 ョ = '쿄'",
+      "confusables": [
+        "ギョ"
+      ]
+    },
+    {
+      "char": "シャ",
+      "script": "katakana",
+      "romaji": "sha",
+      "koPron": "샤",
+      "row": "シャ행",
+      "group": "youon",
+      "mnemonic": "シ + 작은 ャ = '샤'(シャツ 샤츠)",
+      "confusables": [
+        "ジャ"
+      ]
+    },
+    {
+      "char": "シュ",
+      "script": "katakana",
+      "romaji": "shu",
+      "koPron": "슈",
+      "row": "シャ행",
+      "group": "youon",
+      "mnemonic": "シ + 작은 ュ = '슈'",
+      "confusables": [
+        "ジュ"
+      ]
+    },
+    {
+      "char": "ショ",
+      "script": "katakana",
+      "romaji": "sho",
+      "koPron": "쇼",
+      "row": "シャ행",
+      "group": "youon",
+      "mnemonic": "シ + 작은 ョ = '쇼'",
+      "confusables": [
+        "ジョ"
+      ]
+    },
+    {
+      "char": "チャ",
+      "script": "katakana",
+      "romaji": "cha",
+      "koPron": "챠",
+      "row": "チャ행",
+      "group": "youon",
+      "mnemonic": "チ + 작은 ャ = '챠'",
+      "confusables": [
+        "ジャ"
+      ]
+    },
+    {
+      "char": "チュ",
+      "script": "katakana",
+      "romaji": "chu",
+      "koPron": "츄",
+      "row": "チャ행",
+      "group": "youon",
+      "mnemonic": "チ + 작은 ュ = '츄'. ツ '츠'와 구분해요",
+      "confusables": [
+        "ツ",
+        "ジュ"
+      ]
+    },
+    {
+      "char": "チョ",
+      "script": "katakana",
+      "romaji": "cho",
+      "koPron": "쵸",
+      "row": "チャ행",
+      "group": "youon",
+      "mnemonic": "チ + 작은 ョ = '쵸'(チョコレート 쵸코레-토)",
+      "confusables": [
+        "ジョ"
+      ]
+    },
+    {
+      "char": "ニャ",
+      "script": "katakana",
+      "romaji": "nya",
+      "koPron": "냐",
+      "row": "ニャ행",
+      "group": "youon",
+      "mnemonic": "ニ + 작은 ャ = '냐'",
+      "confusables": [
+        "ナ"
+      ]
+    },
+    {
+      "char": "ニュ",
+      "script": "katakana",
+      "romaji": "nyu",
+      "koPron": "뉴",
+      "row": "ニャ행",
+      "group": "youon",
+      "mnemonic": "ニ + 작은 ュ = '뉴'(ニュース 뉴-스)",
+      "confusables": [
+        "ヌ"
+      ]
+    },
+    {
+      "char": "ニョ",
+      "script": "katakana",
+      "romaji": "nyo",
+      "koPron": "뇨",
+      "row": "ニャ행",
+      "group": "youon",
+      "mnemonic": "ニ + 작은 ョ = '뇨'",
+      "confusables": [
+        "ノ"
+      ]
+    },
+    {
+      "char": "ヒャ",
+      "script": "katakana",
+      "romaji": "hya",
+      "koPron": "햐",
+      "row": "ヒャ행",
+      "group": "youon",
+      "mnemonic": "ヒ + 작은 ャ = '햐'",
+      "confusables": [
+        "ビャ",
+        "ピャ"
+      ]
+    },
+    {
+      "char": "ヒュ",
+      "script": "katakana",
+      "romaji": "hyu",
+      "koPron": "휴",
+      "row": "ヒャ행",
+      "group": "youon",
+      "mnemonic": "ヒ + 작은 ュ = '휴'",
+      "confusables": [
+        "ビュ",
+        "ピュ"
+      ]
+    },
+    {
+      "char": "ヒョ",
+      "script": "katakana",
+      "romaji": "hyo",
+      "koPron": "효",
+      "row": "ヒャ행",
+      "group": "youon",
+      "mnemonic": "ヒ + 작은 ョ = '효'",
+      "confusables": [
+        "ビョ",
+        "ピョ"
+      ]
+    },
+    {
+      "char": "ミャ",
+      "script": "katakana",
+      "romaji": "mya",
+      "koPron": "먀",
+      "row": "ミャ행",
+      "group": "youon",
+      "mnemonic": "ミ + 작은 ャ = '먀'",
+      "confusables": [
+        "マ"
+      ]
+    },
+    {
+      "char": "ミュ",
+      "script": "katakana",
+      "romaji": "myu",
+      "koPron": "뮤",
+      "row": "ミャ행",
+      "group": "youon",
+      "mnemonic": "ミ + 작은 ュ = '뮤'",
+      "confusables": [
+        "ム"
+      ]
+    },
+    {
+      "char": "ミョ",
+      "script": "katakana",
+      "romaji": "myo",
+      "koPron": "묘",
+      "row": "ミャ행",
+      "group": "youon",
+      "mnemonic": "ミ + 작은 ョ = '묘'",
+      "confusables": [
+        "モ"
+      ]
+    },
+    {
+      "char": "リャ",
+      "script": "katakana",
+      "romaji": "rya",
+      "koPron": "랴",
+      "row": "リャ행",
+      "group": "youon",
+      "mnemonic": "リ + 작은 ャ = '랴'",
+      "confusables": [
+        "ラ"
+      ]
+    },
+    {
+      "char": "リュ",
+      "script": "katakana",
+      "romaji": "ryu",
+      "koPron": "류",
+      "row": "リャ행",
+      "group": "youon",
+      "mnemonic": "リ + 작은 ュ = '류'",
+      "confusables": [
+        "ル"
+      ]
+    },
+    {
+      "char": "リョ",
+      "script": "katakana",
+      "romaji": "ryo",
+      "koPron": "료",
+      "row": "リャ행",
+      "group": "youon",
+      "mnemonic": "リ + 작은 ョ = '료'",
+      "confusables": [
+        "ロ"
+      ]
+    },
+    {
+      "char": "ギャ",
+      "script": "katakana",
+      "romaji": "gya",
+      "koPron": "갸",
+      "row": "ギャ행",
+      "group": "youon",
+      "mnemonic": "ギ + 작은 ャ = '갸'",
+      "confusables": [
+        "キャ"
+      ]
+    },
+    {
+      "char": "ギュ",
+      "script": "katakana",
+      "romaji": "gyu",
+      "koPron": "규",
+      "row": "ギャ행",
+      "group": "youon",
+      "mnemonic": "ギ + 작은 ュ = '규'",
+      "confusables": [
+        "キュ"
+      ]
+    },
+    {
+      "char": "ギョ",
+      "script": "katakana",
+      "romaji": "gyo",
+      "koPron": "교",
+      "row": "ギャ행",
+      "group": "youon",
+      "mnemonic": "ギ + 작은 ョ = '교'",
+      "confusables": [
+        "キョ"
+      ]
+    },
+    {
+      "char": "ジャ",
+      "script": "katakana",
+      "romaji": "ja",
+      "koPron": "쟈",
+      "row": "ジャ행",
+      "group": "youon",
+      "mnemonic": "ジ + 작은 ャ = '쟈'. ザ[za]와 구분해요",
+      "confusables": [
+        "ザ",
+        "チャ"
+      ]
+    },
+    {
+      "char": "ジュ",
+      "script": "katakana",
+      "romaji": "ju",
+      "koPron": "쥬",
+      "row": "ジャ행",
+      "group": "youon",
+      "mnemonic": "ジ + 작은 ュ = '쥬'(ジュース 쥬-스). ズ[zu]와 구분해요",
+      "confusables": [
+        "ズ",
+        "チュ"
+      ]
+    },
+    {
+      "char": "ジョ",
+      "script": "katakana",
+      "romaji": "jo",
+      "koPron": "죠",
+      "row": "ジャ행",
+      "group": "youon",
+      "mnemonic": "ジ + 작은 ョ = '죠'. ゾ[zo]와 구분해요",
+      "confusables": [
+        "ゾ",
+        "チョ"
+      ]
+    },
+    {
+      "char": "ビャ",
+      "script": "katakana",
+      "romaji": "bya",
+      "koPron": "뱌",
+      "row": "ビャ행",
+      "group": "youon",
+      "mnemonic": "ビ + 작은 ャ = '뱌'",
+      "confusables": [
+        "ピャ",
+        "ヒャ"
+      ]
+    },
+    {
+      "char": "ビュ",
+      "script": "katakana",
+      "romaji": "byu",
+      "koPron": "뷰",
+      "row": "ビャ행",
+      "group": "youon",
+      "mnemonic": "ビ + 작은 ュ = '뷰'",
+      "confusables": [
+        "ピュ",
+        "ヒュ"
+      ]
+    },
+    {
+      "char": "ビョ",
+      "script": "katakana",
+      "romaji": "byo",
+      "koPron": "뵤",
+      "row": "ビャ행",
+      "group": "youon",
+      "mnemonic": "ビ + 작은 ョ = '뵤'",
+      "confusables": [
+        "ピョ",
+        "ヒョ"
+      ]
+    },
+    {
+      "char": "ピャ",
+      "script": "katakana",
+      "romaji": "pya",
+      "koPron": "퍄",
+      "row": "ピャ행",
+      "group": "youon",
+      "mnemonic": "ピ + 작은 ャ = '퍄'",
+      "confusables": [
+        "ビャ",
+        "ヒャ"
+      ]
+    },
+    {
+      "char": "ピュ",
+      "script": "katakana",
+      "romaji": "pyu",
+      "koPron": "퓨",
+      "row": "ピャ행",
+      "group": "youon",
+      "mnemonic": "ピ + 작은 ュ = '퓨'(コンピューター 콤퓨-타-)",
+      "confusables": [
+        "ビュ",
+        "ヒュ"
+      ]
+    },
+    {
+      "char": "ピョ",
+      "script": "katakana",
+      "romaji": "pyo",
+      "koPron": "표",
+      "row": "ピャ행",
+      "group": "youon",
+      "mnemonic": "ピ + 작은 ョ = '표'",
+      "confusables": [
+        "ビョ",
+        "ヒョ"
+      ]
+    },
+    {
+      "char": "ッ",
+      "script": "katakana",
+      "romaji": "kk·ss·tt·pp",
+      "koPron": "한 박자 쉼",
+      "row": "촉음",
+      "group": "sokuon",
+      "mnemonic": "작게 쓴 ツ — 히라가나 っ와 같아요. 다음 자음을 받침처럼 막고 한 박자 쉬어요(カップ 캅·푸)",
+      "confusables": [
+        "ツ"
+      ]
+    },
+    {
+      "char": "ー",
+      "script": "katakana",
+      "romaji": "ā·ī·ū·ē·ō",
+      "koPron": "앞 모음 길게",
+      "row": "장음",
+      "group": "long",
+      "mnemonic": "가타카나 장음 부호 — 바로 앞 모음을 한 박자 더 끌어요(ケーキ 케-키). 세로쓰기에서는 세로줄로 써요"
+    },
+    {
+      "char": "ファ",
+      "script": "katakana",
+      "romaji": "fa",
+      "koPron": "화",
+      "row": "ファ행",
+      "group": "extended",
+      "mnemonic": "フ + 작은 ァ — 입술 사이로 바람을 내며 '화'(ファイル 화이루)",
+      "confusables": [
+        "ハ"
+      ]
+    },
+    {
+      "char": "フィ",
+      "script": "katakana",
+      "romaji": "fi",
+      "koPron": "휘",
+      "row": "ファ행",
+      "group": "extended",
+      "mnemonic": "フ + 작은 ィ — '휘'(サーフィン 사-휭)",
+      "confusables": [
+        "ヒ"
+      ]
+    },
+    {
+      "char": "フェ",
+      "script": "katakana",
+      "romaji": "fe",
+      "koPron": "훼",
+      "row": "ファ행",
+      "group": "extended",
+      "mnemonic": "フ + 작은 ェ — '훼'(カフェ 카훼)",
+      "confusables": [
+        "ヘ"
+      ]
+    },
+    {
+      "char": "フォ",
+      "script": "katakana",
+      "romaji": "fo",
+      "koPron": "훠",
+      "row": "ファ행",
+      "group": "extended",
+      "mnemonic": "フ + 작은 ォ — '훠'(フォーク 훠-쿠)",
+      "confusables": [
+        "ホ"
+      ]
+    },
+    {
+      "char": "ティ",
+      "script": "katakana",
+      "romaji": "ti",
+      "koPron": "티",
+      "row": "ティ·ディ",
+      "group": "extended",
+      "mnemonic": "テ + 작은 ィ — '치'가 아니라 '티'(パーティー 파-티-)",
+      "confusables": [
+        "チ",
+        "テ"
+      ]
+    },
+    {
+      "char": "ディ",
+      "script": "katakana",
+      "romaji": "di",
+      "koPron": "디",
+      "row": "ティ·ディ",
+      "group": "extended",
+      "mnemonic": "デ + 작은 ィ — '지'가 아니라 '디'(ディナー 디나-)",
+      "confusables": [
+        "ジ",
+        "デ"
+      ]
+    },
+    {
+      "char": "ウィ",
+      "script": "katakana",
+      "romaji": "wi",
+      "koPron": "위",
+      "row": "ウィ행",
+      "group": "extended",
+      "mnemonic": "ウ + 작은 ィ — '위'",
+      "confusables": [
+        "イ"
+      ]
+    },
+    {
+      "char": "ウェ",
+      "script": "katakana",
+      "romaji": "we",
+      "koPron": "웨",
+      "row": "ウィ행",
+      "group": "extended",
+      "mnemonic": "ウ + 작은 ェ — '웨'(ソフトウェア 소후토웨아)",
+      "confusables": [
+        "エ"
+      ]
+    },
+    {
+      "char": "ウォ",
+      "script": "katakana",
+      "romaji": "wo",
+      "koPron": "워",
+      "row": "ウィ행",
+      "group": "extended",
+      "mnemonic": "ウ + 작은 ォ — '워'(ミネラルウォーター 미네라루워-타-)",
+      "confusables": [
+        "オ"
+      ]
+    },
+    {
+      "char": "シェ",
+      "script": "katakana",
+      "romaji": "she",
+      "koPron": "셰",
+      "row": "シェ·ジェ·チェ",
+      "group": "extended",
+      "mnemonic": "シ + 작은 ェ — '셰'(シェフ 셰후)",
+      "confusables": [
+        "セ"
+      ]
+    },
+    {
+      "char": "ジェ",
+      "script": "katakana",
+      "romaji": "je",
+      "koPron": "졔",
+      "row": "シェ·ジェ·チェ",
+      "group": "extended",
+      "mnemonic": "ジ + 작은 ェ — ジャ·ジュ·ジョ처럼 혀를 입천장에 붙여 내는 '졔'. ゼ[ze]와 달라요",
+      "confusables": [
+        "ゼ"
+      ]
+    },
+    {
+      "char": "チェ",
+      "script": "katakana",
+      "romaji": "che",
+      "koPron": "체",
+      "row": "シェ·ジェ·チェ",
+      "group": "extended",
+      "mnemonic": "チ + 작은 ェ — '체'(チェックイン 첵쿠잉)",
+      "confusables": [
+        "テ"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "kana-h01",
+      "script": "hiragana",
+      "title": "히라가나 あ행: 다섯 모음",
+      "chars": [
+        "あ",
+        "い",
+        "う",
+        "え",
+        "お"
+      ],
+      "words": [
+        {
+          "text": "あい",
+          "meaning": "사랑",
+          "koPron": "아이"
+        },
+        {
+          "text": "いえ",
+          "meaning": "집",
+          "koPron": "이에"
+        },
+        {
+          "text": "うえ",
+          "meaning": "위",
+          "koPron": "우에"
+        },
+        {
+          "text": "あおい",
+          "meaning": "파랗다",
+          "koPron": "아오이"
+        },
+        {
+          "text": "いいえ",
+          "meaning": "아니요",
+          "koPron": "이-에"
+        },
+        {
+          "text": "え",
+          "meaning": "그림",
+          "koPron": "에"
+        }
+      ],
+      "notes": "일본어 모음은 あ·い·う·え·お 다섯 개뿐이에요. う는 입술을 둥글게 내밀지 않고 '으'와 '우'의 중간쯤으로 내고, え는 '에'예요. あ와 お, 그리고 다음 레슨의 こ와 い처럼 모양이 비슷한 글자는 획 순서와 함께 익혀 두세요."
+    },
+    {
+      "id": "kana-h02",
+      "script": "hiragana",
+      "title": "히라가나 か행",
+      "chars": [
+        "か",
+        "き",
+        "く",
+        "け",
+        "こ"
+      ],
+      "words": [
+        {
+          "text": "かお",
+          "meaning": "얼굴",
+          "koPron": "카오"
+        },
+        {
+          "text": "えき",
+          "meaning": "역",
+          "koPron": "에키"
+        },
+        {
+          "text": "こえ",
+          "meaning": "목소리",
+          "koPron": "코에"
+        },
+        {
+          "text": "いけ",
+          "meaning": "연못",
+          "koPron": "이케"
+        },
+        {
+          "text": "きく",
+          "meaning": "듣다",
+          "koPron": "키쿠"
+        },
+        {
+          "text": "ここ",
+          "meaning": "여기",
+          "koPron": "코코"
+        },
+        {
+          "text": "あかい",
+          "meaning": "빨갛다",
+          "koPron": "아카이"
+        }
+      ],
+      "notes": "단어 첫머리의 か는 '카'와 '가' 사이쯤 되는 약한 소리예요. 단어 가운데의 か는 '가'처럼 흐려지지 않게 맑게 내세요(あかい: '아가이' ✗ → '아카이' ✓)."
+    },
+    {
+      "id": "kana-h03",
+      "script": "hiragana",
+      "title": "히라가나 さ행",
+      "chars": [
+        "さ",
+        "し",
+        "す",
+        "せ",
+        "そ"
+      ],
+      "words": [
+        {
+          "text": "すし",
+          "meaning": "초밥",
+          "koPron": "스시"
+        },
+        {
+          "text": "あさ",
+          "meaning": "아침",
+          "koPron": "아사"
+        },
+        {
+          "text": "いす",
+          "meaning": "의자",
+          "koPron": "이스"
+        },
+        {
+          "text": "かさ",
+          "meaning": "우산",
+          "koPron": "카사"
+        },
+        {
+          "text": "しお",
+          "meaning": "소금",
+          "koPron": "시오"
+        },
+        {
+          "text": "せかい",
+          "meaning": "세계",
+          "koPron": "세카이"
+        },
+        {
+          "text": "うそ",
+          "meaning": "거짓말",
+          "koPron": "우소"
+        }
+      ],
+      "notes": "し는 'si'가 아니라 '시[shi]'예요. す는 모음을 약하게 내요(です·ます의 す는 거의 'ㅅ'만 들려요). き·さ는 글꼴이나 손글씨에 따라 아래 획이 떨어져 있기도 해요."
+    },
+    {
+      "id": "kana-h04",
+      "script": "hiragana",
+      "title": "히라가나 た행",
+      "chars": [
+        "た",
+        "ち",
+        "つ",
+        "て",
+        "と"
+      ],
+      "words": [
+        {
+          "text": "て",
+          "meaning": "손",
+          "koPron": "테"
+        },
+        {
+          "text": "くつ",
+          "meaning": "신발",
+          "koPron": "쿠츠"
+        },
+        {
+          "text": "そと",
+          "meaning": "바깥",
+          "koPron": "소토"
+        },
+        {
+          "text": "あした",
+          "meaning": "내일",
+          "koPron": "아시타"
+        },
+        {
+          "text": "ちかてつ",
+          "meaning": "지하철",
+          "koPron": "치카테츠"
+        },
+        {
+          "text": "つくえ",
+          "meaning": "책상",
+          "koPron": "츠쿠에"
+        },
+        {
+          "text": "たかい",
+          "meaning": "비싸다/높다",
+          "koPron": "타카이"
+        }
+      ],
+      "notes": "ち는 '치', つ는 '츠'와 '쓰'의 중간인 [tsu]예요. た행은 た·て·と[t], ち[ch], つ[ts]처럼 자음이 섞여 있으니 소리째 외우세요. 단어 가운데의 た·て·と도 '다·데·도'처럼 흐려지지 않게 맑게 내요(あした: '아시다' ✗ → '아시타' ✓)."
+    },
+    {
+      "id": "kana-h05",
+      "script": "hiragana",
+      "title": "히라가나 な행",
+      "chars": [
+        "な",
+        "に",
+        "ぬ",
+        "ね",
+        "の"
+      ],
+      "words": [
+        {
+          "text": "いぬ",
+          "meaning": "개",
+          "koPron": "이누"
+        },
+        {
+          "text": "ねこ",
+          "meaning": "고양이",
+          "koPron": "네코"
+        },
+        {
+          "text": "なつ",
+          "meaning": "여름",
+          "koPron": "나츠"
+        },
+        {
+          "text": "おかね",
+          "meaning": "돈",
+          "koPron": "오카네"
+        },
+        {
+          "text": "きのう",
+          "meaning": "어제",
+          "koPron": "키노-"
+        },
+        {
+          "text": "あなた",
+          "meaning": "당신",
+          "koPron": "아나타"
+        },
+        {
+          "text": "なに",
+          "meaning": "무엇",
+          "koPron": "나니"
+        }
+      ],
+      "notes": "ぬ·ね는 끝이 동그랗게 말려요. 나중에 배울 め(ぬ와 비슷)와 れ·わ(ね와 비슷)에는 이 고리가 없으니, 고리로 구분하세요. の는 '~의'에 해당하는 조사로 아주 자주 나와요."
+    },
+    {
+      "id": "kana-h06",
+      "script": "hiragana",
+      "title": "히라가나 は행",
+      "chars": [
+        "は",
+        "ひ",
+        "ふ",
+        "へ",
+        "ほ"
+      ],
+      "words": [
+        {
+          "text": "はな",
+          "meaning": "꽃/코",
+          "koPron": "하나"
+        },
+        {
+          "text": "ひと",
+          "meaning": "사람",
+          "koPron": "히토"
+        },
+        {
+          "text": "ふね",
+          "meaning": "배",
+          "koPron": "후네"
+        },
+        {
+          "text": "ほし",
+          "meaning": "별",
+          "koPron": "호시"
+        },
+        {
+          "text": "へた",
+          "meaning": "서투름",
+          "koPron": "헤타"
+        },
+        {
+          "text": "ひこうき",
+          "meaning": "비행기",
+          "koPron": "히코-키"
+        },
+        {
+          "text": "ふたつ",
+          "meaning": "두 개",
+          "koPron": "후타츠"
+        }
+      ],
+      "notes": "ふ는 두 입술 사이로 바람을 내보내는 소리예요(영어 f도, 목에서 나는 '후'도 아니에요). 조사로 쓰일 때 は는 '와', へ는 '에'로 읽어요: わたしは(와타시와), がっこうへ(각코-에).",
+      "unlockAfterUnit": "ja-u01"
+    },
+    {
+      "id": "kana-h07",
+      "script": "hiragana",
+      "title": "히라가나 ま행",
+      "chars": [
+        "ま",
+        "み",
+        "む",
+        "め",
+        "も"
+      ],
+      "words": [
+        {
+          "text": "なまえ",
+          "meaning": "이름",
+          "koPron": "나마에"
+        },
+        {
+          "text": "うみ",
+          "meaning": "바다",
+          "koPron": "우미"
+        },
+        {
+          "text": "みみ",
+          "meaning": "귀",
+          "koPron": "미미"
+        },
+        {
+          "text": "あめ",
+          "meaning": "비/사탕",
+          "koPron": "아메"
+        },
+        {
+          "text": "いま",
+          "meaning": "지금",
+          "koPron": "이마"
+        },
+        {
+          "text": "みせ",
+          "meaning": "가게",
+          "koPron": "미세"
+        },
+        {
+          "text": "さしみ",
+          "meaning": "회",
+          "koPron": "사시미"
+        },
+        {
+          "text": "むすめ",
+          "meaning": "딸",
+          "koPron": "무스메"
+        },
+        {
+          "text": "もしもし",
+          "meaning": "(전화) 여보세요",
+          "koPron": "모시모시"
+        }
+      ],
+      "notes": "め와 ぬ, ま와 も, む와 す는 헷갈리기 쉬워요. あめ는 높낮이로 뜻이 갈려요: '아'를 높게 하면 '비', '메'를 높게 하면 '사탕'이에요.",
+      "unlockAfterUnit": "ja-u01"
+    },
+    {
+      "id": "kana-h08",
+      "script": "hiragana",
+      "title": "히라가나 や행",
+      "chars": [
+        "や",
+        "ゆ",
+        "よ"
+      ],
+      "words": [
+        {
+          "text": "やま",
+          "meaning": "산",
+          "koPron": "야마"
+        },
+        {
+          "text": "ゆき",
+          "meaning": "눈",
+          "koPron": "유키"
+        },
+        {
+          "text": "へや",
+          "meaning": "방",
+          "koPron": "헤야"
+        },
+        {
+          "text": "ふゆ",
+          "meaning": "겨울",
+          "koPron": "후유"
+        },
+        {
+          "text": "やすみ",
+          "meaning": "휴일",
+          "koPron": "야스미"
+        },
+        {
+          "text": "よむ",
+          "meaning": "읽다",
+          "koPron": "요무"
+        },
+        {
+          "text": "ゆめ",
+          "meaning": "꿈",
+          "koPron": "유메"
+        }
+      ],
+      "notes": "や행은 や·ゆ·よ 세 글자뿐이에요. 나중에 작게 쓴 ゃ·ゅ·ょ로 요음(きゃ·しゅ·ちょ)을 만들 때 다시 나와요.",
+      "unlockAfterUnit": "ja-u01"
+    },
+    {
+      "id": "kana-h09",
+      "script": "hiragana",
+      "title": "히라가나 ら행",
+      "chars": [
+        "ら",
+        "り",
+        "る",
+        "れ",
+        "ろ"
+      ],
+      "words": [
+        {
+          "text": "さくら",
+          "meaning": "벚꽃",
+          "koPron": "사쿠라"
+        },
+        {
+          "text": "くるま",
+          "meaning": "자동차",
+          "koPron": "쿠루마"
+        },
+        {
+          "text": "そら",
+          "meaning": "하늘",
+          "koPron": "소라"
+        },
+        {
+          "text": "よる",
+          "meaning": "밤",
+          "koPron": "요루"
+        },
+        {
+          "text": "いろ",
+          "meaning": "색",
+          "koPron": "이로"
+        },
+        {
+          "text": "これ",
+          "meaning": "이것",
+          "koPron": "코레"
+        },
+        {
+          "text": "はれ",
+          "meaning": "맑음",
+          "koPron": "하레"
+        },
+        {
+          "text": "くすり",
+          "meaning": "약",
+          "koPron": "쿠스리"
+        }
+      ],
+      "notes": "ら행은 혀끝으로 윗잇몸을 한 번 톡 치는 소리예요. 받침 ㄹ처럼 끌거나 영어 r처럼 굴리지 않아요. る와 ろ는 끝에 고리가 있으면 る, 없으면 ろ예요.",
+      "unlockAfterUnit": "ja-u01"
+    },
+    {
+      "id": "kana-h10",
+      "script": "hiragana",
+      "title": "히라가나 わ·を·ん",
+      "chars": [
+        "わ",
+        "を",
+        "ん"
+      ],
+      "words": [
+        {
+          "text": "わたし",
+          "meaning": "나/저",
+          "koPron": "와타시"
+        },
+        {
+          "text": "かわ",
+          "meaning": "강",
+          "koPron": "카와"
+        },
+        {
+          "text": "にほん",
+          "meaning": "일본",
+          "koPron": "니홍"
+        },
+        {
+          "text": "かんこく",
+          "meaning": "한국",
+          "koPron": "캉코쿠"
+        },
+        {
+          "text": "せんせい",
+          "meaning": "선생님",
+          "koPron": "센세-"
+        },
+        {
+          "text": "みかん",
+          "meaning": "귤",
+          "koPron": "미캉"
+        },
+        {
+          "text": "ほんをよむ",
+          "meaning": "책을 읽다",
+          "koPron": "홍오 요무"
+        }
+      ],
+      "notes": "を는 조사 '~을/를' 전용이고 お와 똑같이 [o]로 읽어요. ん은 혼자서 **한 박자**를 차지하고, 뒤에 오는 소리에 따라 [m]·[n]·[ŋ](ㅁ·ㄴ·ㅇ 받침)으로 바뀌어요. 단어 끝의 ん은 'ㅇ'에 가깝게 들려서 한글 발음에서는 'ㅇ'으로 적어요(にほん 니홍). 이것으로 히라가나 기본 46자 완성이에요!",
+      "unlockAfterUnit": "ja-u01"
+    },
+    {
+      "id": "kana-h11",
+      "script": "hiragana",
+      "title": "탁음 ① が행·ざ행",
+      "chars": [
+        "が",
+        "ぎ",
+        "ぐ",
+        "げ",
+        "ご",
+        "ざ",
+        "じ",
+        "ず",
+        "ぜ",
+        "ぞ"
+      ],
+      "words": [
+        {
+          "text": "がくせい",
+          "meaning": "학생",
+          "koPron": "가쿠세-"
+        },
+        {
+          "text": "かぎ",
+          "meaning": "열쇠",
+          "koPron": "카기"
+        },
+        {
+          "text": "ひらがな",
+          "meaning": "히라가나",
+          "koPron": "히라가나"
+        },
+        {
+          "text": "みず",
+          "meaning": "물",
+          "koPron": "미즈"
+        },
+        {
+          "text": "かぞく",
+          "meaning": "가족",
+          "koPron": "카조쿠"
+        },
+        {
+          "text": "じかん",
+          "meaning": "시간",
+          "koPron": "지캉"
+        },
+        {
+          "text": "ちず",
+          "meaning": "지도",
+          "koPron": "치즈"
+        },
+        {
+          "text": "ごご",
+          "meaning": "오후",
+          "koPron": "고고"
+        },
+        {
+          "text": "げんき",
+          "meaning": "건강함",
+          "koPron": "겡키"
+        },
+        {
+          "text": "すぐ",
+          "meaning": "곧, 바로",
+          "koPron": "스구"
+        },
+        {
+          "text": "ざせき",
+          "meaning": "좌석",
+          "koPron": "자세키"
+        },
+        {
+          "text": "かぜ",
+          "meaning": "바람, 감기",
+          "koPron": "카제"
+        }
+      ],
+      "notes": "오른쪽 위의 점 두 개(゛)는 성대를 울리는 소리라는 표시예요. 단어 첫머리의 が는 성대를 먼저 울려 '(응)가'처럼 내요. ざ·ず·ぜ·ぞ는 'ㅈ'이 아니라 성대를 떨며 내는 [z] 소리예요.",
+      "unlockAfterUnit": "ja-u02"
+    },
+    {
+      "id": "kana-h12",
+      "script": "hiragana",
+      "title": "탁음 ② だ행·ば행 + 반탁음 ぱ행",
+      "chars": [
+        "だ",
+        "ぢ",
+        "づ",
+        "で",
+        "ど",
+        "ば",
+        "び",
+        "ぶ",
+        "べ",
+        "ぼ",
+        "ぱ",
+        "ぴ",
+        "ぷ",
+        "ぺ",
+        "ぽ"
+      ],
+      "words": [
+        {
+          "text": "だいがく",
+          "meaning": "대학교",
+          "koPron": "다이가쿠"
+        },
+        {
+          "text": "でんわ",
+          "meaning": "전화",
+          "koPron": "뎅와"
+        },
+        {
+          "text": "どこ",
+          "meaning": "어디",
+          "koPron": "도코"
+        },
+        {
+          "text": "かばん",
+          "meaning": "가방",
+          "koPron": "카방"
+        },
+        {
+          "text": "えんぴつ",
+          "meaning": "연필",
+          "koPron": "엠피츠"
+        },
+        {
+          "text": "さんぽ",
+          "meaning": "산책",
+          "koPron": "삼포"
+        },
+        {
+          "text": "てんぷら",
+          "meaning": "튀김",
+          "koPron": "템푸라"
+        },
+        {
+          "text": "ばんごはん",
+          "meaning": "저녁밥",
+          "koPron": "방고항"
+        },
+        {
+          "text": "はなぢ",
+          "meaning": "코피",
+          "koPron": "하나지"
+        },
+        {
+          "text": "つづく",
+          "meaning": "계속되다",
+          "koPron": "츠즈쿠"
+        },
+        {
+          "text": "えび",
+          "meaning": "새우",
+          "koPron": "에비"
+        },
+        {
+          "text": "しんぶん",
+          "meaning": "신문",
+          "koPron": "심붕"
+        },
+        {
+          "text": "たべる",
+          "meaning": "먹다",
+          "koPron": "타베루"
+        },
+        {
+          "text": "ぼうし",
+          "meaning": "모자",
+          "koPron": "보-시"
+        },
+        {
+          "text": "かんぱい",
+          "meaning": "건배",
+          "koPron": "캄파이"
+        },
+        {
+          "text": "ぺらぺら",
+          "meaning": "술술(유창하게)",
+          "koPron": "페라페라"
+        }
+      ],
+      "notes": "ぢ·づ는 じ·ず와 소리가 같고 쓰이는 단어가 아주 적어요(はなぢ 코피, つづく 계속되다). 동그라미(゜)가 붙은 ぱ행은 'ㅍ'과 'ㅃ' 사이의 소리예요. だ·ば도 단어 첫머리에서 성대를 먼저 울려요(だいがく, ばんごはん).",
+      "unlockAfterUnit": "ja-u02"
+    },
+    {
+      "id": "kana-h13",
+      "script": "hiragana",
+      "title": "요음 ①: きゃ·しゃ·ちゃ 등",
+      "chars": [
+        "きゃ",
+        "きゅ",
+        "きょ",
+        "しゃ",
+        "しゅ",
+        "しょ",
+        "ちゃ",
+        "ちゅ",
+        "ちょ",
+        "にゃ",
+        "にゅ",
+        "にょ",
+        "ひゃ",
+        "ひゅ",
+        "ひょ",
+        "みゃ",
+        "みゅ",
+        "みょ",
+        "りゃ",
+        "りゅ",
+        "りょ"
+      ],
+      "words": [
+        {
+          "text": "おちゃ",
+          "meaning": "차",
+          "koPron": "오챠"
+        },
+        {
+          "text": "しゃしん",
+          "meaning": "사진",
+          "koPron": "샤싱"
+        },
+        {
+          "text": "ひゃく",
+          "meaning": "백(100)",
+          "koPron": "햐쿠"
+        },
+        {
+          "text": "でんしゃ",
+          "meaning": "전철",
+          "koPron": "덴샤"
+        },
+        {
+          "text": "かいしゃ",
+          "meaning": "회사",
+          "koPron": "카이샤"
+        },
+        {
+          "text": "としょかん",
+          "meaning": "도서관",
+          "koPron": "토쇼캉"
+        },
+        {
+          "text": "しゅくだい",
+          "meaning": "숙제",
+          "koPron": "슈쿠다이"
+        },
+        {
+          "text": "きょねん",
+          "meaning": "작년",
+          "koPron": "쿄넹"
+        },
+        {
+          "text": "りょこう",
+          "meaning": "여행",
+          "koPron": "료코-"
+        },
+        {
+          "text": "きゃく",
+          "meaning": "손님",
+          "koPron": "캬쿠"
+        },
+        {
+          "text": "きゅう",
+          "meaning": "구(9)",
+          "koPron": "큐-"
+        },
+        {
+          "text": "ちゅうい",
+          "meaning": "주의",
+          "koPron": "츄-이"
+        }
+      ],
+      "notes": "い단 글자에 작은 ゃ·ゅ·ょ를 붙이면 **한 박자**로 읽어요(きゃ = '캬' 한 박자). 크게 쓴 きや(키야, 두 박자)와 구분하세요.",
+      "unlockAfterUnit": "ja-u02"
+    },
+    {
+      "id": "kana-h14",
+      "script": "hiragana",
+      "title": "요음 ②: ぎゃ·じゃ·びゃ·ぴゃ",
+      "chars": [
+        "ぎゃ",
+        "ぎゅ",
+        "ぎょ",
+        "じゃ",
+        "じゅ",
+        "じょ",
+        "びゃ",
+        "びゅ",
+        "びょ",
+        "ぴゃ",
+        "ぴゅ",
+        "ぴょ"
+      ],
+      "words": [
+        {
+          "text": "ぎゅうにく",
+          "meaning": "소고기",
+          "koPron": "규-니쿠"
+        },
+        {
+          "text": "びょういん",
+          "meaning": "병원",
+          "koPron": "뵤-잉"
+        },
+        {
+          "text": "じゅぎょう",
+          "meaning": "수업",
+          "koPron": "쥬교-"
+        },
+        {
+          "text": "にんぎょう",
+          "meaning": "인형",
+          "koPron": "닝교-"
+        },
+        {
+          "text": "さんびゃく",
+          "meaning": "삼백(300)",
+          "koPron": "삼뱌쿠"
+        },
+        {
+          "text": "じゃあ",
+          "meaning": "그럼",
+          "koPron": "쟈-"
+        },
+        {
+          "text": "じょうず",
+          "meaning": "잘함/능숙함",
+          "koPron": "죠-즈"
+        },
+        {
+          "text": "びよういん",
+          "meaning": "미용실",
+          "koPron": "비요-잉"
+        },
+        {
+          "text": "ぎゅうにゅう",
+          "meaning": "우유",
+          "koPron": "규-뉴-"
+        }
+      ],
+      "notes": "びょういん(뵤-잉, 병원)과 びよういん(비요-잉, 미용실)은 작은 ょ 하나로 뜻이 완전히 달라져요. じゃ·じゅ·じょ(쟈·쥬·죠)는 한국어 '자·주·조'와 거의 같은 소리예요.",
+      "unlockAfterUnit": "ja-u02"
+    },
+    {
+      "id": "kana-h15",
+      "script": "hiragana",
+      "title": "촉음 っ (작은 つ)",
+      "chars": [
+        "っ"
+      ],
+      "words": [
+        {
+          "text": "きって",
+          "meaning": "우표",
+          "koPron": "킷테"
+        },
+        {
+          "text": "がっこう",
+          "meaning": "학교",
+          "koPron": "각코-"
+        },
+        {
+          "text": "ざっし",
+          "meaning": "잡지",
+          "koPron": "잣시"
+        },
+        {
+          "text": "ちょっと",
+          "meaning": "좀/잠깐",
+          "koPron": "춋토"
+        },
+        {
+          "text": "いっしょに",
+          "meaning": "함께",
+          "koPron": "잇쇼니"
+        },
+        {
+          "text": "みっつ",
+          "meaning": "세 개",
+          "koPron": "밋츠"
+        },
+        {
+          "text": "きっぷ",
+          "meaning": "표(승차권)",
+          "koPron": "킵푸"
+        },
+        {
+          "text": "はっぴゃく",
+          "meaning": "팔백(800)",
+          "koPron": "합퍄쿠"
+        }
+      ],
+      "notes": "작은 っ는 소리 없이 **한 박자를 쉬는** 표시예요. きて(와)는 2박, きって(우표)는 3박이에요. 손뼉을 치며 박자를 세어 보세요.",
+      "unlockAfterUnit": "ja-u02"
+    },
+    {
+      "id": "kana-h16",
+      "script": "hiragana",
+      "title": "장음 (길게 늘이는 소리)",
+      "chars": [
+        "ああ",
+        "いい",
+        "うう",
+        "えい",
+        "ええ",
+        "おう",
+        "おお"
+      ],
+      "words": [
+        {
+          "text": "おかあさん",
+          "meaning": "어머니",
+          "koPron": "오카-상"
+        },
+        {
+          "text": "おにいさん",
+          "meaning": "형/오빠",
+          "koPron": "오니-상"
+        },
+        {
+          "text": "くうこう",
+          "meaning": "공항",
+          "koPron": "쿠-코-"
+        },
+        {
+          "text": "とけい",
+          "meaning": "시계",
+          "koPron": "토케-"
+        },
+        {
+          "text": "おねえさん",
+          "meaning": "누나/언니",
+          "koPron": "오네-상"
+        },
+        {
+          "text": "おおきい",
+          "meaning": "크다",
+          "koPron": "오-키-"
+        },
+        {
+          "text": "とおい",
+          "meaning": "멀다",
+          "koPron": "토-이"
+        },
+        {
+          "text": "こうえん",
+          "meaning": "공원",
+          "koPron": "코-엥"
+        },
+        {
+          "text": "えいご",
+          "meaning": "영어",
+          "koPron": "에-고"
+        },
+        {
+          "text": "ええ",
+          "meaning": "네(대답)",
+          "koPron": "에-"
+        },
+        {
+          "text": "おうえん",
+          "meaning": "응원",
+          "koPron": "오-엥"
+        }
+      ],
+      "notes": "히라가나 장음은 모음을 하나 더 써서 표시해요. え단 장음은 대개 い(せんせい), お단 장음은 대개 う(こうえん)로 쓰지만 발음은 'え-'(에-), 'お-'(오-)예요. おおきい·とおい처럼 お를 쓰는 예외도 있어요.",
+      "unlockAfterUnit": "ja-u02"
+    },
+    {
+      "id": "kana-k01",
+      "script": "katakana",
+      "title": "가타카나 ア·カ·サ행 + 장음 ー",
+      "chars": [
+        "ア",
+        "イ",
+        "ウ",
+        "エ",
+        "オ",
+        "カ",
+        "キ",
+        "ク",
+        "ケ",
+        "コ",
+        "サ",
+        "シ",
+        "ス",
+        "セ",
+        "ソ",
+        "ー"
+      ],
+      "words": [
+        {
+          "text": "アイス",
+          "meaning": "아이스크림",
+          "koPron": "아이스"
+        },
+        {
+          "text": "ケーキ",
+          "meaning": "케이크",
+          "koPron": "케-키"
+        },
+        {
+          "text": "スキー",
+          "meaning": "스키",
+          "koPron": "스키-"
+        },
+        {
+          "text": "ココア",
+          "meaning": "코코아",
+          "koPron": "코코아"
+        },
+        {
+          "text": "ソース",
+          "meaning": "소스",
+          "koPron": "소-스"
+        },
+        {
+          "text": "ケース",
+          "meaning": "케이스",
+          "koPron": "케-스"
+        },
+        {
+          "text": "シーソー",
+          "meaning": "시소",
+          "koPron": "시-소-"
+        },
+        {
+          "text": "ウイスキー",
+          "meaning": "위스키",
+          "koPron": "우이스키-"
+        },
+        {
+          "text": "サーカス",
+          "meaning": "서커스",
+          "koPron": "사-카스"
+        },
+        {
+          "text": "アクセス",
+          "meaning": "오시는 길(액세스)",
+          "koPron": "아쿠세스"
+        },
+        {
+          "text": "エース",
+          "meaning": "에이스",
+          "koPron": "에-스"
+        },
+        {
+          "text": "オアシス",
+          "meaning": "오아시스",
+          "koPron": "오아시스"
+        }
+      ],
+      "notes": "가타카나는 외래어, 외국 이름, 강조할 때 써요. 장음은 ー로 표시해요(가로쓰기에서는 가로줄, 세로쓰기에서는 세로줄). シ(점 두 개가 왼쪽에 위아래로, 긴 획은 아래에서 위로)는 다음 레슨의 ツ(점 두 개가 위쪽에 나란히, 긴 획은 위에서 아래로)와 꼭 비교해 보세요.",
+      "unlockAfterUnit": "ja-u03"
+    },
+    {
+      "id": "kana-k02",
+      "script": "katakana",
+      "title": "가타카나 タ·ナ·ハ행",
+      "chars": [
+        "タ",
+        "チ",
+        "ツ",
+        "テ",
+        "ト",
+        "ナ",
+        "ニ",
+        "ヌ",
+        "ネ",
+        "ノ",
+        "ハ",
+        "ヒ",
+        "フ",
+        "ヘ",
+        "ホ"
+      ],
+      "words": [
+        {
+          "text": "タクシー",
+          "meaning": "택시",
+          "koPron": "타쿠시-"
+        },
+        {
+          "text": "コーヒー",
+          "meaning": "커피",
+          "koPron": "코-히-"
+        },
+        {
+          "text": "テニス",
+          "meaning": "테니스",
+          "koPron": "테니스"
+        },
+        {
+          "text": "ノート",
+          "meaning": "노트",
+          "koPron": "노-토"
+        },
+        {
+          "text": "ネクタイ",
+          "meaning": "넥타이",
+          "koPron": "네쿠타이"
+        },
+        {
+          "text": "ナイフ",
+          "meaning": "나이프",
+          "koPron": "나이후"
+        },
+        {
+          "text": "トースト",
+          "meaning": "토스트",
+          "koPron": "토-스토"
+        },
+        {
+          "text": "テキスト",
+          "meaning": "교재",
+          "koPron": "테키스토"
+        },
+        {
+          "text": "スーツ",
+          "meaning": "정장",
+          "koPron": "스-츠"
+        },
+        {
+          "text": "ツアー",
+          "meaning": "투어",
+          "koPron": "츠아-"
+        },
+        {
+          "text": "コーチ",
+          "meaning": "코치",
+          "koPron": "코-치"
+        },
+        {
+          "text": "カヌー",
+          "meaning": "카누",
+          "koPron": "카누-"
+        }
+      ],
+      "notes": "ツ와 シ, 그리고 ソ와 다음 레슨의 ン은 가타카나 최대의 함정이에요. ツ·ソ의 긴 획은 **위에서 아래로** 내리긋고, シ·ン의 긴 획은 **아래에서 위로** 올려 그어요. ヘ는 히라가나 へ와 거의 같아요.",
+      "unlockAfterUnit": "ja-u03"
+    },
+    {
+      "id": "kana-k03",
+      "script": "katakana",
+      "title": "가타카나 マ·ヤ·ラ·ワ행과 ン",
+      "chars": [
+        "マ",
+        "ミ",
+        "ム",
+        "メ",
+        "モ",
+        "ヤ",
+        "ユ",
+        "ヨ",
+        "ラ",
+        "リ",
+        "ル",
+        "レ",
+        "ロ",
+        "ワ",
+        "ヲ",
+        "ン"
+      ],
+      "words": [
+        {
+          "text": "ホテル",
+          "meaning": "호텔",
+          "koPron": "호테루"
+        },
+        {
+          "text": "カメラ",
+          "meaning": "카메라",
+          "koPron": "카메라"
+        },
+        {
+          "text": "ラーメン",
+          "meaning": "라멘",
+          "koPron": "라-멩"
+        },
+        {
+          "text": "トイレ",
+          "meaning": "화장실",
+          "koPron": "토이레"
+        },
+        {
+          "text": "タオル",
+          "meaning": "수건",
+          "koPron": "타오루"
+        },
+        {
+          "text": "レストラン",
+          "meaning": "레스토랑",
+          "koPron": "레스토랑"
+        },
+        {
+          "text": "ワイン",
+          "meaning": "와인",
+          "koPron": "와잉"
+        },
+        {
+          "text": "アメリカ",
+          "meaning": "미국",
+          "koPron": "아메리카"
+        },
+        {
+          "text": "ハンカチ",
+          "meaning": "손수건",
+          "koPron": "항카치"
+        },
+        {
+          "text": "マスク",
+          "meaning": "마스크",
+          "koPron": "마스쿠"
+        },
+        {
+          "text": "ミルク",
+          "meaning": "우유(밀크)",
+          "koPron": "미루쿠"
+        },
+        {
+          "text": "メモ",
+          "meaning": "메모",
+          "koPron": "메모"
+        },
+        {
+          "text": "クリーム",
+          "meaning": "크림",
+          "koPron": "쿠리-무"
+        },
+        {
+          "text": "ユーロ",
+          "meaning": "유로(화폐)",
+          "koPron": "유-로"
+        },
+        {
+          "text": "タイヤ",
+          "meaning": "타이어",
+          "koPron": "타이야"
+        }
+      ],
+      "notes": "영어 단어 끝의 l 소리는 ル(ホテル), n 소리는 ン(ワイン, レストラン), m 소리는 보통 ム(クリーム)로 옮겨요. ヲ는 실제로는 거의 쓰지 않아요.",
+      "unlockAfterUnit": "ja-u03"
+    },
+    {
+      "id": "kana-k04",
+      "script": "katakana",
+      "title": "가타카나 탁음·반탁음",
+      "chars": [
+        "ガ",
+        "ギ",
+        "グ",
+        "ゲ",
+        "ゴ",
+        "ザ",
+        "ジ",
+        "ズ",
+        "ゼ",
+        "ゾ",
+        "ダ",
+        "ヂ",
+        "ヅ",
+        "デ",
+        "ド",
+        "バ",
+        "ビ",
+        "ブ",
+        "ベ",
+        "ボ",
+        "パ",
+        "ピ",
+        "プ",
+        "ペ",
+        "ポ"
+      ],
+      "words": [
+        {
+          "text": "バス",
+          "meaning": "버스",
+          "koPron": "바스"
+        },
+        {
+          "text": "ビール",
+          "meaning": "맥주",
+          "koPron": "비-루"
+        },
+        {
+          "text": "デパート",
+          "meaning": "백화점",
+          "koPron": "데파-토"
+        },
+        {
+          "text": "パン",
+          "meaning": "빵",
+          "koPron": "팡"
+        },
+        {
+          "text": "サイズ",
+          "meaning": "사이즈",
+          "koPron": "사이즈"
+        },
+        {
+          "text": "テレビ",
+          "meaning": "텔레비전",
+          "koPron": "테레비"
+        },
+        {
+          "text": "スプーン",
+          "meaning": "숟가락",
+          "koPron": "스푸웅"
+        },
+        {
+          "text": "ガイド",
+          "meaning": "가이드",
+          "koPron": "가이도"
+        },
+        {
+          "text": "ペン",
+          "meaning": "펜",
+          "koPron": "펭"
+        },
+        {
+          "text": "ドア",
+          "meaning": "문",
+          "koPron": "도아"
+        },
+        {
+          "text": "ビル",
+          "meaning": "빌딩",
+          "koPron": "비루"
+        },
+        {
+          "text": "ゲーム",
+          "meaning": "게임",
+          "koPron": "게-무"
+        },
+        {
+          "text": "ピザ",
+          "meaning": "피자",
+          "koPron": "피자"
+        },
+        {
+          "text": "ボタン",
+          "meaning": "버튼, 단추",
+          "koPron": "보탕"
+        },
+        {
+          "text": "オレンジ",
+          "meaning": "오렌지",
+          "koPron": "오렌지"
+        },
+        {
+          "text": "ゴルフ",
+          "meaning": "골프",
+          "koPron": "고루후"
+        },
+        {
+          "text": "テーブル",
+          "meaning": "테이블",
+          "koPron": "테-부루"
+        },
+        {
+          "text": "ギター",
+          "meaning": "기타",
+          "koPron": "기타-"
+        },
+        {
+          "text": "ゼロ",
+          "meaning": "영(0)",
+          "koPron": "제로"
+        },
+        {
+          "text": "ヨーグルト",
+          "meaning": "요구르트",
+          "koPron": "요-구루토"
+        }
+      ],
+      "notes": "영어 v 소리는 보통 バ행으로 옮겨요(テレビ). f 소리는 나중에 배울 ファ행으로 옮겨요. ビル(빌딩)와 ビール(맥주)처럼 장음 하나로 뜻이 바뀌어요.",
+      "unlockAfterUnit": "ja-u03"
+    },
+    {
+      "id": "kana-k05",
+      "script": "katakana",
+      "title": "가타카나 요음",
+      "chars": [
+        "キャ",
+        "キュ",
+        "キョ",
+        "シャ",
+        "シュ",
+        "ショ",
+        "チャ",
+        "チュ",
+        "チョ",
+        "ニャ",
+        "ニュ",
+        "ニョ",
+        "ヒャ",
+        "ヒュ",
+        "ヒョ",
+        "ミャ",
+        "ミュ",
+        "ミョ",
+        "リャ",
+        "リュ",
+        "リョ",
+        "ギャ",
+        "ギュ",
+        "ギョ",
+        "ジャ",
+        "ジュ",
+        "ジョ",
+        "ビャ",
+        "ビュ",
+        "ビョ",
+        "ピャ",
+        "ピュ",
+        "ピョ"
+      ],
+      "words": [
+        {
+          "text": "メニュー",
+          "meaning": "메뉴",
+          "koPron": "메뉴-"
+        },
+        {
+          "text": "シャツ",
+          "meaning": "셔츠",
+          "koPron": "샤츠"
+        },
+        {
+          "text": "ジュース",
+          "meaning": "주스",
+          "koPron": "쥬-스"
+        },
+        {
+          "text": "シャワー",
+          "meaning": "샤워",
+          "koPron": "샤와-"
+        },
+        {
+          "text": "ニュース",
+          "meaning": "뉴스",
+          "koPron": "뉴-스"
+        },
+        {
+          "text": "キャンセル",
+          "meaning": "취소",
+          "koPron": "캰세루"
+        },
+        {
+          "text": "チョコレート",
+          "meaning": "초콜릿",
+          "koPron": "쵸코레-토"
+        },
+        {
+          "text": "コンピューター",
+          "meaning": "컴퓨터",
+          "koPron": "콤퓨-타-"
+        },
+        {
+          "text": "ジョギング",
+          "meaning": "조깅",
+          "koPron": "죠깅구"
+        },
+        {
+          "text": "チャンス",
+          "meaning": "기회(찬스)",
+          "koPron": "챤스"
+        },
+        {
+          "text": "バーベキュー",
+          "meaning": "바비큐",
+          "koPron": "바-베큐-"
+        }
+      ],
+      "notes": "히라가나 요음과 같은 규칙이에요. 외래어에서는 요음과 장음이 함께 자주 나와요(メニュー, コンピューター).",
+      "unlockAfterUnit": "ja-u04"
+    },
+    {
+      "id": "kana-k06",
+      "script": "katakana",
+      "title": "가타카나 촉음 ッ",
+      "chars": [
+        "ッ"
+      ],
+      "words": [
+        {
+          "text": "チケット",
+          "meaning": "티켓",
+          "koPron": "치켓토"
+        },
+        {
+          "text": "ベッド",
+          "meaning": "침대",
+          "koPron": "벳도"
+        },
+        {
+          "text": "ショッピング",
+          "meaning": "쇼핑",
+          "koPron": "숍핑구"
+        },
+        {
+          "text": "ポケット",
+          "meaning": "주머니",
+          "koPron": "포켓토"
+        },
+        {
+          "text": "カップ",
+          "meaning": "컵",
+          "koPron": "캅푸"
+        },
+        {
+          "text": "サッカー",
+          "meaning": "축구",
+          "koPron": "삭카-"
+        },
+        {
+          "text": "スリッパ",
+          "meaning": "슬리퍼",
+          "koPron": "스립파"
+        }
+      ],
+      "notes": "영어 단어에서 짧은 모음 뒤의 자음은 ッ로 옮기는 경우가 많아요(bed → ベッド, cup → カップ). 작은 ッ와 큰 ツ를 구분해서 읽으세요.",
+      "unlockAfterUnit": "ja-u04"
+    },
+    {
+      "id": "kana-k07",
+      "script": "katakana",
+      "title": "외래어 특수 표기 (ファ·ティ·チェ 등)",
+      "chars": [
+        "ファ",
+        "フィ",
+        "フェ",
+        "フォ",
+        "ティ",
+        "ディ",
+        "ウィ",
+        "ウェ",
+        "ウォ",
+        "シェ",
+        "ジェ",
+        "チェ"
+      ],
+      "words": [
+        {
+          "text": "フォーク",
+          "meaning": "포크",
+          "koPron": "훠-쿠"
+        },
+        {
+          "text": "カフェ",
+          "meaning": "카페",
+          "koPron": "카훼"
+        },
+        {
+          "text": "パーティー",
+          "meaning": "파티",
+          "koPron": "파-티-"
+        },
+        {
+          "text": "チェックイン",
+          "meaning": "체크인",
+          "koPron": "첵쿠잉"
+        },
+        {
+          "text": "ワイファイ",
+          "meaning": "와이파이",
+          "koPron": "와이화이"
+        },
+        {
+          "text": "ファイル",
+          "meaning": "파일",
+          "koPron": "화이루"
+        },
+        {
+          "text": "シェフ",
+          "meaning": "셰프",
+          "koPron": "셰후"
+        },
+        {
+          "text": "ソフトウェア",
+          "meaning": "소프트웨어",
+          "koPron": "소후토웨아"
+        },
+        {
+          "text": "ディナー",
+          "meaning": "디너(저녁 식사)",
+          "koPron": "디나-"
+        },
+        {
+          "text": "ミネラルウォーター",
+          "meaning": "생수",
+          "koPron": "미네라루워-타-"
+        },
+        {
+          "text": "サーフィン",
+          "meaning": "서핑",
+          "koPron": "사-휭"
+        },
+        {
+          "text": "ハロウィン",
+          "meaning": "핼러윈",
+          "koPron": "하로윙"
+        }
+      ],
+      "notes": "작은 ァ·ィ·ゥ·ェ·ォ를 붙여 원래 일본어에 없는 소리를 만들어요. 호텔·카페에서 바로 쓰는 단어가 많아요(チェックイン, カフェ, ワイファイ).",
+      "unlockAfterUnit": "ja-u04"
+    },
+    {
+      "id": "kana-k08",
+      "script": "katakana",
+      "title": "가타카나 종합: 내 이름·한국 지명·일본식 줄임말",
+      "chars": [],
+      "words": [
+        {
+          "text": "ソウル",
+          "meaning": "서울",
+          "koPron": "소우루"
+        },
+        {
+          "text": "プサン",
+          "meaning": "부산",
+          "koPron": "푸상"
+        },
+        {
+          "text": "キムチ",
+          "meaning": "김치",
+          "koPron": "키무치"
+        },
+        {
+          "text": "ビビンバ",
+          "meaning": "비빔밥",
+          "koPron": "비빔바"
+        },
+        {
+          "text": "キム",
+          "meaning": "김(성씨)",
+          "koPron": "키무"
+        },
+        {
+          "text": "パク",
+          "meaning": "박(성씨)",
+          "koPron": "파쿠"
+        },
+        {
+          "text": "コンビニ",
+          "meaning": "편의점",
+          "koPron": "콤비니"
+        },
+        {
+          "text": "スマホ",
+          "meaning": "스마트폰",
+          "koPron": "스마호"
+        },
+        {
+          "text": "エアコン",
+          "meaning": "에어컨",
+          "koPron": "에아콩"
+        },
+        {
+          "text": "パソコン",
+          "meaning": "컴퓨터(PC)",
+          "koPron": "파소콩"
+        }
+      ],
+      "notes": "새 글자 없이 복습하는 레슨이에요. 한국 이름의 받침은 이렇게 옮겨요: ㄱ→ク(박 パク), ㄴ·ㅇ→ン(강 カン), ㄹ→ル(설 ソル), ㅁ→ム(김 キム), ㅂ→プ(엽 ヨプ). 내 이름도 가타카나로 써 보세요. 일본식 영어 줄임말(コンビニ, スマホ, エアコン, パソコン)은 영어 원어민에게는 통하지 않는다는 점도 알아 두세요.",
+      "unlockAfterUnit": "ja-u04"
+    }
+  ],
+  "pitfalls": [
+    {
+      "title": "단어 첫머리의 か/が, た/だ (청음과 탁음 구분)",
+      "explanation": "한국어 ㄱ·ㄷ은 단어 첫머리에서 성대가 울리지 않아서 일본인 귀에는 か·た로 들려요. 그래서 がっこう를 한국어식으로 '각코-'라고 하면 かっこう로, だいがく를 '다이가쿠'라고 하면 たいがく로 들리기 쉬워요. が·だ는 소리를 내기 직전에 성대를 먼저 울린다는 느낌으로 '(응)가', '(응)다'처럼 연습하세요. 반대로 か·た는 '까·따' 같은 된소리가 아니라, 'ㅋ·ㅌ'보다 약하게 숨을 살짝 섞어서 내요.",
+      "examples": [
+        "きん(金, 금) ↔ ぎん(銀, 은)",
+        "てんき(天気, 날씨) ↔ でんき(電気, 전기)",
+        "かっこう(모습) ↔ がっこう(学校, 학교)",
+        "たんご(単語, 단어) ↔ だんご(団子, 경단)"
+      ]
+    },
+    {
+      "title": "단어 가운데의 か/た (저절로 탁해지는 습관)",
+      "explanation": "한국어는 모음 사이의 ㄱ·ㄷ을 저절로 탁하게 발음해요('아가'의 ㄱ). 이 습관 때문에 わたし를 '와다시', あかい를 '아가이'처럼 말하기 쉬운데, 일본인 귀에는 だ·が로 들려서 어색하거나 아예 다른 단어가 되기도 해요. 단어 가운데의 か·た는 'ㅋ·ㅌ'처럼 숨을 살짝 섞어 맑게 내세요.",
+      "examples": [
+        "わたし: '와다시' ✗ → '와타시' ✓",
+        "あかい(빨갛다): '아가이' ✗ → '아카이' ✓",
+        "まと(과녁) ↔ まど(창문)",
+        "かき(감) ↔ かぎ(열쇠)"
+      ]
+    },
+    {
+      "title": "つ는 '츠'도 '쓰'도 아니에요",
+      "explanation": "つ는 혀끝을 윗잇몸에 댔다가 떼면서 'ㅊ'과 'ㅆ'의 중간인 [ts] 소리를 내요. '쓰'로 발음하면 す처럼, 'ㅊ'을 세게 넣어 '츠'로 발음하면 ちゅ처럼 들릴 수 있어요. 모음은 입술을 둥글게 내밀지 않는 'ㅡ'에 가까워요.",
+      "examples": [
+        "つくえ(책상)",
+        "なつ(여름) ↔ なす(가지)",
+        "いくつ(몇 개)",
+        "ちかてつ(지하철)"
+      ]
+    },
+    {
+      "title": "ざ·ず·ぜ·ぞ (한국어에 없는 [z])",
+      "explanation": "한국어에는 [z] 소리가 없어서 ざ를 'ㅈ'으로 내면 じゃ처럼 들리기 쉬워요. ざ·ず·ぜ·ぞ는 'ㅅ'을 낼 때의 혀 위치에서 성대를 울려 '즈~' 하고 떨리게 내요(단어 첫머리에서는 'ㅈ'에 가까워져도 괜찮아요). じ와 ぢ, ず와 づ는 같은 소리예요.",
+      "examples": [
+        "ざっし(잡지) — じゃっし로 들리지 않게",
+        "かぞく(가족) — かじょく ✗",
+        "ぜんぶ(전부) — じぇんぶ ✗",
+        "みず(물)의 ず와 つづく(계속되다)의 づ는 같은 소리"
+      ]
+    },
+    {
+      "title": "ん의 여러 소리와 연음 금지",
+      "explanation": "ん은 뒤에 오는 소리에 따라 ま·ば·ぱ행 앞에서는 [m](받침 ㅁ), さ·ざ·た·だ·な·ら행 앞에서는 [n](받침 ㄴ), か·が행 앞에서는 [ŋ](받침 ㅇ)에 가깝게 바뀌어요. 문장 끝이나 あ·は·や·わ행 앞에서는 ㄴ과 ㅇ의 중간쯤인 코 울림 소리가 되는데, 한글 발음에서는 'ㅇ'으로 적어요(すみません 스미마셍). 한국어 받침처럼 다음 모음에 이어 붙이면 안 되고(연음 금지), ん 자체가 **한 박자**예요.",
+      "examples": [
+        "さんぽ(산책) — [m]",
+        "あんない(안내) — [n]",
+        "げんき(건강) / にほんご(일본어) — [ŋ]",
+        "きんえん(금연): '키넨' ✗ → '킹엥' ✓",
+        "ほんや(서점): '호냐' ✗ → '홍야' ✓"
+      ]
+    },
+    {
+      "title": "장음: 한 박자를 온전히 끌기",
+      "explanation": "일본어는 모음 길이로 뜻이 바뀌어요. 장음(ああ·いい·うう·えい/ええ·おう/おお, 가타카나의 ー)은 한 박자를 더 끌어요. 한국어 화자는 장음을 짧게 끊는 경향이 강하니 손뼉으로 박자를 세며 연습하세요. えい·おう는 보통 'え-', 'お-'로 길게 발음해요.",
+      "examples": [
+        "おばさん(아주머니) ↔ おばあさん(할머니)",
+        "おじさん(아저씨) ↔ おじいさん(할아버지)",
+        "ビル(빌딩) ↔ ビール(맥주)",
+        "ゆき(눈) ↔ ゆうき(용기)",
+        "とけい(시계) = と·け·い 세 박자"
+      ]
+    },
+    {
+      "title": "촉음 っ: 소리 없는 한 박자",
+      "explanation": "っ는 다음 자음을 준비한 채 한 박자를 쉬는 글자예요. 한국어 받침(ㄱ, ㅅ)처럼 짧게 처리하면 박자가 사라져 다른 말이 돼요. っ가 들어가면 박자 수가 하나 늘어나요.",
+      "examples": [
+        "きて(와) ↔ きって(우표)",
+        "さか(언덕) ↔ さっか(작가)",
+        "いた(있었다) ↔ いった(갔다)",
+        "ざっし(잡지) = ざ·っ·し 세 박자"
+      ]
+    },
+    {
+      "title": "ふ: 입술 사이로 내는 바람 소리",
+      "explanation": "ふ는 영어 f(윗니로 아랫입술을 무는 소리)도, 한국어 '후'(목에서 나는 ㅎ)도 아니에요. 두 입술을 살짝 오므려 촛불을 끄듯 입술 사이로 바람을 내보내요. ひ도 '히'보다 혀를 입천장 가까이 붙여 마찰을 만들어요.",
+      "examples": [
+        "ふね(배)",
+        "ふたつ(두 개)",
+        "ふゆ(겨울)",
+        "とうふ(두부)",
+        "コーヒー: '코피' ✗ '커피' ✗ → 코-히-"
+      ]
+    },
+    {
+      "title": "ら행: 혀끝으로 한 번 튕기기",
+      "explanation": "ら행 자음은 혀끝으로 윗잇몸을 한 번 톡 치는 소리[ɾ]예요. 영어 r처럼 혀를 굴리거나 받침 ㄹ처럼 끌지 않아요. 한국어의 자음동화 습관(신라→[실라])도 적용하지 마세요. ん 뒤의 ら행은 그대로 'ん+ら'로 발음해요.",
+      "examples": [
+        "べんり(편리): '벨리' ✗ → '벤리'",
+        "しんらい(신뢰): '실라이' ✗ → '신라이'",
+        "ビール: 끝을 받침 ㄹ로 닫지 않기 → ビ·ー·ル",
+        "くるま(자동차), りょこう(여행)"
+      ]
+    },
+    {
+      "title": "お와 を, 조사 は·へ의 읽기",
+      "explanation": "を는 조사로만 쓰이고 お와 똑같이 [o]로 발음해요('워' ✗). 조사로 쓰인 は는 '와', へ는 '에'로 읽어요. 글자와 소리가 다른 대표적인 경우이니 처음부터 습관을 들이세요.",
+      "examples": [
+        "ほんを よむ(책을 읽다) — 홍오 요무",
+        "わたしは — 와타시와",
+        "がっこうへ — 각코-에",
+        "こんにちは / こんばんは — 끝의 は도 '와'"
+      ]
+    },
+    {
+      "title": "모음 무성화: です·ます의 す",
+      "explanation": "무성 자음(k·s·t·h·p) 사이의 い·う와, 문장 끝 です·ます의 す는 모음이 거의 들리지 않아요. '데스', '마스'의 '스'를 또렷하게 읽으면 부자연스러워요.",
+      "examples": [
+        "です → [des]",
+        "すき(좋아함) → [ski]",
+        "したい(하고 싶다) → [ʃtai]",
+        "ちかてつ(지하철) → ち의 모음이 약해짐"
+      ]
+    },
+    {
+      "title": "높낮이 악센트",
+      "explanation": "일본어(도쿄 표준어)는 강세가 아니라 음의 높낮이로 단어를 구분하고, 첫 박과 둘째 박의 높이가 달라요. 경상도 방언 화자에게는 익숙한 감각일 수 있어요. 앱의 음성을 들으며 높낮이까지 따라 해 보세요.",
+      "examples": [
+        "あめ(雨, 비: 높-낮) ↔ あめ(飴, 사탕: 낮-높)",
+        "はし(箸, 젓가락: 높-낮) ↔ はし(橋, 다리: 낮-높)",
+        "かき(牡蠣, 굴: 높-낮) ↔ かき(柿, 감: 낮-높)"
+      ]
+    }
+  ]
+}

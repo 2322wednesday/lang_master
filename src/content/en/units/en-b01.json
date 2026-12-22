@@ -1,0 +1,1226 @@
+{
+  "id": "en-b01",
+  "lang": "en",
+  "title": "업무 이메일: 요청하고 챙기기",
+  "canDo": "동료나 협력사에 자료와 회신을 요청하고, 답이 늦을 때 부담 없이 리마인드하며, 필요한 사람을 메일 스레드에 추가할 수 있어요.",
+  "strand": "business",
+  "intro": "업무 메일의 기본은 '무엇을, 언제까지' 부탁하는지 분명히 하고, 답이 늦어도 상대를 탓하지 않고 부드럽게 챙기는 거예요. 이 유닛에서는 협력사에 자료를 요청하고, 첨부와 담당자 추가를 안내하고, 답이 없을 때 단계적으로 팔로업하는 메일 한 스레드의 흐름을 익혀요. 소리 내어 읽을 때 Looping in은 [루핑인]처럼 -ing 뒤의 모음과 이어 말하고, attached의 -ed는 [t]로 짧게 끝내요([어태치트]). Any update on this?는 끝을 살짝 올려야 부드럽게 들려요.",
+  "items": [
+    {
+      "id": "en-b01-e01",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Could you send me the file by Friday?",
+      "meaning": "금요일까지 파일 보내 주실 수 있을까요?",
+      "register": "neutral",
+      "note": "요청과 기한을 한 문장에 담는 기본 틀이에요. the file 자리에는 the slides, the latest numbers처럼 필요한 것을, Friday 자리에는 end of day, noon on Wednesday처럼 구체적인 기한을 넣어요. 마감에는 by(그때까지 한 번 끝내기)를 쓰고 until(그때까지 계속)은 쓰지 않아요. 한 단계 더 공손하게는 'Would you be able to send me ~ by Friday?'라고 해요.",
+      "situation": "협력사 담당자에게 다음 주 설계 검토에 쓸 파일을 금요일까지 받아야 할 때",
+      "examples": [
+        {
+          "text": "Could you send me the file by Friday? I'd like to review it before our Monday call.",
+          "translation": "금요일까지 파일 보내 주실 수 있을까요? 월요일 통화 전에 검토해 보고 싶어서요.",
+          "chunks": [
+            "Could you send me",
+            "the file",
+            "by Friday?",
+            "I'd like to review it",
+            "before our Monday call."
+          ]
+        },
+        {
+          "text": "Our design review got moved up. Could you send me the file by Friday?",
+          "translation": "설계 검토가 앞당겨졌어요. 금요일까지 파일 보내 주실 수 있을까요?"
+        },
+        {
+          "text": "Hi Mark, could you send me the file by Friday? The client wants to see it early next week.",
+          "translation": "Mark 씨, 금요일까지 파일 보내 주실 수 있을까요? 고객사가 다음 주 초에 보고 싶어 해서요."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Please send me the file until Friday.",
+          "right": "Please send me the file by Friday.",
+          "why": "마감은 by예요. until은 '금요일까지 계속'이라는 뜻이라 금요일까지 계속 보내 달라는 말처럼 들려요."
+        },
+        {
+          "wrong": "Please check and reply ASAP.",
+          "right": "Could you take a look and get back to me by Wednesday?",
+          "why": "ASAP를 남발하면 재촉하는 무례한 말로 들릴 수 있어요. 구체적인 기한을 공손하게 제시해요."
+        }
+      ]
+    },
+    {
+      "id": "en-b01-e02",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Let me know if anything is unclear.",
+      "meaning": "불분명한 점 있으면 알려 주세요",
+      "register": "neutral",
+      "note": "메일을 마무리하며 질문을 환영한다는 신호를 주는 배려 문장이에요. 'Let me know if you have any questions.'도 같은 뜻이에요. 더 적극적으로 도우려면 'I'm happy to walk you through it on a call.'처럼 통화 설명을 제안해도 좋아요.",
+      "situation": "협력사에 복잡한 테스트 절차를 메일로 설명한 뒤 마무리할 때",
+      "examples": [
+        {
+          "text": "I've attached the full test procedure. Let me know if anything is unclear.",
+          "translation": "전체 테스트 절차를 첨부했습니다. 불분명한 점 있으면 알려 주세요.",
+          "chunks": [
+            "I've attached",
+            "the full test procedure.",
+            "Let me know",
+            "if anything is unclear."
+          ]
+        },
+        {
+          "text": "Let me know if anything is unclear. I'm happy to walk you through it on a call.",
+          "translation": "불분명한 점 있으면 알려 주세요. 통화로 하나하나 설명해 드릴 수도 있어요."
+        },
+        {
+          "text": "That's the plan for Saturday. Let me know if anything is unclear.",
+          "translation": "토요일 계획은 이렇게야. 헷갈리는 거 있으면 말해 줘."
+        }
+      ]
+    },
+    {
+      "id": "en-b01-e03",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Thanks in advance!",
+      "meaning": "미리 감사드립니다",
+      "register": "neutral",
+      "note": "요청 메일 끝에 흔히 쓰는 인사예요. 다만 상대가 당연히 해 줄 것처럼 들릴 수 있어서, 거절할 수도 있는 큰 부탁에는 'I'd really appreciate your help.'가 더 정중해요. 간단한 부탁에는 'Thanks so much!'도 무난해요.",
+      "situation": "동료에게 부품 번호를 한 번 더 확인해 달라는 간단한 부탁 메일을 마무리할 때",
+      "examples": [
+        {
+          "text": "Could you double-check the part numbers? Thanks in advance!",
+          "translation": "부품 번호 한 번만 더 확인해 주실 수 있을까요? 미리 감사드려요!",
+          "chunks": [
+            "Could you double-check",
+            "the part numbers?",
+            "Thanks in advance!"
+          ]
+        },
+        {
+          "text": "Thanks in advance! I owe you one.",
+          "translation": "미리 고마워! 이 신세는 꼭 갚을게."
+        },
+        {
+          "text": "If you could fill out the survey by Friday, that would be great. Thanks in advance!",
+          "translation": "금요일까지 설문을 작성해 주시면 좋겠습니다. 미리 감사드립니다!"
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Thanks in advance for extending our deadline by two weeks!",
+          "right": "I'd really appreciate it if you could extend our deadline by two weeks.",
+          "why": "Thanks in advance는 상대가 이미 들어준 것처럼 들려서, 거절할 수도 있는 큰 부탁에는 I'd really appreciate it if ~가 더 정중해요."
+        }
+      ]
+    },
+    {
+      "id": "en-b01-w01",
+      "lang": "en",
+      "kind": "word",
+      "text": "time-sensitive",
+      "pos": "형용사",
+      "meaning": "기한이 중요한, 시급한",
+      "note": "기한을 넘기면 의미가 없어지거나 문제가 생기는 일에 써요: a time-sensitive request / matter. 메일 제목 앞에 [Time-sensitive]를 붙이기도 해요. urgent(당장 급한)보다 차분하게 들려서 업무 메일에 쓰기 좋아요.",
+      "examples": [
+        {
+          "text": "This is a bit time-sensitive, so I'd appreciate a reply by noon.",
+          "translation": "기한이 좀 중요한 건이라 정오까지 답장 주시면 감사하겠습니다.",
+          "chunks": [
+            "This is",
+            "a bit time-sensitive,",
+            "so I'd appreciate",
+            "a reply by noon."
+          ]
+        },
+        {
+          "text": "The client sent us a time-sensitive request this morning.",
+          "translation": "고객사가 오늘 아침 시급한 요청을 보내 왔다."
+        },
+        {
+          "text": "Visa paperwork is time-sensitive, so don't leave it until the last minute.",
+          "translation": "비자 서류는 기한이 중요하니 마지막 순간까지 미루지 마세요."
+        }
+      ]
+    },
+    {
+      "id": "en-b01-w02",
+      "lang": "en",
+      "kind": "word",
+      "text": "turnaround time",
+      "pos": "명사",
+      "meaning": "처리·회신에 걸리는 시간",
+      "note": "요청을 받고 결과를 돌려주기까지 걸리는 시간이에요: a quick turnaround time, a 48-hour turnaround time. 줄여서 turnaround라고도 해요(a quick turnaround). 'What's your usual turnaround time?'처럼 협력사에 일정을 물을 때 자주 써요.",
+      "examples": [
+        {
+          "text": "What's your usual turnaround time for test reports?",
+          "translation": "테스트 보고서는 보통 처리하는 데 얼마나 걸리나요?",
+          "chunks": [
+            "What's your usual",
+            "turnaround time",
+            "for test reports?"
+          ]
+        },
+        {
+          "text": "The PCB vendor quoted a turnaround time of three weeks for the new boards.",
+          "translation": "PCB 업체는 새 보드 제작 기간으로 3주를 제시했다."
+        },
+        {
+          "text": "We need a shorter turnaround time if we want to launch in May.",
+          "translation": "5월에 출시하려면 처리 기간이 더 짧아야 한다."
+        }
+      ]
+    },
+    {
+      "id": "en-b01-e04",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Please find attached ~",
+      "meaning": "~을 첨부합니다",
+      "register": "formal",
+      "note": "격식 있는 첨부 안내예요. 'Please find the file attached.'처럼 attached를 뒤로 보내도 돼요. 요즘 일상 업무 메일에서는 'I've attached ~'가 더 자연스러워서, 외부 공식 메일에는 Please find attached, 동료에게는 I've attached로 구분해 쓰면 좋아요.",
+      "situation": "협력사에 공식 견적서를 첨부해 보낼 때",
+      "examples": [
+        {
+          "text": "Please find attached the revised quote for the test boards.",
+          "translation": "테스트 보드의 수정 견적서를 첨부합니다.",
+          "chunks": [
+            "Please find attached",
+            "the revised quote",
+            "for the test boards."
+          ]
+        },
+        {
+          "text": "Please find attached the minutes from today's meeting.",
+          "translation": "오늘 회의록을 첨부합니다."
+        },
+        {
+          "text": "Please find attached the signed NDA for your records.",
+          "translation": "서명한 비밀유지계약서(NDA)를 보관용으로 첨부합니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "I send the file as attached.",
+          "right": "I've attached the file.",
+          "why": "'as attached'는 한국식 직역이에요. I've attached ~나 Please find the file attached.처럼 써요."
+        }
+      ]
+    },
+    {
+      "id": "en-b01-e05",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Per our conversation",
+      "meaning": "앞서 이야기 나눈 대로",
+      "register": "formal",
+      "note": "회의나 통화에서 합의한 내용을 근거로 후속 메일을 쓸 때 첫머리에 써요. 'Per our conversation this morning,'처럼 시점을 붙여도 돼요. 조금 딱딱하게 들리니 동료에게는 'As we discussed,'가 더 자연스러워요. 'As per our conversation'도 쓰지만 per만으로 충분해요.",
+      "situation": "오전 통화에서 정한 일정을 정리해 협력사 담당자에게 메일로 보낼 때",
+      "examples": [
+        {
+          "text": "Per our conversation, I've attached the updated timeline.",
+          "translation": "앞서 이야기 나눈 대로, 수정한 일정표를 첨부합니다.",
+          "chunks": [
+            "Per our conversation,",
+            "I've attached",
+            "the updated timeline."
+          ]
+        },
+        {
+          "text": "Per our conversation this morning, we'll push the design review to next Tuesday.",
+          "translation": "오늘 오전에 이야기 나눈 대로, 설계 검토는 다음 주 화요일로 미루겠습니다."
+        },
+        {
+          "text": "Per our conversation, Sarah will handle all shipping paperwork from now on.",
+          "translation": "앞서 이야기 나눈 대로, 앞으로 배송 서류는 모두 Sarah가 처리합니다."
+        }
+      ]
+    },
+    {
+      "id": "en-b01-e06",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Looping in ~",
+      "meaning": "~를 메일에 추가합니다",
+      "register": "neutral",
+      "note": "메일 스레드에 새 사람을 넣으며 소개하는 표현이에요. 'Looping in Sarah, who handles procurement.'처럼 이름 뒤에 그 사람이 맡은 일과 넣은 이유를 한 줄 덧붙여요. 동사 loop in(대화에 끼워 주다)에서 왔고, keep me in the loop(진행 상황을 계속 공유해 줘)도 함께 알아 두세요. 추가된 사람은 'Thanks for looping me in.'으로 답해요.",
+      "situation": "기술 질문이 나와서 담당 엔지니어 Sarah를 메일 스레드에 추가할 때",
+      "examples": [
+        {
+          "text": "Looping in Sarah, who handles our test equipment.",
+          "translation": "테스트 장비를 담당하는 Sarah를 메일에 추가합니다.",
+          "chunks": [
+            "Looping in",
+            "Sarah,",
+            "who handles",
+            "our test equipment."
+          ]
+        },
+        {
+          "text": "Looping in Dev from our legal team, since this affects the contract.",
+          "translation": "계약과 관련된 내용이라 법무팀의 Dev를 메일에 추가합니다."
+        },
+        {
+          "text": "I'm looping in my manager so she can approve the budget directly.",
+          "translation": "예산을 바로 승인하실 수 있게 제 매니저를 메일에 추가할게요."
+        }
+      ]
+    },
+    {
+      "id": "en-b01-w03",
+      "lang": "en",
+      "kind": "word",
+      "text": "follow-up",
+      "pos": "명사",
+      "meaning": "후속 연락, 후속 조치",
+      "note": "명사와 형용사는 하이픈을 넣어 follow-up(a follow-up email, a quick follow-up)으로 쓰고, 동사는 띄어서 follow up(follow up with Mark)으로 써요. send a follow-up(후속 메일을 보내다), a follow-up to ~(~에 이은 후속 연락)처럼 자주 써요.",
+      "examples": [
+        {
+          "text": "I'll send a quick follow-up after the meeting.",
+          "translation": "회의 끝나고 간단히 후속 메일을 보낼게요.",
+          "chunks": [
+            "I'll send",
+            "a quick follow-up",
+            "after the meeting."
+          ]
+        },
+        {
+          "text": "This is a follow-up to my email from last Tuesday.",
+          "translation": "지난주 화요일에 보낸 메일에 이어 다시 연락드립니다."
+        },
+        {
+          "text": "The doctor wants me to come back for a follow-up next month.",
+          "translation": "의사 선생님이 다음 달에 경과 보러 다시 오래."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "I'll follow-up with Mark tomorrow.",
+          "right": "I'll follow up with Mark tomorrow.",
+          "why": "동사는 하이픈 없이 follow up으로 쓰고, 하이픈을 넣은 follow-up은 명사·형용사(a follow-up email)예요."
+        }
+      ]
+    },
+    {
+      "id": "en-b01-w04",
+      "lang": "en",
+      "kind": "word",
+      "text": "recipient",
+      "pos": "명사",
+      "meaning": "수신자, 받는 사람",
+      "note": "메일·소포·상 등을 받는 사람이에요: the recipient list(수신자 목록), award recipient(수상자). 철자가 비슷한 receipt(영수증), recipe(요리법)와 헷갈리지 마세요. 반대말은 sender(보낸 사람)예요.",
+      "examples": [
+        {
+          "text": "Double-check the recipient list before you hit send.",
+          "translation": "보내기 버튼을 누르기 전에 수신자 목록을 다시 확인하세요.",
+          "chunks": [
+            "Double-check",
+            "the recipient list",
+            "before you hit send."
+          ]
+        },
+        {
+          "text": "Each recipient will get a personalized link to the survey.",
+          "translation": "수신자마다 개인별 설문 링크를 받게 됩니다."
+        },
+        {
+          "text": "She was the youngest recipient of the award.",
+          "translation": "그녀는 그 상의 최연소 수상자였다."
+        }
+      ]
+    },
+    {
+      "id": "en-b01-e07",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Just checking in on ~",
+      "meaning": "~ 건 어떻게 되어 가는지 여쭤봅니다",
+      "register": "neutral",
+      "note": "압박 없이 진행 상황을 묻는 가장 흔한 팔로업이에요. 'Just checking in on the spec sheet.'처럼 무엇에 관한 건지 명사를 붙이고, 'Any idea when it might be ready?' 같은 구체적인 질문 하나를 이어 쓰면 좋아요. 'Just wanted to check in on ~'도 같은 뜻이고, check in on + 사람은 '안부를 묻다'예요.",
+      "situation": "협력사에 사양서를 요청한 지 며칠이 지났는데 아직 소식이 없을 때",
+      "examples": [
+        {
+          "text": "Hi Mark, just checking in on the spec sheet. Any idea when it might be ready?",
+          "translation": "Mark 씨, 사양서 건 어떻게 되어 가는지 여쭤봅니다. 언제쯤 준비될지 아실까요?",
+          "chunks": [
+            "Hi Mark,",
+            "just checking in on",
+            "the spec sheet.",
+            "Any idea",
+            "when it might be ready?"
+          ]
+        },
+        {
+          "text": "Just checking in on the budget request. Any news?",
+          "translation": "예산 요청 건 어떻게 되어 가는지 여쭤봅니다. 소식 있을까요?"
+        },
+        {
+          "text": "Just checking in on you. How's the recovery going?",
+          "translation": "안부 물으려고 연락했어. 회복은 잘 되고 있어?"
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Why didn't you reply yet?",
+          "right": "Just checking in on this.",
+          "why": "답이 늦은 상대를 탓하는 질문 대신, 중립적인 팔로업 표현으로 부드럽게 진행 상황을 물어요."
+        }
+      ],
+      "confusables": [
+        "en-b01-e08",
+        "en-b01-e10"
+      ]
+    },
+    {
+      "id": "en-b01-e08",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Circling back on this.",
+      "meaning": "이 건 다시 확인드립니다",
+      "register": "neutral",
+      "note": "미뤄졌거나 답이 끊긴 주제를 다시 꺼낼 때 써요. 미국 직장에서 아주 흔하고, 짧은 팔로업 메일의 첫 줄로 좋아요. 회의에서 앞 주제로 돌아갈 때는 'Circling back to the budget, ~'처럼 to를 써요. 너무 자주 쓰면 업무 은어처럼 들리니 적당히 써요.",
+      "situation": "지난주에 결론을 못 낸 일정 문제를 협력사에 다시 꺼낼 때",
+      "examples": [
+        {
+          "text": "Hi Mark, circling back on this. Are we still on track for the Monday launch?",
+          "translation": "Mark 씨, 이 건 다시 확인드립니다. 월요일 출시는 여전히 예정대로인가요?",
+          "chunks": [
+            "Hi Mark,",
+            "circling back on this.",
+            "Are we still on track",
+            "for the Monday launch?"
+          ]
+        },
+        {
+          "text": "Circling back on this. Do you have an estimate for when the parts will ship?",
+          "translation": "이 건 다시 확인드립니다. 부품이 언제쯤 출고될지 예상하실 수 있을까요?"
+        },
+        {
+          "text": "Circling back on this. I know things have been busy, but we'll need a decision by Thursday.",
+          "translation": "이 건 다시 확인드립니다. 바쁘신 건 알지만, 목요일까지는 결정이 필요합니다."
+        }
+      ],
+      "confusables": [
+        "en-b01-e07",
+        "en-b01-e09"
+      ]
+    },
+    {
+      "id": "en-b01-e09",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Just bumping this up.",
+      "meaning": "이 메일 다시 올려 드려요",
+      "register": "casual",
+      "note": "답이 없는 스레드에 다시 답장하며 쓰는 말이에요. 받은편지함 맨 위로 다시 올린다는 뜻이라 '혹시 묻혔을까 봐'라는 가벼운 느낌을 줘요. 사내 동료나 자주 연락하는 사이에 알맞고, 처음 연락하는 외부 담당자에게는 Circling back on this.나 Just checking in on ~이 무난해요. 'Bumping this to the top of your inbox.'라고도 해요.",
+      "situation": "사내 동료에게 보낸 승인 요청 메일이 사흘째 답이 없을 때",
+      "examples": [
+        {
+          "text": "Just bumping this up. Could you take a look when you get a chance?",
+          "translation": "이 메일 다시 올려 드려요. 시간 되실 때 한번 봐 주실 수 있을까요?",
+          "chunks": [
+            "Just bumping this up.",
+            "Could you",
+            "take a look",
+            "when you get a chance?"
+          ]
+        },
+        {
+          "text": "Hi Dana, just bumping this up. It may have gotten buried in your inbox.",
+          "translation": "Dana 씨, 이 메일 다시 올려요. 받은편지함에 묻혔을 수도 있을 것 같아서요."
+        },
+        {
+          "text": "Just bumping this up. We need a quick yes or no by tomorrow to keep the launch date.",
+          "translation": "이 메일 다시 올려요. 출시일을 지키려면 내일까지 가부만 간단히 알려 주셔야 해요."
+        }
+      ],
+      "confusables": [
+        "en-b01-e08"
+      ]
+    },
+    {
+      "id": "en-b01-e10",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Any update on this?",
+      "meaning": "이 건 진행된 것 있을까요?",
+      "register": "neutral",
+      "note": "짧고 직접적인 진행 확인이에요. 이 한 줄만 보내면 퉁명스러울 수 있으니 'Hi Mark,' 같은 인사와 'Thanks!' 한마디를 곁들여요. this 대신 구체적인 명사를 넣어 'Any update on the samples?'처럼 써도 돼요. 말할 때는 끝을 살짝 올려 부드럽게 물어요.",
+      "situation": "협력사에 맡긴 샘플 제작이 어떻게 되고 있는지 한 줄로 물어볼 때",
+      "examples": [
+        {
+          "text": "Hi Mark, any update on this? Thanks!",
+          "translation": "Mark 씨, 이 건 진행된 것 있을까요? 감사합니다!",
+          "chunks": [
+            "Hi Mark,",
+            "any update",
+            "on this?",
+            "Thanks!"
+          ]
+        },
+        {
+          "text": "Any update on this? No rush, I'm just trying to plan next week's tests.",
+          "translation": "이 건 진행된 것 있을까요? 급한 건 아니고, 다음 주 테스트 계획을 세우려고요."
+        },
+        {
+          "text": "Any update on this? The client asked about it again this morning.",
+          "translation": "이 건 진행된 것 있을까요? 오늘 아침에 고객사에서 또 물어봐서요."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Is there any update for this?",
+          "right": "Is there any update on this?",
+          "why": "진행 상황을 물을 때 update 뒤에는 on을 써요. update for는 '~용 업데이트(새 버전)'처럼 들려요."
+        }
+      ],
+      "confusables": [
+        "en-b01-e07"
+      ]
+    },
+    {
+      "id": "en-b01-w05",
+      "lang": "en",
+      "kind": "word",
+      "text": "pending",
+      "pos": "형용사",
+      "meaning": "(승인·처리) 대기 중인, 보류 중인",
+      "note": "누군가의 결정이나 처리를 기다리는 상태예요: a pending request(대기 중인 요청), pending approval(승인 대기 중). pending further review(추가 검토가 끝날 때까지)처럼 '~까지'라는 뜻으로도 써요. outstanding이 '해야 하는데 아직 안 된 일'이라면, pending은 '결정·처리를 기다리는 중'이라는 느낌이에요.",
+      "examples": [
+        {
+          "text": "The order is still pending approval from finance.",
+          "translation": "그 주문은 아직 재무팀 승인 대기 중이에요.",
+          "chunks": [
+            "The order",
+            "is still pending",
+            "approval from finance."
+          ]
+        },
+        {
+          "text": "We have three pending requests from the supplier.",
+          "translation": "공급업체에서 온 요청 세 건이 처리 대기 중이다."
+        },
+        {
+          "text": "My visa application is still pending, so I can't book flights yet.",
+          "translation": "비자 신청이 아직 심사 중이라 비행기표를 못 끊고 있어."
+        }
+      ],
+      "confusables": [
+        "en-b01-w06"
+      ]
+    },
+    {
+      "id": "en-b01-w06",
+      "lang": "en",
+      "kind": "word",
+      "text": "outstanding",
+      "pos": "형용사",
+      "meaning": "(해야 할 일·대금이) 남아 있는, 미지불의",
+      "note": "업무 메일에서는 '아직 처리되지 않은'이라는 뜻으로 자주 써요: outstanding issues(남은 문제), an outstanding invoice(미지불 청구서), outstanding questions(남은 질문). '뛰어난'(an outstanding speaker)이라는 뜻도 있으니 함께 쓰인 명사로 구분해요.",
+      "examples": [
+        {
+          "text": "We still have two outstanding issues to fix before launch.",
+          "translation": "출시 전에 해결해야 할 문제가 아직 두 개 남아 있어요.",
+          "chunks": [
+            "We still have",
+            "two outstanding issues",
+            "to fix",
+            "before launch."
+          ]
+        },
+        {
+          "text": "Please settle the outstanding invoice by the end of the month.",
+          "translation": "미지불 청구서는 이달 말까지 정산해 주세요."
+        },
+        {
+          "text": "Are there any outstanding questions before we wrap up?",
+          "translation": "마무리하기 전에 남은 질문 있으신가요?"
+        }
+      ],
+      "confusables": [
+        "en-b01-w05"
+      ]
+    },
+    {
+      "id": "en-b01-e11",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Just a gentle reminder that ~",
+      "meaning": "~라는 점 다시 한번 알려 드립니다",
+      "register": "neutral",
+      "note": "마감을 공손하게 다시 알릴 때 써요. 팀 전체 공지처럼 여러 사람에게 보내는 리마인드에 특히 잘 맞아요. 다만 gentle/friendly reminder를 수동공격적(passive-aggressive)으로 느끼는 사람도 있어서, 가까운 동료 한 사람에게는 Just checking in on ~이 더 무난해요. 같은 사람에게 반복하면 압박이 되니, 그때는 이유와 함께 기한을 분명히 적어요.",
+      "situation": "팀 전체에 이번 주 금요일이 경비 정산 마감이라고 다시 알릴 때",
+      "examples": [
+        {
+          "text": "Just a gentle reminder that expense reports are due Friday.",
+          "translation": "경비 보고서 마감이 금요일이라는 점 다시 한번 알려 드립니다.",
+          "chunks": [
+            "Just a gentle reminder",
+            "that expense reports",
+            "are due",
+            "Friday."
+          ]
+        },
+        {
+          "text": "Hi all, just a gentle reminder that the vendor portal closes at 5 p.m. today.",
+          "translation": "여러분, 협력사 포털이 오늘 오후 5시에 닫힌다는 점 다시 한번 알려 드립니다."
+        },
+        {
+          "text": "Just a gentle reminder that we need your sign-off before we can place the order.",
+          "translation": "주문을 넣으려면 승인이 필요하다는 점 다시 한번 말씀드립니다."
+        }
+      ],
+      "confusables": [
+        "en-b01-e07"
+      ]
+    },
+    {
+      "id": "en-b01-e12",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Would it be possible to ~",
+      "meaning": "~하는 것이 가능할까요?",
+      "register": "neutral",
+      "note": "일정 변경·예외·마감 연장처럼 상대에게 부담이 될 수 있는 요청을 완곡하게 꺼내는 틀이에요. 뒤에는 동사원형이 와요: Would it be possible to move the call? 'Can you ~?'보다 상대의 사정을 존중하는 느낌이고, 'Would it be possible for you to ~?'처럼 하는 사람을 밝혀도 돼요.",
+      "situation": "협력사에 샘플 납품을 일주일 앞당겨 달라고 조심스럽게 부탁할 때",
+      "examples": [
+        {
+          "text": "Would it be possible to move our call to Thursday?",
+          "translation": "통화를 목요일로 옮길 수 있을까요?",
+          "chunks": [
+            "Would it be possible",
+            "to move",
+            "our call",
+            "to Thursday?"
+          ]
+        },
+        {
+          "text": "Would it be possible to get the samples a week earlier? Our test schedule just changed.",
+          "translation": "샘플을 일주일 일찍 받을 수 있을까요? 저희 테스트 일정이 막 바뀌어서요."
+        },
+        {
+          "text": "Would it be possible to split the shipment into two batches?",
+          "translation": "배송을 두 번에 나눠서 보내 주실 수 있을까요?"
+        }
+      ]
+    },
+    {
+      "id": "en-b01-w07",
+      "lang": "en",
+      "kind": "word",
+      "text": "deadline extension",
+      "pos": "명사",
+      "meaning": "마감 연장",
+      "note": "ask for a deadline extension(마감 연장을 요청하다), grant a deadline extension(연장을 허락하다)처럼 써요. 기간은 하이픈으로 이어 앞에 붙이고 단수로 써요: a two-week deadline extension(✗ a two-weeks deadline extension). 대화에서는 그냥 an extension이라고도 해요.",
+      "examples": [
+        {
+          "text": "We may need to ask the client for a deadline extension.",
+          "translation": "고객사에 마감 연장을 요청해야 할 수도 있어요.",
+          "chunks": [
+            "We may need",
+            "to ask the client",
+            "for a deadline extension."
+          ]
+        },
+        {
+          "text": "The client agreed to a one-week deadline extension.",
+          "translation": "고객사가 마감을 일주일 연장하는 데 동의했다."
+        },
+        {
+          "text": "A deadline extension won't help if the scope keeps changing.",
+          "translation": "업무 범위가 계속 바뀌면 마감을 연장해도 소용없다."
+        }
+      ]
+    },
+    {
+      "id": "en-b01-w08",
+      "lang": "en",
+      "kind": "word",
+      "text": "expedite",
+      "pos": "동사",
+      "meaning": "(일을) 신속히 처리하다, 앞당기다",
+      "note": "주문·배송·심사 같은 절차를 평소보다 빨리 처리할 때 쓰는 격식 있는 말이에요: expedite the order / shipping / review. 대화에서는 speed up이나 rush가 더 흔해요. expedited shipping(빠른 배송)처럼 형용사형도 자주 봐요.",
+      "examples": [
+        {
+          "text": "Is there any way to expedite the order?",
+          "translation": "주문을 좀 더 빨리 처리해 주실 방법이 있을까요?",
+          "chunks": [
+            "Is there",
+            "any way",
+            "to expedite",
+            "the order?"
+          ]
+        },
+        {
+          "text": "We can expedite shipping for an extra fee.",
+          "translation": "추가 요금을 내시면 배송을 앞당겨 드릴 수 있습니다."
+        },
+        {
+          "text": "A quick reply from your team would help us expedite the review.",
+          "translation": "그쪽 팀에서 빨리 회신해 주시면 검토를 신속히 진행하는 데 도움이 됩니다."
+        }
+      ]
+    },
+    {
+      "id": "en-b01-w09",
+      "lang": "en",
+      "kind": "word",
+      "text": "accommodate",
+      "pos": "동사",
+      "meaning": "(요청을) 들어주다, 편의를 봐 주다",
+      "note": "요청·일정·변경 사항을 받아들여 맞춰 줄 때 써요: accommodate a request / a change / your schedule. 정중한 거절에도 자주 나와요: Unfortunately, we can't accommodate ~. 철자는 c와 m을 모두 두 번 써요. '(인원을) 수용하다'라는 뜻도 있어요.",
+      "examples": [
+        {
+          "text": "We'll do our best to accommodate your request.",
+          "translation": "요청하신 사항을 들어드릴 수 있도록 최선을 다하겠습니다.",
+          "chunks": [
+            "We'll do our best",
+            "to accommodate",
+            "your request."
+          ]
+        },
+        {
+          "text": "I'm afraid we can't accommodate last-minute changes to the order.",
+          "translation": "죄송하지만 막판에 주문을 변경하시는 건 반영해 드리기 어렵습니다."
+        },
+        {
+          "text": "Is there any way you could accommodate a shorter timeline?",
+          "translation": "더 짧은 일정에 맞춰 주실 방법이 있을까요?"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "en-b01-g1",
+      "title": "요청 + 기한 — by와 until, 그리고 ASAP 대신 구체적인 날짜",
+      "explanation": "요청 메일은 **무엇을 + 언제까지**를 한 문장에 담으면 가장 분명해요.\n**by + 시점** = 그때까지 (마감): Could you send me the file **by Friday**?\n**until + 시점** = 그때까지 계속 (상태·동작이 이어짐): I'm out of the office **until Monday**.\n**ASAP** 대신 구체적인 기한: **by end of day Wednesday**, **by noon on the 15th**\n기한 뒤에 이유를 한 줄 붙이면(Our design review is on Monday.) 재촉이 아니라 협조 요청으로 들려요.",
+      "examples": [
+        {
+          "text": "Could you send me the test results by Wednesday?",
+          "translation": "수요일까지 테스트 결과를 보내 주실 수 있을까요?"
+        },
+        {
+          "text": "I'm out of the office until Monday.",
+          "translation": "월요일까지 부재중입니다."
+        },
+        {
+          "text": "Could you get back to me by end of day Thursday? Our design review is Friday morning.",
+          "translation": "목요일 업무 시간이 끝나기 전까지 회신 주실 수 있을까요? 설계 검토가 금요일 오전이라서요."
+        }
+      ]
+    },
+    {
+      "id": "en-b01-g2",
+      "title": "팔로업 사다리 — 부드러운 확인에서 분명한 기한까지",
+      "explanation": "답이 없을 때는 한 번에 세게 말하지 말고 한 단계씩 올려요. 어느 단계에서도 상대를 탓하지 않아요(✗ Why didn't you reply yet?).\n**① Just checking in on ~** — 가장 부드러운 첫 확인\n**② Circling back on this. / Just bumping this up.** — 묻힌 메일 다시 올리기 (bumping은 내부 동료에게)\n**③ Any update on this?** — 짧고 직접적인 확인 (인사와 감사를 곁들이기)\n**④ Just a gentle reminder that ~** — 마감 공지형 리마인드 (같은 사람에게 반복하면 압박)\n**⑤ 이유 + 분명한 기한** — We'll need the specs by Wednesday to keep the test date.\n간격은 보통 2~3 영업일이고, 새 메일 대신 원래 스레드에 답장해서 맥락을 남겨요.",
+      "examples": [
+        {
+          "text": "Just checking in on the quote. No rush!",
+          "translation": "견적서 건 어떻게 되어 가는지 여쭤봐요. 급한 건 아니에요!"
+        },
+        {
+          "text": "Circling back on this. Any update on your end?",
+          "translation": "이 건 다시 확인드려요. 그쪽은 진행된 것 있을까요?"
+        },
+        {
+          "text": "We'll need the specs by Wednesday to keep the test date.",
+          "translation": "테스트 날짜를 지키려면 수요일까지는 사양서가 꼭 필요합니다."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "en-b01-l1",
+      "title": "요청 메일: 무엇을, 언제까지",
+      "newItems": [
+        "en-b01-e01",
+        "en-b01-e02",
+        "en-b01-e03",
+        "en-b01-w01",
+        "en-b01-w02"
+      ],
+      "grammar": [
+        "en-b01-g1"
+      ],
+      "exercises": [
+        "en-b01-x01",
+        "en-b01-x02",
+        "en-b01-x03"
+      ]
+    },
+    {
+      "id": "en-b01-l2",
+      "title": "첨부하고 담당자 추가하기",
+      "newItems": [
+        "en-b01-e04",
+        "en-b01-e05",
+        "en-b01-e06",
+        "en-b01-w03",
+        "en-b01-w04"
+      ],
+      "exercises": [
+        "en-b01-x04",
+        "en-b01-x05",
+        "en-b01-x06",
+        "en-b01-x07"
+      ]
+    },
+    {
+      "id": "en-b01-l3",
+      "title": "부드럽게 진행 확인하기",
+      "newItems": [
+        "en-b01-e07",
+        "en-b01-e08",
+        "en-b01-e09",
+        "en-b01-e10",
+        "en-b01-w05",
+        "en-b01-w06"
+      ],
+      "exercises": [
+        "en-b01-x08",
+        "en-b01-x09",
+        "en-b01-x10"
+      ]
+    },
+    {
+      "id": "en-b01-l4",
+      "title": "리마인드와 일정 조율",
+      "newItems": [
+        "en-b01-e11",
+        "en-b01-e12",
+        "en-b01-w07",
+        "en-b01-w08",
+        "en-b01-w09"
+      ],
+      "grammar": [
+        "en-b01-g2"
+      ],
+      "exercises": [
+        "en-b01-x11",
+        "en-b01-x12",
+        "en-b01-x13",
+        "en-b01-x14"
+      ]
+    },
+    {
+      "id": "en-b01-l5",
+      "title": "이야기: 테스트 보드 사양서 요청 스레드",
+      "newItems": [],
+      "dialogue": "en-b01-d1"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "en-b01-d1",
+      "title": "테스트 보드 사양서 요청 스레드",
+      "setting": "협력사 담당자 Mark에게 새 테스트 보드의 사양서를 요청하는 메일 스레드예요. 마감이 다가오도록 답이 없어 리마인드를 보내고, Mark가 담당 엔지니어 Sarah를 스레드에 추가해요. 대사 하나가 메일의 한 단락이에요.",
+      "speakers": {
+        "me": {
+          "name": "나 (Jiwoo)"
+        },
+        "mark": {
+          "name": "Mark",
+          "gender": "m"
+        },
+        "sarah": {
+          "name": "Sarah",
+          "gender": "f"
+        }
+      },
+      "lines": [
+        {
+          "speaker": "me",
+          "text": "Hi Mark, thanks again for the call on Monday. Per our conversation, we're planning to start testing the new board on the 15th.",
+          "translation": "Mark 씨, 월요일 통화 다시 한번 감사드려요. 이야기 나눈 대로, 저희는 15일부터 새 보드 테스트를 시작하려고 해요."
+        },
+        {
+          "speaker": "me",
+          "text": "Could you send me the spec sheet by Friday? We need it to set up our test environment. Thanks in advance!",
+          "translation": "금요일까지 사양서를 보내 주실 수 있을까요? 테스트 환경을 구성하는 데 필요해서요. 미리 감사드려요!"
+        },
+        {
+          "speaker": "me",
+          "text": "Hi Mark, just checking in on the spec sheet. Is Friday still realistic on your end?",
+          "translation": "Mark 씨, 사양서 건 어떻게 되어 가는지 여쭤봐요. 그쪽에서 금요일까지 여전히 가능할까요?"
+        },
+        {
+          "speaker": "me",
+          "text": "It's a bit time-sensitive for us, since our test slot on the 15th is already booked.",
+          "translation": "저희 쪽은 기한이 좀 중요해서요. 15일 테스트 일정이 이미 잡혀 있거든요."
+        },
+        {
+          "speaker": "mark",
+          "text": "Hi Jiwoo, sorry for the slow reply. It's been a hectic week over here.",
+          "translation": "지우 씨, 답장이 늦어서 미안해요. 이번 주에 정신이 없었어요."
+        },
+        {
+          "speaker": "mark",
+          "text": "Looping in Sarah, who handles our board documentation. She has the latest version.",
+          "translation": "보드 문서를 담당하는 Sarah를 메일에 추가할게요. 최신 버전은 Sarah가 갖고 있어요."
+        },
+        {
+          "speaker": "sarah",
+          "text": "Hi Jiwoo, nice to meet you! Please find attached version 2.3 of the spec sheet.",
+          "translation": "지우 씨, 반가워요! 사양서 2.3 버전을 첨부합니다."
+        },
+        {
+          "speaker": "sarah",
+          "text": "One heads-up: the power section is still pending a final review, so a few values might change next week.",
+          "translation": "미리 말씀드릴 게 하나 있어요. 전원부는 아직 최종 검토 대기 중이라 다음 주에 일부 수치가 바뀔 수 있어요."
+        },
+        {
+          "speaker": "me",
+          "text": "Thanks so much, Sarah! This is really helpful.",
+          "translation": "Sarah 씨, 정말 감사해요! 큰 도움이 됐어요."
+        },
+        {
+          "speaker": "me",
+          "text": "Would it be possible to get the final values by Wednesday? That way we can still start testing on the 15th.",
+          "translation": "최종 수치를 수요일까지 받을 수 있을까요? 그러면 예정대로 15일에 테스트를 시작할 수 있어요."
+        },
+        {
+          "speaker": "sarah",
+          "text": "Absolutely. I'll send them over as soon as the review wraps up.",
+          "translation": "물론이죠. 검토가 끝나는 대로 보내 드릴게요."
+        },
+        {
+          "speaker": "me",
+          "text": "Perfect, thank you! I'll keep Mark in the loop.",
+          "translation": "좋아요, 감사합니다! Mark 씨에게도 계속 진행 상황을 공유할게요."
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-b01-d1q1",
+          "type": "mcq",
+          "itemIds": [
+            "en-b01-e01"
+          ],
+          "prompt": "지우가 첫 메일에서 사양서를 언제까지 보내 달라고 했나요?",
+          "choices": [
+            "금요일까지",
+            "15일까지",
+            "수요일까지"
+          ],
+          "answer": 0,
+          "explanation": "Could you send me the spec sheet by Friday? — by Friday는 '금요일까지(마감)'예요. 15일은 테스트 시작일이고, 수요일은 나중에 Sarah에게 최종 수치를 부탁한 기한이에요."
+        },
+        {
+          "id": "en-b01-d1q2",
+          "type": "listen",
+          "itemIds": [
+            "en-b01-w05"
+          ],
+          "audio": [
+            "One heads-up: the power section is still pending a final review, so a few values might change next week."
+          ],
+          "question": "Sarah가 미리 알려 준 내용은?",
+          "choices": [
+            "전원부가 최종 검토 대기 중이라 일부 수치가 바뀔 수 있다",
+            "사양서가 아직 완성되지 않아 다음 주에 보낸다",
+            "전원부 설계가 취소됐다"
+          ],
+          "answer": 0,
+          "explanation": "pending a final review는 '최종 검토를 기다리는 중'이에요. 그래서 a few values might change(일부 수치가 바뀔 수 있다)고 미리 알려 줬어요. heads-up은 '미리 알려 두는 말'이에요."
+        },
+        {
+          "id": "en-b01-d1q3",
+          "type": "respond",
+          "itemIds": [
+            "en-b01-e12"
+          ],
+          "situation": "Sarah가 사양서를 보내며 전원부 수치가 바뀔 수 있다고 알려 줬어요. 15일 테스트를 지키려면 최종 수치가 수요일까지 필요해요. 가장 알맞은 답장은?",
+          "line": "Please find attached version 2.3 of the spec sheet. The power section is still pending a final review.",
+          "choices": [
+            "Thanks so much, Sarah! Would it be possible to get the final values by Wednesday?",
+            "Why isn't the review done yet?",
+            "Send me the final values ASAP.",
+            "Thanks in advance for finishing the review by tomorrow!"
+          ],
+          "answer": 0,
+          "explanation": "먼저 감사 인사를 하고 Would it be possible to ~ by Wednesday?로 기한을 공손하게 제시해요. 검토가 왜 안 끝났냐고 따지거나 ASAP로 재촉하는 건 무례하고, Thanks in advance for ~는 상대가 이미 들어준 것처럼 들려서 일정을 당겨 달라는 큰 부탁에는 부담스러워요."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-b01-x01",
+      "type": "fill",
+      "itemIds": [
+        "en-b01-e01"
+      ],
+      "sentence": "Could you send me the updated slides ___ Thursday? I need to review them before the board meeting.",
+      "translation": "목요일까지 수정한 슬라이드를 보내 주실 수 있을까요? 이사회 전에 검토해야 해서요.",
+      "choices": [
+        "by",
+        "until",
+        "since"
+      ],
+      "answer": 0,
+      "explanation": "마감(그때까지 한 번 끝내기)은 by예요. until은 '목요일까지 계속'이라는 뜻이라 마감에 쓰면 어색하고, since는 '~ 이후로'라서 과거 시점과 함께 써요."
+    },
+    {
+      "id": "en-b01-x02",
+      "type": "fix",
+      "itemIds": [
+        "en-b01-e01"
+      ],
+      "prompt": "협력사 담당자에게 자료 검토와 회신을 부탁하는 문장으로 가장 알맞은 것은?",
+      "wrong": "Please check and reply ASAP.",
+      "choices": [
+        "Could you take a look and get back to me by Wednesday?",
+        "Please check and reply ASAP!!",
+        "Check it and answer me quickly."
+      ],
+      "answer": 0,
+      "explanation": "ASAP를 남발하면 재촉하는 무례한 말로 들릴 수 있어요. Could you ~ by Wednesday?처럼 구체적인 기한을 공손하게 제시해요. 느낌표를 겹쳐 쓰거나 명령문(Check it ~)으로 말하면 더 강압적으로 들려요."
+    },
+    {
+      "id": "en-b01-x03",
+      "type": "respond",
+      "itemIds": [
+        "en-b01-e02"
+      ],
+      "situation": "협력사 담당자 Mark에게 복잡한 테스트 절차를 정리해 메일로 보냈더니 이렇게 답장이 왔어요.",
+      "line": "Thanks for the detailed write-up. I'll go through it with my team tomorrow.",
+      "choices": [
+        "Sounds good. Let me know if anything is unclear.",
+        "OK. Please don't ask me any questions.",
+        "Please understand everything by tomorrow.",
+        "Tell me about it."
+      ],
+      "answer": 0,
+      "explanation": "자료를 보낸 뒤에는 Let me know if anything is unclear.로 질문을 환영한다는 신호를 줘요. 질문하지 말라는 말은 무례하고, 내일까지 다 이해하라는 건 일방적인 요구예요. Tell me about it.은 '누가 아니래'라는 맞장구라 맥락에 맞지 않아요."
+    },
+    {
+      "id": "en-b01-x04",
+      "type": "fix",
+      "itemIds": [
+        "en-b01-e04"
+      ],
+      "prompt": "파일을 첨부했다고 알리는 문장으로 가장 자연스러운 것은?",
+      "wrong": "I send the file as attached.",
+      "choices": [
+        "I've attached the file.",
+        "I send the file as attached.",
+        "I attach the file as below."
+      ],
+      "answer": 0,
+      "explanation": "'as attached', 'as below'는 한국식 직역이라 어색해요. 이미 첨부해 둔 상태이니 현재완료로 I've attached the file.이라고 하거나, 격식 있게 Please find the file attached.라고 해요."
+    },
+    {
+      "id": "en-b01-x05",
+      "type": "mcq",
+      "itemIds": [
+        "en-b01-e04"
+      ],
+      "prompt": "협력사에 계약서를 보내는 공식 메일이에요. 가장 격식 있는 표현은?",
+      "choices": [
+        "Please find attached the signed contract.",
+        "I've attached the signed contract.",
+        "Here's the contract, FYI."
+      ],
+      "answer": 0,
+      "explanation": "Please find attached ~가 가장 격식 있는 첨부 안내예요. I've attached ~는 일상 업무 메일에 두루 쓰는 중립적인 표현이고, Here's ~, FYI는 친한 동료에게 쓰는 가벼운 말투예요."
+    },
+    {
+      "id": "en-b01-x06",
+      "type": "build",
+      "itemIds": [
+        "en-b01-e06"
+      ],
+      "prompt": "구매를 담당하는 Sarah를 메일에 추가합니다.",
+      "answer": [
+        "Looping in",
+        "Sarah,",
+        "who handles",
+        "procurement."
+      ],
+      "distractors": [
+        "which handles",
+        "Looping on"
+      ],
+      "explanation": "새 사람을 스레드에 넣을 때는 Looping in + 이름을 쓰고, 뒤에 who handles ~로 그 사람이 맡은 일을 밝혀요. 사람을 꾸밀 때는 which가 아니라 who를 쓰고, loop in의 전치사는 in이에요."
+    },
+    {
+      "id": "en-b01-x07",
+      "type": "fill",
+      "itemIds": [
+        "en-b01-w04"
+      ],
+      "sentence": "The email bounced because one ___ address had a typo.",
+      "translation": "수신자 주소 하나에 오타가 있어서 메일이 반송됐다.",
+      "choices": [
+        "recipient",
+        "receipt",
+        "recipe"
+      ],
+      "answer": 0,
+      "explanation": "메일을 받는 사람은 recipient(수신자)예요. receipt는 '영수증', recipe는 '요리법'이라 철자가 비슷해도 뜻이 전혀 달라요."
+    },
+    {
+      "id": "en-b01-x08",
+      "type": "respond",
+      "itemIds": [
+        "en-b01-e07"
+      ],
+      "situation": "사흘 전 협력사 Mark가 이렇게 답장한 뒤로 소식이 없어요. 같은 스레드에 팔로업을 보내려고 해요.",
+      "line": "Sure, I'll get the spec sheet over to you this week.",
+      "choices": [
+        "Hi Mark, just checking in on the spec sheet. Any idea when it might be ready?",
+        "Why didn't you send it yet? You said this week.",
+        "Hi Mark, I send the spec sheet request as attached.",
+        "Gotcha. Have a good weekend!"
+      ],
+      "answer": 0,
+      "explanation": "답이 늦을 때는 Just checking in on ~으로 부담 없이 진행 상황을 묻고, 구체적인 질문 하나를 붙여요. 상대를 탓하는 질문(Why didn't you ~?)은 관계를 해치고, as attached는 어색한 직역이에요. Gotcha. Have a good weekend!는 정작 필요한 사양서 이야기를 빠뜨렸어요."
+    },
+    {
+      "id": "en-b01-x09",
+      "type": "mcq",
+      "itemIds": [
+        "en-b01-w06"
+      ],
+      "prompt": "Mark가 'There are still two outstanding issues with the board layout.'이라고 했어요. 무슨 뜻일까요?",
+      "choices": [
+        "보드 레이아웃에 아직 해결되지 않은 문제가 두 개 있다",
+        "보드 레이아웃에 아주 뛰어난 점이 두 가지 있다",
+        "보드 레이아웃 문제 두 개가 이미 해결됐다"
+      ],
+      "answer": 0,
+      "explanation": "issues, invoice, questions처럼 일이나 문제를 가리키는 명사와 함께 쓰인 outstanding은 '아직 처리되지 않은'이라는 뜻이에요. '뛰어난'이라는 뜻은 an outstanding speaker처럼 사람이나 성과를 칭찬할 때 써요."
+    },
+    {
+      "id": "en-b01-x10",
+      "type": "listen",
+      "itemIds": [
+        "en-b01-e08",
+        "en-b01-e10"
+      ],
+      "audio": [
+        "Hi Mark, circling back on this.",
+        "We still haven't received the updated drawings. Any update on your end?"
+      ],
+      "question": "메일을 쓴 사람이 묻는 것은?",
+      "choices": [
+        "수정 도면 작업이 어떻게 되어 가는지",
+        "도면을 왜 수정했는지",
+        "부품을 언제 받았는지"
+      ],
+      "answer": 0,
+      "explanation": "Circling back on this.는 답이 끊긴 건을 다시 꺼내는 첫 줄이에요. 수정 도면(updated drawings)을 아직 못 받았다며 Any update on your end?로 진행 상황을 묻고 있어요."
+    },
+    {
+      "id": "en-b01-x11",
+      "type": "mcq",
+      "itemIds": [
+        "en-b01-e11"
+      ],
+      "prompt": "같은 협력사 담당자에게 이미 두 번 부드럽게 확인했는데 답이 없어요. 테스트 일정을 지키려면 수요일까지 사양서가 필요해요. 세 번째 메일로 가장 알맞은 것은?",
+      "choices": [
+        "Hi Mark, we'll need the specs by Wednesday to keep our test date. Could you let me know if that works?",
+        "Just a gentle reminder that I'm STILL waiting!!!",
+        "Third reminder: why are you ignoring my emails?"
+      ],
+      "answer": 0,
+      "explanation": "부드러운 확인을 두 번 했다면 이제 이유와 함께 기한을 분명히 적어요. 같은 사람에게 gentle reminder를 반복하거나 대문자·느낌표로 강조하면 수동공격적으로 들리고, 무시한다고 탓하는 말은 관계를 해쳐요."
+    },
+    {
+      "id": "en-b01-x12",
+      "type": "respond",
+      "itemIds": [
+        "en-b01-e12",
+        "en-b01-w08"
+      ],
+      "situation": "협력사 Mark가 이렇게 답장했어요. 이 일정이면 15일로 잡힌 우리 테스트가 미뤄져요.",
+      "line": "We're running a bit behind, so the samples won't ship until the 20th.",
+      "choices": [
+        "Thanks for the heads-up. Would it be possible to expedite at least two samples? We're happy to cover any extra cost.",
+        "That's unacceptable. Ship them tomorrow.",
+        "No way! Good for you!",
+        "Would it be possible to ship them until the 10th?"
+      ],
+      "answer": 0,
+      "explanation": "상대 사정을 먼저 인정하고(Thanks for the heads-up) Would it be possible to ~?로 완곡하게 부탁하면서, 추가 비용 부담 같은 대안을 함께 제시해요. 명령조는 무례하고, No way! Good for you!는 축하하는 반응이라 맞지 않아요. 마감은 until이 아니라 by the 10th예요(상대 말의 won't ship until the 20th는 '20일이 돼야 출고된다'는 뜻이에요)."
+    },
+    {
+      "id": "en-b01-x13",
+      "type": "build",
+      "itemIds": [
+        "en-b01-w07",
+        "en-b01-e12"
+      ],
+      "prompt": "마감을 이틀 연장해 주실 수 있을까요?",
+      "answer": [
+        "Would it be possible",
+        "to get",
+        "a two-day",
+        "deadline extension?"
+      ],
+      "distractors": [
+        "a two-days",
+        "to getting"
+      ],
+      "explanation": "'이틀 연장'처럼 숫자 + 명사가 앞에서 꾸밀 때는 하이픈으로 잇고 단수로 써요(a two-day deadline extension, ✗ a two-days). Would it be possible 뒤에는 to + 동사원형이 와요."
+    },
+    {
+      "id": "en-b01-x14",
+      "type": "fill",
+      "itemIds": [
+        "en-b01-w09"
+      ],
+      "sentence": "Unfortunately, we can't ___ any more design changes at this stage.",
+      "translation": "안타깝게도 이 단계에서는 더 이상 설계 변경을 받아들이기 어렵습니다.",
+      "choices": [
+        "accommodate",
+        "accompany",
+        "accumulate"
+      ],
+      "answer": 0,
+      "explanation": "요청이나 변경 사항을 받아들여 맞춰 주는 것은 accommodate예요. accompany는 '동행하다', accumulate는 '쌓다, 축적하다'라 뜻이 달라요."
+    }
+  ],
+  "roleplay": {
+    "title": "답이 늦는 협력사 담당자 챙기기",
+    "scenario": "다음 주 수요일에 시작하는 테스트를 위해 협력사 담당자 Alex에게서 측정 데이터와 사양서를 금요일까지 받아야 해요. Alex는 바빠서 답을 미루거나 '곧 보내 드릴게요'처럼 애매하게 답해요. 나는 메일을 2~3통 주고받으며 리마인드와 팔로업으로 기한을 지켜 내야 해요. 너무 재촉하면 관계가 상하고, 너무 부드러우면 일정이 밀려요. 끝나면 Claude가 공손함과 단호함의 균형, 요청의 명확성을 평가해 줘요.",
+    "myRole": "공동 프로젝트를 맡은 한국 회사의 엔지니어",
+    "aiRole": "바쁘고 회신이 늦는 협력사 담당자 Alex",
+    "goals": [
+      "첫 메일에서 필요한 자료와 기한을 한 문장에 분명히 요청하기",
+      "답이 없을 때 상대를 탓하지 않고 단계적으로 팔로업하기",
+      "애매한 답에는 이유와 함께 구체적인 기한을 다시 확인하기"
+    ],
+    "targetExpressions": [
+      "Could you send me the file by Friday?",
+      "Just checking in on ~",
+      "Circling back on this.",
+      "Would it be possible to ~",
+      "Looping in ~"
+    ]
+  },
+  "writing": {
+    "title": "자료 요청 메일과 두 단계 팔로업 쓰기",
+    "task": "협력사 담당자에게 측정 데이터와 사양서를 금요일까지 보내 달라고 요청하는 메일을 80~100단어로 써 보세요. 자료가 필요한 이유와 기한을 분명히 적어요. 이어서 답이 없을 때 보낼 팔로업 두 통을 각각 2~3문장으로 써요: ① 부드러운 리마인드 ② 이유와 함께 기한을 분명히 하는 확인.",
+    "tips": [
+      "요청은 Could you send me ~ by Friday?처럼 무엇과 언제까지를 한 문장에 담아요(마감은 by).",
+      "첫 팔로업은 Just checking in on ~이나 Circling back on this.로 부드럽게 시작해요.",
+      "두 번째 팔로업에서는 ASAP 대신 We'll need ~ by Wednesday to ~처럼 이유와 구체적인 기한을 적어요."
+    ]
+  }
+}

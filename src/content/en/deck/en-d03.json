@@ -1,0 +1,743 @@
+{
+  "id": "en-d03",
+  "title": "일 잘하는 사람의 구동사",
+  "theme": "C1 어휘 · 업무 계획, 회의, 문제 해결에 자주 쓰는 구동사",
+  "items": [
+    {
+      "id": "en-d03-w01",
+      "lang": "en",
+      "kind": "expression",
+      "text": "iron out",
+      "pos": "구동사",
+      "meaning": "(이견·자잘한 문제를) 해소하다, 매끄럽게 다듬다",
+      "register": "neutral",
+      "note": "iron out the details/differences/problems처럼 남은 '자잘한 문제나 이견'을 다림질하듯 매끄럽게 정리할 때 써요. 협상·계약 막바지에 자주 쓰는 업무 구어이고, 대명사는 가운데에 넣어요(iron them out).",
+      "examples": [
+        {
+          "text": "We still need to iron out a few details before we sign the contract.",
+          "translation": "계약서에 서명하기 전에 아직 몇 가지 세부 사항을 조율해야 해요.",
+          "chunks": [
+            "We still need to",
+            "iron out",
+            "a few details",
+            "before we sign the contract."
+          ]
+        },
+        {
+          "text": "Let's iron out the remaining bugs before the demo on Friday.",
+          "translation": "금요일 데모 전에 남은 버그를 깔끔하게 잡아 둡시다."
+        }
+      ],
+      "confusables": [
+        "en-d03-w07"
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d03-w02",
+      "lang": "en",
+      "kind": "expression",
+      "text": "follow through",
+      "pos": "구동사",
+      "meaning": "(약속·계획을) 끝까지 실행하다",
+      "register": "neutral",
+      "note": "follow through on/with a promise/plan(약속·계획을 끝까지 실행하다)으로, 말만 하고 끝내지 않고 '마무리까지 해낸다'는 뜻이에요. 업무 평가에서 자주 쓰는 말이고, 진행 상황 확인·후속 연락을 뜻하는 follow up과 구별해요.",
+      "examples": [
+        {
+          "text": "He has lots of great ideas, but he doesn't always follow through on them.",
+          "translation": "그는 좋은 아이디어는 많은데, 늘 끝까지 실행하지는 않는다.",
+          "chunks": [
+            "He has lots of great ideas,",
+            "but he doesn't always",
+            "follow through",
+            "on them."
+          ]
+        },
+        {
+          "text": "If we promise the client a fix by Friday, we have to follow through.",
+          "translation": "고객에게 금요일까지 고쳐 주겠다고 약속하면 반드시 끝까지 지켜야 해요."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "I'll follow through with you next week to check on the status.",
+          "right": "I'll follow up with you next week to check on the status.",
+          "why": "진행 상황을 확인하려고 다시 연락하는 것은 follow up (with sb)이에요. follow through는 약속·계획을 '끝까지 실행한다'는 뜻이에요."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d03-w03",
+      "lang": "en",
+      "kind": "expression",
+      "text": "weigh in",
+      "pos": "구동사",
+      "meaning": "(논의에) 의견을 보태다",
+      "register": "neutral",
+      "note": "weigh in on a decision/issue(~에 대해 의견을 보태다)로, 논의에 끼어들어 자기 의견을 말한다는 뜻이에요. 회의에서 Does anyone want to weigh in?(의견 있으신 분?)처럼 단독으로도 쓰는 무난한 업무 표현이에요.",
+      "examples": [
+        {
+          "text": "Could you weigh in on the pricing question before we decide?",
+          "translation": "결정하기 전에 가격 문제에 대해 의견 좀 주시겠어요?",
+          "chunks": [
+            "Could you",
+            "weigh in",
+            "on the pricing question",
+            "before we decide?"
+          ]
+        },
+        {
+          "text": "I'd like Professor Lee to weigh in on the experimental design.",
+          "translation": "실험 설계에 대해 이 교수님 의견도 듣고 싶어요."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Could you weigh in the discussion?",
+          "right": "Could you weigh in on the discussion?",
+          "why": "weigh in 뒤에 주제를 쓰려면 on이 필요해요: weigh in on ~."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d03-w04",
+      "lang": "en",
+      "kind": "expression",
+      "text": "rule out",
+      "pos": "구동사",
+      "meaning": "(가능성을) 배제하다, 후보에서 지우다",
+      "register": "neutral",
+      "note": "rule out a possibility/cause/option처럼 원인·선택지에서 '지워 버린다'는 뜻으로, 디버깅·진단·의사 결정에서 자주 써요. can't rule out ~(~일 가능성도 있다)이 단골 표현이고, 논문에서도 쓸 수 있는 무난한 말이에요.",
+      "examples": [
+        {
+          "text": "We can't rule out a hardware fault at this stage.",
+          "translation": "현 단계에서는 하드웨어 결함일 가능성을 배제할 수 없다.",
+          "chunks": [
+            "We can't",
+            "rule out",
+            "a hardware fault",
+            "at this stage."
+          ]
+        },
+        {
+          "text": "Did the doctor rule out anything serious?",
+          "translation": "의사 선생님이 심각한 병일 가능성은 없다고 하셨어요?"
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d03-w05",
+      "lang": "en",
+      "kind": "expression",
+      "text": "narrow down",
+      "pos": "구동사",
+      "meaning": "(범위·후보를) 좁히다",
+      "register": "neutral",
+      "note": "narrow down the list/options/search to ~(~로 좁히다)처럼 여러 후보 중 몇 개만 남길 때 써요. 회의·연구 어디서나 쓰는 무난한 표현이고, 대명사는 가운데에 넣어요(narrow it down to two).",
+      "examples": [
+        {
+          "text": "We need to narrow down the list to three candidates by Friday.",
+          "translation": "금요일까지 후보 명단을 세 명으로 좁혀야 해요.",
+          "chunks": [
+            "We need to",
+            "narrow down the list",
+            "to three candidates",
+            "by Friday."
+          ]
+        },
+        {
+          "text": "These tests helped us narrow down the search to two modules.",
+          "translation": "이 테스트들 덕분에 문제를 찾을 범위를 모듈 두 개로 좁힐 수 있었다."
+        }
+      ],
+      "confusables": [
+        "en-d03-w06",
+        "en-d03-w11"
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d03-w06",
+      "lang": "en",
+      "kind": "expression",
+      "text": "pin down",
+      "pos": "구동사",
+      "meaning": "(원인·날짜를) 정확히 짚다, 확정하다",
+      "register": "neutral",
+      "note": "pin down the cause/a date/the details처럼 막연한 것을 핀으로 꽂듯 '정확히 짚어 확정한다'는 뜻이에요. pin sb down은 '(사람에게서) 확답을 받아 내다'예요. 업무 대화에서 무난하게 쓰고, 대명사는 가운데에 넣어요(pin it down).",
+      "examples": [
+        {
+          "text": "It took us two days to pin down the cause of the crash.",
+          "translation": "충돌 원인을 정확히 찾아내는 데 이틀이 걸렸다.",
+          "chunks": [
+            "It took us two days",
+            "to pin down",
+            "the cause of the crash."
+          ]
+        },
+        {
+          "text": "Can we pin down a date for the design review?",
+          "translation": "디자인 리뷰 날짜를 확정할 수 있을까요?"
+        }
+      ],
+      "confusables": [
+        "en-d03-w05",
+        "en-d03-w11"
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d03-w07",
+      "lang": "en",
+      "kind": "expression",
+      "text": "sort out",
+      "pos": "구동사",
+      "meaning": "(일·문제를) 처리하다, 정리하다",
+      "register": "neutral",
+      "note": "sort out a problem/the paperwork/the details처럼 엉킨 일을 '정리해서 처리한다'는 아주 흔한 구어예요. 영국 영어에서 특히 많이 쓰고, 대명사는 가운데에 넣어요(sort it out).",
+      "examples": [
+        {
+          "text": "I'll sort out the booking problem this afternoon.",
+          "translation": "예약 문제는 오늘 오후에 제가 처리할게요.",
+          "chunks": [
+            "I'll sort out",
+            "the booking problem",
+            "this afternoon."
+          ]
+        },
+        {
+          "text": "Give me a minute to sort out my notes before we start.",
+          "translation": "시작하기 전에 메모를 정리할 시간을 1분만 주세요."
+        }
+      ],
+      "confusables": [
+        "en-d03-w01"
+      ],
+      "avoid": [
+        {
+          "wrong": "Don't worry, I'll sort out it.",
+          "right": "Don't worry, I'll sort it out.",
+          "why": "목적어가 it·them 같은 대명사면 sort와 out 사이에 넣어요. 명사는 양쪽 다 돼요(sort out the problem / sort the problem out)."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d03-w08",
+      "lang": "en",
+      "kind": "expression",
+      "text": "pull off",
+      "pos": "구동사",
+      "meaning": "(어려운 일을) 해내다, 성공시키다",
+      "register": "neutral",
+      "note": "pull off a launch/deal/comeback처럼 다들 어렵다고 본 일을 '기어코 해낸다'는 뉘앙스의 구어예요. We pulled it off!(해냈다!)처럼 대명사는 가운데에 넣어요.",
+      "examples": [
+        {
+          "text": "Nobody thought we could pull off the launch in just six weeks.",
+          "translation": "6주 만에 출시를 해낼 수 있으리라고는 아무도 생각하지 못했다.",
+          "chunks": [
+            "Nobody thought",
+            "we could pull off",
+            "the launch",
+            "in just six weeks."
+          ]
+        },
+        {
+          "text": "Not many people could pull off a talk like that without slides.",
+          "translation": "슬라이드 없이 그런 발표를 해낼 수 있는 사람은 많지 않다."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d03-w09",
+      "lang": "en",
+      "kind": "expression",
+      "text": "flesh out",
+      "pos": "구동사",
+      "meaning": "(아이디어를) 구체화하다, 살을 붙이다",
+      "register": "neutral",
+      "note": "flesh out an idea/a proposal/the details처럼 뼈대만 있는 초안에 '살을 붙여' 구체적으로 채운다는 뜻이에요. 회의·연구 미팅에서 자주 쓰는 무난한 표현이고, 대명사는 가운데에 넣어요(flesh it out).",
+      "examples": [
+        {
+          "text": "Could you flesh out the related work section before our next meeting?",
+          "translation": "다음 미팅 전까지 관련 연구 섹션을 좀 더 구체적으로 채워 줄 수 있어요?",
+          "chunks": [
+            "Could you",
+            "flesh out",
+            "the related work section",
+            "before our next meeting?"
+          ]
+        },
+        {
+          "text": "We need to flesh out the proposal with realistic cost estimates.",
+          "translation": "현실적인 비용 추정치를 넣어서 제안서를 구체화해야 해요."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d03-w10",
+      "lang": "en",
+      "kind": "expression",
+      "text": "boil down to",
+      "pos": "구동사",
+      "meaning": "결국 ~로 귀결되다, (핵심이) ~로 압축되다",
+      "register": "neutral",
+      "note": "It (all) boils down to ~(결국 ~의 문제다)가 대표 패턴으로, 복잡한 문제를 졸이듯 '핵심만 남긴다'는 느낌이에요. 토론·회의에서 요점을 정리할 때 좋은 구어 표현이고, 뒤에는 명사(구)가 와요.",
+      "examples": [
+        {
+          "text": "In the end, most of our delays boil down to poor communication.",
+          "translation": "결국 우리 일정 지연은 대부분 소통 부족 문제로 귀결된다.",
+          "chunks": [
+            "In the end,",
+            "most of our delays",
+            "boil down to",
+            "poor communication."
+          ]
+        },
+        {
+          "text": "Whether we hit the deadline will boil down to how fast the vendor ships the parts.",
+          "translation": "마감을 맞출 수 있느냐는 결국 업체가 부품을 얼마나 빨리 보내 주느냐에 달려 있다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "It boils down that we need more data.",
+          "right": "It boils down to one thing: we need more data.",
+          "why": "boil down 뒤에는 to + 명사가 와요. 문장을 이어 쓰려면 to the fact that ~이나 to one thing: ~처럼 써요."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d03-w11",
+      "lang": "en",
+      "kind": "expression",
+      "text": "zero in on",
+      "pos": "구동사",
+      "meaning": "~에 초점을 좁혀 맞추다",
+      "register": "neutral",
+      "note": "zero in on the problem/the cause/a target처럼 넓게 보던 것을 '한 지점에 조준해 집중한다'는 뜻이에요. narrow down이 범위를 줄여 가는 과정이라면, zero in on은 핵심을 정확히 겨냥하는 거예요. 업무·연구 대화에서 무난하게 써요.",
+      "examples": [
+        {
+          "text": "Let's zero in on the second failure case, since it's the easiest to reproduce.",
+          "translation": "두 번째 실패 사례가 재현하기 가장 쉬우니 거기에 집중해 봅시다.",
+          "chunks": [
+            "Let's zero in on",
+            "the second failure case,",
+            "since it's the easiest",
+            "to reproduce."
+          ]
+        },
+        {
+          "text": "The new campaign will zero in on small business owners.",
+          "translation": "새 캠페인은 소상공인을 집중 공략할 것이다."
+        }
+      ],
+      "confusables": [
+        "en-d03-w05",
+        "en-d03-w06"
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d03-w12",
+      "lang": "en",
+      "kind": "expression",
+      "text": "hold off on",
+      "pos": "구동사",
+      "meaning": "~을 미루다, 보류하다",
+      "register": "neutral",
+      "note": "hold off on a decision/hiring/buying처럼 상황을 지켜보며 '당분간 미뤄 둔다'는 뉘앙스예요. 뒤에 동명사도 오고(hold off on hiring), on 없이 hold off -ing로도 써요. postpone보다 부드러운 구어 표현이에요.",
+      "examples": [
+        {
+          "text": "Let's hold off on hiring until the budget is approved.",
+          "translation": "예산이 승인될 때까지 채용은 보류합시다.",
+          "chunks": [
+            "Let's hold off on",
+            "hiring",
+            "until the budget is approved."
+          ]
+        },
+        {
+          "text": "I'd hold off on buying a new laptop until the new models come out.",
+          "translation": "나라면 신모델이 나올 때까지 노트북 사는 걸 미루겠어."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d03-w13",
+      "lang": "en",
+      "kind": "expression",
+      "text": "scale up",
+      "pos": "구동사",
+      "meaning": "규모를 키우다, 확대하다",
+      "register": "neutral",
+      "note": "scale up production/the model/operations처럼 생산·사업·모델의 '규모를 키울' 때 써요. 연구에서는 scale up to larger models(더 큰 모델로 확장되다)처럼 자동사로도 쓰고, 반대는 scale down이에요. 업무·연구 모두에서 쓰는 무난한 말이에요.",
+      "examples": [
+        {
+          "text": "We plan to scale up production once the yield improves.",
+          "translation": "수율이 개선되면 생산 규모를 늘릴 계획이다.",
+          "chunks": [
+            "We plan to",
+            "scale up production",
+            "once the yield improves."
+          ]
+        },
+        {
+          "text": "It's not clear whether this method will scale up to much larger models.",
+          "translation": "이 방법이 훨씬 더 큰 모델로 규모를 키워도 통할지는 분명하지 않다."
+        }
+      ],
+      "confusables": [
+        "en-d03-w18"
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d03-w14",
+      "lang": "en",
+      "kind": "expression",
+      "text": "phase out",
+      "pos": "구동사",
+      "meaning": "단계적으로 없애다, 점차 폐지하다",
+      "register": "neutral",
+      "note": "phase out old products/a policy/coal power처럼 한 번에 없애지 않고 '단계적으로' 줄여 없애는 것이에요. 보고서·뉴스에서도 쓰는 무난한 표현이고, 수동태 be phased out도 흔해요. 반대는 phase in(단계적으로 도입하다)이에요.",
+      "examples": [
+        {
+          "text": "The company will phase out its older servers by the end of next year.",
+          "translation": "회사는 내년 말까지 구형 서버를 단계적으로 없앨 예정이다.",
+          "chunks": [
+            "The company will",
+            "phase out",
+            "its older servers",
+            "by the end of next year."
+          ]
+        },
+        {
+          "text": "Many countries plan to phase out coal power over the next decade.",
+          "translation": "많은 나라가 앞으로 10년에 걸쳐 석탄 발전을 단계적으로 폐지할 계획이다."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d03-w15",
+      "lang": "en",
+      "kind": "expression",
+      "text": "touch on",
+      "pos": "구동사",
+      "meaning": "(간단히) 언급하다, 짚고 넘어가다",
+      "register": "neutral",
+      "note": "touch on a topic/issue처럼 깊이 들어가지 않고 '살짝 건드리고 넘어간다'는 뜻이에요. 발표에서 I'll briefly touch on ~(~을 간단히 짚고 넘어가겠습니다)으로 자주 쓰는 무난한 표현이에요. touch base(연락하다)와 헷갈리지 마세요.",
+      "examples": [
+        {
+          "text": "I'll briefly touch on the limitations at the end of the talk.",
+          "translation": "발표 끝부분에서 한계점을 간단히 짚고 넘어가겠습니다.",
+          "chunks": [
+            "I'll briefly",
+            "touch on",
+            "the limitations",
+            "at the end of the talk."
+          ]
+        },
+        {
+          "text": "The report doesn't even touch on maintenance costs.",
+          "translation": "보고서는 유지 보수 비용을 언급조차 하지 않는다."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d03-w16",
+      "lang": "en",
+      "kind": "expression",
+      "text": "get across",
+      "pos": "구동사",
+      "meaning": "(생각을) 이해시키다, 전달하다",
+      "register": "neutral",
+      "note": "get one's point/message across(요점을 이해시키다)처럼 목적어를 가운데에 넣는 형태가 가장 흔해요. 목적어가 길면 뒤로 보내고(get across how much ~), 자동사로 '전달되다'(Did my point get across?)라는 뜻도 있어요. 회의·발표에서 두루 써요.",
+      "examples": [
+        {
+          "text": "It's hard to get across how much work went into this project.",
+          "translation": "이 프로젝트에 얼마나 많은 노력이 들어갔는지 전달하기가 쉽지 않다.",
+          "chunks": [
+            "It's hard",
+            "to get across",
+            "how much work",
+            "went into this project."
+          ]
+        },
+        {
+          "text": "Did my point get across, or should I explain it differently?",
+          "translation": "제 요점이 잘 전달됐나요, 아니면 다르게 설명해 볼까요?"
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d03-w17",
+      "lang": "en",
+      "kind": "expression",
+      "text": "mull over",
+      "pos": "구동사",
+      "meaning": "곰곰이 생각하다, 숙고하다",
+      "register": "neutral",
+      "note": "mull over an offer/a proposal/a decision처럼 바로 결정하지 않고 '시간을 두고 이리저리 생각한다'는 구어예요. Let me mull it over(좀 생각해 볼게요)는 즉답을 피할 때 쓰기 좋은 표현이에요.",
+      "examples": [
+        {
+          "text": "I need a few days to mull over the job offer.",
+          "translation": "그 일자리 제안은 며칠 곰곰이 생각해 봐야겠어요.",
+          "chunks": [
+            "I need a few days",
+            "to mull over",
+            "the job offer."
+          ]
+        },
+        {
+          "text": "Take some time to mull over the reviewers' comments before you reply.",
+          "translation": "답변하기 전에 리뷰어 의견을 시간을 두고 곰곰이 생각해 보세요."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d03-w18",
+      "lang": "en",
+      "kind": "expression",
+      "text": "step up",
+      "pos": "구동사",
+      "meaning": "(필요할 때) 나서다; (노력을) 강화하다",
+      "register": "neutral",
+      "note": "자동사로는 '필요할 때 책임지고 나서다'(step up and lead), 타동사로는 '강화하다'(step up efforts/security/testing)예요. 리더십을 칭찬할 때 You really stepped up(정말 잘 나서 줬어요)이라고 하는 무난한 업무 표현이에요.",
+      "examples": [
+        {
+          "text": "Someone will need to step up while Jisoo is on parental leave.",
+          "translation": "지수 씨가 육아휴직 중인 동안 누군가 나서서 일을 맡아 줘야 해요.",
+          "chunks": [
+            "Someone will need to",
+            "step up",
+            "while Jisoo is",
+            "on parental leave."
+          ]
+        },
+        {
+          "text": "We need to step up testing before the release.",
+          "translation": "출시 전에 테스트를 강화해야 해요."
+        }
+      ],
+      "confusables": [
+        "en-d03-w13"
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d03-w19",
+      "lang": "en",
+      "kind": "expression",
+      "text": "fall through",
+      "pos": "구동사",
+      "meaning": "(거래·계획이) 무산되다, 틀어지다",
+      "register": "neutral",
+      "note": "The deal/plan fell through(거래·계획이 무산됐다)처럼 거의 다 된 일이 '막판에 틀어질' 때 쓰는 구어예요. 자동사라 수동태로 쓰지 않아요. 반대로 성사되는 것은 go through예요.",
+      "examples": [
+        {
+          "text": "Deals like this can fall through at the last minute, so don't celebrate yet.",
+          "translation": "이런 거래는 막판에 무산될 수도 있으니 아직 축하하긴 일러요.",
+          "chunks": [
+            "Deals like this",
+            "can fall through",
+            "at the last minute,",
+            "so don't celebrate yet."
+          ]
+        },
+        {
+          "text": "Our trip might fall through if my passport isn't renewed in time.",
+          "translation": "여권 갱신이 제때 안 되면 여행이 무산될 수도 있어."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "The deal was fallen through at the last minute.",
+          "right": "The deal fell through at the last minute.",
+          "why": "fall through는 자동사라 수동태로 쓰지 않아요. 과거형은 fell through예요."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d03-w20",
+      "lang": "en",
+      "kind": "expression",
+      "text": "drag on",
+      "pos": "구동사",
+      "meaning": "(회의·일이) 질질 끌다, 늘어지다",
+      "register": "neutral",
+      "note": "The meeting dragged on for hours처럼 회의·협상·소송이 '쓸데없이 길어질' 때 쓰는 부정적인 구어예요. 자동사라 목적어를 받지 않아요.",
+      "examples": [
+        {
+          "text": "These weekly meetings tend to drag on for over an hour.",
+          "translation": "이 주간 회의는 한 시간 넘게 질질 끄는 경우가 많다.",
+          "chunks": [
+            "These weekly meetings",
+            "tend to",
+            "drag on",
+            "for over an hour."
+          ]
+        },
+        {
+          "text": "Let's not let this discussion drag on; we can decide by email.",
+          "translation": "이 논의를 질질 끌지 말고 이메일로 결정합시다."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-d03-x01",
+      "type": "fill",
+      "sentence": "After a week of testing, the team decided to zero in ___ the two most common failure modes.",
+      "translation": "일주일간 테스트한 끝에 팀은 가장 흔한 실패 유형 두 가지에 집중하기로 했다.",
+      "choices": [
+        "on",
+        "at",
+        "to",
+        "for"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-d03-w11"
+      ],
+      "explanation": "zero in on ~(~에 초점을 좁혀 맞추다)은 on까지 한 덩어리예요. 조준경의 영점을 맞추듯 목표 하나를 겨냥한다는 이미지예요."
+    },
+    {
+      "id": "en-d03-x02",
+      "type": "fill",
+      "sentence": "The deadline was tight, but the team managed to ___.",
+      "translation": "마감이 빠듯했지만 팀은 결국 해냈다.",
+      "choices": [
+        "pull it off",
+        "pull off it",
+        "pull off",
+        "pull it"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-d03-w08"
+      ],
+      "explanation": "목적어가 대명사(it)면 동사와 off 사이에 넣어요: pull it off(해내다). pull off it은 틀린 어순이고, pull off에는 목적어가 필요하며, off가 빠지면 '해내다'라는 뜻이 사라져요."
+    },
+    {
+      "id": "en-d03-x03",
+      "type": "fill",
+      "sentence": "Let's ___ ordering new GPUs until we know next year's budget.",
+      "translation": "내년 예산이 확정될 때까지 새 GPU 주문은 보류합시다.",
+      "choices": [
+        "hold off on",
+        "phase out",
+        "step up",
+        "scale up"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-d03-w12"
+      ],
+      "explanation": "until(~할 때까지)과 함께 '잠시 미루다'라는 뜻이 필요하므로 hold off on이에요. phase out은 '단계적으로 없애다', step up·scale up은 '강화하다·늘리다'예요."
+    },
+    {
+      "id": "en-d03-x04",
+      "type": "mcq",
+      "prompt": "‘The merger fell through at the last minute.’의 뜻으로 알맞은 것은?",
+      "choices": [
+        "합병이 막판에 무산되었다.",
+        "합병이 막판에 성사되었다.",
+        "합병이 막판에 연기되었다.",
+        "합병 조건이 막판에 바뀌었다."
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-d03-w19"
+      ],
+      "explanation": "fall through는 계획·거래가 '무산되다'라는 뜻이에요. 반대로 성사·통과되는 것은 go through예요(The merger went through)."
+    },
+    {
+      "id": "en-d03-x05",
+      "type": "fill",
+      "sentence": "In the end, the whole debate seems to ___ one question: who pays for it?",
+      "translation": "결국 이 논쟁 전체는 '비용을 누가 내느냐'라는 한 가지 질문으로 귀결되는 것 같다.",
+      "choices": [
+        "boil down to",
+        "drag on",
+        "fall through",
+        "get across"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-d03-w10"
+      ],
+      "explanation": "boil down to ~(결국 ~로 귀결되다)는 복잡한 논의의 핵심을 정리할 때 써요. drag on은 '질질 끌다', fall through는 '무산되다', get across는 '이해시키다'예요."
+    },
+    {
+      "id": "en-d03-x06",
+      "type": "mcq",
+      "prompt": "‘We will phase out the legacy system by 2027.’에서 phase out과 뜻이 가장 가까운 것은?",
+      "choices": [
+        "gradually discontinue",
+        "abruptly terminate",
+        "gradually introduce",
+        "temporarily suspend"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-d03-w14"
+      ],
+      "explanation": "phase out은 '단계적으로 없애다'라서 gradually discontinue(점차 중단하다)와 뜻이 같아요. abruptly terminate는 '갑자기 끝내다', temporarily suspend는 '일시 중단하다'이고, gradually introduce는 반대말 phase in(단계적으로 도입하다)의 뜻이에요."
+    }
+  ]
+}

@@ -1,0 +1,507 @@
+/* ai screens — Claude hand-off: AiHub (#/ai), Roleplay, PracticeSet, ClaudeTest (docs/SPEC.md §3.11–3.13, §3.18).
+   Everything is scoped under .ai-screen and uses the global tokens (light + dark). */
+
+/* ---------------------------------------------------------------- shared */
+.ai-screen .btn svg,
+.ai-screen .chip svg,
+.ai-screen .seg svg {
+  width: 20px;
+  height: 20px;
+  flex: none;
+}
+.ai-screen p > svg,
+.ai-screen .tiny > svg,
+.ai-screen .small > svg {
+  width: 1.1em;
+  height: 1.1em;
+  vertical-align: -0.18em;
+  flex: none;
+}
+/* tap targets ≥ 44px inside these screens */
+.ai-screen .chip {
+  min-height: 44px;
+}
+.ai-screen .seg button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+}
+.ai-screen .btn {
+  text-align: center;
+}
+/* disabled state wins over colour variants (.btn.purple etc. come later in global.css) */
+.ai-screen .btn:disabled {
+  --b: var(--line);
+  --b-ink: var(--line-2);
+  --b-fg: var(--ink-3);
+}
+.ai-screen .btn.text {
+  align-self: center;
+}
+.ai-block {
+  display: block;
+}
+.ai-tight {
+  gap: 6px;
+}
+.ai-link {
+  color: var(--purple);
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.ai-icon {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: var(--purple-soft);
+  color: var(--purple);
+}
+.ai-icon svg {
+  width: 22px;
+  height: 22px;
+}
+.ai-icon.big {
+  width: 56px;
+  height: 56px;
+  border-radius: 18px;
+}
+.ai-icon.big svg {
+  width: 30px;
+  height: 30px;
+}
+.ai-icon.ok {
+  background: var(--ok-soft);
+  color: var(--ok);
+}
+.ai-hint,
+.ai-note {
+  margin: 0;
+}
+.ai-note {
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--ink);
+}
+.ai-error svg {
+  color: var(--bad);
+}
+
+/* collapsible blocks (native <details>) */
+.ai-details {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--card);
+}
+.ai-details > summary {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 14px;
+  font-size: 14px;
+  font-weight: 650;
+  color: var(--ink-2);
+  cursor: pointer;
+  list-style: none;
+}
+.ai-details > summary::-webkit-details-marker {
+  display: none;
+}
+.ai-details > summary::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  margin-right: 10px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform 0.15s ease;
+}
+.ai-details[open] > summary::before {
+  transform: rotate(45deg);
+}
+.ai-details > :not(summary) {
+  margin: 0 10px 10px;
+}
+.ai-pre {
+  max-height: 320px;
+  overflow: auto;
+  padding: 12px;
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--ink);
+  font: 13px/1.55 ui-monospace, SFMono-Regular, Menlo, monospace;
+  white-space: pre-wrap;
+  word-break: break-word;
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+/* key / value rows */
+.ai-kv {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+}
+.ai-kv > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+.ai-kv dt {
+  flex: none;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+.ai-kv dd {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 650;
+  text-align: right;
+}
+
+/* ---------------------------------------------------------------- AiHub */
+.ai-hero {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  border-radius: var(--radius);
+  background: var(--purple-soft);
+}
+.ai-hero .muted {
+  color: var(--ink-2);
+}
+.card.tap.ai-banner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-color: color-mix(in srgb, var(--purple) 45%, var(--line));
+  font-weight: 650;
+}
+.ai-banner svg {
+  width: 22px;
+  height: 22px;
+  flex: none;
+  color: var(--purple);
+}
+.card.tap.ai-row-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.ai-row-card .chev,
+.ai-screen .li .chev {
+  display: inline-grid;
+  color: var(--ink-3);
+  flex: none;
+}
+.ai-match {
+  margin: -4px 2px 0;
+  color: var(--ink-2);
+}
+.ai-match svg {
+  color: var(--purple);
+}
+.ai-status .ai-icon {
+  width: 34px;
+  height: 34px;
+}
+
+/* request / question rows */
+.ai-req {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 12px 6px 12px 14px;
+}
+.ai-req-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.ai-req-meta {
+  gap: 8px;
+}
+.ai-req-text {
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.ai-req.done .ai-req-text,
+.ai-req.done .h3 {
+  color: var(--ink-2);
+}
+.ai-req-actions {
+  display: flex;
+  flex-direction: column;
+  flex: none;
+}
+.ai-question .btn {
+  min-height: 46px;
+}
+
+/* ---------------------------------------------------------------- Roleplay */
+.rp-brief p {
+  color: var(--ink);
+}
+.rp-roles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.rp-role {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
+.rp-role.ai {
+  background: var(--purple-soft);
+}
+.rp-goals {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.rp-goals li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+.rp-goals svg {
+  margin-top: 3px;
+  flex: none;
+  color: var(--purple);
+}
+.rp-exprs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.rp-expr {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.7;
+}
+.rp-expr.en {
+  border-color: color-mix(in srgb, var(--en) 40%, var(--line));
+}
+.rp-expr.ja {
+  border-color: color-mix(in srgb, var(--ja) 40%, var(--line));
+}
+.rp-check {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding-left: 22px;
+  font-size: 15px;
+}
+.rp-check li::marker {
+  color: var(--purple);
+  font-weight: 800;
+}
+.rp-done {
+  border-color: color-mix(in srgb, var(--ok) 45%, var(--line));
+}
+.rp-done.ok .row svg {
+  width: 24px;
+  height: 24px;
+  color: var(--ok);
+}
+
+/* ---------------------------------------------------------------- PracticeSet */
+.ps-counts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.ps-counts > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
+.ps-num {
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+.ps-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+  padding-left: 22px;
+  font-size: 15px;
+}
+.ps-steps li::marker {
+  color: var(--purple);
+  font-weight: 800;
+}
+.ps-paste {
+  min-height: 150px;
+  font: 14px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 16px; /* no iOS zoom on focus */
+}
+.ps-msg {
+  margin: 0;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  border-left: 4px solid var(--line-2);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 14px;
+}
+.ps-msg svg {
+  width: 20px;
+  height: 20px;
+  flex: none;
+}
+.ps-msg ul {
+  margin: 6px 0 0;
+  padding-left: 20px;
+}
+.ps-msg.ok {
+  border-left-color: var(--ok);
+  background: var(--ok-soft);
+}
+.ps-msg.ok svg {
+  color: var(--ok);
+  vertical-align: -0.25em;
+}
+.ps-msg.bad {
+  border-left-color: var(--bad);
+  background: var(--bad-soft);
+}
+.ps-msg.bad svg {
+  color: var(--bad);
+}
+.ps-msg.warn {
+  border-left-color: var(--xp);
+  background: color-mix(in srgb, var(--xp) 12%, var(--card));
+}
+.ps-msg.warn svg {
+  color: var(--xp);
+}
+.ps-pack {
+  padding-right: 4px;
+}
+.ps-inapp {
+  margin-top: 2px;
+  color: var(--ok);
+  font-weight: 650;
+}
+
+/* ---------------------------------------------------------------- ClaudeTest (fullscreen route: own page padding) */
+.ct {
+  min-height: 100dvh;
+  padding: calc(var(--safe-top) + 8px) 16px calc(var(--safe-bottom) + 32px);
+}
+.ct-body {
+  padding-top: 4px;
+}
+.ct-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 8px 4px;
+  text-align: center;
+}
+.ct-head {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.ct-dots {
+  display: flex;
+  gap: 6px;
+}
+.ct-dots i {
+  width: 28px;
+  height: 6px;
+  border-radius: 99px;
+  background: var(--line);
+}
+.ct-dots i.done {
+  background: color-mix(in srgb, var(--purple) 45%, var(--line));
+}
+.ct-dots i.on {
+  background: var(--purple);
+}
+.ct-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding-left: 22px;
+}
+.ct-list li::marker {
+  color: var(--purple);
+  font-weight: 800;
+}
+.ct-sample {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px dashed var(--line-2);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
+.ct-sample p {
+  white-space: pre-line;
+  font-size: 15px;
+}
+.ct-marker {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+.ct-cold {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--purple-soft);
+}
+.ct-question {
+  border-color: color-mix(in srgb, var(--purple) 45%, var(--line));
+  animation: up 0.2s ease;
+}
+.ct-answers {
+  gap: 10px;
+}
+.ct-answer {
+  font-size: 16px;
+}
+.ct-answer svg {
+  flex: none;
+  color: var(--ink-3);
+}
+.ct-answer.ct-yes svg {
+  color: var(--ok);
+}

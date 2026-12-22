@@ -1,0 +1,861 @@
+{
+  "id": "en-t01",
+  "title": "Part 5 빈출 부사·접속어",
+  "theme": "Part 5/6 Adverbs & Connectors",
+  "items": [
+    {
+      "id": "en-t01-w01",
+      "lang": "en",
+      "kind": "word",
+      "text": "consistently",
+      "pos": "부사",
+      "meaning": "일관되게, 꾸준히",
+      "note": "빈출: consistently exceed expectations, consistently high quality · 동사나 형용사를 꾸미는 부사 자리 문제로 자주 나와요. · 파생: consistent(형 일관된), consistency(명 일관성) · 유의: steadily, reliably",
+      "examples": [
+        {
+          "text": "Ms. Alvarez has consistently exceeded expectations since joining the sales team.",
+          "translation": "알바레스 씨는 영업팀에 합류한 이후 꾸준히 기대 이상의 성과를 내 왔습니다.",
+          "chunks": [
+            "Ms. Alvarez",
+            "has consistently exceeded",
+            "expectations",
+            "since joining",
+            "the sales team."
+          ]
+        },
+        {
+          "text": "Riverside Bakery is known for its consistently high quality and friendly service.",
+          "translation": "리버사이드 베이커리는 일관되게 높은 품질과 친절한 서비스로 잘 알려져 있습니다."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t01-w02",
+      "lang": "en",
+      "kind": "word",
+      "text": "approximately",
+      "pos": "부사",
+      "meaning": "대략, 약",
+      "note": "빈출: approximately 200 attendees, take approximately two hours · 주로 숫자 앞에서 '약'이라는 뜻으로 써요. · 파생: approximate(형 대략의 / 동 근사치를 내다), approximation(명 근사치) · 유의: roughly, about, around",
+      "examples": [
+        {
+          "text": "The annual sales conference is expected to draw approximately 200 attendees.",
+          "translation": "연례 영업 회의에는 약 200명이 참석할 것으로 예상됩니다.",
+          "chunks": [
+            "The annual sales conference",
+            "is expected to draw",
+            "approximately 200 attendees."
+          ]
+        },
+        {
+          "text": "The factory tour will take approximately two hours, including a short break.",
+          "translation": "공장 견학은 짧은 휴식을 포함해 약 두 시간이 걸립니다."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t01-w03",
+      "lang": "en",
+      "kind": "word",
+      "text": "otherwise",
+      "pos": "부사",
+      "meaning": "그렇지 않으면; 달리, 다르게",
+      "note": "빈출: unless otherwise noted(별도 표기가 없으면), Otherwise, late fees will apply(그렇지 않으면 연체료가 부과됩니다) · Part 6에서는 문장 앞 접속부사로 자주 나와요. · 유의: or else, if not, differently",
+      "examples": [
+        {
+          "text": "Unless otherwise noted, all prices in this catalog include tax.",
+          "translation": "별도 표기가 없으면 이 카탈로그의 모든 가격은 세금이 포함된 금액입니다.",
+          "chunks": [
+            "Unless otherwise noted,",
+            "all prices",
+            "in this catalog",
+            "include tax."
+          ]
+        },
+        {
+          "text": "Please pay the balance by March 31. Otherwise, a late fee will be added to your account.",
+          "translation": "3월 31일까지 잔액을 납부해 주십시오. 그렇지 않으면 연체료가 추가로 청구됩니다."
+        }
+      ],
+      "confusables": [
+        "en-t01-w10",
+        "en-t01-w11",
+        "en-t01-w06"
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t01-w04",
+      "lang": "en",
+      "kind": "expression",
+      "text": "prior to",
+      "pos": "전치사",
+      "meaning": "~ 전에, ~에 앞서",
+      "register": "formal",
+      "note": "빈출: prior to the meeting, prior to departure · 전치사라 뒤에 명사나 -ing가 와요(절은 올 수 없어요). · 파생: prior(형 이전의, 사전의: prior experience) · 유의: before, ahead of, in advance of",
+      "examples": [
+        {
+          "text": "Please review the attached agenda prior to the meeting on Thursday.",
+          "translation": "목요일 회의 전에 첨부된 안건을 검토해 주세요.",
+          "chunks": [
+            "Please review",
+            "the attached agenda",
+            "prior to the meeting",
+            "on Thursday."
+          ]
+        },
+        {
+          "text": "International passengers should check in at least three hours prior to departure.",
+          "translation": "국제선 승객은 출발 최소 세 시간 전에 탑승 수속을 해야 합니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Please read the safety manual prior to you enter the lab.",
+          "right": "Please read the safety manual prior to entering the lab.",
+          "why": "prior to는 전치사라 뒤에 절(주어+동사)이 올 수 없어요. 명사나 -ing 형태를 써요."
+        }
+      ],
+      "confusables": [
+        "en-t01-w18"
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t01-w05",
+      "lang": "en",
+      "kind": "expression",
+      "text": "in an effort to",
+      "pos": "구",
+      "meaning": "~하기 위해, ~하려는 노력의 일환으로",
+      "note": "빈출: in an effort to reduce costs, in an effort to attract younger customers · 여기서 to는 to부정사라 뒤에 동사원형이 와요. · 파생: effort(명 노력) · 유의: in order to, so as to, with the aim of",
+      "examples": [
+        {
+          "text": "In an effort to reduce costs, the company will switch to paperless billing next month.",
+          "translation": "비용을 줄이기 위해 회사는 다음 달부터 전자 청구서로 전환합니다.",
+          "chunks": [
+            "In an effort to",
+            "reduce costs,",
+            "the company will switch",
+            "to paperless billing",
+            "next month."
+          ]
+        },
+        {
+          "text": "The café extended its evening hours in an effort to attract younger customers.",
+          "translation": "그 카페는 젊은 고객을 끌어들이기 위해 저녁 영업시간을 늘렸습니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "We redesigned our website in an effort to attracting new customers.",
+          "right": "We redesigned our website in an effort to attract new customers.",
+          "why": "in an effort to의 to는 전치사가 아니라 to부정사라서 뒤에 동사원형이 와요."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t01-w06",
+      "lang": "en",
+      "kind": "word",
+      "text": "accordingly",
+      "pos": "부사",
+      "meaning": "그에 맞춰, 그에 따라; 따라서",
+      "note": "빈출: adjust the schedule accordingly, please plan accordingly · 동사 뒤에서는 '그에 맞게', 문장 앞에서는 '따라서'라는 뜻이에요. · 파생: according to(전 ~에 따르면), accordance(명: in accordance with) · 유의: appropriately, correspondingly, therefore",
+      "examples": [
+        {
+          "text": "The flight has been delayed by two hours, so we will adjust the schedule accordingly.",
+          "translation": "항공편이 두 시간 지연되어 그에 맞춰 일정을 조정하겠습니다.",
+          "chunks": [
+            "The flight",
+            "has been delayed",
+            "by two hours,",
+            "so we will adjust",
+            "the schedule accordingly."
+          ]
+        },
+        {
+          "text": "Heavy traffic is expected near the stadium this weekend, so please plan accordingly.",
+          "translation": "이번 주말 경기장 주변에 교통 혼잡이 예상되니 그에 맞춰 계획을 세우시기 바랍니다."
+        }
+      ],
+      "confusables": [
+        "en-t01-w10",
+        "en-t01-w11",
+        "en-t01-w03"
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t01-w07",
+      "lang": "en",
+      "kind": "word",
+      "text": "promptly",
+      "pos": "부사",
+      "meaning": "즉시, 지체 없이; 정각에",
+      "note": "빈출: respond promptly, begin promptly at 9 A.M.(오전 9시 정각에 시작하다) · 시각 앞에서는 '정각에'라는 뜻이에요. · 파생: prompt(형 신속한 / 동 촉발하다) · 유의: immediately, punctually, sharp",
+      "examples": [
+        {
+          "text": "Our support team responds promptly to all customer inquiries.",
+          "translation": "저희 지원팀은 모든 고객 문의에 지체 없이 답변합니다.",
+          "chunks": [
+            "Our support team",
+            "responds promptly",
+            "to all customer inquiries."
+          ]
+        },
+        {
+          "text": "The workshop will begin promptly at 9 A.M., so please arrive a few minutes early.",
+          "translation": "워크숍은 오전 9시 정각에 시작하니 몇 분 일찍 와 주세요."
+        }
+      ],
+      "confusables": [
+        "en-t01-w21"
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t01-w08",
+      "lang": "en",
+      "kind": "word",
+      "text": "exclusively",
+      "pos": "부사",
+      "meaning": "오로지, 독점적으로",
+      "note": "빈출: available exclusively online(온라인에서만 판매), exclusively for members(회원 전용) · 파생: exclusive(형 독점적인, 전용의), exclude(동 제외하다) · 유의: solely, only",
+      "examples": [
+        {
+          "text": "The limited-edition sneakers are available exclusively online.",
+          "translation": "그 한정판 운동화는 오로지 온라인에서만 구매할 수 있습니다.",
+          "chunks": [
+            "The limited-edition sneakers",
+            "are available",
+            "exclusively online."
+          ]
+        },
+        {
+          "text": "The rooftop lounge is reserved exclusively for members and their guests.",
+          "translation": "옥상 라운지는 오로지 회원과 동반 손님만 이용할 수 있습니다."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t01-w09",
+      "lang": "en",
+      "kind": "expression",
+      "text": "as long as",
+      "pos": "접속사",
+      "meaning": "~하기만 하면, ~하는 한",
+      "note": "빈출: as long as the original receipt is included · 접속사라 뒤에 절(주어+동사)이 와요. · 유의: provided that, on condition that, if",
+      "examples": [
+        {
+          "text": "Items may be returned within 30 days as long as the original receipt is included.",
+          "translation": "원본 영수증이 함께 있기만 하면 30일 이내에 상품을 반품할 수 있습니다.",
+          "chunks": [
+            "Items may be returned",
+            "within 30 days",
+            "as long as",
+            "the original receipt",
+            "is included."
+          ]
+        },
+        {
+          "text": "Employees may work from home on Fridays as long as their manager approves it in advance.",
+          "translation": "관리자가 미리 승인하기만 하면 직원들은 금요일에 재택근무를 할 수 있습니다."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t01-w10",
+      "lang": "en",
+      "kind": "word",
+      "text": "nevertheless",
+      "pos": "부사",
+      "meaning": "그럼에도 불구하고",
+      "note": "빈출: Nevertheless, the project was completed on time · 앞 내용과 반대되는 결과를 이을 때 문장 앞에 써요(Part 6 접속부사). · 유의: nonetheless, even so, however",
+      "examples": [
+        {
+          "text": "The budget was cut by 20 percent. Nevertheless, the project was completed on time.",
+          "translation": "예산이 20퍼센트 삭감되었습니다. 그럼에도 불구하고 프로젝트는 제때 완료되었습니다.",
+          "chunks": [
+            "The budget",
+            "was cut by 20 percent.",
+            "Nevertheless,",
+            "the project was completed",
+            "on time."
+          ]
+        },
+        {
+          "text": "Ticket sales were lower than expected. Nevertheless, the organizers plan to hold the festival again next year.",
+          "translation": "티켓 판매가 예상보다 저조했습니다. 그럼에도 불구하고 주최 측은 내년에도 축제를 열 계획입니다."
+        }
+      ],
+      "confusables": [
+        "en-t01-w11",
+        "en-t01-w03",
+        "en-t01-w06"
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t01-w11",
+      "lang": "en",
+      "kind": "word",
+      "text": "meanwhile",
+      "pos": "부사",
+      "meaning": "그동안에; 한편",
+      "note": "빈출: Meanwhile, staff should use the rear entrance · 공지에서 공사 등이 진행되는 '그동안'의 대안을 안내할 때 자주 써요. 두 상황을 대비할 때는 '한편'이라는 뜻이에요. · 유의: in the meantime, at the same time",
+      "examples": [
+        {
+          "text": "The main lobby will be closed for repairs until Friday. Meanwhile, staff should use the rear entrance.",
+          "translation": "중앙 로비는 보수 공사로 금요일까지 폐쇄됩니다. 그동안 직원들은 후문을 이용해 주세요.",
+          "chunks": [
+            "The main lobby",
+            "will be closed for repairs",
+            "until Friday.",
+            "Meanwhile,",
+            "staff should use",
+            "the rear entrance."
+          ]
+        },
+        {
+          "text": "Sales of our desktop computers fell slightly. Meanwhile, demand for our laptops continued to grow.",
+          "translation": "데스크톱 컴퓨터 판매는 소폭 감소했습니다. 한편 노트북 수요는 계속 늘었습니다."
+        }
+      ],
+      "confusables": [
+        "en-t01-w10",
+        "en-t01-w03",
+        "en-t01-w06"
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t01-w12",
+      "lang": "en",
+      "kind": "word",
+      "text": "following",
+      "pos": "전치사",
+      "meaning": "~ 후에, ~에 이어",
+      "note": "빈출: following the meeting, following a brief introduction · 전치사로 쓰여 뒤에 명사가 와요(= after). · 파생: follow(동 따르다, 뒤를 잇다) · 유의: after, subsequent to",
+      "examples": [
+        {
+          "text": "Following the meeting, lunch will be served in the main conference room.",
+          "translation": "회의 후에 대회의실에서 점심이 제공됩니다.",
+          "chunks": [
+            "Following the meeting,",
+            "lunch will be served",
+            "in the main conference room."
+          ]
+        },
+        {
+          "text": "Following a brief introduction by the CEO, the new tablet will be demonstrated on stage.",
+          "translation": "CEO의 간단한 소개에 이어 무대에서 새 태블릿 시연이 진행됩니다."
+        }
+      ],
+      "confusables": [
+        "en-t01-w19"
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t01-w13",
+      "lang": "en",
+      "kind": "expression",
+      "text": "now that",
+      "pos": "접속사",
+      "meaning": "(이제) ~이니까, ~인 이상",
+      "note": "빈출: now that the renovation is complete · 접속사라 뒤에 절이 와요. 상황이 바뀌어 '이제 ~했으니'라는 느낌이에요. · 유의: since, because, as",
+      "examples": [
+        {
+          "text": "Now that the renovation is complete, the library will return to its regular hours.",
+          "translation": "보수 공사가 끝났으니 이제 도서관은 정상 운영 시간으로 돌아갑니다.",
+          "chunks": [
+            "Now that",
+            "the renovation is complete,",
+            "the library will return",
+            "to its regular hours."
+          ]
+        },
+        {
+          "text": "Now that the merger has been approved, the two companies can begin combining their operations.",
+          "translation": "합병이 승인되었으니 이제 두 회사는 업무 통합을 시작할 수 있습니다."
+        }
+      ],
+      "confusables": [
+        "en-t01-w14",
+        "en-t01-w17"
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t01-w14",
+      "lang": "en",
+      "kind": "expression",
+      "text": "given that",
+      "pos": "접속사",
+      "meaning": "~라는 점을 고려하면, ~이므로",
+      "note": "빈출: given that demand is rising · 접속사라 뒤에 절이 와요. given 단독으로는 전치사(given the circumstances 상황을 고려하면)예요. · 유의: considering that, since",
+      "examples": [
+        {
+          "text": "Given that demand is rising, the factory will add a night shift next month.",
+          "translation": "수요가 늘고 있다는 점을 고려해 공장은 다음 달 야간 근무조를 추가합니다.",
+          "chunks": [
+            "Given that",
+            "demand is rising,",
+            "the factory will add",
+            "a night shift",
+            "next month."
+          ]
+        },
+        {
+          "text": "Given that the venue holds only 80 people, early registration is strongly recommended.",
+          "translation": "행사장 수용 인원이 80명뿐이라는 점을 고려하면 조기 등록을 적극 권장합니다."
+        }
+      ],
+      "confusables": [
+        "en-t01-w13",
+        "en-t01-w17"
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t01-w15",
+      "lang": "en",
+      "kind": "expression",
+      "text": "in the event of",
+      "pos": "전치사",
+      "meaning": "(만일) ~이 발생할 경우에",
+      "register": "formal",
+      "note": "빈출: in the event of a power outage, in the event of rain · 뒤에 명사가 와요. 절을 이으려면 in the event that을 써요. · 유의: in case of, if there is",
+      "examples": [
+        {
+          "text": "In the event of a power outage, the backup generator will start automatically.",
+          "translation": "정전이 발생할 경우 비상 발전기가 자동으로 가동됩니다.",
+          "chunks": [
+            "In the event of",
+            "a power outage,",
+            "the backup generator",
+            "will start automatically."
+          ]
+        },
+        {
+          "text": "In the event of rain, the company picnic will be held in the cafeteria.",
+          "translation": "비가 올 경우 회사 야유회는 구내식당에서 열립니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "In the event of it rains, the picnic will be held indoors.",
+          "right": "In the event of rain, the picnic will be held indoors.",
+          "why": "in the event of 뒤에는 명사가 와요. 절을 이으려면 in the event that it rains처럼 써요."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t01-w16",
+      "lang": "en",
+      "kind": "expression",
+      "text": "regardless of",
+      "pos": "전치사",
+      "meaning": "~에 상관없이, ~와 관계없이",
+      "note": "빈출: regardless of experience, regardless of the weather · 파생: regardless(부 개의치 않고, 그래도) · 유의: irrespective of, without regard to",
+      "examples": [
+        {
+          "text": "All new hires must complete the safety course, regardless of experience.",
+          "translation": "모든 신입 사원은 경력에 상관없이 안전 교육 과정을 이수해야 합니다.",
+          "chunks": [
+            "All new hires",
+            "must complete",
+            "the safety course,",
+            "regardless of experience."
+          ]
+        },
+        {
+          "text": "The outdoor market is open every Saturday regardless of the weather.",
+          "translation": "야외 장터는 날씨와 관계없이 매주 토요일에 열립니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "All staff must attend the training regardless their position.",
+          "right": "All staff must attend the training regardless of their position.",
+          "why": "regardless 뒤에 명사를 이을 때는 of를 빼면 안 돼요."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t01-w17",
+      "lang": "en",
+      "kind": "expression",
+      "text": "owing to",
+      "pos": "전치사",
+      "meaning": "~ 때문에, ~로 인해",
+      "register": "formal",
+      "note": "빈출: owing to a scheduling conflict, owing to high demand · 전치사라 뒤에 명사(구)가 와요. 절이 오면 because를 써요. · 유의: due to, because of, on account of",
+      "examples": [
+        {
+          "text": "Owing to a scheduling conflict, Ms. Brooks will be unable to attend Friday's workshop.",
+          "translation": "일정 충돌로 인해 브룩스 씨는 금요일 워크숍에 참석할 수 없습니다.",
+          "chunks": [
+            "Owing to",
+            "a scheduling conflict,",
+            "Ms. Brooks will be unable",
+            "to attend Friday's workshop."
+          ]
+        },
+        {
+          "text": "Owing to high demand, delivery of the new model may take up to three weeks.",
+          "translation": "수요가 많기 때문에 신모델 배송에는 최대 3주가 걸릴 수 있습니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Owing to the weather was bad, the event was postponed.",
+          "right": "Owing to bad weather, the event was postponed.",
+          "why": "owing to는 전치사(= due to)라 뒤에 절이 올 수 없어요. 절을 쓰려면 because를 써요."
+        }
+      ],
+      "confusables": [
+        "en-t01-w13",
+        "en-t01-w14"
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t01-w18",
+      "lang": "en",
+      "kind": "word",
+      "text": "previously",
+      "pos": "부사",
+      "meaning": "이전에, 앞서",
+      "note": "빈출: as previously mentioned(앞서 말씀드렸듯이), a previously scheduled meeting(이전에 잡힌 회의) · 파생: previous(형 이전의) · 유의: formerly, earlier, before",
+      "examples": [
+        {
+          "text": "As previously mentioned, the office will be closed on Monday for the national holiday.",
+          "translation": "앞서 말씀드린 대로 사무실은 국경일인 월요일에 문을 닫습니다.",
+          "chunks": [
+            "As previously mentioned,",
+            "the office will be closed",
+            "on Monday",
+            "for the national holiday."
+          ]
+        },
+        {
+          "text": "Mr. Chen cannot attend the workshop because of a previously scheduled meeting.",
+          "translation": "첸 씨는 이전에 잡힌 회의 때문에 워크숍에 참석할 수 없습니다."
+        }
+      ],
+      "confusables": [
+        "en-t01-w04"
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t01-w19",
+      "lang": "en",
+      "kind": "word",
+      "text": "subsequently",
+      "pos": "부사",
+      "meaning": "그 후에, 이어서",
+      "register": "formal",
+      "note": "빈출: was subsequently approved, was subsequently promoted to manager · 시간 순서(그다음)를 나타내요. 인과(결과적으로)를 나타내는 consequently와 혼동하지 마세요. · 파생: subsequent(형 그다음의: subsequent to ~ 이후에) · 유의: later, afterward, thereafter",
+      "examples": [
+        {
+          "text": "The proposal was reviewed by the finance team and was subsequently approved by the board.",
+          "translation": "그 제안서는 재무팀의 검토를 받았고, 그 후에 이사회의 승인을 받았습니다.",
+          "chunks": [
+            "The proposal",
+            "was reviewed",
+            "by the finance team",
+            "and was subsequently approved",
+            "by the board."
+          ]
+        },
+        {
+          "text": "Mr. Hughes joined the company as a sales associate and was subsequently promoted to manager.",
+          "translation": "휴스 씨는 영업 사원으로 입사했고, 그 후에 매니저로 승진했습니다."
+        }
+      ],
+      "confusables": [
+        "en-t01-w12"
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t01-w20",
+      "lang": "en",
+      "kind": "word",
+      "text": "considerably",
+      "pos": "부사",
+      "meaning": "상당히, 많이",
+      "note": "빈출: increase considerably, considerably lower costs · 동사나 비교급(lower, higher)을 꾸며요. · 파생: considerable(형 상당한; considerate '사려 깊은'과 혼동 주의) · 유의: significantly, substantially",
+      "examples": [
+        {
+          "text": "The cost of the project increased considerably when the client changed the design.",
+          "translation": "고객이 설계를 변경하면서 프로젝트 비용이 상당히 늘었습니다.",
+          "chunks": [
+            "The cost of the project",
+            "increased considerably",
+            "when the client",
+            "changed the design."
+          ]
+        },
+        {
+          "text": "The second supplier quoted a considerably lower price for the same equipment.",
+          "translation": "두 번째 공급업체는 같은 장비에 대해 상당히 낮은 가격을 제시했습니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Rents in the downtown area are considerable higher this year.",
+          "right": "Rents in the downtown area are considerably higher this year.",
+          "why": "비교급 형용사(higher)를 꾸미는 자리에는 부사 considerably를 써요. considerable은 형용사예요."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t01-w21",
+      "lang": "en",
+      "kind": "word",
+      "text": "shortly",
+      "pos": "부사",
+      "meaning": "곧, 얼마 안 되어",
+      "note": "빈출: shortly after the meeting(회의 직후에), will arrive shortly · short(짧은)에 -ly가 붙으면 '곧'이라는 뜻이 돼요. · 유의: soon, in a moment",
+      "examples": [
+        {
+          "text": "The results of the survey will be announced shortly after the meeting.",
+          "translation": "설문 조사 결과는 회의가 끝나고 곧 발표됩니다.",
+          "chunks": [
+            "The results of the survey",
+            "will be announced",
+            "shortly after the meeting."
+          ]
+        },
+        {
+          "text": "A technician will arrive shortly to repair the copier.",
+          "translation": "복사기를 수리할 기술자가 곧 도착합니다."
+        }
+      ],
+      "confusables": [
+        "en-t01-w07"
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t01-w22",
+      "lang": "en",
+      "kind": "word",
+      "text": "readily",
+      "pos": "부사",
+      "meaning": "손쉽게; 선뜻, 기꺼이",
+      "note": "빈출: readily available(쉽게 구할 수 있는), readily accessible(손쉽게 이용할 수 있는) · 동사 앞에서는 '선뜻'이라는 뜻이에요(readily agree). · 파생: ready(형 준비된), readiness(명 준비) · 유의: easily, quickly, willingly",
+      "examples": [
+        {
+          "text": "Replacement parts for this model are readily available at most hardware stores.",
+          "translation": "이 모델의 교체 부품은 대부분의 철물점에서 손쉽게 구할 수 있습니다.",
+          "chunks": [
+            "Replacement parts",
+            "for this model",
+            "are readily available",
+            "at most hardware stores."
+          ]
+        },
+        {
+          "text": "The supplier readily agreed to extend the payment deadline.",
+          "translation": "공급업체는 결제 기한 연장에 선뜻 동의했습니다."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-t01-x01",
+      "type": "fill",
+      "sentence": "The renovation of the west wing will cost ___ $2 million and take eight months to complete.",
+      "translation": "서관 보수 공사에는 약 200만 달러가 들고, 완공까지 8개월이 걸릴 예정입니다.",
+      "choices": [
+        "approximate",
+        "approximation",
+        "approximately",
+        "approximated"
+      ],
+      "answer": 2,
+      "itemIds": [
+        "en-t01-w02"
+      ],
+      "explanation": "금액($2 million) 앞에서 '약, 대략'의 뜻으로 수치를 꾸미는 부사 자리라 approximately가 정답이에요. approximate는 형용사·동사, approximation은 명사(근사치), approximated는 과거분사라 이 자리에 올 수 없어요."
+    },
+    {
+      "id": "en-t01-x02",
+      "type": "fill",
+      "sentence": "Customer reviews ___ praise the hotel's friendly staff and spotless rooms.",
+      "translation": "고객 후기에서는 그 호텔의 친절한 직원과 티끌 하나 없는 객실을 일관되게 칭찬합니다.",
+      "choices": [
+        "consistently",
+        "consistent",
+        "consistency",
+        "consist"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t01-w01"
+      ],
+      "explanation": "주어(Customer reviews)와 동사(praise) 사이에서 동사를 꾸미는 부사 자리예요. consistent는 형용사, consistency는 명사, consist는 동사라 이 자리에 올 수 없어요."
+    },
+    {
+      "id": "en-t01-x03",
+      "type": "fill",
+      "sentence": "The new model is ___ lighter than its predecessor, weighing just 1.2 kilograms.",
+      "translation": "새 모델은 이전 모델보다 상당히 가벼워서 무게가 1.2킬로그램밖에 되지 않습니다.",
+      "choices": [
+        "considerable",
+        "considerate",
+        "consideration",
+        "considerably"
+      ],
+      "answer": 3,
+      "itemIds": [
+        "en-t01-w20"
+      ],
+      "explanation": "비교급 형용사 lighter를 꾸미는 부사 자리라 considerably(상당히)가 정답이에요. considerable(상당한)과 considerate(사려 깊은)는 형용사, consideration(고려)은 명사예요."
+    },
+    {
+      "id": "en-t01-x04",
+      "type": "fill",
+      "sentence": "___ the new accounting software has been installed, all invoices can be processed online.",
+      "translation": "새 회계 소프트웨어가 설치되었으니 이제 모든 청구서를 온라인으로 처리할 수 있습니다.",
+      "choices": [
+        "Prior to",
+        "Now that",
+        "Owing to",
+        "Regardless of"
+      ],
+      "answer": 1,
+      "itemIds": [
+        "en-t01-w13"
+      ],
+      "explanation": "빈칸 뒤에 주어(the new accounting software)와 동사(has been installed)를 갖춘 절이 오므로 접속사 Now that(이제 ~이니까)이 정답이에요. Prior to, Owing to, Regardless of는 전치사라 뒤에 명사(구)만 와요."
+    },
+    {
+      "id": "en-t01-x05",
+      "type": "fill",
+      "sentence": "___ heavy snow, all flights departing from Denver were delayed this morning.",
+      "translation": "폭설로 인해 오늘 아침 덴버에서 출발하는 모든 항공편이 지연되었습니다.",
+      "choices": [
+        "Now that",
+        "As long as",
+        "Given that",
+        "Owing to"
+      ],
+      "answer": 3,
+      "itemIds": [
+        "en-t01-w17"
+      ],
+      "explanation": "빈칸 뒤에 동사 없이 명사구(heavy snow)만 있으므로 전치사 Owing to(~ 때문에)가 정답이에요. Now that, As long as, Given that은 접속사라 뒤에 주어와 동사를 갖춘 절이 와야 해요."
+    },
+    {
+      "id": "en-t01-x06",
+      "type": "fill",
+      "sentence": "In an effort to ___ customer satisfaction, the airline has expanded its in-flight menu.",
+      "translation": "고객 만족도를 높이기 위해 그 항공사는 기내식 메뉴를 늘렸습니다.",
+      "choices": [
+        "improving",
+        "improve",
+        "improved",
+        "improvement"
+      ],
+      "answer": 1,
+      "itemIds": [
+        "en-t01-w05"
+      ],
+      "explanation": "in an effort to(~하기 위해)의 to는 to부정사의 to라서 뒤에 동사원형 improve가 와요. 전치사 to로 착각해 improving을 고르지 않도록 주의하세요. improved는 과거형·과거분사, improvement는 명사예요."
+    },
+    {
+      "id": "en-t01-x07",
+      "type": "fill",
+      "sentence": "The new printers arrived two days later than scheduled. ___, the technicians managed to install all of them before the office reopened on Monday.",
+      "translation": "새 프린터가 예정보다 이틀 늦게 도착했습니다. 그런데도 기술자들은 월요일에 사무실이 다시 문을 열기 전에 프린터를 모두 설치해 냈습니다.",
+      "choices": [
+        "Nevertheless",
+        "Accordingly",
+        "Otherwise",
+        "Meanwhile"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t01-w10"
+      ],
+      "explanation": "배송이 늦었는데도 설치를 제때 마쳤다는, 앞 문장과 반대되는 결과를 이으므로 Nevertheless(그럼에도 불구하고)가 정답이에요. Accordingly(그에 따라, 따라서)는 앞 내용의 결과, Otherwise(그렇지 않으면)는 반대 조건, Meanwhile(그동안, 한편)은 같은 시간에 일어난 다른 일을 이을 때 써요."
+    },
+    {
+      "id": "en-t01-x08",
+      "type": "fill",
+      "sentence": "The product sold poorly when it was first launched in 2019 but ___ became one of the company's best-selling items.",
+      "translation": "그 제품은 2019년에 처음 출시되었을 때는 잘 팔리지 않았지만, 그 후에 회사의 최고 인기 상품 중 하나가 되었습니다.",
+      "choices": [
+        "consequently",
+        "previously",
+        "subsequently",
+        "exclusively"
+      ],
+      "answer": 2,
+      "itemIds": [
+        "en-t01-w19"
+      ],
+      "explanation": "'처음엔 안 팔렸지만 그 후에 인기 상품이 됐다'는 시간의 흐름을 나타내므로 subsequently(그 후에)가 정답이에요. consequently(결과적으로)는 앞 내용이 원인일 때 쓰는데, 판매 부진이 인기 상품이 된 원인은 아니에요. previously(이전에)는 시간 순서가 맞지 않고, exclusively(오로지)는 뜻이 통하지 않아요."
+    }
+  ]
+}

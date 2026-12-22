@@ -1,0 +1,765 @@
+{
+  "id": "en-t06",
+  "title": "회의·일정",
+  "theme": "Meetings & Scheduling",
+  "items": [
+    {
+      "id": "en-t06-w01",
+      "lang": "en",
+      "kind": "word",
+      "text": "reschedule",
+      "pos": "동사",
+      "meaning": "일정을 다시 잡다, 일정을 변경하다",
+      "register": "neutral",
+      "note": "빈출: reschedule the meeting for Friday(회의를 금요일로 다시 잡다), reschedule an appointment(예약 일정을 바꾸다) · 파생: schedule(일정; 일정을 잡다) · 유의/패러프레이즈: rearrange, move, push back · 새 날짜는 주로 for로 연결해요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "We need to reschedule the meeting for Friday morning.",
+          "translation": "회의를 금요일 오전으로 다시 잡아야 합니다.",
+          "chunks": [
+            "We need",
+            "to reschedule the meeting",
+            "for Friday morning."
+          ]
+        },
+        {
+          "text": "Please call our office if you need to reschedule an appointment.",
+          "translation": "예약 일정을 변경하셔야 하면 저희 사무실로 전화해 주세요."
+        }
+      ]
+    },
+    {
+      "id": "en-t06-w02",
+      "lang": "en",
+      "kind": "word",
+      "text": "postpone",
+      "pos": "동사",
+      "meaning": "연기하다, 미루다",
+      "register": "neutral",
+      "note": "빈출: postpone the meeting until next week(회의를 다음 주로 미루다), be postponed indefinitely(무기한 연기되다) · 파생: postponement(연기) · 유의/패러프레이즈: delay, put off, push back · 뒤에 동사가 오면 postpone + -ing예요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "The manager decided to postpone the meeting until next week.",
+          "translation": "관리자는 회의를 다음 주로 연기하기로 했습니다.",
+          "chunks": [
+            "The manager decided",
+            "to postpone the meeting",
+            "until next week."
+          ]
+        },
+        {
+          "text": "We may have to postpone the product launch because of supply delays.",
+          "translation": "공급 지연 때문에 제품 출시를 연기해야 할 수도 있습니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "We decided to postpone to announce the results.",
+          "right": "We decided to postpone announcing the results.",
+          "why": "postpone 뒤에 동사가 올 때는 to부정사가 아니라 동명사(-ing)를 써요."
+        }
+      ]
+    },
+    {
+      "id": "en-t06-w03",
+      "lang": "en",
+      "kind": "word",
+      "text": "agenda",
+      "pos": "명사",
+      "meaning": "안건 (목록), 의제",
+      "register": "neutral",
+      "note": "빈출: the next item on the agenda(다음 안건), set the agenda(의제를 정하다) · 유의/패러프레이즈: program, list of topics · agenda는 안건 '목록' 전체라서 안건 하나는 an item on the agenda라고 해요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "The next item on the agenda is the budget for the spring campaign.",
+          "translation": "다음 안건은 봄 캠페인 예산입니다.",
+          "chunks": [
+            "The next item",
+            "on the agenda",
+            "is the budget",
+            "for the spring campaign."
+          ]
+        },
+        {
+          "text": "The committee chair will set the agenda for Thursday's meeting.",
+          "translation": "위원장이 목요일 회의의 의제를 정할 것입니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Let's move on to the next agenda.",
+          "right": "Let's move on to the next item on the agenda.",
+          "why": "agenda는 안건 목록 전체예요. 안건 하나는 an item on the agenda라고 해요."
+        }
+      ]
+    },
+    {
+      "id": "en-t06-w04",
+      "lang": "en",
+      "kind": "word",
+      "text": "chair",
+      "pos": "동사·명사",
+      "meaning": "(회의를) 주재하다, 의장을 맡다; 의장",
+      "register": "neutral",
+      "note": "빈출: chair the committee(위원회 의장을 맡다), chair the board meeting(이사회를 주재하다) · 파생: chairperson(의장) · 유의/패러프레이즈: preside over, lead, head · 타동사라 전치사 없이 회의를 목적어로 받아요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Ms. Lindqvist will chair the committee for the next two years.",
+          "translation": "린드크비스트 씨가 앞으로 2년간 위원회 의장을 맡습니다.",
+          "chunks": [
+            "Ms. Lindqvist",
+            "will chair the committee",
+            "for the next two years."
+          ]
+        },
+        {
+          "text": "The vice president will chair the board meeting while the CEO is overseas.",
+          "translation": "최고경영자가 해외에 있는 동안 부사장이 이사회를 주재합니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t06-w05",
+      "lang": "en",
+      "kind": "expression",
+      "text": "move up",
+      "pos": "구동사",
+      "meaning": "(일정을) 앞당기다",
+      "register": "neutral",
+      "note": "빈출: move up the deadline(마감을 앞당기다), move the meeting up to 2 P.M.(회의를 오후 2시로 앞당기다) · 유의/패러프레이즈: bring forward · 반의: push back, put off(미루다) · 대명사는 가운데에 넣어요(move it up).",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "The client has asked us to move up the deadline by one week.",
+          "translation": "고객이 마감을 일주일 앞당겨 달라고 요청했습니다.",
+          "chunks": [
+            "The client has asked us",
+            "to move up the deadline",
+            "by one week."
+          ]
+        },
+        {
+          "text": "Could we move up tomorrow's call to 10 A.M.?",
+          "translation": "내일 통화를 오전 10시로 앞당길 수 있을까요?"
+        }
+      ]
+    },
+    {
+      "id": "en-t06-w06",
+      "lang": "en",
+      "kind": "word",
+      "text": "attendance",
+      "pos": "명사",
+      "meaning": "참석, 출석; 참석자 수",
+      "register": "neutral",
+      "note": "빈출: Attendance is mandatory.(참석은 필수입니다), record attendance(출석을 기록하다) · 파생: attend(참석하다), attendee(참석자) · 유의/패러프레이즈: presence(참석), turnout(참석자 수) · attendant(안내원, 승무원)와 구별하세요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Attendance is mandatory for all department heads.",
+          "translation": "모든 부서장은 반드시 참석해야 합니다.",
+          "chunks": [
+            "Attendance",
+            "is mandatory",
+            "for all department heads."
+          ]
+        },
+        {
+          "text": "Attendance at this year's conference was higher than expected.",
+          "translation": "올해 회의 참석자 수는 예상보다 많았습니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Attendance to the safety workshop is required.",
+          "right": "Attendance at the safety workshop is required.",
+          "why": "'~에 참석'이라고 할 때 attendance 뒤에는 at을 써요."
+        }
+      ]
+    },
+    {
+      "id": "en-t06-w07",
+      "lang": "en",
+      "kind": "expression",
+      "text": "no later than",
+      "pos": "전치사",
+      "meaning": "늦어도 ~까지",
+      "register": "formal",
+      "note": "빈출: submit the form no later than May 5(늦어도 5월 5일까지 서류를 제출하다), no later than noon on Friday(늦어도 금요일 정오까지) · 유의/패러프레이즈: by, before, at the latest · by처럼 '완료 기한'을 나타내요(until은 '~까지 계속').",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Please submit the registration form no later than May 5.",
+          "translation": "늦어도 5월 5일까지 등록 신청서를 제출해 주세요.",
+          "chunks": [
+            "Please submit",
+            "the registration form",
+            "no later than May 5."
+          ]
+        },
+        {
+          "text": "All proposals must be received no later than noon on Friday.",
+          "translation": "모든 제안서는 늦어도 금요일 정오까지 도착해야 합니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t06-w08",
+      "lang": "en",
+      "kind": "expression",
+      "text": "subject to",
+      "pos": "구",
+      "meaning": "~될 수 있는, ~의 대상인; ~을 조건으로",
+      "register": "formal",
+      "note": "빈출: Prices are subject to change.(가격은 변경될 수 있습니다), subject to management approval(경영진 승인을 조건으로) · 유의/패러프레이즈: liable to, depending on, conditional on · to가 전치사라 뒤에 명사가 와요(change, approval, availability).",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "All prices are subject to change without notice.",
+          "translation": "모든 가격은 예고 없이 변경될 수 있습니다.",
+          "chunks": [
+            "All prices",
+            "are subject to change",
+            "without notice."
+          ]
+        },
+        {
+          "text": "The new travel policy is subject to management approval.",
+          "translation": "새 출장 규정은 경영진의 승인을 받아야 시행됩니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "The schedule is subject to be changed.",
+          "right": "The schedule is subject to change.",
+          "why": "subject to의 to는 전치사라 뒤에 명사(change)가 와요. to be changed처럼 동사를 쓰지 않아요."
+        }
+      ]
+    },
+    {
+      "id": "en-t06-w09",
+      "lang": "en",
+      "kind": "word",
+      "text": "allot",
+      "pos": "동사",
+      "meaning": "(시간·자원을) 할당하다, 배분하다",
+      "register": "neutral",
+      "note": "빈출: within the allotted time(할당된 시간 안에), allot ten minutes to each speaker(발표자마다 10분씩 배정하다) · 파생: allotment(할당(량)) · 유의/패러프레이즈: assign, allocate · 과거·과거분사는 t를 겹쳐 allotted예요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "We will allot ten minutes to each speaker.",
+          "translation": "발표자마다 10분씩 배정할 예정입니다.",
+          "chunks": [
+            "We will allot",
+            "ten minutes",
+            "to each speaker."
+          ]
+        },
+        {
+          "text": "The committee agreed to allot more funds to employee training.",
+          "translation": "위원회는 직원 교육에 예산을 더 할당하기로 합의했습니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t06-w10",
+      "lang": "en",
+      "kind": "word",
+      "text": "preliminary",
+      "pos": "형용사",
+      "meaning": "예비의, 사전의",
+      "register": "neutral",
+      "note": "빈출: preliminary results(예비 결과), a preliminary meeting(사전 회의) · 유의/패러프레이즈: initial, introductory · preliminary findings(예비 조사 결과)도 자주 나와요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "The preliminary results of the survey will be shared on Monday.",
+          "translation": "설문 조사의 예비 결과는 월요일에 공유됩니다.",
+          "chunks": [
+            "The preliminary results",
+            "of the survey",
+            "will be shared",
+            "on Monday."
+          ]
+        },
+        {
+          "text": "We held a preliminary meeting with the architects last week.",
+          "translation": "지난주에 건축가들과 사전 회의를 했습니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t06-w11",
+      "lang": "en",
+      "kind": "word",
+      "text": "brief",
+      "pos": "동사·형용사",
+      "meaning": "(요점을) 간단히 보고하다; 짧은, 간단한",
+      "register": "neutral",
+      "note": "빈출: brief the team on the project(팀에 프로젝트를 간단히 보고하다), a brief meeting(짧은 회의) · 파생: briefing(브리핑, 상황 설명), briefly(간단히) · 유의/패러프레이즈: inform, update(알리다), short(짧은) · brief A on B 구조로 써요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Ms. Abe will brief the team on the project before the client visit.",
+          "translation": "아베 씨가 고객 방문 전에 팀원들에게 프로젝트 내용을 간단히 설명할 것입니다.",
+          "chunks": [
+            "Ms. Abe will brief",
+            "the team",
+            "on the project",
+            "before the client visit."
+          ]
+        },
+        {
+          "text": "There will be a brief meeting in the lobby at 8:30 A.M.",
+          "translation": "오전 8시 30분에 로비에서 짧은 회의가 있겠습니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "I will brief to the team about the changes.",
+          "right": "I will brief the team on the changes.",
+          "why": "brief는 타동사라 사람을 바로 목적어로 쓰고, 내용은 on(또는 about)으로 연결해요."
+        }
+      ]
+    },
+    {
+      "id": "en-t06-w12",
+      "lang": "en",
+      "kind": "expression",
+      "text": "set aside",
+      "pos": "구동사",
+      "meaning": "(시간·돈을) 따로 떼어 두다, 확보해 두다",
+      "register": "neutral",
+      "note": "빈출: set aside time for questions(질문 시간을 따로 두다), set aside funds for repairs(수리비를 따로 마련해 두다) · 유의/패러프레이즈: reserve, save, earmark · 과거·과거분사도 set aside예요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Please set aside time for questions at the end of your presentation.",
+          "translation": "발표 마지막에 질문 시간을 따로 마련해 주세요.",
+          "chunks": [
+            "Please set aside time",
+            "for questions",
+            "at the end of your presentation."
+          ]
+        },
+        {
+          "text": "The building manager plans to set aside funds for repairs each year.",
+          "translation": "건물 관리자는 매년 수리비를 따로 적립해 둘 계획입니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t06-w13",
+      "lang": "en",
+      "kind": "word",
+      "text": "overlap",
+      "pos": "동사·명사",
+      "meaning": "(일정이) 겹치다; 중복",
+      "register": "neutral",
+      "note": "빈출: The two sessions overlap.(두 세션의 시간이 겹친다), avoid overlap between teams(팀 간 중복을 피하다) · 파생: overlapping(겹치는) · 유의/패러프레이즈: coincide, clash, conflict · overlap with ~(~와 겹치다)로도 써요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Unfortunately, the two training sessions overlap, so you can attend only one.",
+          "translation": "아쉽게도 두 교육 세션의 시간이 겹쳐서 하나만 들을 수 있습니다.",
+          "chunks": [
+            "Unfortunately,",
+            "the two training sessions overlap,",
+            "so you can attend only one."
+          ]
+        },
+        {
+          "text": "Clear roles will help avoid overlap between teams.",
+          "translation": "역할을 분명히 나누면 팀 간 업무 중복을 피하는 데 도움이 됩니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t06-w14",
+      "lang": "en",
+      "kind": "word",
+      "text": "unanimous",
+      "pos": "형용사",
+      "meaning": "만장일치의",
+      "register": "neutral",
+      "note": "빈출: a unanimous decision(만장일치의 결정), be unanimously approved(만장일치로 승인되다) · 파생: unanimously(만장일치로) · 유의/패러프레이즈: with full agreement · [유] 소리로 시작해서 관사는 a를 써요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "The board reached a unanimous decision to open a new branch.",
+          "translation": "이사회는 새 지점을 열기로 만장일치로 결정했습니다.",
+          "chunks": [
+            "The board reached",
+            "a unanimous decision",
+            "to open a new branch."
+          ]
+        },
+        {
+          "text": "The vote on the new budget was unanimous.",
+          "translation": "새 예산안 표결은 만장일치였습니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "The board reached an unanimous decision.",
+          "right": "The board reached a unanimous decision.",
+          "why": "unanimous는 모음 글자로 시작하지만 [유] 소리로 시작해서 관사 a를 써요."
+        }
+      ]
+    },
+    {
+      "id": "en-t06-w15",
+      "lang": "en",
+      "kind": "word",
+      "text": "teleconference",
+      "pos": "명사",
+      "meaning": "원격 회의, 전화·화상 회의",
+      "register": "neutral",
+      "note": "빈출: hold a teleconference(원격 회의를 열다), join a teleconference(원격 회의에 참여하다) · 유의/패러프레이즈: conference call, videoconference",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "We will hold a teleconference with the London office on Tuesday.",
+          "translation": "화요일에 런던 사무소와 원격 회의를 할 예정입니다.",
+          "chunks": [
+            "We will hold",
+            "a teleconference",
+            "with the London office",
+            "on Tuesday."
+          ]
+        },
+        {
+          "text": "Please join the teleconference five minutes early to test your connection.",
+          "translation": "연결 상태를 점검할 수 있도록 원격 회의에 5분 일찍 접속해 주세요."
+        }
+      ]
+    },
+    {
+      "id": "en-t06-w16",
+      "lang": "en",
+      "kind": "word",
+      "text": "due",
+      "pos": "형용사",
+      "meaning": "(제출·지불) 기한인, 만기인; (도착 등이) 예정된",
+      "register": "neutral",
+      "note": "빈출: The report is due on Friday.(보고서 마감은 금요일이다), be due to arrive at noon(정오에 도착할 예정이다) · 파생: due date(마감일, 만기일), overdue(기한이 지난) · 유의/패러프레이즈: scheduled, expected, payable · due to + 명사는 '~ 때문에'라는 뜻이에요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "The quarterly report is due on Friday.",
+          "translation": "분기 보고서는 금요일까지 제출해야 합니다.",
+          "chunks": [
+            "The quarterly report",
+            "is due",
+            "on Friday."
+          ]
+        },
+        {
+          "text": "The shipment is due to arrive at noon.",
+          "translation": "그 화물은 정오에 도착할 예정입니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "The report is due to Friday.",
+          "right": "The report is due on Friday.",
+          "why": "'~까지 마감'은 due + 날짜(due Friday, due on Friday, due by Friday)로 써요. due to 뒤에는 동사원형(~할 예정)이나 명사(~ 때문에)가 와요."
+        }
+      ]
+    },
+    {
+      "id": "en-t06-w17",
+      "lang": "en",
+      "kind": "expression",
+      "text": "scheduled to",
+      "pos": "구",
+      "meaning": "(일정상) ~할 예정인",
+      "register": "neutral",
+      "note": "빈출: be scheduled to begin at 9(9시에 시작할 예정이다), be scheduled for Monday(월요일로 예정되어 있다) · 파생: schedule(일정; 일정을 잡다) · 유의/패러프레이즈: be set to, be due to · 동사 앞은 scheduled to, 날짜·명사 앞은 scheduled for예요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "The keynote speech is scheduled to begin at 9 A.M.",
+          "translation": "기조연설은 오전 9시에 시작할 예정입니다.",
+          "chunks": [
+            "The keynote speech",
+            "is scheduled to begin",
+            "at 9 A.M."
+          ]
+        },
+        {
+          "text": "The new branch is scheduled to open in early March.",
+          "translation": "새 지점은 3월 초에 문을 열 예정입니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t06-w18",
+      "lang": "en",
+      "kind": "expression",
+      "text": "ahead of schedule",
+      "pos": "구",
+      "meaning": "예정보다 일찍",
+      "register": "neutral",
+      "note": "빈출: finish two weeks ahead of schedule(예정보다 2주 일찍 끝내다), be completed ahead of schedule(예정보다 일찍 완료되다) · 유의/패러프레이즈: early, sooner than planned · 반의: behind schedule(예정보다 늦게) · on schedule은 '예정대로'예요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "The construction crew finished the renovation two weeks ahead of schedule.",
+          "translation": "시공팀은 예정보다 2주 일찍 보수 공사를 마쳤습니다.",
+          "chunks": [
+            "The construction crew",
+            "finished the renovation",
+            "two weeks ahead of schedule."
+          ]
+        },
+        {
+          "text": "Thanks to the new software, the project was completed ahead of schedule.",
+          "translation": "새 소프트웨어 덕분에 프로젝트가 예정보다 일찍 완료되었습니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t06-w19",
+      "lang": "en",
+      "kind": "expression",
+      "text": "on short notice",
+      "pos": "구",
+      "meaning": "촉박하게, 갑작스러운 통보로",
+      "register": "neutral",
+      "note": "빈출: on such short notice(이렇게 촉박하게), available on short notice(급히 요청해도 가능한) · 유의/패러프레이즈: with little warning, at the last minute · 영국식은 at short notice예요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "We need a caterer who is available on short notice.",
+          "translation": "급하게 요청해도 와 줄 수 있는 출장 요리 업체가 필요합니다.",
+          "chunks": [
+            "We need a caterer",
+            "who is available",
+            "on short notice."
+          ]
+        },
+        {
+          "text": "Thank you for agreeing to speak at the event on short notice.",
+          "translation": "촉박한 요청에도 행사 연설을 맡아 주셔서 감사합니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Thank you for coming in such short notice.",
+          "right": "Thank you for coming on such short notice.",
+          "why": "'촉박한 통보에도'는 on short notice(영국식 at short notice)라고 해요. in은 쓰지 않아요."
+        }
+      ]
+    },
+    {
+      "id": "en-t06-w20",
+      "lang": "en",
+      "kind": "expression",
+      "text": "at your earliest convenience",
+      "pos": "구",
+      "meaning": "편하신 때 가급적 빨리",
+      "register": "formal",
+      "note": "빈출: Please reply at your earliest convenience.(가급적 빨리 회신 바랍니다) · 파생: convenience(편의), convenient(편리한) · 유의/패러프레이즈: as soon as possible · 사전형은 at one's earliest convenience로, 상황에 따라 your 자리에 his, her, their를 넣어요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Please reply to this e-mail at your earliest convenience.",
+          "translation": "편하실 때 가급적 빨리 이 이메일에 회신해 주시기 바랍니다.",
+          "chunks": [
+            "Please reply",
+            "to this e-mail",
+            "at your earliest convenience."
+          ]
+        },
+        {
+          "text": "Could you send me the signed contract at your earliest convenience?",
+          "translation": "서명하신 계약서를 가급적 빨리 보내 주시겠어요?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-t06-x01",
+      "type": "fill",
+      "sentence": "Because of the storm, the outdoor reception has been postponed ___ next Saturday.",
+      "translation": "폭풍 때문에 야외 리셉션이 다음 주 토요일로 연기되었습니다.",
+      "choices": [
+        "until",
+        "by",
+        "since",
+        "within"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t06-w02"
+      ],
+      "explanation": "postpone A until + 시점은 'A를 ~로 연기하다'예요. by는 '~까지 (완료)'라 연기와 어울리지 않고, since는 '~ 이후로'(완료 시제와 함께), within은 '~ 이내에'(기간과 함께)라 맞지 않아요."
+    },
+    {
+      "id": "en-t06-x02",
+      "type": "fill",
+      "sentence": "Because the client has to leave early, the meeting has been ___ from 3 P.M. to 1 P.M.",
+      "translation": "고객이 일찍 떠나야 해서 회의가 오후 3시에서 1시로 앞당겨졌습니다.",
+      "choices": [
+        "moved up",
+        "put off",
+        "pushed back",
+        "called off"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t06-w05"
+      ],
+      "explanation": "3시에서 1시로 시간을 '앞당긴' 것이므로 move up(= bring forward)이 정답이에요. put off와 push back은 '미루다', call off는 '취소하다'라서 문맥과 맞지 않아요."
+    },
+    {
+      "id": "en-t06-x03",
+      "type": "fill",
+      "sentence": "The grand opening of our new branch is scheduled ___ Saturday, June 14.",
+      "translation": "새 지점의 개점 행사는 6월 14일 토요일로 예정되어 있습니다.",
+      "choices": [
+        "for",
+        "to",
+        "at",
+        "until"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t06-w17"
+      ],
+      "explanation": "be scheduled 뒤에 날짜·명사가 오면 for를 써요(be scheduled for + 명사). 동사가 오면 be scheduled to + 동사원형이에요. at은 시각 앞에 쓰고, until은 '~까지 계속'이라 맞지 않아요."
+    },
+    {
+      "id": "en-t06-x04",
+      "type": "fill",
+      "sentence": "All expense reports must be submitted ___ Friday, March 3.",
+      "translation": "모든 경비 보고서는 늦어도 3월 3일 금요일까지 제출해야 합니다.",
+      "choices": [
+        "no later than",
+        "until",
+        "since",
+        "within"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t06-w07"
+      ],
+      "explanation": "제출은 한 번에 끝나는 동작이라 완료 기한을 나타내는 no later than(= by)을 써요. until은 상태·동작이 '~까지 계속'될 때 쓰고(stay open until 9 P.M.), since는 '~ 이후로', within은 기간(within three days)과 함께 써요."
+    },
+    {
+      "id": "en-t06-x05",
+      "type": "fill",
+      "sentence": "The new CEO is ___ to arrive at headquarters on Monday.",
+      "translation": "신임 최고경영자는 월요일에 본사에 도착할 예정입니다.",
+      "choices": [
+        "due",
+        "subject",
+        "ahead",
+        "prior"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t06-w16"
+      ],
+      "explanation": "be due to + 동사원형은 '~할 예정이다'예요(= be scheduled to). subject to와 prior to는 뒤에 명사가 와야 하고(subject to change, prior to the meeting), ahead는 ahead of + 명사로 써요."
+    },
+    {
+      "id": "en-t06-x06",
+      "type": "fill",
+      "sentence": "All reservations are subject to ___, so please book early.",
+      "translation": "모든 예약은 가능 여부에 따라 확정되므로 일찍 예약해 주세요.",
+      "choices": [
+        "availability",
+        "available",
+        "avail",
+        "availed"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t06-w08"
+      ],
+      "explanation": "subject to의 to는 전치사라 뒤에 명사가 와요. '가능 여부에 따라'는 subject to availability예요. available은 형용사, availed는 동사 avail의 과거형이고, avail은 명사로 쓰면 '이익, 효용'이라 뜻이 맞지 않아요."
+    },
+    {
+      "id": "en-t06-x07",
+      "type": "fill",
+      "sentence": "Each presenter must finish within the ___ time of fifteen minutes.",
+      "translation": "각 발표자는 할당된 시간인 15분 안에 발표를 마쳐야 합니다.",
+      "choices": [
+        "allotted",
+        "allotting",
+        "allotment",
+        "allots"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t06-w09"
+      ],
+      "explanation": "시간이 '할당된' 것이므로 수동 의미의 과거분사 allotted가 명사 time을 꾸며요(within the allotted time). allotting은 능동(할당하는), allotment는 명사, allots는 동사라 이 자리에 맞지 않아요."
+    },
+    {
+      "id": "en-t06-x08",
+      "type": "fill",
+      "sentence": "Ms. Okoye will ___ the meeting in the president's absence.",
+      "translation": "사장님이 부재중이어서 오코예 씨가 회의를 주재할 예정입니다.",
+      "choices": [
+        "chair",
+        "preside",
+        "participate",
+        "speak"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t06-w04"
+      ],
+      "explanation": "빈칸 뒤에 전치사 없이 목적어(the meeting)가 오므로 타동사 chair(주재하다)가 정답이에요. preside는 preside over, participate는 participate in, speak는 speak at처럼 전치사가 있어야 회의를 목적어로 쓸 수 있어요."
+    }
+  ]
+}

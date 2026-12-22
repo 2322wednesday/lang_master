@@ -1,0 +1,613 @@
+/* home screens — see docs/SPEC.md */
+
+/* ================================================================ Today (#/) — screens/Today.tsx, home/TodayParts.tsx
+   Class prefix: .td-  (tokens only, so light and dark both work) */
+.td {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-top: 4px;
+  /* Korean wraps between words, not in the middle of one */
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+.td [lang='ja'] {
+  word-break: normal; /* Japanese has no spaces: allow the usual breaks */
+}
+/* Shared components render unsized icons inside .btn: keep them icon-sized. */
+.td .btn > svg:not([width]) {
+  flex: none;
+  width: 20px;
+  height: 20px;
+}
+.td-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.td-label {
+  margin: 6px 2px -4px;
+  font-size: 15px;
+  font-weight: 750;
+  color: var(--ink-2);
+}
+
+/* ---------------------------------------------------------------- header */
+.td-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 2px 2px;
+}
+.td-head-text {
+  min-width: 0;
+}
+.td-date {
+  font-size: 14px;
+  font-weight: 650;
+  color: var(--ink-2);
+}
+.td-hello {
+  margin: 2px 0 4px;
+  font-size: 27px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+}
+.td-streak-cap {
+  font-size: 14px;
+  color: var(--ink-2);
+}
+.td-chips {
+  display: flex;
+  flex: none;
+  gap: 6px;
+  padding-top: 4px;
+}
+.td-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 38px;
+  padding: 6px 12px 6px 9px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+  font-size: 16px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+.td-chip svg {
+  width: 20px;
+  height: 20px;
+}
+.td-chip .n {
+  color: var(--ink);
+}
+.td-chip.streak {
+  color: var(--ink-3);
+}
+.td-chip.streak.lit {
+  color: var(--streak);
+  border-color: color-mix(in srgb, var(--streak) 35%, var(--line));
+  background: color-mix(in srgb, var(--streak) 8%, var(--card));
+}
+.td-chip.freeze {
+  color: var(--en);
+}
+
+/* ---------------------------------------------------------------- goal card + ring */
+.td-goal {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 14px 16px;
+  padding: 16px;
+  border: 1px solid color-mix(in srgb, var(--xp) 26%, var(--line));
+  border-radius: 22px;
+  background:
+    radial-gradient(130% 150% at 0% 0%, color-mix(in srgb, var(--xp) 15%, transparent) 0%, transparent 62%),
+    var(--card);
+  box-shadow: var(--shadow);
+}
+.td-goal.met {
+  border-color: color-mix(in srgb, var(--ok) 32%, var(--line));
+  background:
+    radial-gradient(130% 150% at 0% 0%, color-mix(in srgb, var(--ok) 15%, transparent) 0%, transparent 62%),
+    var(--card);
+}
+.td-goal-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.td-goal-label {
+  font-size: 19px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+.td-goal-sub {
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+.td-goal-sub strong {
+  color: var(--ok-ink);
+}
+.td-cta {
+  grid-column: 1 / -1;
+  justify-content: flex-start;
+  min-height: 52px;
+}
+.td-cta svg {
+  flex: none;
+  width: 22px;
+  height: 22px;
+}
+.td-cta-text {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.td-ring {
+  position: relative;
+  flex: none;
+}
+.td-ring svg {
+  display: block;
+}
+.td-ring .track {
+  stroke: color-mix(in srgb, var(--xp) 16%, var(--line));
+}
+.td-ring .bar {
+  stroke: var(--xp);
+  transition: stroke-dashoffset 0.6s ease;
+}
+.td-ring.met .track {
+  stroke: color-mix(in srgb, var(--ok) 18%, var(--line));
+}
+.td-ring.met .bar {
+  stroke: var(--ok);
+}
+.td-ring-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.1;
+}
+.td-ring-num {
+  font-size: 24px;
+  font-weight: 850;
+  font-variant-numeric: tabular-nums;
+}
+.td-ring-of {
+  font-size: 11.5px;
+  font-weight: 650;
+  color: var(--ink-2);
+}
+
+/* ---------------------------------------------------------------- notice cards (repair, weekly report, backup) */
+.td-note {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 64px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: var(--shadow);
+  text-align: left;
+}
+.td-note.tap {
+  transition: transform 0.08s ease;
+}
+.td-note.tap:active {
+  transform: scale(0.985);
+}
+.td-note > svg {
+  flex: none;
+  color: var(--ink-3);
+}
+.td-note-ic {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+  background: var(--surface);
+  color: var(--ink-2);
+}
+.td-note-ic svg {
+  width: 22px;
+  height: 22px;
+}
+.td-note-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.td-note-title {
+  font-weight: 750;
+  line-height: 1.35;
+}
+.td-note-sub {
+  font-size: 14px;
+  color: var(--ink-2);
+}
+.td-note.streak {
+  border-color: color-mix(in srgb, var(--streak) 32%, var(--line));
+  background: linear-gradient(100deg, color-mix(in srgb, var(--streak) 10%, var(--card)), var(--card) 70%);
+}
+.td-note.streak .td-note-ic {
+  background: color-mix(in srgb, var(--streak) 16%, var(--card));
+  color: var(--streak);
+}
+.td-note.purple {
+  border-color: color-mix(in srgb, var(--purple) 28%, var(--line));
+  background: linear-gradient(100deg, var(--purple-soft), var(--card) 70%);
+}
+.td-note.purple .td-note-ic {
+  background: var(--purple-soft);
+  color: var(--purple);
+}
+.td-note.backup .td-note-ic {
+  background: var(--en-soft);
+  color: var(--en-ink);
+}
+.td-note-wrap {
+  position: relative;
+}
+.td-note-wrap .td-note {
+  padding-right: 52px;
+}
+.td-note-x {
+  position: absolute;
+  top: 50%;
+  right: 4px;
+  transform: translateY(-50%);
+  color: var(--ink-3);
+}
+.td-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+.td-step {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink-2);
+  font-size: 12.5px;
+  font-weight: 700;
+}
+.td-step.on {
+  background: color-mix(in srgb, var(--streak) 18%, var(--card));
+  color: var(--streak);
+}
+
+/* ---------------------------------------------------------------- language blocks */
+.td-block {
+  --lc: var(--en);
+  --lc-ink: var(--en-ink);
+  --lc-soft: var(--en-soft);
+  --lc-fill: var(--en-fill);
+  --lc-edge: var(--en-edge);
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--lc) 24%, var(--line));
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
+.td-block.ja {
+  --lc: var(--ja);
+  --lc-ink: var(--ja-ink);
+  --lc-soft: var(--ja-soft);
+  --lc-fill: var(--ja-fill);
+  --lc-edge: var(--ja-edge);
+}
+.td-block-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 50px;
+  padding: 10px 14px;
+  border-top: 4px solid var(--lc);
+  background: linear-gradient(180deg, var(--lc-soft), color-mix(in srgb, var(--lc-soft) 30%, var(--card)));
+}
+.td-block-due {
+  font-size: 14px;
+  font-weight: 750;
+  color: var(--lc-ink);
+  font-variant-numeric: tabular-nums;
+}
+.td-catchup {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 14px 10px;
+  background: color-mix(in srgb, var(--lc-soft) 30%, var(--card));
+  font-size: 13px;
+  font-weight: 650;
+  color: var(--ink-2);
+}
+.td-task {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 66px;
+  padding: 12px 14px;
+  border-top: 1px solid var(--line);
+  transition: background 0.1s;
+}
+.td-task:active {
+  background: var(--surface);
+}
+.td-task-ic {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+  background: var(--lc-soft);
+  color: var(--lc-ink);
+}
+.td-task-ic svg {
+  width: 22px;
+  height: 22px;
+}
+.td-task.go .td-task-ic {
+  background: var(--lc-fill);
+  color: #fff;
+  box-shadow: 0 3px 0 var(--lc-edge);
+}
+.td-task.done .td-task-ic {
+  background: var(--ok-soft);
+  color: var(--ok-ink);
+}
+.td-task-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+.td-task-title {
+  font-weight: 750;
+  line-height: 1.35;
+}
+.td-task.go .td-task-title {
+  font-size: 16.5px;
+}
+.td-task-sub {
+  font-size: 13.5px;
+  line-height: 1.4;
+  color: var(--ink-2);
+}
+.td-task-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 4px;
+  font-size: 12.5px;
+  font-weight: 650;
+  color: var(--ink-2);
+}
+.td-task-hint svg {
+  flex: none;
+  color: var(--ink-3);
+}
+/* dimmed rows stay tappable, so their text is muted by colour (still ≥ 4.5:1) rather than by opacity */
+.td-task.dim .td-task-ic {
+  opacity: 0.55;
+}
+.td-task.dim .td-task-title {
+  color: var(--ink-2);
+}
+.td-task.dim .td-task-sub {
+  color: var(--ink-3);
+}
+.td-task.done .td-task-title {
+  color: var(--ink-2);
+}
+.td-task-end {
+  flex: none;
+  color: var(--ink-3);
+}
+.td-task.go .td-task-end {
+  color: var(--lc);
+}
+.td-task-end svg {
+  display: block;
+}
+.pill.td-task-end {
+  gap: 2px;
+}
+.td-empty-row {
+  color: var(--ink-2);
+}
+
+/* ---------------------------------------------------------------- both-languages hint */
+.td-bonus {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px 10px 14px;
+  border: 1px dashed color-mix(in srgb, var(--xp) 50%, var(--line));
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--xp) 8%, var(--card));
+  font-size: 14px;
+  font-weight: 650;
+}
+.td-bonus > svg {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  color: var(--xp);
+}
+.td-bonus-text {
+  min-width: 0;
+}
+.td-bonus-langs {
+  display: flex;
+  flex: none;
+  gap: 4px;
+  margin-left: auto;
+}
+.td-bonus-l {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink-3);
+  font-size: 12px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+.td-bonus-l.on.en {
+  background: var(--en-soft);
+  color: var(--en-ink);
+}
+.td-bonus-l.on.ja {
+  background: var(--ja-soft);
+  color: var(--ja-ink);
+}
+
+/* ---------------------------------------------------------------- shortcuts */
+.td-shortcuts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(96px, 1fr));
+  gap: 10px;
+}
+.td-sc {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 92px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+  transition: transform 0.08s ease;
+}
+.td-sc:active {
+  transform: scale(0.97);
+}
+.td-sc-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+.td-sc-ic {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  background: var(--surface);
+  color: var(--ink-2);
+}
+.td-sc-ic svg {
+  width: 20px;
+  height: 20px;
+}
+.td-sc-ic.bad {
+  background: var(--bad-soft);
+  color: var(--bad-ink);
+}
+.td-sc-ic.xp {
+  background: color-mix(in srgb, var(--xp) 16%, var(--card));
+  color: var(--xp);
+}
+.td-sc-ic.purple {
+  background: var(--purple-soft);
+  color: var(--purple);
+}
+.td-sc-n {
+  font-size: 20px;
+  font-weight: 850;
+  font-variant-numeric: tabular-nums;
+}
+.td-sc-label {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+/* ---------------------------------------------------------------- first day */
+.td-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 22px 18px 18px;
+  border: 1px solid color-mix(in srgb, var(--ja) 22%, var(--line));
+  border-radius: 24px;
+  background:
+    radial-gradient(90% 90% at 0% 0%, color-mix(in srgb, var(--ja) 13%, transparent), transparent 70%),
+    radial-gradient(90% 90% at 100% 0%, color-mix(in srgb, var(--en) 12%, transparent), transparent 70%),
+    var(--card);
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+.td-hero-glyphs {
+  display: flex;
+  gap: 12px;
+}
+.td-hero-glyph {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 20px;
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1;
+}
+.td-hero-glyph.ja {
+  background: var(--ja-fill);
+  color: #fff;
+  box-shadow: 0 4px 0 var(--ja-edge);
+  transform: rotate(-4deg);
+}
+.td-hero-glyph.en {
+  background: var(--en-fill);
+  color: #fff;
+  box-shadow: 0 4px 0 var(--en-edge);
+  transform: rotate(4deg);
+}
+.td-hero-title {
+  margin-top: 4px;
+  font-size: 21px;
+  font-weight: 800;
+}
+.td-hero-sub {
+  max-width: 34ch;
+  font-size: 15px;
+  color: var(--ink-2);
+}
+.td-hero .btn {
+  margin-top: 2px;
+}

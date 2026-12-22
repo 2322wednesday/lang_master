@@ -1,0 +1,1207 @@
+{
+  "id": "en-c01",
+  "lang": "en",
+  "title": "리액션과 맞장구: 대화에 생기 불어넣기",
+  "canDo": "상대 이야기에 놀람·공감·동의·이해를 상황에 맞게 반응하며 대화를 자연스럽게 이어갈 수 있어요.",
+  "strand": "conversation",
+  "intro": "원어민은 상대가 말하는 동안 짧은 리액션으로 '잘 듣고 있어'를 계속 표현해요. 이 유닛에서는 좋은 소식·놀라운 이야기·안 좋은 일·설명·불평에 맞는 리액션을 골라 쓰고, 질문을 붙여 대화를 이어 가는 법을 익혀요. 리액션은 억양이 뜻을 바꿔요: No way!는 힘 있게 내리고, Seriously?는 끝을 올리고, Good for you!는 높고 밝은 톤으로 말해야 비꼬는 말로 들리지 않아요. Gotcha는 [가-챠], Makes sense는 [메익쎈스]처럼 이어서 발음해요.",
+  "items": [
+    {
+      "id": "en-c01-e01",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Oh, nice!",
+      "meaning": "오, 좋다! / 좋겠다!",
+      "register": "casual",
+      "situation": "동료가 다음 달에 리스본으로 여행 간다고 신나서 말할 때",
+      "note": "좋은 소식이나 즐거운 계획을 들었을 때 가장 흔한 반응이에요. 'Good.'만 말하면 무덤덤하게 들리니 Oh, nice!로 반가움을 실어요. 'Oh, nice! Where'd you go?'처럼 바로 질문을 붙이면 대화가 이어져요. 비슷한 말로 Nice!, Oh, cool!도 있어요.",
+      "examples": [
+        {
+          "text": "Oh, nice! Is this your first time in Lisbon?",
+          "translation": "오, 좋다! 리스본은 처음이야?",
+          "chunks": [
+            "Oh, nice!",
+            "Is this",
+            "your first time",
+            "in Lisbon?"
+          ]
+        },
+        {
+          "text": "You got a window seat? Oh, nice!",
+          "translation": "창가 자리 잡았어? 오, 좋겠다!"
+        },
+        {
+          "text": "We got the extra GPU budget? Oh, nice! That'll speed things up a lot.",
+          "translation": "GPU 예산을 더 받았다고요? 오, 좋네요! 그럼 일이 훨씬 빨라지겠어요."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "You're going to Lisbon? I see. I see.",
+          "right": "You're going to Lisbon? Oh, nice!",
+          "why": "친구의 신나는 소식에 I see만 반복하면 사무적이고 관심 없게 들려요. Oh, nice!처럼 반가움을 실어 반응해요."
+        }
+      ],
+      "confusables": [
+        "en-c01-e06"
+      ]
+    },
+    {
+      "id": "en-c01-e02",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "No way!",
+      "meaning": "말도 안 돼! / 설마!",
+      "register": "casual",
+      "situation": "친구가 비행기에서 제일 좋아하는 배우 옆자리에 앉았다고 할 때",
+      "note": "부정이나 거절이 아니라 '설마!' 하는 놀람이에요. 좋은 일과 황당한 일 모두에 쓰고, Nooo way!처럼 길게 늘이면 '대박!'에 가까워요. way에 힘을 주고 내려 말해요. 다만 부탁에 대한 대답으로 쓰면 '절대 안 돼'라는 거절이 되니 맥락을 보세요.",
+      "examples": [
+        {
+          "text": "No way! You actually met her?",
+          "translation": "말도 안 돼! 진짜 그 사람을 만났다고?",
+          "chunks": [
+            "No way!",
+            "You actually",
+            "met her?"
+          ]
+        },
+        {
+          "text": "No way! Our paper got in on the first try?",
+          "translation": "설마! 우리 논문이 한 번에 붙었다고?"
+        },
+        {
+          "text": "No way! They're giving everyone Friday off?",
+          "translation": "말도 안 돼! 전 직원 금요일에 쉬게 해 준대?"
+        }
+      ],
+      "confusables": [
+        "en-c01-e04",
+        "en-c01-e05"
+      ]
+    },
+    {
+      "id": "en-c01-e03",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Ugh, that sucks.",
+      "meaning": "아, 진짜 짜증 나겠다 / 안됐다",
+      "register": "casual",
+      "situation": "친한 랩 동료가 마감 직전에 노트북이 고장 났다고 할 때",
+      "note": "안 좋은 일을 들었을 때 하는 공감 표현이에요. 친구나 가까운 동료 사이에서만 쓰고, 교수님이나 고객에게는 'Oh no, I'm sorry to hear that.'이 안전해요. That's unfortunate.도 격식 있는 말이지만, 상대가 겪은 안 좋은 일에는 사무적이고 차갑게 들릴 수 있어요. 'That sucks.'만 써도 되고, 뒤에 'Are you okay?' 같은 질문을 붙이면 더 따뜻해요.",
+      "examples": [
+        {
+          "text": "Ugh, that sucks. Did you lose all your data?",
+          "translation": "아, 진짜 짜증 나겠다. 데이터 다 날아간 거야?",
+          "chunks": [
+            "Ugh, that sucks.",
+            "Did you lose",
+            "all your data?"
+          ]
+        },
+        {
+          "text": "Your flight got canceled again? Ugh, that sucks.",
+          "translation": "비행기가 또 결항됐다고? 아, 진짜 짜증 나겠다."
+        },
+        {
+          "text": "Ugh, that sucks. At least you found the bug before the demo.",
+          "translation": "아, 안됐다. 그래도 데모 전에 버그를 찾아서 다행이다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Dr. Lee, I heard your flight was canceled. That sucks.",
+          "right": "Dr. Lee, I heard your flight was canceled. I'm sorry to hear that.",
+          "why": "sucks는 친구 사이 말투라 교수님이나 고객에게 쓰면 무례하게 들릴 수 있어요. 격식 있는 자리에서는 I'm sorry to hear that이 안전해요."
+        }
+      ]
+    },
+    {
+      "id": "en-c01-w01",
+      "lang": "en",
+      "kind": "word",
+      "text": "incredulous",
+      "pos": "형용사",
+      "meaning": "믿지 못하겠다는 듯한",
+      "note": "사람의 표정·목소리·반응을 꾸며요: an incredulous look, incredulous laughter. incredible(믿기 힘들 만큼 대단한)과 헷갈리기 쉬우니 주의하세요. 부사는 incredulously예요.",
+      "examples": [
+        {
+          "text": "She gave me an incredulous look when I said I'd never seen snow.",
+          "translation": "내가 눈을 한 번도 본 적 없다고 하자 그녀는 믿기지 않는다는 표정을 지었다.",
+          "chunks": [
+            "She gave me",
+            "an incredulous look",
+            "when I said",
+            "I'd never seen snow."
+          ]
+        },
+        {
+          "text": "She sounded incredulous on the phone.",
+          "translation": "전화 속 그녀의 목소리는 믿기지 않는다는 투였다."
+        },
+        {
+          "text": "The audience was incredulous when the tiny chip beat the GPU baseline.",
+          "translation": "작은 칩이 GPU 베이스라인을 이기자 청중은 믿기지 않는다는 반응이었다."
+        }
+      ]
+    },
+    {
+      "id": "en-c01-w02",
+      "lang": "en",
+      "kind": "word",
+      "text": "rapport",
+      "pos": "명사",
+      "meaning": "친밀감, 서로 통하는 관계",
+      "note": "build rapport(친밀감을 쌓다), have good rapport with ~(~와 잘 통하다)처럼 써요. 끝의 t는 소리 내지 않아요[래포어].",
+      "examples": [
+        {
+          "text": "Good reactions help you build rapport quickly.",
+          "translation": "적절한 리액션은 친밀감을 빨리 쌓는 데 도움이 된다.",
+          "chunks": [
+            "Good reactions",
+            "help you",
+            "build rapport",
+            "quickly."
+          ]
+        },
+        {
+          "text": "She has great rapport with her students.",
+          "translation": "그 교수님은 학생들과 아주 잘 통한다."
+        },
+        {
+          "text": "A little small talk helped us build rapport with the new client.",
+          "translation": "가벼운 대화 덕분에 새 고객사와 친밀감을 쌓을 수 있었다."
+        }
+      ]
+    },
+    {
+      "id": "en-c01-e04",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Wait, seriously?",
+      "meaning": "잠깐, 진짜로?",
+      "register": "casual",
+      "situation": "동료가 내일로 알고 있던 데모가 오늘로 당겨졌다고 할 때",
+      "note": "믿기 어려운 말을 듣고 되물을 때 써요. 끝을 올려 말해요(↗). 'Really?'만 반복하는 습관을 깨기 좋은 대안이고, 'Seriously?'만 써도 돼요. 들은 내용을 짧게 되짚으면(The demo is today?) 더 자연스러워요.",
+      "examples": [
+        {
+          "text": "Wait, seriously? The demo is today?",
+          "translation": "잠깐, 진짜로? 데모가 오늘이라고?",
+          "chunks": [
+            "Wait, seriously?",
+            "The demo",
+            "is today?"
+          ]
+        },
+        {
+          "text": "Wait, seriously? You've never had Korean fried chicken?",
+          "translation": "잠깐, 진짜로? 한국식 치킨을 한 번도 안 먹어 봤다고?"
+        },
+        {
+          "text": "Wait, seriously? The reviewers want a whole new set of experiments?",
+          "translation": "잠깐, 진짜로? 리뷰어들이 실험을 아예 새로 하라고 한다고?"
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Really? You slept at the airport? Really?",
+          "right": "Wait, seriously? You slept at the airport?",
+          "why": "Really?만 반복하면 건성으로 듣는 것처럼 들려요. 놀람·공감·축하에 맞춰 Wait, seriously?, No way!, Oh, nice!처럼 표현을 바꿔 써요."
+        },
+        {
+          "wrong": "Is it real? The demo is today?",
+          "right": "Wait, seriously? The demo is today?",
+          "why": "'진짜야?'를 Is it real?로 직역하면 '그게 진짜 물건이야?'처럼 들려요. 놀라서 되물을 때는 Seriously?나 Are you serious?를 써요."
+        }
+      ],
+      "confusables": [
+        "en-c01-e02",
+        "en-c01-e05"
+      ]
+    },
+    {
+      "id": "en-c01-e05",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "That's wild.",
+      "meaning": "와, 대박이다 / 완전 황당하네",
+      "register": "casual",
+      "situation": "친구가 공항 바닥에서 밤을 새웠다는 이야기를 마쳤을 때",
+      "note": "놀랍거나 어이없는 이야기를 듣고 하는 반응으로, 2020년대에 아주 흔해요. 'That's crazy.'와 비슷한 뜻인데 조금 더 가볍고 순하게 들려요. 좋은 일·이상한 일 모두에 쓰고, 'That's so wild.'처럼 강조하기도 해요. wild를 길게 끌며 내려 말해요.",
+      "examples": [
+        {
+          "text": "That's wild. How did that even happen?",
+          "translation": "와, 대박이다. 대체 어떻게 그런 일이 생긴 거야?",
+          "chunks": [
+            "That's wild.",
+            "How did",
+            "that even",
+            "happen?"
+          ]
+        },
+        {
+          "text": "He ate forty dumplings in ten minutes? That's wild.",
+          "translation": "10분 만에 만두를 40개 먹었다고? 와, 대박이다."
+        },
+        {
+          "text": "That's wild. The same bug showed up on three different chips?",
+          "translation": "완전 황당하네. 같은 버그가 서로 다른 칩 세 개에서 다 나왔다고?"
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "He ate forty dumplings? That's a jackpot!",
+          "right": "He ate forty dumplings? That's wild.",
+          "why": "'대박'은 영어로 직역되지 않아요. jackpot은 '도박에서 대박, 큰 횡재'라 놀라운 이야기에는 안 맞아요. 어이없거나 놀라우면 That's wild, 믿기 힘들면 No way!를 써요."
+        }
+      ]
+    },
+    {
+      "id": "en-c01-e06",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Good for you!",
+      "meaning": "잘됐다! / 잘했네!",
+      "register": "casual",
+      "situation": "친구가 몇 년 준비한 끝에 원하던 회사에 합격했다고 할 때",
+      "note": "상대가 해낸 일이나 내린 결정을 축하해요. 높고 밝은 톤이 핵심이에요. 낮고 평평하게 말하면 '그래, 잘났네'처럼 비꼬는 뜻이 돼요. 윗사람(교수님·상사)에게는 내려다보는 칭찬처럼 들릴 수 있어서 'That's great news!'나 'Congratulations!'가 안전해요.",
+      "examples": [
+        {
+          "text": "You finally ran a half marathon? Good for you!",
+          "translation": "드디어 하프 마라톤 뛰었어? 잘했네!",
+          "chunks": [
+            "You finally",
+            "ran a half marathon?",
+            "Good for you!"
+          ]
+        },
+        {
+          "text": "Good for you! You've been working toward this for years.",
+          "translation": "잘됐다! 몇 년 동안 이걸 위해 노력했잖아."
+        },
+        {
+          "text": "You turned down the extra project? Good for you! You're already stretched thin.",
+          "translation": "추가 프로젝트를 거절했다고? 잘했네! 안 그래도 일이 너무 많잖아."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Professor Kim, you won the best paper award? Good for you!",
+          "right": "Professor Kim, you won the best paper award? That's great news. Congratulations!",
+          "why": "Good for you!는 윗사람에게 쓰면 내려다보며 칭찬하는 느낌이 날 수 있어요. 교수님·상사의 좋은 소식에는 That's great news나 Congratulations가 안전해요."
+        }
+      ],
+      "confusables": [
+        "en-c01-e01"
+      ]
+    },
+    {
+      "id": "en-c01-w03",
+      "lang": "en",
+      "kind": "word",
+      "text": "intonation",
+      "pos": "명사",
+      "meaning": "억양",
+      "note": "rising intonation(올라가는 억양), falling intonation(내려가는 억양)처럼 써요. 영어 리액션은 억양에 따라 뜻이 달라져요. Good for you!를 평평하게 말하면 비꼬는 말이 돼요.",
+      "examples": [
+        {
+          "text": "Your intonation can turn a compliment into an insult.",
+          "translation": "억양 하나로 칭찬이 모욕이 될 수 있다.",
+          "chunks": [
+            "Your intonation",
+            "can turn",
+            "a compliment",
+            "into an insult."
+          ]
+        },
+        {
+          "text": "In English, rising intonation often signals a question.",
+          "translation": "영어에서 올라가는 억양은 흔히 질문이라는 신호다."
+        },
+        {
+          "text": "Practice the intonation, not just the words.",
+          "translation": "단어만 말고 억양도 연습하세요."
+        }
+      ]
+    },
+    {
+      "id": "en-c01-w04",
+      "lang": "en",
+      "kind": "word",
+      "text": "sarcastic",
+      "pos": "형용사",
+      "meaning": "비꼬는, 빈정대는",
+      "note": "명사는 sarcasm이에요. 'Oh, great.'을 평평하게 말하면 sarcastic하게 들려요. 문자에서는 톤이 안 보여서 진심도 비꼬는 말로 오해받기 쉬우니 느낌표나 이모지로 보완해요.",
+      "examples": [
+        {
+          "text": "Was that sarcastic, or did you mean it?",
+          "translation": "그거 비꼰 거야, 아니면 진심이야?",
+          "chunks": [
+            "Was that sarcastic,",
+            "or did you",
+            "mean it?"
+          ]
+        },
+        {
+          "text": "Text messages can sound sarcastic even when you don't mean them to.",
+          "translation": "문자 메시지는 의도하지 않아도 비꼬는 것처럼 들릴 수 있다."
+        },
+        {
+          "text": "I honestly couldn't tell if the reviewer was being sarcastic.",
+          "translation": "리뷰어가 비꼬는 건지 아닌지 정말 알 수가 없었다."
+        }
+      ]
+    },
+    {
+      "id": "en-c01-e07",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Makes sense.",
+      "meaning": "말 되네 / 아, 그래서 그렇구나",
+      "register": "neutral",
+      "situation": "동료가 실험 일정을 왜 금요일로 미뤘는지 설명해 줬을 때",
+      "note": "설명을 듣고 납득했을 때 쓰는 맞장구예요. 'I understand.'보다 자연스럽고 업무 대화에서도 무난해요. 'That makes sense.'로 온전히 말해도 되고, 반대로 내 설명 끝에 묻는 'Does that make sense?'(이해되시나요?)도 함께 알아 두세요.",
+      "examples": [
+        {
+          "text": "Makes sense. Let's wait until Friday, then.",
+          "translation": "말 되네. 그럼 금요일까지 기다리자.",
+          "chunks": [
+            "Makes sense.",
+            "Let's wait",
+            "until Friday,",
+            "then."
+          ]
+        },
+        {
+          "text": "Makes sense. I was wondering why the numbers looked so low.",
+          "translation": "아, 그래서 그렇구나. 수치가 왜 그렇게 낮게 나왔나 했어."
+        },
+        {
+          "text": "The client wants a Korean version too? Makes sense. Their board meets in Seoul.",
+          "translation": "고객사가 한국어 버전도 원한다고요? 말 되네요. 그쪽 이사회가 서울에서 열리니까요."
+        }
+      ],
+      "confusables": [
+        "en-c01-e08",
+        "en-c01-e09"
+      ]
+    },
+    {
+      "id": "en-c01-e08",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Fair enough.",
+      "meaning": "그럴 만하네 / 그래, 인정",
+      "register": "neutral",
+      "situation": "동료가 시차 때문에 금요일 발표를 월요일로 미루고 싶다고 할 때",
+      "note": "상대의 이유나 논리를 받아들일 때 써요. 완전히 동의하진 않아도 '그 정도면 인정'이라는 뉘앙스예요. 회의에서도 무난하지만, 이 말만 하고 끝내면 시큰둥하게 들릴 수 있으니 'Fair enough. Let's do Monday.'처럼 다음 말을 붙여요. 비슷한 말로 Fair point.가 있어요.",
+      "examples": [
+        {
+          "text": "Fair enough. Let's move it to Monday.",
+          "translation": "일리 있네. 월요일로 옮기자.",
+          "chunks": [
+            "Fair enough.",
+            "Let's move it",
+            "to Monday."
+          ]
+        },
+        {
+          "text": "You'd rather wait for the new data? Fair enough.",
+          "translation": "새 데이터를 기다리는 게 낫다고? 그래, 인정."
+        },
+        {
+          "text": "Fair enough. If the budget is fixed, we'll drop the extra tests.",
+          "translation": "일리 있네요. 예산이 정해져 있다면 추가 테스트는 빼죠."
+        }
+      ],
+      "confusables": [
+        "en-c01-e07",
+        "en-c01-e09"
+      ]
+    },
+    {
+      "id": "en-c01-e09",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Gotcha.",
+      "meaning": "아, 알겠어 / 오케이",
+      "register": "casual",
+      "situation": "동료가 회의실이 302호가 아니라 320호라고 정정해 줄 때",
+      "note": "'I got you'를 줄인 말로, 정보를 이해했다는 짧은 확인이에요. 메신저에서도 흔해요. 격식 있는 메일에는 쓰지 말고 'Understood, thank you.'나 'Thank you for clarifying.'을 써요. 발음은 [가-챠]예요.",
+      "examples": [
+        {
+          "text": "Gotcha. Room 320, not 302.",
+          "translation": "아, 알겠어. 302호가 아니라 320호구나.",
+          "chunks": [
+            "Gotcha.",
+            "Room 320,",
+            "not 302."
+          ]
+        },
+        {
+          "text": "Gotcha. So I just need to sign the last page?",
+          "translation": "아, 오케이. 그럼 마지막 페이지에만 서명하면 되는 거지?"
+        },
+        {
+          "text": "Gotcha. I'll send you the slides tonight.",
+          "translation": "알겠어. 오늘 밤에 슬라이드 보내 줄게."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Ah, I understood. Room 320.",
+          "right": "Ah, gotcha. Room 320.",
+          "why": "'이해했어요'를 I understood로 옮기면 어색해요. 방금 들은 정보를 확인할 때는 Gotcha나 Got it처럼 짧게 말해요."
+        }
+      ],
+      "confusables": [
+        "en-c01-e07",
+        "en-c01-e08"
+      ]
+    },
+    {
+      "id": "en-c01-w05",
+      "lang": "en",
+      "kind": "word",
+      "text": "backchannel",
+      "pos": "명사",
+      "meaning": "맞장구(듣는 사람의 짧은 반응), 비공식 소통 경로",
+      "note": "듣는 사람이 말하는 사람에게 보내는 Uh-huh, Yeah, Right 같은 짧은 신호를 backchannel이라고 해요. 업무에서는 '비공식 경로'라는 뜻으로도 써요: through a backchannel(비공식 경로로).",
+      "examples": [
+        {
+          "text": "A quick backchannel like uh-huh shows you're still listening.",
+          "translation": "uh-huh 같은 짧은 맞장구는 계속 듣고 있다는 걸 보여 준다.",
+          "chunks": [
+            "A quick backchannel",
+            "like uh-huh",
+            "shows",
+            "you're still listening."
+          ]
+        },
+        {
+          "text": "The rules for backchannel responses vary a lot across cultures.",
+          "translation": "맞장구를 치는 방식은 문화마다 크게 다르다."
+        },
+        {
+          "text": "We heard about the merger through a backchannel before the official announcement.",
+          "translation": "공식 발표 전에 비공식 경로로 합병 소식을 들었다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Yes, yes, yes. Go on.",
+          "right": "Uh-huh. Go on.",
+          "why": "'네네네'처럼 Yes를 연달아 말하면 '알았으니 빨리 끝내'처럼 들릴 수 있어요. 듣는 중에는 Uh-huh, Yeah, Right처럼 짧게 맞장구쳐요."
+        }
+      ]
+    },
+    {
+      "id": "en-c01-w06",
+      "lang": "en",
+      "kind": "word",
+      "text": "attentive",
+      "pos": "형용사",
+      "meaning": "주의 깊게 듣는, 세심한",
+      "note": "an attentive listener(경청하는 사람), be attentive to ~(~에 세심히 신경 쓰다)처럼 써요. attractive(매력적인)와 헷갈리지 마세요. 관련 명사는 attention(주의)과 attentiveness(세심함)예요.",
+      "examples": [
+        {
+          "text": "Asking follow-up questions shows you're an attentive listener.",
+          "translation": "후속 질문을 하면 귀 기울여 듣고 있다는 게 드러난다.",
+          "chunks": [
+            "Asking follow-up questions",
+            "shows",
+            "you're",
+            "an attentive listener."
+          ]
+        },
+        {
+          "text": "The hotel staff were incredibly attentive.",
+          "translation": "호텔 직원들이 정말 세심했다."
+        },
+        {
+          "text": "Good reviewers are attentive to small details in the figures.",
+          "translation": "좋은 리뷰어는 그림의 작은 디테일까지 세심하게 본다."
+        }
+      ]
+    },
+    {
+      "id": "en-c01-e10",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "I bet.",
+      "meaning": "그랬겠다 / 그렇겠지",
+      "register": "casual",
+      "situation": "친구가 이코노미석으로 12시간 비행해서 녹초가 됐다고 할 때",
+      "note": "상대의 감정이나 상황을 짐작하며 공감하는 말이에요. 'I was exhausted.' → 'I bet.'처럼 짧게 받아요. 내기한다는 뜻이 아니에요. 'I bet you were exhausted.'처럼 뒤에 문장을 붙여도 되고, 'Oh, I bet!'처럼 감탄으로도 써요.",
+      "examples": [
+        {
+          "text": "I bet. Twelve hours in economy is brutal.",
+          "translation": "그랬겠다. 이코노미로 12시간이면 진짜 힘들지.",
+          "chunks": [
+            "I bet.",
+            "Twelve hours",
+            "in economy",
+            "is brutal."
+          ]
+        },
+        {
+          "text": "The kids loved the snow? Oh, I bet. They'd been waiting for it all winter.",
+          "translation": "아이들이 눈 와서 좋아했다고? 아, 그렇겠지. 겨울 내내 눈 오기만 기다렸으니까."
+        },
+        {
+          "text": "I bet. Debugging timing issues at 2 a.m. is the worst.",
+          "translation": "그랬겠다. 새벽 2시에 타이밍 문제 디버깅하는 건 최악이지."
+        }
+      ],
+      "confusables": [
+        "en-c01-e11"
+      ]
+    },
+    {
+      "id": "en-c01-e11",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Tell me about it.",
+      "meaning": "누가 아니래 / 나도 겪어 봐서 알아",
+      "register": "casual",
+      "situation": "같은 층 동료가 공용 프린터가 또 고장 났다고 투덜댈 때",
+      "note": "상대의 불평에 '나도 겪어 봐서 알아'라며 강하게 공감하는 말이에요. 글자 그대로 '말해 줘'가 아니에요. 끝을 내리고 한숨 섞인 톤으로 말해요. 정말 이야기를 더 듣고 싶을 때는 'Tell me more!'나 'How was it?'을 써요.",
+      "examples": [
+        {
+          "text": "Tell me about it. Mine broke twice this week.",
+          "translation": "누가 아니래. 내 것도 이번 주에 두 번이나 고장 났어.",
+          "chunks": [
+            "Tell me about it.",
+            "Mine broke",
+            "twice this week."
+          ]
+        },
+        {
+          "text": "Tell me about it. I spent all morning on hold with IT.",
+          "translation": "말도 마. 나는 아침 내내 IT 부서 전화 대기만 했어."
+        },
+        {
+          "text": "Reviewers asking for more baselines? Tell me about it.",
+          "translation": "리뷰어들이 베이스라인을 더 달라고 한다고? 누가 아니래."
+        }
+      ],
+      "confusables": [
+        "en-c01-e10",
+        "en-c01-e12"
+      ]
+    },
+    {
+      "id": "en-c01-e12",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Right?",
+      "meaning": "그치? / 내 말이!",
+      "register": "casual",
+      "situation": "친구가 '그 라멘집 진짜 맛있더라'라며 내 생각과 똑같은 말을 할 때",
+      "note": "상대가 내 생각과 같은 말을 했을 때 '그치?!' 하고 맞받는 말이에요. 'I know, right?'라고도 해요. 'That place was amazing, right?'처럼 문장 끝에 붙여 동의를 구할 때도 써요. 끝을 올려 말해요(↗).",
+      "examples": [
+        {
+          "text": "Right? I'm already planning to go back.",
+          "translation": "그치? 벌써 또 갈 계획 세우고 있어.",
+          "chunks": [
+            "Right?",
+            "I'm already planning",
+            "to go back."
+          ]
+        },
+        {
+          "text": "Right? That keynote could've been half as long.",
+          "translation": "그치? 그 기조연설은 반으로 줄였어도 됐어."
+        },
+        {
+          "text": "Right? The new build is so much faster.",
+          "translation": "그렇지? 새 빌드가 훨씬 빠르다니까."
+        }
+      ]
+    },
+    {
+      "id": "en-c01-w07",
+      "lang": "en",
+      "kind": "word",
+      "text": "deadpan",
+      "pos": "형용사",
+      "meaning": "무표정한, 정색하고 농담하는",
+      "note": "deadpan humor(정색 유머), a deadpan expression(무표정한 얼굴)처럼 써요. 표정 변화 없이 농담해서 진담인지 헷갈리게 하는 말투예요. 부사로도 써요: He said it deadpan.",
+      "examples": [
+        {
+          "text": "Her deadpan humor took me a while to get used to.",
+          "translation": "그녀의 정색 유머에 익숙해지는 데 시간이 좀 걸렸다.",
+          "chunks": [
+            "Her deadpan humor",
+            "took me a while",
+            "to get used to."
+          ]
+        },
+        {
+          "text": "He delivered the joke with a completely deadpan expression.",
+          "translation": "그는 완전히 무표정한 얼굴로 그 농담을 했다."
+        },
+        {
+          "text": "British comedy is famous for its deadpan delivery.",
+          "translation": "영국 코미디는 정색하고 웃기는 말투로 유명하다."
+        }
+      ]
+    },
+    {
+      "id": "en-c01-w08",
+      "lang": "en",
+      "kind": "word",
+      "text": "pick up on",
+      "pos": "구동사",
+      "meaning": "(말투·분위기·신호를) 알아차리다",
+      "note": "말로 분명히 하지 않은 것을 눈치챌 때 써요: pick up on sarcasm / a hint / the mood. pick up(줍다, 데리러 가다), pick on(괴롭히다, 트집 잡다)과 구별하세요.",
+      "examples": [
+        {
+          "text": "Did you pick up on her sarcasm?",
+          "translation": "그녀가 비꼬는 거 눈치챘어?",
+          "chunks": [
+            "Did you",
+            "pick up on",
+            "her sarcasm?"
+          ]
+        },
+        {
+          "text": "It took me months to pick up on my team's unspoken rules.",
+          "translation": "팀의 암묵적인 규칙을 알아차리는 데 몇 달이 걸렸다."
+        },
+        {
+          "text": "Good interviewers pick up on small hesitations.",
+          "translation": "노련한 면접관은 작은 망설임도 알아차린다."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "en-c01-g1",
+      "title": "리액션 기본 공식 — 반응 한마디 + 후속 질문",
+      "explanation": "원어민은 이야기의 **종류**에 맞춰 짧게 반응한 뒤, 바로 **후속 질문**을 붙여 대화를 이어 가요.\n**좋은 소식·계획** → **Oh, nice!** + Where are you going?\n**믿기 힘든 이야기** → **No way!** + What happened next?\n**안 좋은 소식** → **Ugh, that sucks.** + Are you okay?\n반응만 하고 멈추면 '이 대화 그만하고 싶어'라는 신호로 들릴 수 있어요. 질문은 짧을수록 좋아요.",
+      "examples": [
+        {
+          "text": "Oh, nice! Where are you going?",
+          "translation": "오, 좋다! 어디 가는데?"
+        },
+        {
+          "text": "No way! What happened next?",
+          "translation": "말도 안 돼! 그다음엔 어떻게 됐어?"
+        },
+        {
+          "text": "Ugh, that sucks. Are you okay?",
+          "translation": "아, 진짜 짜증 나겠다. 괜찮아?"
+        }
+      ]
+    },
+    {
+      "id": "en-c01-g2",
+      "title": "억양이 뜻을 바꾼다 — 올리기(↗)와 내리기(↘)",
+      "explanation": "리액션은 같은 말이라도 **억양**에 따라 뜻이 달라져요.\n**Wait, seriously? ↗** 끝을 올리면 '진짜야?' 하고 되묻는 말이에요.\n**That's wild. ↘** wild를 길게 끌며 내리면 '와, 대박이다'가 돼요.\n**Good for you!** 높고 밝은 톤이면 진심 어린 축하, **낮고 평평하게** 말하면 '그래, 잘났네' 하는 비꼼이 돼요.\n**Oh, great. →** 무심하게 평평한 톤이면 '아, 좋네(전혀 안 좋음)'라는 비꼼이에요.\n문자에서는 억양이 안 보이니 느낌표(!)나 이모지로 진심을 보여 주세요.",
+      "examples": [
+        {
+          "text": "Wait, seriously? You're moving to Boston?",
+          "translation": "잠깐, 진짜로? 보스턴으로 이사 간다고?"
+        },
+        {
+          "text": "You got the job? Good for you!",
+          "translation": "취업했어? 잘됐다!"
+        },
+        {
+          "text": "Oh, great. Another meeting at 5 p.m.",
+          "translation": "(비꼬며) 아, 좋네. 오후 5시에 또 회의라니."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "en-c01-l1",
+      "title": "기본 리액션: 좋은 소식·놀람·안 좋은 소식",
+      "newItems": [
+        "en-c01-e01",
+        "en-c01-e02",
+        "en-c01-e03",
+        "en-c01-w01",
+        "en-c01-w02"
+      ],
+      "grammar": [
+        "en-c01-g1"
+      ],
+      "exercises": [
+        "en-c01-x01",
+        "en-c01-x02",
+        "en-c01-x03"
+      ]
+    },
+    {
+      "id": "en-c01-l2",
+      "title": "더 생생한 놀람과 축하, 그리고 억양",
+      "newItems": [
+        "en-c01-e04",
+        "en-c01-e05",
+        "en-c01-e06",
+        "en-c01-w03",
+        "en-c01-w04"
+      ],
+      "grammar": [
+        "en-c01-g2"
+      ],
+      "exercises": [
+        "en-c01-x04",
+        "en-c01-x05",
+        "en-c01-x06",
+        "en-c01-x07"
+      ]
+    },
+    {
+      "id": "en-c01-l3",
+      "title": "납득하고 확인하는 맞장구",
+      "newItems": [
+        "en-c01-e07",
+        "en-c01-e08",
+        "en-c01-e09",
+        "en-c01-w05",
+        "en-c01-w06"
+      ],
+      "exercises": [
+        "en-c01-x08",
+        "en-c01-x09",
+        "en-c01-x10"
+      ]
+    },
+    {
+      "id": "en-c01-l4",
+      "title": "공감하고 맞받아치기",
+      "newItems": [
+        "en-c01-e10",
+        "en-c01-e11",
+        "en-c01-e12",
+        "en-c01-w07",
+        "en-c01-w08"
+      ],
+      "exercises": [
+        "en-c01-x11",
+        "en-c01-x12",
+        "en-c01-x13",
+        "en-c01-x14"
+      ]
+    },
+    {
+      "id": "en-c01-l5",
+      "title": "이야기: 공항에서 보낸 밤",
+      "newItems": [],
+      "dialogue": "en-c01-d1"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "en-c01-d1",
+      "title": "공항에서 보낸 밤",
+      "setting": "월요일 아침 연구실. 동료 Jake가 주말에 덴버에서 돌아오다 겪은 일을 들려줘요. 나는 리액션과 후속 질문으로 맞장구쳐요.",
+      "speakers": {
+        "jake": {
+          "name": "Jake",
+          "gender": "m"
+        },
+        "me": {
+          "name": "나"
+        }
+      },
+      "lines": [
+        {
+          "speaker": "jake",
+          "text": "Okay, so you know I flew to Denver for my cousin's wedding, right?",
+          "translation": "있잖아, 나 사촌 결혼식 때문에 덴버 갔던 거 알지?"
+        },
+        {
+          "speaker": "me",
+          "text": "Yeah! How was it?",
+          "translation": "응! 어땠어?"
+        },
+        {
+          "speaker": "jake",
+          "text": "The wedding was great. Getting home, not so much. They canceled my flight at, like, eleven p.m.",
+          "translation": "결혼식은 좋았지. 근데 돌아오는 게 문제였어. 밤 11시쯤에 항공편이 취소됐거든."
+        },
+        {
+          "speaker": "me",
+          "text": "Wait, seriously? That late?",
+          "translation": "잠깐, 진짜로? 그렇게 늦게?"
+        },
+        {
+          "speaker": "jake",
+          "text": "Yep. And every hotel near the airport was booked, so I slept on the floor by the gate.",
+          "translation": "응. 게다가 공항 근처 호텔이 다 차서, 게이트 옆 바닥에서 잤어."
+        },
+        {
+          "speaker": "me",
+          "text": "No way! Like, on the actual floor?",
+          "translation": "말도 안 돼! 진짜 맨바닥에서?"
+        },
+        {
+          "speaker": "jake",
+          "text": "On the actual floor. My backpack was my pillow.",
+          "translation": "진짜 맨바닥. 배낭을 베개 삼아서."
+        },
+        {
+          "speaker": "me",
+          "text": "Ugh, that sucks. Did you get any sleep at all?",
+          "translation": "아, 진짜 짜증 났겠다. 잠은 좀 잤어?"
+        },
+        {
+          "speaker": "jake",
+          "text": "Maybe two hours? A cleaning crew kept vacuuming right next to me.",
+          "translation": "두 시간쯤? 청소하시는 분들이 바로 옆에서 계속 청소기를 돌리더라고."
+        },
+        {
+          "speaker": "me",
+          "text": "That's wild. I bet you were exhausted on Sunday.",
+          "translation": "와, 진짜 황당하다. 일요일엔 완전 녹초였겠네."
+        },
+        {
+          "speaker": "jake",
+          "text": "Totally. But the airline gave me a 300-dollar voucher, so it wasn't all bad.",
+          "translation": "완전. 그래도 항공사에서 300달러짜리 바우처를 줘서 나쁘기만 한 건 아니었어."
+        },
+        {
+          "speaker": "me",
+          "text": "Oh, nice! Are you going to use it for spring break?",
+          "translation": "오, 좋다! 봄방학 때 쓸 거야?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-c01-d1q1",
+          "type": "mcq",
+          "prompt": "Jake가 공항 바닥에서 밤을 보낸 이유는?",
+          "choices": [
+            "항공편이 취소됐는데 근처 호텔이 모두 차 있어서",
+            "비행기를 놓쳐서",
+            "결혼식이 늦게 끝나서"
+          ],
+          "answer": 0,
+          "explanation": "They canceled my flight ... every hotel near the airport was booked — 항공편이 취소됐고 공항 근처 호텔도 다 차 있었어요."
+        },
+        {
+          "id": "en-c01-d1q2",
+          "type": "listen",
+          "audio": [
+            "Maybe two hours? A cleaning crew kept vacuuming right next to me."
+          ],
+          "question": "Jake가 잠을 거의 못 잔 이유는?",
+          "choices": [
+            "바로 옆에서 계속 청소기를 돌려서",
+            "안내 방송이 계속 나와서",
+            "바닥이 너무 추워서"
+          ],
+          "answer": 0,
+          "explanation": "kept vacuuming right next to me = 바로 옆에서 계속 청소기를 돌렸다는 뜻이에요. keep + -ing는 \"계속 ~하다\"예요."
+        },
+        {
+          "id": "en-c01-d1q3",
+          "type": "respond",
+          "situation": "Jake가 항공사에서 300달러 바우처를 받았다고 해요. 가장 알맞은 반응은?",
+          "line": "But the airline gave me a 300-dollar voucher, so it wasn't all bad.",
+          "choices": [
+            "Oh, nice! Are you going to use it for spring break?",
+            "Ugh, that sucks. Are you going to use it?",
+            "Tell me about it.",
+            "I see. I see."
+          ],
+          "answer": 0,
+          "itemIds": [
+            "en-c01-e01"
+          ],
+          "explanation": "좋은 소식에는 Oh, nice!로 반응하고 질문을 붙여요. That sucks는 안 좋은 일에, Tell me about it.은 같은 불평에 공감할 때 쓰고, I see. I see.는 무관심하게 들려요."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-c01-x01",
+      "type": "respond",
+      "situation": "점심시간, 동료 Priya가 신나서 말해요.",
+      "line": "I finally booked my trip to Kyoto for April!",
+      "choices": [
+        "Oh, nice! Is it your first time there?",
+        "Ugh, that sucks. Is it your first time there?",
+        "I see. I see.",
+        "No way. You can't go."
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-c01-e01"
+      ],
+      "explanation": "좋은 소식에는 Oh, nice!로 반가워하고 질문을 붙여요. That sucks는 안 좋은 일에 쓰는 말이고, I see. I see.는 사무적이고 관심 없게 들려요. No way. You can't go.는 '절대 안 돼, 못 가'라는 거절이에요."
+    },
+    {
+      "id": "en-c01-x02",
+      "type": "respond",
+      "situation": "친한 랩 동료가 한숨을 쉬며 말해요.",
+      "line": "My laptop died last night, and I hadn't backed up my thesis draft.",
+      "choices": [
+        "Ugh, that sucks. Were you able to recover anything?",
+        "Oh, nice! Were you able to recover anything?",
+        "No way! Congratulations!",
+        "Okay. Good luck."
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-c01-e03"
+      ],
+      "explanation": "안 좋은 일에는 Ugh, that sucks.로 공감하고 도움이 되는 질문을 붙여요. Oh, nice!는 좋은 소식용이라 놀리는 것처럼 들리고, Congratulations는 상황에 안 맞아요. Okay. Good luck.은 차갑고 무관심하게 들려요."
+    },
+    {
+      "id": "en-c01-x03",
+      "type": "fill",
+      "sentence": "You sat next to your favorite actor on the plane? ___ Did you say hi?",
+      "translation": "비행기에서 제일 좋아하는 배우 옆자리에 앉았다고? 말도 안 돼! 인사는 했어?",
+      "choices": [
+        "No way!",
+        "Ugh, that sucks.",
+        "I see. I see."
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-c01-e02"
+      ],
+      "explanation": "믿기 힘든 소식에 '말도 안 돼!' 하고 놀랄 때는 No way!예요. 부정의 뜻이 아니에요. Ugh, that sucks.는 안 좋은 일에 쓰고, I see. I see.는 무관심하게 들려요."
+    },
+    {
+      "id": "en-c01-x04",
+      "type": "fix",
+      "prompt": "친구가 '어젯밤 공항 바닥에서 잤어'라고 해요. 놀라서 되묻는 말로 가장 자연스러운 것은?",
+      "wrong": "Really? Really? Really?",
+      "choices": [
+        "Wait, seriously? On the floor?",
+        "Is it real? On the floor?",
+        "Really? Really? On the floor?"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-c01-e04"
+      ],
+      "explanation": "Really?만 반복하면 건성으로 듣는 것처럼 들려요. 믿기 힘든 말에는 Wait, seriously?로 되묻고 들은 내용을 짧게 되짚어요(On the floor?). Is it real?은 '그거 진짜 물건이야?'처럼 들리는 직역이에요."
+    },
+    {
+      "id": "en-c01-x05",
+      "type": "build",
+      "prompt": "와, 대박이다. 그런 일이 있다는 건 처음 들어 봐.",
+      "answer": [
+        "That's wild.",
+        "I've never",
+        "heard of",
+        "that happening."
+      ],
+      "distractors": [
+        "that happened.",
+        "hear of"
+      ],
+      "itemIds": [
+        "en-c01-e05"
+      ],
+      "explanation": "'그런 일이 있다는 건 처음 들어 봐'는 I've never heard of + 명사 + -ing(that happening)로 말해요. heard of 뒤에 that happened 같은 절을 바로 붙이지 않고, have 뒤에는 과거분사 heard를 써요.",
+      "alternatives": [
+        [
+          "I've never",
+          "heard of",
+          "that happening.",
+          "That's wild."
+        ]
+      ]
+    },
+    {
+      "id": "en-c01-x06",
+      "type": "mcq",
+      "prompt": "동료가 무표정하게, 억양 없이 평평한 톤으로 'Good for you.'라고 했어요. 어떻게 들릴까요?",
+      "choices": [
+        "'그래, 잘났네' 하고 비꼬는 말",
+        "진심으로 기뻐하는 축하",
+        "걱정하며 위로하는 말"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-c01-e06",
+        "en-c01-w03",
+        "en-c01-w04"
+      ],
+      "explanation": "Good for you!는 높고 밝은 톤으로 말해야 진심 어린 축하예요. 평평하고 무심한 억양(intonation)으로 말하면 비꼬는(sarcastic) 말로 들려요."
+    },
+    {
+      "id": "en-c01-x07",
+      "type": "fix",
+      "prompt": "지도교수님이 큰 연구비를 따냈다고 알려 주셨어요. 가장 알맞은 반응은?",
+      "wrong": "Good for you!",
+      "choices": [
+        "That's great news. Congratulations!",
+        "Good for you!",
+        "Nice job, Professor!"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-c01-e06"
+      ],
+      "explanation": "Good for you!나 Nice job은 윗사람에게 쓰면 내려다보며 칭찬하는 느낌이 날 수 있어요. 교수님·상사의 좋은 소식에는 That's great news나 Congratulations가 안전해요."
+    },
+    {
+      "id": "en-c01-x08",
+      "type": "respond",
+      "situation": "실험이 왜 미뤄졌는지 묻자 팀 동료가 이렇게 설명해요.",
+      "line": "The GPU cluster is down for maintenance until Thursday, so we pushed the runs to Friday.",
+      "choices": [
+        "Makes sense. Thanks for letting me know.",
+        "Oh, nice! Thanks for letting me know.",
+        "Good for you!",
+        "I understood. Thanks."
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-c01-e07"
+      ],
+      "explanation": "설명을 듣고 납득했을 때는 Makes sense.가 자연스러워요. Oh, nice!는 좋은 소식용이라 어색하고, Good for you!는 축하하는 말이에요. I understood.는 '이해했어요'를 옮긴 어색한 직역이에요."
+    },
+    {
+      "id": "en-c01-x09",
+      "type": "fill",
+      "sentence": "You'd rather present on Monday because of the jet lag? ___ I'll update the schedule.",
+      "translation": "시차 때문에 월요일에 발표하는 게 낫다고? 일리 있네. 일정 바꿔 놓을게.",
+      "choices": [
+        "Fair enough.",
+        "No way!",
+        "Good for you!"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-c01-e08"
+      ],
+      "explanation": "상대의 이유를 받아들일 때는 Fair enough.(일리 있네)예요. No way!는 놀람이나 '절대 안 돼'라는 거절이고, Good for you!는 축하라서 맥락에 맞지 않아요."
+    },
+    {
+      "id": "en-c01-x10",
+      "type": "mcq",
+      "prompt": "동료가 실험 절차를 길게 설명하는 중이에요. '잘 듣고 있어'라는 신호로 가장 자연스러운 맞장구는?",
+      "choices": [
+        "Uh-huh.",
+        "Yes, yes, yes.",
+        "I understood."
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-c01-w05"
+      ],
+      "explanation": "듣는 중의 짧은 맞장구(backchannel)로는 Uh-huh, Yeah, Right가 자연스러워요. Yes를 연달아 말하면 '알았으니 빨리 끝내'처럼 들리고, I understood는 설명을 끊는 어색한 직역이에요."
+    },
+    {
+      "id": "en-c01-x11",
+      "type": "respond",
+      "situation": "같은 층 동료가 공용 프린터 앞에서 투덜거려요. 나도 이번 주에 똑같이 고생했어요.",
+      "line": "The printer jammed again. That's the third time this week!",
+      "choices": [
+        "Tell me about it. It ate my poster draft yesterday.",
+        "Tell me more about it.",
+        "Good for you!",
+        "Gotcha."
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-c01-e11"
+      ],
+      "explanation": "같은 불평에 '누가 아니래' 하고 공감할 때는 Tell me about it.이에요. Tell me more about it.은 '더 자세히 말해 줘'라는 뜻이고, Good for you!는 축하, Gotcha.는 정보 확인이라 공감이 느껴지지 않아요."
+    },
+    {
+      "id": "en-c01-x12",
+      "type": "respond",
+      "situation": "친구가 첫 마라톤을 완주했다며 이렇게 말해요.",
+      "line": "I finished my first marathon yesterday. I could barely walk afterward.",
+      "choices": [
+        "I bet! Are you still sore?",
+        "Tell me about it.",
+        "Fair enough.",
+        "Right?"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-c01-e10"
+      ],
+      "explanation": "상대의 상황을 짐작하며 '그랬겠다' 하고 공감할 때는 I bet.이에요. Tell me about it.은 나도 같은 일을 겪었을 때, Fair enough.는 이유나 논리를 수긍할 때, Right?는 상대가 내 생각과 같은 말을 했을 때 쓰는 말이라 어울리지 않아요."
+    },
+    {
+      "id": "en-c01-x13",
+      "type": "fill",
+      "sentence": "It took me a while to ___ her deadpan humor. For weeks, I thought she was being serious.",
+      "translation": "그녀의 정색 유머를 알아차리는 데 시간이 좀 걸렸다. 몇 주 동안은 진지하게 하는 말인 줄 알았다.",
+      "choices": [
+        "pick up on",
+        "pick on",
+        "pick up after"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-c01-w08",
+        "en-c01-w07"
+      ],
+      "explanation": "말투나 숨은 의도를 '알아차리다'는 pick up on이에요. pick on은 '괴롭히다, 트집 잡다', pick up after는 '(남이 어지른 것을) 치우다'라서 문맥에 맞지 않아요."
+    },
+    {
+      "id": "en-c01-x14",
+      "type": "listen",
+      "audio": [
+        "That talk was way too long.",
+        "Right? I almost fell asleep."
+      ],
+      "question": "두 번째 사람이 말한 Right?는 어떤 뜻인가요?",
+      "choices": [
+        "'그치?' 하며 맞장구치는 말",
+        "'맞나요?' 하고 사실을 확인하는 질문",
+        "'오른쪽이요?' 하고 방향을 묻는 말"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-c01-e12"
+      ],
+      "explanation": "상대가 내 생각과 같은 말을 했을 때 Right?(= I know, right?)는 '그치?' 하고 강하게 맞장구치는 말이에요. 끝을 올려 말해요."
+    }
+  ],
+  "roleplay": {
+    "title": "친구의 한 주 이야기에 리액션하기",
+    "scenario": "금요일 밤, 미국인 친구 Sam과 영상 통화를 해요. Sam이 이번 주에 겪은 놀라운 일, 짜증 났던 일, 좋은 소식을 하나씩 들려줘요. 나는 이야기마다 알맞은 리액션과 후속 질문으로 대화를 이어 가야 해요. 같은 리액션만 반복하면 건성으로 듣는 것처럼 보여요.",
+    "myRole": "Sam의 이야기를 듣는 한국인 친구",
+    "aiRole": "이번 주 이야기를 신나게 들려주는 미국인 친구 Sam",
+    "goals": [
+      "놀람·공감·축하 리액션을 각각 한 번 이상 쓰기",
+      "리액션마다 후속 질문을 하나씩 붙이기",
+      "같은 리액션을 두 번 연속 쓰지 않기"
+    ],
+    "targetExpressions": [
+      "No way!",
+      "Wait, seriously?",
+      "Ugh, that sucks.",
+      "Good for you!",
+      "Tell me about it."
+    ]
+  },
+  "writing": {
+    "title": "단톡방 메시지에 리액션 달기",
+    "task": "연구실 단톡방에 올라온 메시지 5개에 각각 리액션 한 줄 + 후속 질문을 영어로 달아 보세요(총 80~120단어). ① I got the summer internship! ② Someone rear-ended me on the way in. I'm fine, but my car isn't. ③ They're replacing our office chairs with yoga balls. ④ The printer jammed AGAIN. ⑤ FYI, group meeting moved to 3 p.m.",
+    "tips": [
+      "좋은 소식엔 Oh, nice!나 Good for you!, 안 좋은 소식엔 Ugh, that sucks.로 시작해요.",
+      "황당한 소식엔 No way!나 That's wild., 불평엔 Tell me about it., 정보엔 Gotcha.처럼 반응을 골라 써요.",
+      "리액션 뒤에 What happened?, Are you okay? 같은 짧은 질문을 붙여요."
+    ]
+  }
+}

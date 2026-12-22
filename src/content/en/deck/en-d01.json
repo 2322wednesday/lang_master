@@ -1,0 +1,743 @@
+{
+  "id": "en-d01",
+  "title": "논증과 분석의 핵심 동사",
+  "theme": "C1 어휘 · 논문, 리뷰, 기술 토론에서 쓰는 논증·분석 동사",
+  "items": [
+    {
+      "id": "en-d01-w01",
+      "lang": "en",
+      "kind": "word",
+      "text": "facilitate",
+      "pos": "동사",
+      "meaning": "촉진하다, 원활하게 돕다",
+      "register": "formal",
+      "note": "facilitate collaboration/comparison/discussion처럼 과정·활동을 목적어로 받아 '일이 수월하게 진행되도록 돕는다'는 뜻의 격식어예요. 회의·워크숍을 '진행하다'라는 뜻도 있고(진행자 = facilitator), facilitate us to do처럼 '사람 + to부정사'로는 쓰지 않아요.",
+      "examples": [
+        {
+          "text": "A shared codebase would facilitate collaboration between the two labs.",
+          "translation": "공유 코드베이스가 있으면 두 연구실 간 협업이 한결 수월해질 것이다.",
+          "chunks": [
+            "A shared codebase",
+            "would facilitate",
+            "collaboration",
+            "between the two labs."
+          ]
+        },
+        {
+          "text": "Mina will facilitate the workshop, so please send your questions to her.",
+          "translation": "워크숍 진행은 미나 씨가 맡으니 질문은 미나 씨에게 보내 주세요."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "This tool will facilitate us to debug faster.",
+          "right": "This tool will help us debug faster.",
+          "why": "facilitate는 '사람 + to부정사'로 쓰지 않아요. 사람을 살리려면 help를 쓰고, facilitate를 쓰려면 This tool will facilitate faster debugging처럼 과정을 목적어로 써요."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d01-w02",
+      "lang": "en",
+      "kind": "word",
+      "text": "yield",
+      "pos": "동사",
+      "meaning": "(결과를) 낳다, 산출하다",
+      "register": "formal",
+      "note": "yield results/insights/gains처럼 방법·과정이 결과를 '낸다'고 할 때 쓰는 격식 있는 학술어예요(produce보다 딱딱해요). 명사로는 반도체 '수율'·채권 '수익률'이고, yield to는 '~에 양보하다, 굴복하다'라는 다른 뜻이에요.",
+      "examples": [
+        {
+          "text": "Both methods yield similar results on the test set.",
+          "translation": "두 방법은 테스트 세트에서 비슷한 결과를 낸다.",
+          "chunks": [
+            "Both methods",
+            "yield",
+            "similar results",
+            "on the test set."
+          ]
+        },
+        {
+          "text": "I doubt another round of tuning will yield any real improvement.",
+          "translation": "튜닝을 한 번 더 해도 실질적인 개선은 없을 것 같아요."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d01-w03",
+      "lang": "en",
+      "kind": "word",
+      "text": "derive",
+      "pos": "동사",
+      "meaning": "도출하다, 끌어내다",
+      "register": "formal",
+      "note": "derive A from B(B에서 A를 도출하다)가 기본 틀로, 수식·규칙·결론을 '이끌어 낸다'고 할 때 쓰는 격식어예요. derive satisfaction from(~에서 만족을 얻다)처럼 일상에서도 쓰고, be derived from은 '~에서 나오다, 유래하다'예요.",
+      "examples": [
+        {
+          "text": "From these two assumptions, we derive a simple upper bound on latency.",
+          "translation": "이 두 가정으로부터 지연 시간의 간단한 상한을 도출한다.",
+          "chunks": [
+            "From these two assumptions,",
+            "we derive",
+            "a simple upper bound",
+            "on latency."
+          ]
+        },
+        {
+          "text": "Many engineers derive real satisfaction from fixing hard bugs.",
+          "translation": "많은 엔지니어가 까다로운 버그를 고치는 데서 진정한 만족감을 얻는다."
+        }
+      ],
+      "confusables": [
+        "en-d01-w06"
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d01-w04",
+      "lang": "en",
+      "kind": "word",
+      "text": "entail",
+      "pos": "동사",
+      "meaning": "(필연적으로) 수반하다",
+      "register": "formal",
+      "note": "entail costs/risks/a redesign처럼 어떤 일에 '반드시 따라오는' 것을 말하는 격식어로, involve보다 필연성이 강해요. What does the role entail?(그 직무는 구체적으로 어떤 일을 하나요?)은 면접에서 자주 써요.",
+      "examples": [
+        {
+          "text": "Moving the model onto the chip would entail a major redesign of the memory system.",
+          "translation": "모델을 칩에 올리는 일에는 메모리 시스템의 대대적인 재설계가 뒤따른다.",
+          "chunks": [
+            "Moving the model onto the chip",
+            "would entail",
+            "a major redesign",
+            "of the memory system."
+          ]
+        },
+        {
+          "text": "Could you tell me what the role would entail day to day?",
+          "translation": "그 직무를 맡으면 매일 구체적으로 어떤 일을 하게 되는지 말씀해 주실 수 있을까요?"
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d01-w05",
+      "lang": "en",
+      "kind": "word",
+      "text": "underpin",
+      "pos": "동사",
+      "meaning": "떠받치다, ~의 근간을 이루다",
+      "register": "formal",
+      "note": "가정·이론·원칙이 주어로 와서 분석·정책·성장을 '밑에서 떠받친다'고 할 때 써요. 수동태 be underpinned by(~에 바탕을 두다)도 자주 써요. 글에서 주로 쓰는 격식어예요.",
+      "examples": [
+        {
+          "text": "Two key assumptions underpin our entire analysis.",
+          "translation": "두 가지 핵심 가정이 우리 분석 전체를 떠받치고 있다.",
+          "chunks": [
+            "Two key assumptions",
+            "underpin",
+            "our entire analysis."
+          ]
+        },
+        {
+          "text": "Strong cash flow will underpin our expansion plans next year.",
+          "translation": "탄탄한 현금 흐름이 내년 사업 확장 계획의 토대가 될 것이다."
+        }
+      ],
+      "confusables": [
+        "en-d01-w17"
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d01-w06",
+      "lang": "en",
+      "kind": "word",
+      "text": "infer",
+      "pos": "동사",
+      "meaning": "추론하다, (단서로) 짐작하다",
+      "register": "formal",
+      "note": "infer A from B(B로부터 A를 추론하다)로 써요. 말하는 사람이 넌지시 '암시하는' 것은 imply, 듣는 사람이 단서로 '추론하는' 것은 infer예요. 다소 격식 있는 말이고, 명사 inference는 ML 모델의 '추론'이기도 해요.",
+      "examples": [
+        {
+          "text": "From the error logs, we can infer that the cache was never cleared.",
+          "translation": "에러 로그를 보면 캐시가 한 번도 비워지지 않았다고 추론할 수 있다.",
+          "chunks": [
+            "From the error logs,",
+            "we can infer",
+            "that the cache",
+            "was never cleared."
+          ]
+        },
+        {
+          "text": "I didn't want my manager to infer that I was unhappy with the team.",
+          "translation": "내가 팀에 불만이 있다고 매니저가 짐작하지 않았으면 했다."
+        }
+      ],
+      "confusables": [
+        "en-d01-w03"
+      ],
+      "avoid": [
+        {
+          "wrong": "Are you inferring that my code is wrong?",
+          "right": "Are you implying that my code is wrong?",
+          "why": "'넌지시 말하다, 암시하다'는 imply예요. infer는 듣는 사람이 단서를 보고 결론을 끌어낼 때 써요."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d01-w07",
+      "lang": "en",
+      "kind": "word",
+      "text": "exhibit",
+      "pos": "동사",
+      "meaning": "(특성·경향을) 보이다, 나타내다",
+      "register": "formal",
+      "note": "exhibit a tendency/behavior/symptoms/bias처럼 데이터·모델·재료가 어떤 성질을 '드러낸다'고 할 때 써요. show보다 격식 있는 학술어이고, 작품을 '전시하다'라는 뜻도 있어요.",
+      "examples": [
+        {
+          "text": "Models trained on small datasets often exhibit a strong tendency to overfit.",
+          "translation": "작은 데이터셋으로 학습한 모델은 과적합 경향을 강하게 보이는 경우가 많다.",
+          "chunks": [
+            "Models trained on small datasets",
+            "often exhibit",
+            "a strong tendency",
+            "to overfit."
+          ]
+        },
+        {
+          "text": "Several of the returned units exhibit the same overheating problem.",
+          "translation": "반품된 기기 중 여러 대에서 똑같은 과열 문제가 나타난다."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d01-w08",
+      "lang": "en",
+      "kind": "word",
+      "text": "constitute",
+      "pos": "동사",
+      "meaning": "(부분이) ~을 구성하다, ~에 해당하다",
+      "register": "formal",
+      "note": "부분이 전체를 '이룬다'(Women constitute 40% of the staff)거나 어떤 행위가 '~에 해당한다'(This constitutes a breach)고 할 때 쓰는 격식어예요. comprise와 방향이 반대예요: 부분 constitute 전체, 전체 comprise 부분.",
+      "examples": [
+        {
+          "text": "These three modules constitute the core of our framework.",
+          "translation": "이 세 모듈이 우리 프레임워크의 핵심을 구성한다.",
+          "chunks": [
+            "These three modules",
+            "constitute",
+            "the core",
+            "of our framework."
+          ]
+        },
+        {
+          "text": "Sharing the test data with a competitor would constitute a serious breach of contract.",
+          "translation": "테스트 데이터를 경쟁사와 공유하면 심각한 계약 위반에 해당한다."
+        }
+      ],
+      "confusables": [
+        "en-d01-w09"
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d01-w09",
+      "lang": "en",
+      "kind": "word",
+      "text": "comprise",
+      "pos": "동사",
+      "meaning": "(전체가) ~로 이루어지다",
+      "register": "formal",
+      "note": "전체가 주어, 부분이 목적어예요: The committee comprises five members. comprise of는 틀린 형태예요(consist of와 혼동). be comprised of도 흔히 보이지만 격식 있는 글에서는 consist of를 쓰는 편이 안전해요.",
+      "examples": [
+        {
+          "text": "The final dataset will comprise about 10,000 labeled images.",
+          "translation": "최종 데이터셋은 라벨이 달린 이미지 약 1만 장으로 이루어질 것이다.",
+          "chunks": [
+            "The final dataset",
+            "will comprise",
+            "about 10,000",
+            "labeled images."
+          ]
+        },
+        {
+          "text": "The review panel will comprise three external experts and our CTO.",
+          "translation": "심사단은 외부 전문가 세 명과 우리 회사 CTO로 구성될 예정이다."
+        }
+      ],
+      "confusables": [
+        "en-d01-w08"
+      ],
+      "avoid": [
+        {
+          "wrong": "The dataset comprises of 10,000 images.",
+          "right": "The dataset comprises 10,000 images.",
+          "why": "comprise는 of 없이 바로 목적어를 받아요. of를 쓰고 싶다면 consist of를 써요(The dataset consists of 10,000 images)."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d01-w10",
+      "lang": "en",
+      "kind": "word",
+      "text": "outweigh",
+      "pos": "동사",
+      "meaning": "(이익·중요성이) ~보다 크다",
+      "register": "neutral",
+      "note": "The benefits outweigh the costs/risks가 대표 틀로, 단어 자체에 '~보다 크다'는 비교 뜻이 있어서 than을 붙이지 않아요. far/clearly outweigh로 강조하고, 논문부터 일상 대화까지 두루 써요.",
+      "examples": [
+        {
+          "text": "In our view, the benefits of releasing the code far outweigh the risks.",
+          "translation": "우리가 보기에는 코드를 공개해서 얻는 이점이 위험보다 훨씬 크다.",
+          "chunks": [
+            "In our view,",
+            "the benefits of releasing the code",
+            "far outweigh",
+            "the risks."
+          ]
+        },
+        {
+          "text": "For me, a shorter commute would outweigh a small pay cut.",
+          "translation": "나한테는 출퇴근 시간이 짧아지는 게 연봉이 조금 깎이는 것보다 더 중요할 것 같아."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "The benefits outweigh than the costs.",
+          "right": "The benefits outweigh the costs.",
+          "why": "outweigh에 이미 '~보다 크다'는 비교 뜻이 들어 있어서 than을 쓰지 않아요."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d01-w11",
+      "lang": "en",
+      "kind": "word",
+      "text": "undermine",
+      "pos": "동사",
+      "meaning": "(신뢰·효과를) 약화시키다, 훼손하다",
+      "register": "neutral",
+      "note": "undermine trust/confidence/the validity of results처럼 '밑에서부터 서서히' 약하게 만든다는 느낌이에요. 회의에서 남의 권위를 깎아내린다(undermine a colleague)고 할 때도 써요. 글과 말 모두에서 쓰는 중립적인 말이에요.",
+      "examples": [
+        {
+          "text": "Even a small amount of test-set leakage can undermine the validity of the results.",
+          "translation": "테스트 세트 누출이 조금만 있어도 결과의 타당성이 훼손될 수 있다.",
+          "chunks": [
+            "Even a small amount",
+            "of test-set leakage",
+            "can undermine",
+            "the validity of the results."
+          ]
+        },
+        {
+          "text": "Changing the deadline again would undermine the team's trust in management.",
+          "translation": "마감을 또 바꾸면 경영진에 대한 팀의 신뢰가 약해질 거예요."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d01-w12",
+      "lang": "en",
+      "kind": "word",
+      "text": "warrant",
+      "pos": "동사",
+      "meaning": "정당화하다, ~할 만한 이유가 되다",
+      "register": "formal",
+      "note": "근거·상황이 주어, 필요한 조치가 목적어예요: The results warrant further investigation(더 조사할 만하다). to부정사를 바로 받지 않는 격식어이고, 형용사 unwarranted(부당한, 근거 없는)도 자주 써요. 명사 warrant는 '영장'이에요.",
+      "examples": [
+        {
+          "text": "These early results warrant a larger follow-up study.",
+          "translation": "이 초기 결과는 더 큰 규모의 후속 연구를 진행할 만한 이유가 된다.",
+          "chunks": [
+            "These early results",
+            "warrant",
+            "a larger follow-up study."
+          ]
+        },
+        {
+          "text": "A minor bug like this doesn't warrant an emergency meeting.",
+          "translation": "이 정도 사소한 버그로 긴급회의까지 열 필요는 없어요."
+        }
+      ],
+      "confusables": [
+        "en-d01-w14"
+      ],
+      "avoid": [
+        {
+          "wrong": "These results warrant to investigate further.",
+          "right": "These results warrant further investigation.",
+          "why": "warrant는 to부정사가 아니라 명사를 목적어로 받아요: warrant further investigation/attention/a closer look."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d01-w13",
+      "lang": "en",
+      "kind": "word",
+      "text": "preclude",
+      "pos": "동사",
+      "meaning": "(가능성을) 미리 차단하다, 가로막다",
+      "register": "formal",
+      "note": "preclude A(A를 불가능하게 하다), preclude A from -ing(A가 ~하지 못하게 하다)로 써요. 조건·규정·상황이 주어로 오는 딱딱한 격식어이고, does not preclude ~(~을 막지는 않는다, ~도 가능하다)도 자주 써요.",
+      "examples": [
+        {
+          "text": "The small sample size may preclude any firm conclusions.",
+          "translation": "표본이 작아서 확실한 결론을 내리기는 어려울 수 있다.",
+          "chunks": [
+            "The small sample size",
+            "may preclude",
+            "any firm conclusions."
+          ]
+        },
+        {
+          "text": "The confidentiality agreement does not preclude us from publishing the method.",
+          "translation": "비밀 유지 계약이 있다고 해서 우리가 그 방법을 논문으로 발표하지 못하는 것은 아니다."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d01-w14",
+      "lang": "en",
+      "kind": "word",
+      "text": "necessitate",
+      "pos": "동사",
+      "meaning": "~을 필요하게 만들다",
+      "register": "formal",
+      "note": "변화·문제가 주어, 그 때문에 필요해진 조치가 목적어예요: The new rules necessitate a redesign. require보다 훨씬 딱딱한 문어체라 말할 때는 보통 mean we have to를 쓰고, 목적어로는 명사나 동명사를 써요.",
+      "examples": [
+        {
+          "text": "Any change to the interface would necessitate a full round of regression testing.",
+          "translation": "인터페이스를 조금이라도 바꾸면 회귀 테스트를 처음부터 전부 다시 돌려야 한다.",
+          "chunks": [
+            "Any change to the interface",
+            "would necessitate",
+            "a full round",
+            "of regression testing."
+          ]
+        },
+        {
+          "text": "Rising demand may necessitate a second production line.",
+          "translation": "수요가 계속 늘면 생산 라인을 하나 더 만들어야 할 수도 있다."
+        }
+      ],
+      "confusables": [
+        "en-d01-w12"
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d01-w15",
+      "lang": "en",
+      "kind": "word",
+      "text": "exacerbate",
+      "pos": "동사",
+      "meaning": "(나쁜 상황을) 악화시키다",
+      "register": "formal",
+      "note": "이미 있는 문제·부족·갈등을 '더 나쁘게' 만들 때 써요: exacerbate the problem/shortage/tension. make worse의 격식어이고, 좋은 것을 목적어로 쓰지 않아요. 반대말은 alleviate예요.",
+      "examples": [
+        {
+          "text": "Increasing the batch size would only exacerbate the memory bottleneck.",
+          "translation": "배치 크기를 늘리면 메모리 병목만 더 심해질 것이다.",
+          "chunks": [
+            "Increasing the batch size",
+            "would only exacerbate",
+            "the memory bottleneck."
+          ]
+        },
+        {
+          "text": "New export restrictions could exacerbate the current chip shortage.",
+          "translation": "새 수출 규제로 지금의 반도체 공급 부족이 더 심해질 수 있다."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d01-w16",
+      "lang": "en",
+      "kind": "word",
+      "text": "alleviate",
+      "pos": "동사",
+      "meaning": "(고통·부담을) 완화하다, 덜다",
+      "register": "formal",
+      "note": "alleviate pain/pressure/congestion/concerns처럼 문제를 없애기보다 '덜어 준다'는 뜻이에요(완전히 해결하면 solve, eliminate). ease·relieve보다 격식 있는 말이고, 반대말은 exacerbate예요.",
+      "examples": [
+        {
+          "text": "A larger on-chip cache would alleviate some of the pressure on memory bandwidth.",
+          "translation": "온칩 캐시를 키우면 메모리 대역폭에 걸리는 부담이 어느 정도 줄어들 것이다.",
+          "chunks": [
+            "A larger on-chip cache",
+            "would alleviate",
+            "some of the pressure",
+            "on memory bandwidth."
+          ]
+        },
+        {
+          "text": "Hiring two contractors should alleviate the staffing shortage for now.",
+          "translation": "계약직 두 명을 뽑으면 당분간 인력난이 좀 완화될 거예요."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d01-w17",
+      "lang": "en",
+      "kind": "word",
+      "text": "corroborate",
+      "pos": "동사",
+      "meaning": "(다른 증거로) 확증하다, 사실임을 확인하다",
+      "register": "formal",
+      "note": "corroborate the findings/a claim/an account처럼 다른 증거·증언이 기존 주장을 '사실로 확인해 준다'는 뜻이에요. 수동태 be corroborated by도 자주 써요. confirm보다 격식 있는 말로, 논문과 조사에서 자주 써요.",
+      "examples": [
+        {
+          "text": "Measurements from a second lab corroborate our simulation results.",
+          "translation": "다른 연구실의 측정값이 우리 시뮬레이션 결과를 확증해 준다.",
+          "chunks": [
+            "Measurements from a second lab",
+            "corroborate",
+            "our simulation results."
+          ]
+        },
+        {
+          "text": "Can anyone else corroborate what the customer told us?",
+          "translation": "고객이 한 말이 사실인지 확인해 줄 수 있는 사람이 또 있나요?"
+        }
+      ],
+      "confusables": [
+        "en-d01-w05"
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d01-w18",
+      "lang": "en",
+      "kind": "word",
+      "text": "reconcile",
+      "pos": "동사",
+      "meaning": "(어긋나는 둘을) 조화시키다, 양립시키다",
+      "register": "formal",
+      "note": "reconcile A with B(A와 B를 양립시키다·조화시키다)로 서로 어긋나는 결과·요구를 맞출 때 쓰는 격식어예요. 회계에서는 장부를 '대조해 맞추다', 사람 사이에서는 '화해시키다'라는 뜻이에요.",
+      "examples": [
+        {
+          "text": "It is hard to reconcile these results with earlier findings.",
+          "translation": "이 결과를 기존 연구 결과와 조화시켜 설명하기는 어렵다.",
+          "chunks": [
+            "It is hard",
+            "to reconcile these results",
+            "with earlier findings."
+          ]
+        },
+        {
+          "text": "Many researchers struggle to reconcile long lab hours with family life.",
+          "translation": "많은 연구자가 긴 연구실 생활과 가정생활을 양립시키느라 애를 먹는다."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d01-w19",
+      "lang": "en",
+      "kind": "word",
+      "text": "circumvent",
+      "pos": "동사",
+      "meaning": "(규제·한계를) 우회하다, 피해 가다",
+      "register": "formal",
+      "note": "circumvent the rules/restrictions/a limitation처럼 규칙을 '교묘하게 빠져나간다'는 부정적 뉘앙스일 때가 많지만, 기술적 한계를 '우회한다'는 중립적인 뜻으로도 써요. 격식어이고, 일상어로는 get around, work around예요.",
+      "examples": [
+        {
+          "text": "We circumvent this limitation by splitting the model across two GPUs.",
+          "translation": "우리는 모델을 GPU 두 대에 나눠 올리는 방식으로 이 한계를 우회한다.",
+          "chunks": [
+            "We circumvent",
+            "this limitation",
+            "by splitting the model",
+            "across two GPUs."
+          ]
+        },
+        {
+          "text": "Some suppliers tried to circumvent the export rules by shipping through third countries.",
+          "translation": "일부 공급업체는 제3국을 거쳐 배송하는 방식으로 수출 규정을 피해 가려 했다."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d01-w20",
+      "lang": "en",
+      "kind": "word",
+      "text": "elucidate",
+      "pos": "동사",
+      "meaning": "(복잡한 것을) 명료하게 설명하다, 밝히다",
+      "register": "formal",
+      "note": "elucidate the mechanism/role/cause처럼 복잡하거나 불분명한 것을 '환히 밝혀 설명한다'는 학술어예요. clarify·explain보다 훨씬 격식 있어서 대화에서 쓰면 딱딱하게 들리고, 주로 논문과 리뷰에서 써요.",
+      "examples": [
+        {
+          "text": "Further experiments are needed to elucidate the underlying mechanism.",
+          "translation": "그 기저 메커니즘을 밝히려면 추가 실험이 필요하다.",
+          "chunks": [
+            "Further experiments",
+            "are needed",
+            "to elucidate",
+            "the underlying mechanism."
+          ]
+        },
+        {
+          "text": "Could the authors elucidate how the threshold was chosen?",
+          "translation": "임곗값을 어떻게 정했는지 저자들이 명확히 설명해 줄 수 있을까요?"
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-d01-x01",
+      "type": "fill",
+      "sentence": "Our test suite ___ more than 2,000 cases from real deployments.",
+      "translation": "우리 테스트 스위트는 실제 배포 환경에서 모은 2,000개가 넘는 케이스로 이루어져 있다.",
+      "choices": [
+        "comprises",
+        "consists",
+        "constitutes",
+        "composes"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-d01-w09",
+        "en-d01-w08"
+      ],
+      "explanation": "전체(test suite)가 주어이고 부분(cases)이 바로 목적어로 오면 comprise예요. consist는 of가 있어야 하고(consists of), constitute·compose는 반대로 부분이 주어가 되어 전체를 이룬다고 할 때 써요."
+    },
+    {
+      "id": "en-d01-x02",
+      "type": "fill",
+      "sentence": "For most users, the benefits of the update clearly ___ the risks.",
+      "translation": "대부분의 사용자에게는 업데이트로 얻는 이점이 위험보다 분명히 크다.",
+      "choices": [
+        "outweigh",
+        "outweigh than",
+        "are outweighed",
+        "weigh over"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-d01-w10"
+      ],
+      "explanation": "outweigh에는 이미 '~보다 크다'는 비교 뜻이 있어서 than 없이 바로 목적어를 받아요. are outweighed는 수동태라 뒤에 by가 필요하고 뜻도 반대가 돼요(이점이 위험에 밀린다)."
+    },
+    {
+      "id": "en-d01-x03",
+      "type": "mcq",
+      "prompt": "‘These preliminary results warrant a closer look.’에서 warrant의 뜻으로 알맞은 것은?",
+      "choices": [
+        "~할 만한 이유가 되다",
+        "~을 품질 보증하다",
+        "~에게 경고하다",
+        "~을 반박하다"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-d01-w12"
+      ],
+      "explanation": "근거(예비 결과)가 어떤 조치(더 자세히 살펴보기)를 '정당화한다, ~할 만하다'는 뜻이에요: '이 예비 결과는 더 자세히 살펴볼 만하다.' warranty(품질 보증)나 warn(경고하다)과 헷갈리지 마세요."
+    },
+    {
+      "id": "en-d01-x04",
+      "type": "fill",
+      "sentence": "Unfortunately, adding more threads will ___ the lock contention rather than reduce it.",
+      "translation": "안타깝게도 스레드를 늘리면 락 경합이 줄기는커녕 더 심해질 것이다.",
+      "choices": [
+        "exacerbate",
+        "alleviate",
+        "undermine",
+        "elucidate"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-d01-w15",
+        "en-d01-w16"
+      ],
+      "explanation": "rather than reduce it(줄이기는커녕)이 힌트예요. 이미 있는 문제를 더 나쁘게 만드는 것은 exacerbate예요. alleviate는 반대로 '완화하다', undermine은 신뢰·효과를 '약화시키다', elucidate는 '명료하게 설명하다'예요."
+    },
+    {
+      "id": "en-d01-x05",
+      "type": "mcq",
+      "prompt": "논문 본문에 쓰기에 가장 알맞은 문장은?",
+      "choices": [
+        "These results corroborate the findings of earlier studies.",
+        "These results totally back up what earlier studies found.",
+        "These results are kind of in line with earlier studies."
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-d01-w17"
+      ],
+      "explanation": "corroborate the findings(기존 결과를 확증하다)는 논문에 어울리는 격식 표현이에요. totally, back up, kind of는 말할 때 쓰는 구어체라 논문 본문에는 어울리지 않아요."
+    },
+    {
+      "id": "en-d01-x06",
+      "type": "fill",
+      "sentence": "Strict data rules may preclude researchers ___ sharing raw patient records.",
+      "translation": "엄격한 데이터 규정 때문에 연구자들이 환자 원본 기록을 공유하지 못할 수도 있다.",
+      "choices": [
+        "from",
+        "to",
+        "of",
+        "for"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-d01-w13"
+      ],
+      "explanation": "preclude A from -ing(A가 ~하지 못하게 하다)로 써요. prevent/prohibit A from -ing와 같은 틀이에요."
+    }
+  ]
+}

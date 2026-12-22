@@ -1,0 +1,1132 @@
+{
+  "id": "en-a02",
+  "lang": "en",
+  "title": "랩미팅에서 진행 상황 공유하기",
+  "canDo": "랩미팅이나 지도교수와의 1:1 미팅에서 진행 상황, 문제점, 다음 계획을 짧고 구조적으로 보고하고 조언을 구할 수 있어요.",
+  "strand": "academic",
+  "intro": "랩미팅 보고는 '핵심 결론 → 결과와 문제 → 다음 단계 → 조언 요청' 순서로 짧게 말할 때 가장 잘 전달돼요. 이 유닛에서는 결과가 나빠도 담담하게, 아직 모르는 것은 '살펴보는 중'이라고 솔직하게 말하는 표현을 익혀요. 발음은 'ran into an issue'[래닌투어니슈]처럼 이어 말하기, preliminary의 둘째 음절 LIM 강세, 그리고 수치 읽기(2.3x = two point three x, 0.5% = point five percent)를 함께 연습해 보세요.",
+  "items": [
+    {
+      "id": "en-a02-e01",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Quick update on where I am with ~",
+      "meaning": "~ 진행 상황 간단히 공유드릴게요",
+      "register": "neutral",
+      "note": "랩미팅 보고를 여는 첫 문장이에요. where I am with ~는 '~를 어디까지 했는지'라는 뜻이에요. 'Here's a quick update on ~'처럼 완전한 문장으로 말해도 되고, 슬랙 메시지 첫 줄로도 좋아요.",
+      "situation": "주간 랩미팅에서 내 차례가 되어 이번 주 실험 진행 상황을 보고하기 시작할 때",
+      "examples": [
+        {
+          "text": "Quick update on where I am with the pruning experiments.",
+          "translation": "가지치기(pruning) 실험 진행 상황 간단히 공유드릴게요.",
+          "chunks": [
+            "Quick update",
+            "on where I am",
+            "with the pruning experiments."
+          ]
+        },
+        {
+          "text": "Okay, quick update on where I am with the FPGA prototype.",
+          "translation": "자, FPGA 프로토타입 진행 상황 간단히 공유드릴게요."
+        },
+        {
+          "text": "Here's a quick update on where I am with the paper draft.",
+          "translation": "논문 초안 진행 상황을 간단히 공유드릴게요."
+        }
+      ]
+    },
+    {
+      "id": "en-a02-e02",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "The main takeaway is that ~",
+      "meaning": "핵심은 ~라는 점이에요",
+      "register": "neutral",
+      "note": "숫자나 그래프를 늘어놓기 전에 결론부터 한 문장으로 말할 때 써요. takeaway는 '가져갈 핵심 메시지'라는 뜻이에요. 'The key takeaway is ~', 'The short version is ~'도 비슷하게 써요.",
+      "situation": "결과 슬라이드를 띄우고, 세부 수치를 말하기 전에 결론부터 요약할 때",
+      "examples": [
+        {
+          "text": "The main takeaway is that the smaller model is just as accurate.",
+          "translation": "핵심은 작은 모델도 정확도가 똑같다는 점이에요.",
+          "chunks": [
+            "The main takeaway",
+            "is that",
+            "the smaller model",
+            "is just as accurate."
+          ]
+        },
+        {
+          "text": "The main takeaway is that memory, not compute, is our bottleneck.",
+          "translation": "핵심은 연산이 아니라 메모리가 병목이라는 점이에요."
+        },
+        {
+          "text": "The main takeaway is that the bigger batch didn't help.",
+          "translation": "핵심은 배치를 키워도 효과가 없었다는 점이에요."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "The main takeaway is that the accuracy is increased.",
+          "right": "The main takeaway is that the accuracy went up by 2%.",
+          "why": "'오르다'는 increase나 go up을 자동사로 쓰면 돼요. 'is increased'처럼 수동태로 쓰면 누군가 일부러 올린 것처럼 들려 어색하고, 'went up by 2%'처럼 얼마나 올랐는지까지 말해야 보고가 돼요."
+        }
+      ]
+    },
+    {
+      "id": "en-a02-e03",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "I ran into an issue with ~",
+      "meaning": "~에서 문제가 하나 생겼어요",
+      "register": "neutral",
+      "note": "예상하지 못한 문제를 담담하게 보고하는 표현이에요. run into는 '(문제에) 부딪히다'라는 뜻이에요. 'I hit a snag with ~'(뜻밖의 걸림돌을 만났다)도 비슷하고, 문제를 말한 뒤에는 무엇을 시도해 봤는지 한 줄 덧붙이세요.",
+      "situation": "데이터 로더 때문에 학습이 자꾸 멈춘 문제를 랩미팅에서 보고할 때",
+      "examples": [
+        {
+          "text": "I ran into an issue with the data loader last week.",
+          "translation": "지난주에 데이터 로더에서 문제가 하나 생겼어요.",
+          "chunks": [
+            "I ran into",
+            "an issue",
+            "with the data loader",
+            "last week."
+          ]
+        },
+        {
+          "text": "I ran into an issue with the timing constraints on the FPGA.",
+          "translation": "FPGA 타이밍 제약 조건에서 문제가 하나 생겼어요."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "I had a trouble with the data loader.",
+          "right": "I ran into an issue with the data loader.",
+          "why": "trouble은 셀 수 없는 명사라 a를 붙이지 않고, 문제가 생겼다고 보고할 때는 'ran into an issue'가 자연스러워요."
+        }
+      ]
+    },
+    {
+      "id": "en-a02-e04",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "I'm still looking into why ~",
+      "meaning": "왜 ~인지는 아직 살펴보는 중이에요",
+      "register": "neutral",
+      "note": "원인을 아직 모를 때 솔직하면서도 일이 진행 중이라는 느낌을 주는 표현이에요. look into는 '조사하다, 살펴보다'이고, why 뒤에는 평서문 어순(why the loss spikes)이 와요. 'I don't know.'로 끝내면 손을 놓은 것처럼 들리니 가설이나 다음 확인 계획을 붙이세요.",
+      "situation": "교수님이 정확도가 왜 떨어졌는지 물었는데 아직 원인을 찾지 못했을 때",
+      "examples": [
+        {
+          "text": "I'm still looking into why the loss spikes after epoch 10.",
+          "translation": "10 에폭 이후에 왜 손실이 튀는지는 아직 살펴보는 중이에요.",
+          "chunks": [
+            "I'm still",
+            "looking into",
+            "why the loss spikes",
+            "after epoch 10."
+          ]
+        },
+        {
+          "text": "I'm still looking into why the latency is higher on the new board.",
+          "translation": "새 보드에서 왜 지연 시간이 더 긴지는 아직 확인하는 중이에요."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "I'm still looking into why does the loss spike.",
+          "right": "I'm still looking into why the loss spikes.",
+          "why": "why 뒤에 오는 간접 의문문은 '주어 + 동사'의 평서문 어순이에요. does를 넣어 의문문 어순으로 쓰면 틀려요."
+        }
+      ]
+    },
+    {
+      "id": "en-a02-e05",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "As a sanity check",
+      "meaning": "기본 검증 차원에서",
+      "register": "neutral",
+      "note": "결과가 상식적으로 말이 되는지 간단히 확인하는 점검을 sanity check라고 해요. ML·하드웨어 연구에서 아주 흔하고, 'As a sanity check, I ~'처럼 무엇을 확인했는지 바로 이어 말해요. 'Just to sanity-check, ~'처럼 동사로도 쓰고, sanity는 [쌔너티]처럼 발음해요.",
+      "situation": "새 결과가 너무 좋게 나와서, 버그가 아닌지 기존 모델로 먼저 확인해 봤다고 말할 때",
+      "examples": [
+        {
+          "text": "As a sanity check, I reran the baseline with the old config.",
+          "translation": "기본 검증 차원에서 예전 설정으로 기준 모델을 다시 돌려 봤어요.",
+          "chunks": [
+            "As a sanity check,",
+            "I reran",
+            "the baseline",
+            "with the old config."
+          ]
+        },
+        {
+          "text": "As a sanity check, we tested the design on a tiny input first.",
+          "translation": "기본 검증으로 먼저 아주 작은 입력에서 설계를 테스트해 봤어요."
+        },
+        {
+          "text": "Did you run that as a sanity check, or is that the full experiment?",
+          "translation": "그거 기본 검증용으로 돌린 거예요, 아니면 본 실험이에요?"
+        }
+      ]
+    },
+    {
+      "id": "en-a02-e06",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "This is still preliminary, but ~",
+      "meaning": "아직 초기 결과이긴 한데요",
+      "register": "neutral",
+      "note": "확정되지 않은 결과를 공유하기 전에 듣는 사람의 기대치를 조절하는 서두예요. preliminary는 둘째 음절 LIM에 강세를 둬요. 'These are early results, but ~'도 같은 뜻이에요.",
+      "situation": "실험을 두 번밖에 못 돌렸지만 흥미로운 결과를 랩미팅에서 미리 공유하고 싶을 때",
+      "examples": [
+        {
+          "text": "This is still preliminary, but the gains look consistent.",
+          "translation": "아직 초기 결과이긴 한데, 성능 향상이 일관돼 보여요.",
+          "chunks": [
+            "This is still preliminary,",
+            "but the gains",
+            "look consistent."
+          ]
+        },
+        {
+          "text": "This is still preliminary, but I think we're onto something.",
+          "translation": "아직 초기 단계이긴 한데, 뭔가 제대로 찾은 것 같아요."
+        }
+      ]
+    },
+    {
+      "id": "en-a02-e07",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "The numbers look promising so far",
+      "meaning": "지금까지는 수치가 괜찮아 보여요",
+      "register": "neutral",
+      "note": "긍정적이지만 단정하지 않는 보고예요. so far(지금까지는)가 '아직 더 봐야 한다'는 신중함을 더해요. 더 조심스럽게는 'The early numbers look promising.'이라고 해요.",
+      "situation": "새 양자화 기법을 일부 데이터셋에서 돌려 봤더니 결과가 좋게 나왔을 때",
+      "examples": [
+        {
+          "text": "The numbers look promising so far, but I need more runs.",
+          "translation": "지금까지는 수치가 괜찮아 보이는데, 몇 번 더 돌려 봐야 해요.",
+          "chunks": [
+            "The numbers",
+            "look promising",
+            "so far,",
+            "but I need",
+            "more runs."
+          ]
+        },
+        {
+          "text": "We've only tested two datasets, but the numbers look promising so far.",
+          "translation": "데이터셋 두 개로만 테스트했지만, 지금까지는 수치가 괜찮아 보여요."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "The numbers look promising until now.",
+          "right": "The numbers look promising so far.",
+          "why": "'지금까지는'을 until now로 옮기기 쉽지만, until now는 '지금까지는 그랬는데 이제는 달라졌다'는 뜻을 품어요. 지금까지의 상태가 이어지고 있을 때는 so far를 써요."
+        },
+        {
+          "wrong": "I did many experiments but the result is not good.",
+          "right": "I ran a few more experiments, but the results aren't quite there yet.",
+          "why": "실험 보고에서는 run experiments가 가장 자연스럽고, 긍정문의 many는 딱딱하게 들려요. 결과는 보통 복수 results로 말하고, 'not good'이라고 단정하기보다 'aren't quite there yet'처럼 담담하게 표현해요."
+        }
+      ]
+    },
+    {
+      "id": "en-a02-e08",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "I haven't had a chance to ~",
+      "meaning": "아직 ~할 틈이 없었어요",
+      "register": "neutral",
+      "note": "못 한 일을 변명 없이 담백하게 말하는 표현이에요. 보통 문장 끝에 yet을 붙여 'I haven't had a chance to ~ yet.'이라고 하고, 언제 할지 한 줄 덧붙이면 더 좋아요.",
+      "situation": "교수님이 지난주에 부탁한 실험을 했는지 물었는데 아직 못 했을 때",
+      "examples": [
+        {
+          "text": "I haven't had a chance to run the ablation yet.",
+          "translation": "아직 어블레이션 실험을 돌릴 틈이 없었어요.",
+          "chunks": [
+            "I haven't had",
+            "a chance",
+            "to run the ablation",
+            "yet."
+          ]
+        },
+        {
+          "text": "I haven't had a chance to look at your comments yet, but I will today.",
+          "translation": "아직 코멘트를 볼 틈이 없었는데, 오늘 볼게요."
+        }
+      ]
+    },
+    {
+      "id": "en-a02-e09",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "My next step is to ~",
+      "meaning": "다음 단계로는 ~하려고 해요",
+      "register": "neutral",
+      "note": "보고를 구체적인 계획으로 마무리하는 틀이에요. '최선을 다하겠습니다' 같은 다짐 대신 실험 이름, 설정, 날짜를 넣어 말해요. 'Next, I'm planning to ~'도 비슷해요.",
+      "situation": "랩미팅 보고 끝에 다음 주에 무엇을 할지 말할 때",
+      "examples": [
+        {
+          "text": "My next step is to rerun the baseline with a larger batch size.",
+          "translation": "다음 단계로는 배치 크기를 키워서 기준 모델을 다시 돌려 보려고 해요.",
+          "chunks": [
+            "My next step",
+            "is to rerun",
+            "the baseline",
+            "with a larger batch size."
+          ]
+        },
+        {
+          "text": "My next step is to profile the memory usage on the board by Friday.",
+          "translation": "다음 단계로는 금요일까지 보드에서 메모리 사용량을 프로파일링해 보려고 해요."
+        },
+        {
+          "text": "My next step is to compare it against two more baselines.",
+          "translation": "다음 단계로는 기준 모델 두 개와 더 비교해 보려고 해요."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Next week, I will try my best.",
+          "right": "My next step is to rerun the baseline with a larger batch size.",
+          "why": "'최선을 다하겠다'는 의지 표명일 뿐 보고가 아니니, 다음에 할 구체적인 실험을 말해요."
+        }
+      ]
+    },
+    {
+      "id": "en-a02-e10",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "I'd love to get your thoughts on ~",
+      "meaning": "~에 대해 의견을 듣고 싶어요",
+      "register": "neutral",
+      "note": "교수나 동료에게 피드백을 청하는 자연스러운 표현이에요. 무엇에 대한 의견인지(on the loss function, on whether to ~) 구체적으로 붙이면 답을 얻기 쉬워요. 'I'd appreciate your input on ~'도 비슷해요.",
+      "situation": "다음 실험 방향을 두 가지 중에서 고민하다가 교수님 의견을 구하고 싶을 때",
+      "examples": [
+        {
+          "text": "I'd love to get your thoughts on the new loss function.",
+          "translation": "새 손실 함수에 대해 의견을 듣고 싶어요.",
+          "chunks": [
+            "I'd love to",
+            "get your thoughts",
+            "on the new loss function."
+          ]
+        },
+        {
+          "text": "I'd love to get your thoughts on whether we should switch datasets.",
+          "translation": "데이터셋을 바꿔야 할지에 대해 의견을 듣고 싶어요."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Please give me feedback.",
+          "right": "I'd love to get your thoughts on this.",
+          "why": "please가 있어도 명령문이라 교수님께는 지시처럼 들릴 수 있으니, 의견을 '듣고 싶다'고 부탁해요."
+        }
+      ]
+    },
+    {
+      "id": "en-a02-e11",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Does anyone have experience with ~",
+      "meaning": "혹시 ~ 써 보신 분 있나요?",
+      "register": "neutral",
+      "note": "랩 동료들에게 특정 툴·장비·라이브러리에 대해 도움을 구할 때 써요. 이름을 구체적으로 넣어 묻고, 'I'm trying to ~'로 무엇을 하려는지 한 줄 붙이면 답을 얻기 쉬워요.",
+      "situation": "새로 받은 FPGA 보드의 디버깅 툴을 처음 쓰는데, 연구실에 써 본 사람이 있는지 묻고 싶을 때",
+      "examples": [
+        {
+          "text": "Does anyone have experience with Vivado's timing reports?",
+          "translation": "혹시 Vivado 타이밍 리포트 다뤄 보신 분 있나요?",
+          "chunks": [
+            "Does anyone",
+            "have experience",
+            "with Vivado's timing reports?"
+          ]
+        },
+        {
+          "text": "Does anyone have experience with mixed-precision training on older GPUs?",
+          "translation": "혹시 구형 GPU에서 혼합 정밀도 학습 해 보신 분 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-a02-e12",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "I'm a bit stuck on ~",
+      "meaning": "~에서 좀 막혀 있어요",
+      "register": "neutral",
+      "note": "막힌 부분을 부담 없이 털어놓는 표현이에요. a bit이 '조금'이라는 완충 역할을 해요. '(문제)에서 막히다'는 stuck on이고, stuck in은 장소에 갇혔을 때(stuck in traffic) 써요. 이미 시도해 본 것을 함께 말하면 도움을 빨리 받아요.",
+      "situation": "1:1 미팅에서 일주일째 해결하지 못한 타이밍 문제를 지도교수님께 털어놓을 때",
+      "examples": [
+        {
+          "text": "I'm a bit stuck on the timing closure for the accelerator.",
+          "translation": "가속기 타이밍 클로저에서 좀 막혀 있어요.",
+          "chunks": [
+            "I'm a bit stuck",
+            "on the timing closure",
+            "for the accelerator."
+          ]
+        },
+        {
+          "text": "I'm a bit stuck on how to batch the variable-length inputs.",
+          "translation": "길이가 제각각인 입력을 어떻게 배치로 묶을지에서 좀 막혀 있어요."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "I'm a bit stuck in the timing closure.",
+          "right": "I'm a bit stuck on the timing closure.",
+          "why": "'(문제)에서 막히다'는 stuck on이에요. stuck in은 'stuck in traffic'처럼 장소나 상황에 갇혔을 때 써요."
+        }
+      ]
+    },
+    {
+      "id": "en-a02-w01",
+      "lang": "en",
+      "kind": "word",
+      "text": "baseline",
+      "pos": "명사",
+      "meaning": "비교 기준이 되는 모델·방법",
+      "note": "새 방법의 성능을 비교하는 기준 모델이나 방법이에요. 'compare against the baseline', 'a strong baseline'(만만치 않은 기준 모델), 'beat the baseline'처럼 써요.",
+      "examples": [
+        {
+          "text": "We're still about one point below the baseline.",
+          "translation": "아직 기준 모델보다 1포인트 정도 낮아요.",
+          "chunks": [
+            "We're still",
+            "about one point",
+            "below the baseline."
+          ]
+        },
+        {
+          "text": "Let's add a stronger baseline before we submit.",
+          "translation": "제출하기 전에 더 강한 기준 모델을 추가하죠."
+        }
+      ]
+    },
+    {
+      "id": "en-a02-w02",
+      "lang": "en",
+      "kind": "word",
+      "text": "ablation",
+      "pos": "명사",
+      "meaning": "구성 요소를 하나씩 빼서 효과를 보는 실험",
+      "note": "모델이나 시스템의 구성 요소를 하나씩 빼 보며 각 요소의 기여도를 확인하는 실험이에요. 'an ablation study', 'run an ablation on ~'처럼 써요. 리뷰어가 가장 자주 요구하는 실험 중 하나예요.",
+      "examples": [
+        {
+          "text": "We need an ablation to show that each module actually helps.",
+          "translation": "각 모듈이 실제로 도움이 된다는 걸 보여 주려면 어블레이션이 필요해요.",
+          "chunks": [
+            "We need an ablation",
+            "to show that",
+            "each module",
+            "actually helps."
+          ]
+        },
+        {
+          "text": "The ablation shows that the attention layer matters most.",
+          "translation": "어블레이션 결과, 어텐션 층이 가장 중요하다는 게 드러났어요."
+        }
+      ]
+    },
+    {
+      "id": "en-a02-w03",
+      "lang": "en",
+      "kind": "word",
+      "text": "convergence",
+      "pos": "명사",
+      "meaning": "(학습의) 수렴",
+      "note": "학습이 진행되며 손실 값이 일정한 수준으로 안정되는 것을 말해요. 'faster convergence', 'convergence issues'처럼 쓰고, 동사는 converge예요(The loss converges after 50 epochs).",
+      "examples": [
+        {
+          "text": "The new optimizer gives us faster convergence.",
+          "translation": "새 옵티마이저 덕분에 수렴이 더 빨라요.",
+          "chunks": [
+            "The new optimizer",
+            "gives us",
+            "faster convergence."
+          ]
+        },
+        {
+          "text": "We had some convergence issues with the larger learning rate.",
+          "translation": "학습률을 크게 잡았더니 수렴 문제가 좀 있었어요."
+        }
+      ]
+    },
+    {
+      "id": "en-a02-w04",
+      "lang": "en",
+      "kind": "word",
+      "text": "bottleneck",
+      "pos": "명사",
+      "meaning": "병목",
+      "note": "전체 속도나 성능을 제한하는 가장 느린 부분이에요. 'the main bottleneck', 'a memory bottleneck', 'remove the bottleneck'처럼 써요. 일정이나 업무 흐름의 병목을 말할 때도 써요.",
+      "examples": [
+        {
+          "text": "Data loading turned out to be the real bottleneck.",
+          "translation": "알고 보니 진짜 병목은 데이터 로딩이었어요.",
+          "chunks": [
+            "Data loading",
+            "turned out to be",
+            "the real bottleneck."
+          ]
+        },
+        {
+          "text": "Memory bandwidth is the main bottleneck on this chip.",
+          "translation": "이 칩에서는 메모리 대역폭이 주된 병목이에요."
+        }
+      ]
+    },
+    {
+      "id": "en-a02-w05",
+      "lang": "en",
+      "kind": "word",
+      "text": "hyperparameter sweep",
+      "pos": "명사",
+      "meaning": "하이퍼파라미터 탐색",
+      "note": "학습률, 배치 크기 같은 하이퍼파라미터를 여러 값으로 바꿔 가며 체계적으로 돌려 보는 실험이에요. 'run a hyperparameter sweep', 'a sweep over learning rates'처럼 써요.",
+      "examples": [
+        {
+          "text": "I'm running a hyperparameter sweep over the weekend.",
+          "translation": "주말 동안 하이퍼파라미터 탐색을 돌릴 거예요.",
+          "chunks": [
+            "I'm running",
+            "a hyperparameter sweep",
+            "over the weekend."
+          ]
+        },
+        {
+          "text": "A small hyperparameter sweep might fix the convergence problem.",
+          "translation": "하이퍼파라미터를 조금만 탐색해 봐도 수렴 문제가 해결될 수 있어요."
+        }
+      ]
+    },
+    {
+      "id": "en-a02-w06",
+      "lang": "en",
+      "kind": "word",
+      "text": "troubleshoot",
+      "pos": "동사",
+      "meaning": "문제 원인을 찾아 해결하다",
+      "note": "문제의 원인을 하나씩 찾아 고치는 과정을 말해요. 'troubleshoot the setup', 'spend hours troubleshooting'처럼 쓰고, 명사형은 troubleshooting이에요.",
+      "examples": [
+        {
+          "text": "Can you help me troubleshoot the training script?",
+          "translation": "학습 스크립트 문제 좀 같이 봐 줄 수 있어요?",
+          "chunks": [
+            "Can you help me",
+            "troubleshoot",
+            "the training script?"
+          ]
+        },
+        {
+          "text": "I spent two days trying to troubleshoot the board's power issue.",
+          "translation": "보드 전원 문제를 해결하려고 이틀을 썼어요."
+        }
+      ]
+    },
+    {
+      "id": "en-a02-w07",
+      "lang": "en",
+      "kind": "word",
+      "text": "iterate",
+      "pos": "동사",
+      "meaning": "반복해서 개선하다",
+      "note": "만들고, 시험하고, 고치는 과정을 반복하며 개선하는 것을 말해요. 'iterate on the design'처럼 on과 함께 자주 써요. 명사 iteration은 '반복, (개선된) 버전'이에요.",
+      "examples": [
+        {
+          "text": "Let's iterate on the design after we get feedback.",
+          "translation": "피드백을 받은 뒤에 설계를 계속 다듬어 봐요.",
+          "chunks": [
+            "Let's iterate",
+            "on the design",
+            "after we get feedback."
+          ]
+        },
+        {
+          "text": "We can iterate quickly because each run takes only ten minutes.",
+          "translation": "한 번 돌리는 데 10분밖에 안 걸려서 빠르게 반복 개선할 수 있어요."
+        }
+      ]
+    },
+    {
+      "id": "en-a02-w08",
+      "lang": "en",
+      "kind": "word",
+      "text": "reproducibility",
+      "pos": "명사",
+      "meaning": "재현성",
+      "note": "같은 조건에서 실험하면 같은 결과가 다시 나오는지를 말해요. 'for reproducibility'(재현성을 위해), 'improve reproducibility'처럼 써요. 시드 고정과 코드 공개가 대표적인 방법이고, 형용사는 reproducible이에요.",
+      "examples": [
+        {
+          "text": "We fixed the random seeds for reproducibility.",
+          "translation": "재현성을 위해 랜덤 시드를 고정했어요.",
+          "chunks": [
+            "We fixed",
+            "the random seeds",
+            "for reproducibility."
+          ]
+        },
+        {
+          "text": "Reviewers care a lot about reproducibility these days.",
+          "translation": "요즘 리뷰어들은 재현성을 아주 중요하게 봐요."
+        }
+      ]
+    },
+    {
+      "id": "en-a02-w09",
+      "lang": "en",
+      "kind": "word",
+      "text": "workaround",
+      "pos": "명사",
+      "meaning": "임시 해결책, 우회 방법",
+      "note": "근본적인 해결은 아니지만 일단 문제를 피해 가는 방법이에요. 'a quick workaround', 'find a workaround for ~'처럼 써요. 띄어 쓴 동사구 work around(~을 피해 가다)와 구분하세요.",
+      "examples": [
+        {
+          "text": "For now, I found a workaround for the memory leak.",
+          "translation": "일단은 메모리 누수를 피해 가는 방법을 찾았어요.",
+          "chunks": [
+            "For now,",
+            "I found a workaround",
+            "for the memory leak."
+          ]
+        },
+        {
+          "text": "It's just a workaround, so we'll need a proper fix later.",
+          "translation": "임시방편일 뿐이라 나중에 제대로 고쳐야 해요."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "en-a02-g1",
+      "title": "랩미팅 보고 순서 — 결론부터 말하고 질문으로 끝내기",
+      "explanation": "영어권 랩미팅에서는 배경을 길게 설명하기보다 **결론을 먼저** 말해요. 이 순서만 지켜도 1~2분 안에 깔끔한 보고가 돼요.\n① 시작: **Quick update on where I am with ~**\n② 결론: **The main takeaway is that ~**\n③ 결과·문제: **The numbers look promising so far.** / **I ran into an issue with ~**\n④ 다음 단계: **My next step is to ~**\n⑤ 조언 요청: **I'd love to get your thoughts on ~**",
+      "examples": [
+        {
+          "text": "Quick update on where I am with the quantization work. The main takeaway is that 4-bit weights barely hurt accuracy.",
+          "translation": "양자화 작업 진행 상황 간단히 공유드릴게요. 핵심은 4비트 가중치를 써도 정확도가 거의 떨어지지 않는다는 점이에요."
+        },
+        {
+          "text": "My next step is to test it on the larger model. I'd love to get your thoughts on which dataset to use.",
+          "translation": "다음 단계로는 더 큰 모델에서 테스트해 보려고 해요. 어떤 데이터셋을 쓸지 의견을 듣고 싶어요."
+        }
+      ]
+    },
+    {
+      "id": "en-a02-g2",
+      "title": "확실한 정도에 맞춰 말하기 — 결과 보고의 강도 조절",
+      "explanation": "아직 확실하지 않은 결과를 단정적으로 말하면 나중에 곤란해져요. 확실한 정도에 맞춰 표현을 골라요.\n아직 초기 단계: **This is still preliminary, but ~**\n긍정적이지만 조심스럽게: **The numbers look promising so far.**\n간단한 검증을 거침: **As a sanity check, I ~** (무엇을 확인했는지 근거 제시)\n수치 변화는 **went up by 2%**, **dropped by 2%**처럼 자동사로 말해요. 'The accuracy is increased.'처럼 수동태로 쓰면 어색해요. 정확도처럼 이미 %인 값의 차이는 엄밀하게 **2 points**(2%p)라고도 해요.",
+      "examples": [
+        {
+          "text": "This is still preliminary, but the accuracy went up by 2%.",
+          "translation": "아직 초기 결과지만, 정확도가 2% 올랐어요."
+        },
+        {
+          "text": "As a sanity check, I ran it three times with different seeds.",
+          "translation": "기본 검증으로 시드를 바꿔 가며 세 번 돌려 봤어요."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "en-a02-l1",
+      "title": "보고 시작하고 핵심부터 말하기",
+      "newItems": [
+        "en-a02-e01",
+        "en-a02-e02",
+        "en-a02-e07",
+        "en-a02-w01",
+        "en-a02-w03"
+      ],
+      "grammar": [
+        "en-a02-g1"
+      ],
+      "exercises": [
+        "en-a02-x01",
+        "en-a02-x02",
+        "en-a02-x03"
+      ]
+    },
+    {
+      "id": "en-a02-l2",
+      "title": "초기 결과를 조심스럽게 말하기",
+      "newItems": [
+        "en-a02-e06",
+        "en-a02-e05",
+        "en-a02-w05",
+        "en-a02-w08",
+        "en-a02-w02"
+      ],
+      "grammar": [
+        "en-a02-g2"
+      ],
+      "exercises": [
+        "en-a02-x04",
+        "en-a02-x05",
+        "en-a02-x06"
+      ]
+    },
+    {
+      "id": "en-a02-l3",
+      "title": "문제 보고하고 원인 설명하기",
+      "newItems": [
+        "en-a02-e03",
+        "en-a02-e04",
+        "en-a02-e12",
+        "en-a02-w06",
+        "en-a02-w04",
+        "en-a02-w09"
+      ],
+      "exercises": [
+        "en-a02-x07",
+        "en-a02-x08",
+        "en-a02-x09",
+        "en-a02-x10"
+      ]
+    },
+    {
+      "id": "en-a02-l4",
+      "title": "다음 계획 말하고 도움 청하기",
+      "newItems": [
+        "en-a02-e08",
+        "en-a02-e09",
+        "en-a02-e10",
+        "en-a02-e11",
+        "en-a02-w07"
+      ],
+      "exercises": [
+        "en-a02-x11",
+        "en-a02-x12",
+        "en-a02-x13",
+        "en-a02-x14"
+      ]
+    },
+    {
+      "id": "en-a02-l5",
+      "title": "이야기: 기대에 못 미친 결과 보고하기",
+      "newItems": [],
+      "dialogue": "en-a02-d1"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "en-a02-d1",
+      "title": "주간 랩미팅: 기대에 못 미친 양자화 결과",
+      "setting": "주간 랩미팅. 4비트 양자화 모델의 정확도가 기준 모델보다 낮게 나와서, 원인 분석 계획과 함께 조언을 구해야 해요.",
+      "speakers": {
+        "prof": {
+          "name": "Harris 교수님",
+          "gender": "f"
+        },
+        "daniel": {
+          "name": "Daniel",
+          "gender": "m"
+        },
+        "me": {
+          "name": "나"
+        }
+      },
+      "lines": [
+        {
+          "speaker": "prof",
+          "text": "Okay, you're up next. How's the quantization work going?",
+          "translation": "좋아요, 다음 차례예요. 양자화 작업은 어떻게 돼 가요?"
+        },
+        {
+          "speaker": "me",
+          "text": "Quick update on where I am with the 4-bit models. The main takeaway is that we're still about two points below the baseline.",
+          "translation": "4비트 모델 진행 상황 간단히 공유드릴게요. 핵심은 아직 기준 모델보다 2포인트 정도 낮다는 점이에요."
+        },
+        {
+          "speaker": "prof",
+          "text": "Hmm. Is that consistent across all three datasets?",
+          "translation": "음. 세 데이터셋 모두에서 그래요?"
+        },
+        {
+          "speaker": "me",
+          "text": "On two of them, yes. As a sanity check, I reran the full-precision model, and it matches the paper.",
+          "translation": "두 개에서는 그래요. 기본 검증 차원에서 풀 프리시전 모델을 다시 돌려 봤는데, 논문 수치와 일치해요."
+        },
+        {
+          "speaker": "daniel",
+          "text": "So the gap is coming from the quantization itself.",
+          "translation": "그럼 차이는 양자화 자체에서 오는 거네요."
+        },
+        {
+          "speaker": "me",
+          "text": "That's my guess. I'm still looking into why the last few layers lose so much accuracy.",
+          "translation": "저도 그렇게 봐요. 마지막 몇 개 층에서 왜 정확도가 그렇게 많이 떨어지는지는 아직 살펴보는 중이에요."
+        },
+        {
+          "speaker": "daniel",
+          "text": "Have you tried keeping those layers at 8 bits? That worked for me last year.",
+          "translation": "그 층들만 8비트로 유지해 봤어요? 작년에 저는 그게 효과가 있었어요."
+        },
+        {
+          "speaker": "me",
+          "text": "No, I haven't had a chance to set that up yet. My next step is to rerun it with mixed precision and compare.",
+          "translation": "아니요, 아직 그걸 세팅해 볼 틈이 없었어요. 다음 단계로는 혼합 정밀도로 다시 돌려서 비교해 보려고 해요."
+        },
+        {
+          "speaker": "prof",
+          "text": "Makes sense. It's a cheap experiment, so I'd start there. Anything else?",
+          "translation": "그게 좋겠네요. 비용이 적게 드는 실험이니 거기서부터 시작하면 되겠어요. 다른 건요?"
+        },
+        {
+          "speaker": "me",
+          "text": "Just one thing. I'd love to get your thoughts on whether we need a third baseline.",
+          "translation": "하나만요. 기준 모델을 하나 더 넣어야 할지 의견을 듣고 싶어요."
+        },
+        {
+          "speaker": "prof",
+          "text": "Good question. Let's talk after the meeting. I have a couple of papers in mind.",
+          "translation": "좋은 질문이에요. 회의 끝나고 이야기해요. 생각해 둔 논문이 몇 편 있어요."
+        },
+        {
+          "speaker": "me",
+          "text": "Sounds good. Thank you!",
+          "translation": "좋아요. 감사합니다!"
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-a02-d1q1",
+          "type": "mcq",
+          "prompt": "4비트 모델의 현재 결과는 어떤가요?",
+          "choices": [
+            "기준 모델보다 약 2포인트 낮다",
+            "기준 모델보다 약 2포인트 높다",
+            "기준 모델과 거의 같다",
+            "아직 한 번도 돌려 보지 못했다"
+          ],
+          "answer": 0,
+          "itemIds": [
+            "en-a02-e02"
+          ],
+          "explanation": "'The main takeaway is that we're still about two points below the baseline.'이라고 결론부터 말했어요."
+        },
+        {
+          "id": "en-a02-d1q2",
+          "type": "listen",
+          "audio": [
+            "Have you tried keeping those layers at 8 bits? That worked for me last year."
+          ],
+          "question": "Daniel이 제안한 것은?",
+          "choices": [
+            "정확도가 떨어지는 층만 8비트로 유지해 보기",
+            "모든 층을 8비트로 바꾸기",
+            "데이터셋을 하나 더 추가하기",
+            "학습률을 낮춰 보기"
+          ],
+          "answer": 0,
+          "explanation": "keeping those layers at 8 bits는 정확도가 많이 떨어지는 마지막 몇 개 층만 8비트로 유지해 보라는 뜻이에요."
+        },
+        {
+          "id": "en-a02-d1q3",
+          "type": "respond",
+          "situation": "교수님이 다른 안건이 있는지 물어요. 기준 모델을 하나 더 넣어야 할지 의견을 구하고 싶어요.",
+          "line": "Makes sense. It's a cheap experiment, so I'd start there. Anything else?",
+          "choices": [
+            "Just one thing. I'd love to get your thoughts on whether we need a third baseline.",
+            "Please give me feedback about the baseline.",
+            "No. I will try my best.",
+            "Do you know the baseline?"
+          ],
+          "answer": 0,
+          "itemIds": [
+            "en-a02-e10"
+          ],
+          "explanation": "무엇에 대한 의견인지 밝히며 'I'd love to get your thoughts on ~'으로 부탁하면 자연스러워요. 'Please give me feedback'은 지시처럼 들리고, 'I will try my best'는 질문에 맞지 않는 다짐이며, 마지막 답은 교수님을 시험하는 것처럼 들려요."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-a02-x01",
+      "type": "respond",
+      "situation": "주간 랩미팅에서 교수님이 내 차례라며 가지치기(pruning) 실험이 어떻게 되고 있는지 물어요.",
+      "line": "Okay, you're up. Where are we with the pruning experiments?",
+      "choices": [
+        "Sure, quick update on where I am with them. The main takeaway is that we can prune 40% of the weights with almost no accuracy loss.",
+        "I did many experiments. The result is good.",
+        "Let me start with some background. Pruning has a long history in neural networks...",
+        "Wait, seriously? You want an update now?"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-a02-e01",
+        "en-a02-e02"
+      ],
+      "explanation": "결론을 먼저 말하는 게 랩미팅 보고의 핵심이에요. 'I did many experiments. The result is good.'은 정보가 없고 어색하며, 배경부터 늘어놓으면 핵심이 너무 늦게 나와요. 'Wait, seriously?'는 교수님의 질문에 놀라는 말이라 무례하게 들려요."
+    },
+    {
+      "id": "en-a02-x02",
+      "type": "fix",
+      "prompt": "랩미팅에서 정확도가 2% 올랐다고 보고하려고 해요. 가장 자연스러운 문장은?",
+      "wrong": "The accuracy is increased 2%.",
+      "choices": [
+        "The accuracy went up by 2%.",
+        "The accuracy was increased of 2%.",
+        "The accuracy increased to 2%."
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-a02-e02"
+      ],
+      "explanation": "'오르다'는 go up이나 increase를 자동사로 쓰면 되니 수동태가 필요 없고, 변화량은 by로 나타내요('The accuracy increased by 2%.'도 좋아요). 'was increased of 2%'는 수동태에 전치사까지 틀렸고, 'increased to 2%'는 정확도가 2%가 되었다는 뜻이라 의미가 완전히 달라요."
+    },
+    {
+      "id": "en-a02-x03",
+      "type": "fill",
+      "sentence": "Lowering the learning rate helped, but ___ is still slow.",
+      "translation": "학습률을 낮추니 도움은 됐지만, 수렴은 아직 느려요.",
+      "choices": [
+        "convergence",
+        "converge",
+        "convergent"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-a02-w03"
+      ],
+      "explanation": "주어 자리에는 명사 convergence(수렴)가 와요. converge는 동사(The loss converges), convergent는 형용사예요."
+    },
+    {
+      "id": "en-a02-x04",
+      "type": "build",
+      "prompt": "아직 초기 결과이긴 한데, 수치가 아직 기대만큼은 아니에요.",
+      "answer": [
+        "This is still preliminary,",
+        "but the numbers",
+        "aren't",
+        "quite there",
+        "yet."
+      ],
+      "distractors": [
+        "isn't",
+        "already."
+      ],
+      "itemIds": [
+        "en-a02-e06"
+      ],
+      "explanation": "'This is still preliminary, but ~'로 기대치를 먼저 낮추고, 아쉬운 결과는 'aren't quite there yet'(아직 목표 수준은 아니다)으로 담담하게 말해요. numbers가 복수라 aren't, 부정문의 '아직'은 yet이에요."
+    },
+    {
+      "id": "en-a02-x05",
+      "type": "respond",
+      "situation": "새 결과가 너무 좋게 나오자 선배가 버그 아니냐고 물어요. 이미 시드를 바꿔 세 번 다시 돌려 봤어요.",
+      "line": "A ten-point jump? That seems too good to be true.",
+      "choices": [
+        "I thought so too. As a sanity check, I reran it with three different seeds, and it holds up.",
+        "No, my code has no bugs. Trust me.",
+        "I don't know. Maybe it's a bug.",
+        "Yes, it is too good. Thank you!"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-a02-e05"
+      ],
+      "explanation": "의심을 인정하고 어떤 검증을 했는지 근거를 들어 담담하게 답하는 게 좋아요. 'Trust me'는 방어적으로 들리고, 'Maybe it's a bug.'는 아무 확인도 안 한 것처럼 들려요. 마지막 답은 칭찬으로 오해한 엉뚱한 대답이에요."
+    },
+    {
+      "id": "en-a02-x06",
+      "type": "mcq",
+      "prompt": "교수님이 'Can you run an ablation on the attention module?'이라고 했어요. 무엇을 하라는 뜻일까요?",
+      "choices": [
+        "어텐션 모듈을 빼고 돌려서 그 모듈의 효과를 확인하라",
+        "어텐션 모듈을 더 크게 키워 보라",
+        "어텐션 모듈의 속도만 따로 측정하라",
+        "어텐션 모듈을 다른 데이터셋으로 옮겨 보라"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-a02-w02"
+      ],
+      "explanation": "ablation은 구성 요소를 하나씩 빼 보며 각 요소의 기여도를 확인하는 실험이에요. 'run an ablation on ~'은 '~을 빼고 돌려서 효과를 확인하다'라는 뜻이에요."
+    },
+    {
+      "id": "en-a02-x07",
+      "type": "build",
+      "prompt": "왜 정확도가 이렇게 많이 떨어지는지는 아직 살펴보는 중이에요.",
+      "answer": [
+        "I'm still looking into",
+        "why",
+        "the accuracy",
+        "drops",
+        "so much."
+      ],
+      "distractors": [
+        "does",
+        "drop"
+      ],
+      "itemIds": [
+        "en-a02-e04"
+      ],
+      "explanation": "why 뒤에 오는 간접 의문문은 '주어 + 동사'의 평서문 어순이에요. 'why does the accuracy drop'처럼 의문문 어순을 쓰면 틀려요."
+    },
+    {
+      "id": "en-a02-x08",
+      "type": "fill",
+      "sentence": "I'm a bit stuck ___ this bug. Could someone take a look?",
+      "translation": "이 버그에서 좀 막혀 있어요. 누가 좀 봐 주실 수 있을까요?",
+      "choices": [
+        "on",
+        "in",
+        "to"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-a02-e12"
+      ],
+      "explanation": "'(문제)에서 막히다'는 stuck on이에요. stuck in은 장소나 상황에 갇혔을 때(stuck in traffic), stuck to는 '~에 달라붙은'이라는 뜻이에요."
+    },
+    {
+      "id": "en-a02-x09",
+      "type": "fix",
+      "prompt": "데이터 로더에서 문제가 생겼다고 보고하려고 해요. 가장 자연스러운 문장은?",
+      "wrong": "I had a trouble in the data loader.",
+      "choices": [
+        "I ran into an issue with the data loader.",
+        "I ran into a trouble with the data loader.",
+        "I ran an issue with the data loader."
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-a02-e03"
+      ],
+      "explanation": "'문제에 부딪히다'는 run into an issue예요. trouble은 셀 수 없는 명사라 a trouble이라고 하지 않고, into를 빼고 ran an issue라고 하면 '이슈를 실행했다'처럼 엉뚱한 뜻이 돼요."
+    },
+    {
+      "id": "en-a02-x10",
+      "type": "respond",
+      "situation": "1:1 미팅에서 교수님이 메모리 누수 문제가 해결됐는지 물어요. 근본 원인은 못 찾았지만 일단 피해 가는 방법은 찾았어요.",
+      "line": "Did you manage to fix that memory leak?",
+      "choices": [
+        "Not completely. I found a workaround for now, but I'm still looking into the root cause.",
+        "Yes, it's perfectly fixed forever.",
+        "No, sorry, sorry. It's all my fault.",
+        "I'm stuck in it."
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-a02-w09"
+      ],
+      "explanation": "완전히 해결되지 않았다면 임시 해결책(workaround)을 찾았다는 것과 근본 원인을 계속 살펴보고 있다는 것을 함께 말하는 게 정확한 보고예요. 'perfectly fixed forever'는 과장이고, 사과만 반복하면 상황 설명이 빠져요. 'stuck in it'은 전치사가 틀렸어요(stuck on)."
+    },
+    {
+      "id": "en-a02-x11",
+      "type": "fix",
+      "prompt": "랩미팅 보고를 마무리하며 다음 계획을 말하려고 해요. 가장 좋은 문장은?",
+      "wrong": "Next week, I will try my best.",
+      "choices": [
+        "My next step is to retrain with a smaller learning rate.",
+        "My next step is retrain with a smaller learning rate.",
+        "My next step will try a smaller learning rate."
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-a02-e09"
+      ],
+      "explanation": "'최선을 다하겠다'는 다짐일 뿐 보고가 되지 않아요. 'My next step is to + 동사원형'으로 구체적인 실험을 말해요. to를 빼면(is retrain) 문법이 틀리고, 'My next step will try ~'는 '단계'가 무언가를 시도하는 셈이라 말이 안 돼요."
+    },
+    {
+      "id": "en-a02-x12",
+      "type": "mcq",
+      "prompt": "처음 연락하는 다른 학교 교수님께 논문 초안에 대한 의견을 부탁하는 이메일이에요. 랩미팅에서 쓰는 'I'd love to get your thoughts on the draft.'보다 격식을 갖춘, 이 상황에 가장 알맞은 표현은?",
+      "choices": [
+        "I would greatly appreciate any feedback you might have on the draft.",
+        "Any thoughts on the draft?",
+        "Let me know what you think of the draft!",
+        "Give me your feedback on the draft, please."
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-a02-e10"
+      ],
+      "explanation": "처음 연락하는 교수님께는 would와 appreciate를 쓴 'I would greatly appreciate any feedback ~'이 가장 격식 있어요. 'I'd love to get your thoughts on ~'은 랩미팅이나 아는 교수님께 말할 때 알맞은 neutral 표현이고, 'Any thoughts?'와 'Let me know what you think!'는 동료끼리 쓰는 가벼운 말이에요. 'Give me ~, please.'는 please가 있어도 명령문이라 공손하게 들리지 않아요."
+    },
+    {
+      "id": "en-a02-x13",
+      "type": "listen",
+      "audio": [
+        "I haven't had a chance to run the ablation yet, but my next step is to finish it by Thursday."
+      ],
+      "question": "말한 사람의 상황으로 알맞은 것은?",
+      "choices": [
+        "어블레이션을 아직 못 했고, 목요일까지 끝낼 계획이다",
+        "어블레이션을 이미 끝냈고, 목요일에 발표한다",
+        "어블레이션은 필요 없다고 생각한다",
+        "목요일까지 휴가라서 실험을 못 한다"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-a02-e08",
+        "en-a02-e09"
+      ],
+      "explanation": "'I haven't had a chance to ~ yet'은 '아직 ~할 틈이 없었다', 'My next step is to ~'는 '다음에 ~할 계획이다'라는 뜻이에요."
+    },
+    {
+      "id": "en-a02-x14",
+      "type": "fill",
+      "sentence": "Does anyone have experience ___ this oscilloscope? I can't get the trigger to work.",
+      "translation": "혹시 이 오실로스코프 써 보신 분 있나요? 트리거가 제대로 안 잡혀서요.",
+      "choices": [
+        "with",
+        "about",
+        "for"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-a02-e11"
+      ],
+      "explanation": "'(장비·툴)을 다뤄 본 경험'은 experience with ~예요. about이나 for는 쓰지 않아요. 분야를 말할 때는 experience in signal processing처럼 in도 써요."
+    }
+  ],
+  "roleplay": {
+    "title": "지도교수님께 1분 진행 상황 보고하기",
+    "scenario": "지도교수님(Claude)과의 주간 1:1 미팅이에요. 내 실제 연구(또는 가상의 FPGA 가속기 프로젝트)의 이번 주 진행 상황을 1분 분량으로 보고해요. 일부 결과는 괜찮지만 한 가지 문제에서 막혀 있고, 다음 달 학회 마감 전에 어떤 실험을 먼저 할지 조언이 필요해요. 교수님은 보고를 들은 뒤 날카로운 후속 질문 2~3개를 던지고, 끝나면 보고 구조(결론 먼저 → 문제 → 다음 단계)와 표현을 평가해 줘요.",
+    "myRole": "주간 미팅에서 진행 상황을 보고하는 대학원생 연구자",
+    "aiRole": "꼼꼼하고 질문이 날카로운 지도교수",
+    "goals": [
+      "Quick update로 시작해 핵심 결론을 먼저 한 문장으로 말하기",
+      "막힌 문제와 아직 모르는 부분을 솔직하게 말하고, 이미 시도한 것 설명하기",
+      "구체적인 다음 단계를 말하고 교수님 의견 구하기"
+    ],
+    "targetExpressions": [
+      "Quick update on where I am with ~",
+      "The main takeaway is that ~",
+      "I'm a bit stuck on ~",
+      "My next step is to ~",
+      "I'd love to get your thoughts on ~"
+    ]
+  },
+  "writing": {
+    "title": "슬랙으로 주간 진행 상황 보고하기",
+    "task": "연구실 슬랙 채널에 올릴 이번 주 진행 상황 메시지를 영어로 써 보세요. 읽는 사람은 지도교수님과 연구실 동료들이고, 길이는 80~150단어(100단어 안팎)예요. '핵심 요약 → 결과 → 막힌 점 → 다음 단계 → 조언 요청' 순서를 지켜요.",
+    "tips": [
+      "첫 줄은 'Quick update on where I am with ~'로 열고, 바로 'The main takeaway is that ~'로 결론을 말해요.",
+      "막힌 점은 'I ran into an issue with ~'나 'I'm a bit stuck on ~'으로 담담하게 쓰고, 이미 시도한 것을 한 줄 덧붙여요.",
+      "'My next step is to ~'로 구체적인 실험과 날짜를 쓰고, 'I'd love to get your thoughts on ~'으로 마무리해요."
+    ]
+  }
+}

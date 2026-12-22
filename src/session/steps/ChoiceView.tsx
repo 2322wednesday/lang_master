@@ -1,0 +1,136 @@
+// Multiple choice, every ChoiceStep mode: meaning / reverse / listen / fill / respond / fix /
+// kana-read / kana-listen / kanji-read / story / test (+ situation, passage, quote, ___ sentence, translation).
+import { useState, type ReactNode } from 'react';
+import type { Dialogue } from '../../types/content';
+import type { ChoiceStep, TextLang } from '../../engine/types';
+import { detectLang } from '../../engine/build';
+import { gradeChoice } from '../../engine/grade';
+import { plain } from '../../lib/ruby';
+import { TargetText } from '../../components/ui';
+import { Icon } from '../../components/Icon';
+import { ActionBar } from '../ActionBar';
+import { AudioPair, useAutoplay } from '../audio';
+import type { GradedViewProps } from '../types';
+import { Cloze, DialogueRecall, Instruction, ListenPrompt, TargetPrompt, TextIn, Transcript } from './parts';
+
+export function ChoiceView({
+  step,
+  revealed,
+  exam,
+  autoplay,
+  onPlay,
+  onAutoplay,
+  onSubmit,
+  dialogue,
+}: GradedViewProps<ChoiceStep> & { dialogue?: Dialogue }) {
+  const [picked, setPicked] = useState<number | null>(null);
+  const lang = step.lang;
+  const audio = step.audio?.filter((a) => a.trim()) ?? [];
+  useAutoplay(audio, lang, autoplay, onPlay, onAutoplay);
+
+  const promptLang: TextLang = step.promptLang ?? (step.prompt ? detectLang(step.prompt) : 'ko');
+  const hidden = !!step.hidePromptUntilAnswered && !revealed;
+  // the audio is separate listening material (authored listening, Korean question) rather than the prompt read aloud
+  const material = audio.length > 0 && !step.hidePromptUntilAnswered && (!!step.transcript?.length || promptLang === 'ko' || !step.prompt);
+  const correct = step.choices[step.answer];
+  const grid = step.choices.length >= 3 && step.choices.every((c) => [...plain(c.text)].length <= 4);
+  const bigGlyphs = grid && step.choices.every((c) => c.lang === 'ja' && [...plain(c.text)].length <= 2);
+
+  const submit = () => {
+    if (picked == null || revealed) return;
+    const g = gradeChoice(step, picked);
+    const c = step.choices[picked];
+    onSubmit({
+      correct: g.correct,
+      given: plain(g.given),
+      expected: plain(g.expected),
+      confusedWith: !g.correct && c?.itemId && !step.itemIds.includes(c.itemId) ? c.itemId : undefined,
+    });
+  };
+
+  let prompt: ReactNode = null;
+  if (hidden) prompt = <ListenPrompt lines={audio} lang={lang} onPlay={onPlay} caption="잘 듣고 골라 보세요" />;
+  else if (step.prompt) {
+    if (promptLang === 'ko') prompt = <p className="ss-ko-prompt">{step.prompt}</p>;
+    else if (step.mode === 'respond')
+      prompt = (
+        <div className="ss-bubble-row">
+          <div className="ss-bubble">
+            <TargetText text={step.prompt} lang={promptLang} />
+          </div>
+          {audio.length > 0 && <AudioPair lines={audio} lang={lang} onPlay={onPlay} />}
+        </div>
+      );
+    else prompt = <TargetPrompt text={step.prompt} lang={promptLang} audio={material ? undefined : audio} onPlay={onPlay} />;
+  }
+
+  // preview of the picked option inside the blank; the correct one once answered
+  let blank: ReactNode = undefined;
+  if (step.sentence) {
+    if (revealed && correct) blank = <TextIn text={correct.text} lang={correct.lang} className="ss-blank-fill ok" />;
+    else if (picked != null) blank = <TextIn text={step.choices[picked].text} lang={step.choices[picked].lang} className="ss-blank-fill" />;
+  }
+
+  return (
+    <div className="step">
+      <div className="step-body">
+        <Instruction text={step.instruction} />
+        {step.situation && (
+          <div className="ss-situation">
+            <Icon name="info" size={18} />
+            <span>{step.situation}</span>
+          </div>
+        )}
+        {step.passage && (
+          <div className="ss-passage">
+            <TargetText text={step.passage} lang={lang} />
+          </div>
+        )}
+        {dialogue && step.mode === 'story' && <DialogueRecall dialogue={dialogue} lang={lang} />}
+        {material && <ListenPrompt lines={audio} lang={lang} onPlay={onPlay} />}
+        {prompt}
+        {step.quote && (
+          <blockquote className="ss-quote">
+            <TargetText text={step.quote} lang={lang} />
+          </blockquote>
+        )}
+        {step.sentence && (
+          <Cloze sentence={step.sentence} lang={lang}>
+            {blank}
+          </Cloze>
+        )}
+        {step.translation && !hidden && <p className="ss-translation">{step.translation}</p>}
+        {revealed && material && step.transcript?.length ? <Transcript lines={step.transcript} lang={lang} /> : null}
+
+        <div className={`ss-choices ${grid ? 'grid' : ''} ${bigGlyphs ? 'glyphs' : ''}`} role="group" aria-label="선택지">
+          {step.choices.map((c, i) => {
+            const isAnswer = i === step.answer;
+            const state = revealed ? (isAnswer ? 'ok' : i === picked ? 'bad' : 'dim') : picked === i ? 'sel' : '';
+            return (
+              <button
+                key={i}
+                type="button"
+                className={`choice ss-choice ${state}`}
+                aria-pressed={picked === i}
+                disabled={revealed}
+                onClick={() => setPicked(i)}
+              >
+                {!grid && <span className="key">{i + 1}</span>}
+                <TextIn text={c.text} lang={c.lang} className="ss-choice-text" />
+                {revealed && isAnswer && <Icon name="checkCircle" size={22} title="정답" />}
+                {revealed && !isAnswer && i === picked && <Icon name="xCircle" size={22} title="내가 고른 답" />}
+              </button>
+            );
+          })}
+        </div>
+      </div>
+      {!revealed && (
+        <ActionBar>
+          <button type="button" className={`btn block ${lang}`} disabled={picked == null} onClick={submit}>
+            {exam ? '다음' : '확인'}
+          </button>
+        </ActionBar>
+      )}
+    </div>
+  );
+}

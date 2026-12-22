@@ -1,0 +1,1273 @@
+/* learn screens — see docs/SPEC.md */
+
+/* Language accent variables used by the path, unit and kana screens. */
+.lp,
+.un,
+.kn {
+  /* Korean wraps between words, not in the middle of one */
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  --lc: var(--ja);
+  --lc-ink: var(--ja-ink);
+  --lc-soft: var(--ja-soft);
+  --lc-fill: var(--ja-fill);
+  --lc-edge: var(--ja-edge);
+}
+.lp [lang='ja'],
+.un [lang='ja'],
+.kn [lang='ja'] {
+  word-break: normal; /* Japanese has no spaces: allow the usual breaks */
+}
+.lp.en,
+.un.en {
+  --lc: var(--en);
+  --lc-ink: var(--en-ink);
+  --lc-soft: var(--en-soft);
+  --lc-fill: var(--en-fill);
+  --lc-edge: var(--en-edge);
+}
+
+/* Shared components (e.g. AskClaudeLink) render unsized icons inside .btn: keep them icon-sized. */
+.lp .btn > svg:not([width]),
+.un .btn > svg:not([width]),
+.kn .btn > svg:not([width]) {
+  flex: none;
+  width: 20px;
+  height: 20px;
+}
+
+/* ================================================================ Path (#/learn/:lang) — screens/Path.tsx, home/PathParts.tsx
+   Class prefix: .lp- */
+.lp {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-top: 4px;
+}
+.lp-head {
+  padding: 10px 2px 0;
+}
+.lp-h1 {
+  font-size: 27px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+}
+.lp-h1::after {
+  content: '';
+  display: block;
+  width: 36px;
+  height: 4px;
+  margin-top: 8px;
+  border-radius: 4px;
+  background: var(--lc);
+}
+.lp-sub {
+  margin-top: 8px;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+.lp-overall {
+  margin-top: 2px;
+  font-size: 13.5px;
+  color: var(--ink-2);
+}
+.lp-overall b {
+  color: var(--lc-ink);
+}
+.lp-chips {
+  margin: 0 -2px;
+}
+
+/* feature card (가나 / 단어장) */
+.lp-feature {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  border: 1px solid color-mix(in srgb, var(--lc) 28%, var(--line));
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, var(--lc-soft), var(--card) 72%);
+  box-shadow: var(--shadow);
+  transition: transform 0.08s ease;
+}
+.lp-feature:active {
+  transform: scale(0.985);
+}
+.lp-feature > svg {
+  flex: none;
+  color: var(--ink-3);
+}
+.lp-feature-glyph {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 17px;
+  background: var(--lc-fill);
+  color: #fff;
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1;
+  box-shadow: 0 4px 0 var(--lc-edge);
+}
+.lp-feature-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+.lp-feature-title {
+  font-size: 17px;
+  font-weight: 800;
+}
+.lp-feature-sub {
+  font-size: 13px;
+  color: var(--ink-2);
+}
+.lp-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.lp-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+.lp-stat-label {
+  overflow: hidden;
+  font-size: 12.5px;
+  color: var(--ink-2);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-variant-numeric: tabular-nums;
+}
+.lp-stat-label b {
+  color: var(--ink);
+}
+
+/* sections */
+.lp-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.lp-section-head {
+  padding: 12px 2px 2px;
+}
+.lp-section-title {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+.lp-section-count {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+.lp-section-desc {
+  margin-top: 2px;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+
+/* the track: dot + card per node, connected by a line */
+.lp-track {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.lp-node {
+  position: relative;
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  align-items: start;
+  gap: 12px;
+}
+.lp-node:not(:last-child)::before {
+  content: '';
+  position: absolute;
+  top: 54px;
+  bottom: -22px;
+  left: 20.5px;
+  width: 3px;
+  border-radius: 2px;
+  background: var(--line);
+}
+.lp-node.done:not(:last-child)::before,
+.lp-node.cp.passed:not(:last-child)::before {
+  background: color-mix(in srgb, var(--lc) 55%, var(--line));
+}
+.lp-dot {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-top: 10px;
+  border: 3px solid var(--line-2);
+  border-radius: 50%;
+  background: var(--card);
+  color: var(--ink-3);
+  font-size: 16px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+.lp-node.done .lp-dot {
+  border-color: var(--lc-fill);
+  background: var(--lc-fill);
+  color: #fff;
+}
+.lp-node.active .lp-dot,
+.lp-node.current .lp-dot {
+  border-color: var(--lc);
+  background: var(--lc-soft);
+  color: var(--lc-ink);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--lc) 16%, transparent);
+}
+.lp-node.locked .lp-dot {
+  background: var(--surface);
+}
+.lp-node.pending .lp-dot {
+  border-style: dashed;
+  background: var(--surface);
+}
+.lp-node.cp .lp-dot {
+  border-radius: 14px;
+}
+.lp-node.cp.available .lp-dot {
+  border-color: var(--gold);
+  background: color-mix(in srgb, var(--gold) 18%, var(--card));
+  color: color-mix(in srgb, var(--gold) 60%, var(--ink));
+}
+.lp-node.cp.passed .lp-dot {
+  border-color: var(--ok-fill);
+  background: var(--ok-fill);
+  color: #fff;
+}
+
+.lp-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
+.lp-node.current .lp-card {
+  border: 2px solid var(--lc);
+  padding: 13px;
+  box-shadow: 0 6px 20px color-mix(in srgb, var(--lc) 16%, transparent);
+}
+.lp-node.locked .lp-card,
+.lp-node.pending .lp-card {
+  border-color: transparent;
+  background: var(--surface);
+  box-shadow: none;
+}
+.lp-node.cp .lp-card {
+  border-style: dashed;
+  border-color: color-mix(in srgb, var(--gold) 55%, var(--line));
+}
+.lp-node.cp.locked .lp-card {
+  border-color: var(--line-2);
+  background: var(--surface);
+}
+.lp-node.cp.passed .lp-card {
+  border-style: solid;
+  border-color: color-mix(in srgb, var(--ok) 40%, var(--line));
+}
+.lp-card-main {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+a.lp-card-main:active {
+  opacity: 0.7;
+}
+.lp-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  min-height: 24px;
+  font-size: 13px;
+}
+.lp-top .pill {
+  padding: 1px 8px;
+  font-size: 12px;
+}
+.lp-num {
+  font-weight: 800;
+  color: var(--lc-ink);
+}
+.lp-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink-3);
+}
+.lp-status.done {
+  color: var(--ok-ink);
+}
+.lp-status.active,
+.lp-status.available {
+  color: var(--lc-ink);
+}
+.lp-title {
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+.lp-node.locked .lp-title,
+.lp-node.pending .lp-title {
+  color: var(--ink-2);
+}
+.lp-cando {
+  overflow: hidden;
+  font-size: 14px;
+  color: var(--ink-2);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.lp-prog {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 6px;
+  font-size: 12.5px;
+  font-weight: 650;
+  color: var(--ink-2);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.lp-prog .progress {
+  flex: 1;
+}
+.lp-lock-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 4px;
+  font-size: 13px;
+  font-weight: 650;
+  color: var(--ink-2);
+}
+.lp-go {
+  min-height: 48px;
+}
+
+/* ================================================================ lesson rows (unit lessons, kana lessons) — .ls- */
+.ls-list {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: var(--shadow);
+  list-style: none;
+}
+.ls-list > li + li {
+  border-top: 1px solid var(--line);
+}
+.ls-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 62px;
+  padding: 11px 14px;
+}
+a.ls-row:active {
+  background: var(--surface);
+}
+.ls-no {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--ink-2);
+  font-size: 14px;
+  font-weight: 800;
+}
+.ls-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+.ls-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-weight: 750;
+  line-height: 1.35;
+}
+.ls-tag {
+  padding: 0 8px;
+  font-size: 11.5px;
+}
+.ls-sub {
+  overflow: hidden;
+  font-size: 13.5px;
+  color: var(--ink-2);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.ls-chars {
+  letter-spacing: 0.04em;
+}
+.ls-end {
+  flex: none;
+  color: var(--ink-3);
+}
+.ls-end svg {
+  display: block;
+}
+.ls-state {
+  font-size: 13px;
+  font-weight: 650;
+  color: var(--ink-3);
+}
+.ls-go {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 4px 14px;
+  border-radius: 999px;
+  background: var(--lc-fill);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 800;
+  box-shadow: 0 3px 0 var(--lc-edge);
+}
+.ls-row.done .ls-no {
+  background: var(--lc-fill);
+  color: #fff;
+}
+.ls-row.next {
+  background: color-mix(in srgb, var(--lc) 7%, var(--card));
+}
+.ls-row.next .ls-no {
+  background: var(--lc-soft);
+  color: var(--lc-ink);
+  box-shadow: inset 0 0 0 2px var(--lc);
+}
+.ls-row.locked .ls-title {
+  color: var(--ink-3);
+}
+.ls-row.review {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
+.ls-row.review.next {
+  border-color: color-mix(in srgb, var(--lc) 40%, var(--line));
+  background: color-mix(in srgb, var(--lc) 7%, var(--card));
+}
+.ls-row.review.locked {
+  background: var(--surface);
+  box-shadow: none;
+}
+
+/* ================================================================ Unit (#/unit/:unitId) — screens/Unit.tsx, home/UnitParts.tsx
+   Class prefix: .un- */
+.un {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.un-head {
+  padding: 16px;
+  border: 1px solid color-mix(in srgb, var(--lc) 25%, var(--line));
+  border-radius: 22px;
+  background: linear-gradient(160deg, var(--lc-soft), var(--card) 75%);
+  box-shadow: var(--shadow);
+}
+.un-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.un-title {
+  margin: 10px 0 4px;
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+.un-cando {
+  font-size: 15px;
+  color: var(--ink-2);
+}
+.un-intro {
+  display: flex;
+  gap: 8px;
+  margin-top: 14px;
+  padding: 12px;
+  border-radius: 14px;
+  background: var(--card);
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+.un-intro > svg {
+  flex: none;
+  margin-top: 3px;
+  color: var(--lc);
+}
+.un-locked {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--ink-2);
+  font-size: 14px;
+  font-weight: 650;
+}
+.un-locked > svg {
+  flex: none;
+}
+.un-locked span {
+  flex: 1;
+}
+.un-locked-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 4px;
+  color: var(--lc-ink);
+  font-weight: 750;
+}
+.un-label {
+  margin: 12px 2px 0;
+  font-size: 15px;
+  font-weight: 750;
+  color: var(--ink-2);
+}
+
+/* guidebook (also used by the kana pitfalls) */
+.un-guides {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.un-guide {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
+.un-guide > summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 56px;
+  padding: 10px 14px;
+  font-weight: 750;
+  list-style: none;
+  cursor: pointer;
+}
+.un-guide > summary::-webkit-details-marker {
+  display: none;
+}
+.un-guide-ic {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  background: var(--lc-soft);
+  color: var(--lc-ink);
+}
+.un-guide-title {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.35;
+}
+.un-guide-n {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-3);
+}
+.un-guide-chev {
+  display: grid;
+  flex: none;
+  color: var(--ink-3);
+  transition: transform 0.2s ease;
+}
+.un-guide[open] > summary .un-guide-chev {
+  transform: rotate(180deg);
+}
+.un-guide[open] > summary {
+  border-bottom: 1px solid var(--line);
+}
+.un-guide-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px 14px 14px;
+}
+.un-gp {
+  padding: 12px;
+  border-radius: 14px;
+  background: var(--surface);
+}
+.un-gp-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+.un-gp-exp {
+  margin-top: 6px;
+  font-size: 14.5px;
+  line-height: 1.7;
+}
+.un-gp-exp strong {
+  color: var(--lc-ink);
+}
+.un-ex-list {
+  margin-top: 8px;
+}
+.un-ex {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 8px 0 4px;
+  border-top: 1px dashed var(--line-2);
+}
+.un-ex-main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.un-ex-text {
+  font-size: 17px;
+  font-weight: 650;
+  line-height: 1.6;
+}
+.un-ex-tr {
+  font-size: 14px;
+  color: var(--ink-2);
+}
+.un-kopron {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--lc-ink);
+}
+.un-kopron-btn {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  min-height: 44px;
+  margin: -8px 0;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.un-kopron-btn span {
+  padding: 1px 8px;
+  border: 1px dashed var(--line-2);
+  border-radius: 999px;
+  color: var(--ink-2);
+  font-size: 12px;
+  font-weight: 650;
+}
+.un-items {
+  display: flex;
+  flex-direction: column;
+  margin: -4px 0;
+  padding: 0;
+  list-style: none;
+}
+.un-items > li + li {
+  border-top: 1px solid var(--line);
+}
+.un-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.un-item-main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  min-height: 56px;
+  padding: 6px 0;
+}
+a.un-item-main:active {
+  opacity: 0.7;
+}
+.un-item-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+}
+.un-item-text {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+.un-item-meaning {
+  font-size: 14px;
+  color: var(--ink-2);
+}
+
+/* dialogues */
+.un-dlg {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.un-dlg + .un-dlg {
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.un-dlg-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 800;
+}
+.un-dlg-setting {
+  margin-top: 2px;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+.un-dlg-tools {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+.un-tool {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 6px 14px;
+  border: 1px solid var(--line-2);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--ink-2);
+  font-size: 14px;
+  font-weight: 700;
+}
+.un-tool.on {
+  border-color: var(--lc);
+  background: var(--lc-soft);
+  color: var(--lc-ink);
+}
+.un-dlg-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.un-dlg-line {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.un-dlg-bubble {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  padding: 10px 12px;
+  border-radius: 16px 16px 16px 4px;
+  background: var(--surface);
+}
+.un-dlg-line.sp1 .un-dlg-bubble {
+  border-radius: 16px 16px 4px 16px;
+  background: var(--lc-soft);
+}
+.un-speaker {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--ink-2);
+}
+.un-dlg-line.sp1 .un-speaker {
+  color: var(--lc-ink);
+}
+.un-dlg-text {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+/* practice cards */
+.un-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.un-action {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 68px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: var(--shadow);
+  transition: transform 0.08s ease;
+}
+.un-action:active {
+  transform: scale(0.985);
+}
+.un-action > svg {
+  flex: none;
+  color: var(--ink-3);
+}
+.un-action-ic {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+  background: var(--purple-soft);
+  color: var(--purple);
+}
+.un-action-ic svg {
+  width: 22px;
+  height: 22px;
+}
+.un-action.purple {
+  border-color: color-mix(in srgb, var(--purple) 30%, var(--line));
+  background: linear-gradient(100deg, var(--purple-soft), var(--card) 70%);
+}
+.un-action-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+.un-action-title {
+  font-weight: 750;
+}
+.un-action-sub {
+  overflow: hidden;
+  font-size: 13.5px;
+  color: var(--ink-2);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* writing task (EN) */
+.un-write {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
+.un-write-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.un-write-kicker {
+  font-size: 12.5px;
+  font-weight: 750;
+  color: var(--purple-ink);
+}
+.un-write-title {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+.un-write-task {
+  font-size: 15px;
+  line-height: 1.6;
+}
+.un-tips {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0;
+  padding: 10px 12px 10px 30px;
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--ink-2);
+  font-size: 14px;
+}
+.un-write-area {
+  min-height: 170px;
+  font-size: 16px;
+  line-height: 1.55;
+}
+.un-write-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12.5px;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+.un-write-warn {
+  font-size: 13px;
+  color: var(--bad-ink);
+}
+.un-write-clear {
+  align-self: center;
+}
+
+/* ================================================================ Kana (#/kana) — screens/Kana.tsx, home/KanaParts.tsx
+   Class prefix: .kn- */
+.kn {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.kn-label {
+  margin: 10px 2px -2px;
+  font-size: 15px;
+  font-weight: 750;
+  color: var(--ink-2);
+}
+.kn-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  border: 1px solid color-mix(in srgb, var(--ja) 25%, var(--line));
+  border-radius: var(--radius);
+  background: linear-gradient(140deg, var(--ja-soft), var(--card) 70%);
+  box-shadow: var(--shadow);
+}
+.kn-summary-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.kn-summary-n {
+  font-size: 15px;
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+}
+.kn-summary-n b {
+  font-size: 28px;
+  font-weight: 850;
+  color: var(--ja-ink);
+}
+.kn-summary-label {
+  font-size: 13px;
+  color: var(--ink-2);
+}
+.kn-next {
+  max-width: 58%;
+  min-height: 46px;
+  padding: 8px 14px;
+  font-size: 15px;
+}
+.kn-next svg {
+  flex: none;
+}
+.kn-next-text {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.kn-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin: 0;
+  padding: 0;
+  font-size: 12.5px;
+  color: var(--ink-2);
+  list-style: none;
+}
+.kn-legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* chart */
+.kn-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.kn-sec-title {
+  margin: 0 2px 8px;
+  font-size: 14px;
+  font-weight: 750;
+  color: var(--ink-2);
+}
+.kn-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+}
+.kn-grid.c3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.kn-cell,
+.kn-swatch {
+  border: 2px solid var(--line-2);
+  background: var(--card);
+}
+.kn-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 62px;
+  padding: 6px 2px;
+  border-radius: 14px;
+  color: var(--ink);
+  line-height: 1.1;
+  transition: transform 0.06s ease;
+}
+.kn-cell:active {
+  transform: scale(0.94);
+}
+.kn-grid.c3 .kn-cell {
+  min-height: 56px;
+}
+.kn-ch {
+  font-size: 25px;
+  font-weight: 600;
+}
+.kn-ko {
+  margin-top: 4px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+.kn-swatch {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+}
+/* strength tint: new = outline, learning = light, young = medium, mature = full colour */
+.kn-cell.s-learning,
+.kn-swatch.s-learning {
+  border-color: color-mix(in srgb, var(--ja) 38%, var(--line-2));
+  background: color-mix(in srgb, var(--ja) 12%, var(--card));
+}
+.kn-cell.s-young,
+.kn-swatch.s-young {
+  border-color: color-mix(in srgb, var(--ja) 62%, var(--line-2));
+  background: color-mix(in srgb, var(--ja) 32%, var(--card));
+}
+.kn-cell.s-mature,
+.kn-swatch.s-mature {
+  border-color: var(--ja-edge);
+  background: var(--ja-fill);
+  color: #fff;
+}
+.kn-cell.s-mature .kn-ko {
+  color: rgba(255, 255, 255, 0.88);
+}
+.kn-cell.s-leech {
+  border-color: var(--bad);
+  border-style: dashed;
+  background: var(--bad-soft);
+}
+.kn-cell.blank {
+  border: 0;
+  background: none;
+  pointer-events: none;
+}
+
+/* character sheet */
+.kn-sheet {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.kn-sheet-top {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.kn-sheet-char {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 116px;
+  height: 116px;
+  border-radius: 28px;
+  background: var(--ja-soft);
+  color: var(--ja-ink);
+  font-size: 68px;
+  font-weight: 600;
+  line-height: 1;
+}
+.kn-sheet-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+.kn-sheet-pron {
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+.kn-romaji {
+  font-size: 16px;
+  font-weight: 650;
+  color: var(--ink-2);
+  letter-spacing: 0.02em;
+}
+.kn-sheet-meta {
+  font-size: 13px;
+  color: var(--ink-2);
+}
+.kn-sheet-audio {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.kn-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: var(--surface);
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+.kn-box-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 750;
+  color: var(--ink-2);
+}
+.kn-conf {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.kn-conf-btn {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 56px;
+  min-height: 56px;
+  padding: 4px 10px;
+  border: 2px solid var(--line-2);
+  border-radius: 14px;
+  background: var(--card);
+  line-height: 1.1;
+}
+.kn-conf-btn.static {
+  font-size: 24px;
+}
+.kn-conf-ch {
+  font-size: 24px;
+}
+.kn-conf-ko {
+  margin-top: 2px;
+  font-size: 11.5px;
+  color: var(--ink-2);
+}
+.kn-words {
+  display: flex;
+  flex-direction: column;
+  margin: -4px 0;
+  padding: 0;
+  list-style: none;
+}
+.kn-words li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.kn-words li + li {
+  border-top: 1px solid var(--line);
+}
+.kn-word-main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  padding: 6px 0;
+}
+.kn-word {
+  font-size: 18px;
+  font-weight: 650;
+}
+.kn-word-sub {
+  font-size: 13px;
+  color: var(--ink-2);
+}
+
+/* review + pitfalls */
+.kn-review {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 4px;
+}
+.kn-review-note {
+  font-size: 13px;
+  color: var(--ink-2);
+  text-align: center;
+}
+.kn-pit-ex {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+  padding: 10px 12px 10px 28px;
+  border-radius: 12px;
+  background: var(--surface);
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+
+/* load error (unit, kana) */
+.ld-error {
+  align-items: center;
+}

@@ -1,0 +1,828 @@
+{
+  "id": "en-t03",
+  "title": "채용·인사",
+  "theme": "Hiring & HR",
+  "items": [
+    {
+      "id": "en-t03-w01",
+      "lang": "en",
+      "kind": "word",
+      "text": "applicant",
+      "pos": "명사",
+      "meaning": "지원자",
+      "note": "빈출: qualified applicants(자격을 갖춘 지원자), the successful applicant(최종 합격자) · 사람(applicant)과 지원·지원서(application)를 구별하는 문제가 자주 나와요. · 파생: apply(동 지원하다), application(명 지원, 지원서) · 유의: candidate",
+      "examples": [
+        {
+          "text": "The successful applicant will report directly to the regional sales director.",
+          "translation": "최종 합격자는 지역 영업 이사에게 직접 보고하게 됩니다.",
+          "chunks": [
+            "The successful applicant",
+            "will report directly",
+            "to the regional sales director."
+          ]
+        },
+        {
+          "text": "Every applicant will receive a confirmation e-mail within 24 hours.",
+          "translation": "모든 지원자는 24시간 안에 확인 이메일을 받게 됩니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "All applications must bring a photo ID to the interview.",
+          "right": "All applicants must bring a photo ID to the interview.",
+          "why": "면접에 신분증을 가져오는 '사람'은 applicant예요. application은 '지원(서)'이라는 뜻이에요."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t03-w02",
+      "lang": "en",
+      "kind": "word",
+      "text": "qualified",
+      "pos": "형용사",
+      "meaning": "자격을 갖춘, 적임의",
+      "note": "빈출: highly qualified(자격이 매우 뛰어난), be qualified for the position(그 직책에 적임이다) · 능력·자격을 갖췄다는 뜻으로, 조건을 충족해 대상이 되는 eligible과 구별해요. · 파생: qualify(동 자격을 얻다), qualification(명 자격 요건) · 유의: competent, suitable, well-suited",
+      "examples": [
+        {
+          "text": "With ten years of experience in logistics, Mr. Park is highly qualified for the position.",
+          "translation": "물류 분야에서 10년의 경력을 쌓은 박 씨는 그 직책에 필요한 자격을 충분히 갖추고 있습니다.",
+          "chunks": [
+            "With ten years of experience",
+            "in logistics,",
+            "Mr. Park is highly qualified",
+            "for the position."
+          ]
+        },
+        {
+          "text": "We are looking for a qualified accountant to join our finance team.",
+          "translation": "재무팀에서 함께 일할 자격을 갖춘 회계사를 찾고 있습니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "She is qualified to the position.",
+          "right": "She is qualified for the position.",
+          "why": "직책이나 업무 앞에는 for를 써요. to 뒤에는 동사원형이 와요(qualified to teach)."
+        }
+      ],
+      "confusables": [
+        "en-t03-w04"
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t03-w03",
+      "lang": "en",
+      "kind": "word",
+      "text": "credentials",
+      "pos": "명사",
+      "meaning": "자격, 경력; 자격 증명서",
+      "note": "빈출: impressive credentials(인상적인 경력), professional credentials(전문 자격증) · 채용 관련 지문에서는 거의 항상 복수형으로 써요. · 유의: qualifications, certificates, track record",
+      "examples": [
+        {
+          "text": "All of the finalists have impressive credentials in software engineering.",
+          "translation": "최종 후보자 모두 소프트웨어 공학 분야에서 인상적인 경력을 갖추고 있습니다.",
+          "chunks": [
+            "All of the finalists",
+            "have impressive credentials",
+            "in software engineering."
+          ]
+        },
+        {
+          "text": "Applicants must present their professional credentials at the interview.",
+          "translation": "지원자는 면접 때 전문 자격 증명서를 제시해야 합니다."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t03-w04",
+      "lang": "en",
+      "kind": "word",
+      "text": "eligible",
+      "pos": "형용사",
+      "meaning": "(요건을 갖춰) ~할 수 있는, ~의 대상인",
+      "note": "빈출: be eligible for a promotion(승진 대상이다), be eligible to apply(지원할 수 있다) · 명사 앞에는 for, 동사 앞에는 to를 써요. · 파생: eligibility(명 자격) · 유의: entitled(단, 전치사는 to: be entitled to a refund), allowed · cf. qualified(능력·자격을 갖춘)",
+      "examples": [
+        {
+          "text": "Employees become eligible for a promotion after two years of service.",
+          "translation": "직원은 근속 2년이 지나면 승진 대상이 됩니다.",
+          "chunks": [
+            "Employees become",
+            "eligible for a promotion",
+            "after two years of service."
+          ]
+        },
+        {
+          "text": "Only current employees are eligible to apply for the internal position.",
+          "translation": "현 직원만 그 사내 공모 직책에 지원할 수 있습니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Full-time staff are eligible to a year-end bonus.",
+          "right": "Full-time staff are eligible for a year-end bonus.",
+          "why": "eligible 뒤에 명사가 오면 for를 써요. to 뒤에는 동사원형이 와요(eligible to apply)."
+        }
+      ],
+      "confusables": [
+        "en-t03-w02"
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t03-w05",
+      "lang": "en",
+      "kind": "word",
+      "text": "recruit",
+      "pos": "동사·명사",
+      "meaning": "(신입을) 모집하다, 채용하다; 신입 사원",
+      "note": "빈출: recruit new staff(새 직원을 채용하다), train new recruits(신입 사원을 교육하다) · 파생: recruitment(명 채용), recruiter(명 채용 담당자) · 유의: hire, employ",
+      "examples": [
+        {
+          "text": "The hotel plans to recruit new staff before the busy summer season.",
+          "translation": "그 호텔은 바쁜 여름 성수기 전에 새 직원을 채용할 계획입니다.",
+          "chunks": [
+            "The hotel plans",
+            "to recruit new staff",
+            "before the busy summer season."
+          ]
+        },
+        {
+          "text": "Each new recruit will be paired with an experienced mentor.",
+          "translation": "신입 사원은 한 명씩 경험 많은 멘토와 짝을 이룹니다."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t03-w06",
+      "lang": "en",
+      "kind": "word",
+      "text": "reference",
+      "pos": "명사",
+      "meaning": "추천인(신원 조회처), 추천서; 참고",
+      "note": "빈출: provide three professional references(업무 관련 추천인 3명을 제시하다), for future reference(나중에 참고하도록) · 채용 공고에서는 주로 '추천인(사람)'을 뜻해요. · 파생: refer(동 참조하다; 소개하다) · 유의: recommendation, referee",
+      "examples": [
+        {
+          "text": "Applicants must provide at least one professional reference from a previous employer.",
+          "translation": "지원자는 이전 직장의 업무 관련 추천인을 최소 1명 제시해야 합니다.",
+          "chunks": [
+            "Applicants must provide",
+            "at least one",
+            "professional reference",
+            "from a previous employer."
+          ]
+        },
+        {
+          "text": "Please keep this confirmation number for future reference.",
+          "translation": "나중에 참고할 수 있도록 이 확인 번호를 보관해 주세요."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t03-w07",
+      "lang": "en",
+      "kind": "word",
+      "text": "vacancy",
+      "pos": "명사",
+      "meaning": "공석, 결원; (호텔) 빈방",
+      "note": "빈출: fill a vacancy(공석을 채우다), a vacancy in the sales team(영업팀의 결원) · 파생: vacant(형 비어 있는) · 유의: opening, position · cf. No Vacancy(빈방 없음)",
+      "examples": [
+        {
+          "text": "We hope to fill the vacancy in our accounting team by the end of the month.",
+          "translation": "이달 말까지 회계팀의 공석을 채우려고 합니다.",
+          "chunks": [
+            "We hope to",
+            "fill the vacancy",
+            "in our accounting team",
+            "by the end of the month."
+          ]
+        },
+        {
+          "text": "The hotel has only one vacancy left for Friday night.",
+          "translation": "그 호텔은 금요일 밤 빈방이 하나밖에 남지 않았습니다."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t03-w08",
+      "lang": "en",
+      "kind": "word",
+      "text": "promote",
+      "pos": "동사",
+      "meaning": "승진시키다; 홍보하다",
+      "note": "빈출: be promoted to sales manager(영업부장으로 승진하다), promote a new product(신제품을 홍보하다) · 오르는 직위 앞에는 to를 써요. · 파생: promotion(명 승진; 판촉) · 유의: advance, elevate, advertise",
+      "examples": [
+        {
+          "text": "The company plans to promote Ms. Rivera to sales manager next month.",
+          "translation": "회사는 다음 달 리베라 씨를 영업부장으로 승진시킬 계획입니다.",
+          "chunks": [
+            "The company plans",
+            "to promote Ms. Rivera",
+            "to sales manager",
+            "next month."
+          ]
+        },
+        {
+          "text": "The marketing team will use social media to promote the new product line.",
+          "translation": "마케팅팀은 소셜 미디어를 활용해 신제품군을 홍보할 예정입니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Mr. Lee was promoted as regional manager.",
+          "right": "Mr. Lee was promoted to regional manager.",
+          "why": "승진해서 오르는 직위 앞에는 as가 아니라 to를 써요."
+        }
+      ],
+      "confusables": [
+        "en-t03-w12"
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t03-w09",
+      "lang": "en",
+      "kind": "word",
+      "text": "transfer",
+      "pos": "동사·명사",
+      "meaning": "전근 가다(시키다), 옮기다; 전근, 이체",
+      "note": "빈출: transfer to the Tokyo branch(도쿄 지점으로 전근 가다), request a transfer(전근을 신청하다) · 파생: transferable(형 옮길 수 있는: transferable skills 다른 일에도 통하는 능력) · 유의: relocate, move",
+      "examples": [
+        {
+          "text": "Mr. Novak will transfer to the Tokyo branch in September.",
+          "translation": "노바크 씨는 9월에 도쿄 지점으로 전근 갑니다.",
+          "chunks": [
+            "Mr. Novak",
+            "will transfer",
+            "to the Tokyo branch",
+            "in September."
+          ]
+        },
+        {
+          "text": "Ms. Kim has requested a transfer to the London office.",
+          "translation": "김 씨는 런던 사무소로 전근을 신청했습니다."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t03-w10",
+      "lang": "en",
+      "kind": "word",
+      "text": "resign",
+      "pos": "동사",
+      "meaning": "사임하다, 사직하다",
+      "note": "빈출: resign from the position(그 직책에서 물러나다), resign as director(이사직에서 사임하다) · 파생: resignation(명 사임; 사직서) · 유의: step down, quit",
+      "examples": [
+        {
+          "text": "Mr. Ortiz has decided to resign from his position at the end of the year.",
+          "translation": "오르티스 씨는 연말에 현 직책에서 사임하기로 결정했습니다.",
+          "chunks": [
+            "Mr. Ortiz has decided",
+            "to resign from his position",
+            "at the end of the year."
+          ]
+        },
+        {
+          "text": "Dr. Shah will resign as director of the research center in June.",
+          "translation": "샤 박사는 6월에 연구소장직에서 사임할 예정입니다."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t03-w11",
+      "lang": "en",
+      "kind": "word",
+      "text": "successor",
+      "pos": "명사",
+      "meaning": "후임자, 후계자",
+      "note": "빈출: name a successor(후임자를 지명하다), the successor to Ms. Lee(이 씨의 후임자) · 파생: succeed(동 뒤를 잇다; 성공하다), succession(명 승계; 연속) · 유의: replacement · 반의: predecessor(전임자)",
+      "examples": [
+        {
+          "text": "The board will name a successor before the CEO retires in March.",
+          "translation": "이사회는 CEO가 3월에 은퇴하기 전에 후임자를 지명할 것입니다.",
+          "chunks": [
+            "The board will name",
+            "a successor",
+            "before the CEO retires",
+            "in March."
+          ]
+        },
+        {
+          "text": "Mr. Grant has been chosen as the successor to Ms. Lee, who is retiring next month.",
+          "translation": "다음 달 은퇴하는 이 씨의 후임자로 그랜트 씨가 선정되었습니다."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t03-w12",
+      "lang": "en",
+      "kind": "word",
+      "text": "appoint",
+      "pos": "동사",
+      "meaning": "임명하다, 지명하다",
+      "note": "빈출: be appointed (as) director(이사로 임명되다), appoint a new manager(새 관리자를 임명하다) · as는 생략할 수 있어요. · 파생: appointment(명 임명; 약속, 예약) · 유의: name, designate",
+      "examples": [
+        {
+          "text": "Headquarters is expected to appoint a new manager for the Busan branch next week.",
+          "translation": "본사는 다음 주에 부산 지점의 새 지점장을 임명할 것으로 보입니다.",
+          "chunks": [
+            "Headquarters is expected",
+            "to appoint a new manager",
+            "for the Busan branch",
+            "next week."
+          ]
+        },
+        {
+          "text": "The board has decided to appoint Ms. Wong as director of operations.",
+          "translation": "이사회는 웡 씨를 운영 이사로 임명하기로 결정했습니다."
+        }
+      ],
+      "confusables": [
+        "en-t03-w08"
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t03-w13",
+      "lang": "en",
+      "kind": "word",
+      "text": "screen",
+      "pos": "동사",
+      "meaning": "(지원자를) 심사하다, 선별하다",
+      "note": "빈출: screen applicants(지원자를 심사하다), screen résumés carefully(이력서를 꼼꼼히 검토하다) · 파생: screening(명 심사; 검진; 상영) · 유의: evaluate, filter",
+      "examples": [
+        {
+          "text": "Our HR team will screen applicants and invite the strongest ones for interviews.",
+          "translation": "인사팀이 지원자를 심사해서 가장 유력한 지원자들을 면접에 부를 것입니다.",
+          "chunks": [
+            "Our HR team",
+            "will screen applicants",
+            "and invite the strongest ones",
+            "for interviews."
+          ]
+        },
+        {
+          "text": "Recruiters screen résumés carefully before scheduling any interviews.",
+          "translation": "채용 담당자는 면접 일정을 잡기 전에 이력서를 꼼꼼히 검토해 선별합니다."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t03-w14",
+      "lang": "en",
+      "kind": "word",
+      "text": "shortlist",
+      "pos": "명사·동사",
+      "meaning": "최종 후보 명단; 최종 후보로 선정하다",
+      "note": "빈출: be shortlisted for the position(그 직책의 최종 후보에 오르다), make the shortlist(최종 후보 명단에 들다) · 유의: final list, select",
+      "examples": [
+        {
+          "text": "The committee will shortlist four candidates for the position by Friday.",
+          "translation": "위원회는 금요일까지 그 직책의 최종 후보 4명을 선정할 것입니다.",
+          "chunks": [
+            "The committee",
+            "will shortlist",
+            "four candidates",
+            "for the position",
+            "by Friday."
+          ]
+        },
+        {
+          "text": "Ms. Ito was delighted to learn that she had made the shortlist.",
+          "translation": "이토 씨는 자신이 최종 후보 명단에 들었다는 소식을 듣고 기뻐했습니다."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t03-w15",
+      "lang": "en",
+      "kind": "word",
+      "text": "expertise",
+      "pos": "명사",
+      "meaning": "전문 지식, 전문 기술",
+      "note": "빈출: expertise in marketing(마케팅 전문 지식), technical expertise(기술 전문성) · 셀 수 없는 명사라 복수형으로 쓰지 않아요. · 파생: expert(명 전문가 / 형 전문적인) · 유의: know-how, specialized knowledge",
+      "examples": [
+        {
+          "text": "We need a consultant with expertise in digital marketing.",
+          "translation": "디지털 마케팅 전문 지식을 갖춘 컨설턴트가 필요합니다.",
+          "chunks": [
+            "We need a consultant",
+            "with expertise",
+            "in digital marketing."
+          ]
+        },
+        {
+          "text": "The project requires a high level of technical expertise.",
+          "translation": "이 프로젝트에는 높은 수준의 전문 기술이 필요합니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "She has many expertises in data analysis.",
+          "right": "She has extensive expertise in data analysis.",
+          "why": "expertise는 셀 수 없는 명사라 복수형(-s)이나 many와 함께 쓰지 않아요."
+        }
+      ],
+      "confusables": [
+        "en-t03-w16"
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t03-w16",
+      "lang": "en",
+      "kind": "word",
+      "text": "proficiency",
+      "pos": "명사",
+      "meaning": "능숙함, 숙달",
+      "note": "빈출: proficiency in Spanish(스페인어 능통), computer proficiency(컴퓨터 활용 능력) · '~에 능숙함'은 proficiency in이에요. · 파생: proficient(형 능숙한: be proficient in) · 유의: competence, fluency, skill",
+      "examples": [
+        {
+          "text": "Proficiency in Spanish is required for this customer service position.",
+          "translation": "이 고객 서비스 직책은 스페인어에 능숙해야 합니다.",
+          "chunks": [
+            "Proficiency in Spanish",
+            "is required",
+            "for this customer service position."
+          ]
+        },
+        {
+          "text": "Candidates will take a short test to demonstrate their computer proficiency.",
+          "translation": "지원자는 컴퓨터를 얼마나 능숙하게 다루는지 보여 주기 위해 간단한 시험을 봅니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Proficiency of English is required for this job.",
+          "right": "Proficiency in English is required for this job.",
+          "why": "'~에 능숙함'은 of가 아니라 in을 써요."
+        }
+      ],
+      "confusables": [
+        "en-t03-w15"
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t03-w17",
+      "lang": "en",
+      "kind": "word",
+      "text": "preferred",
+      "pos": "형용사",
+      "meaning": "우대되는, 선호되는",
+      "note": "빈출: experience in sales is preferred(영업 경력자 우대), a preferred supplier(우선 거래처) · 채용 공고에서 required(필수)와 짝을 이뤄요. · 파생: prefer(동 선호하다), preference(명 선호; 우선권) · 유의: desirable, favored",
+      "examples": [
+        {
+          "text": "Experience in sales is preferred, and training will be provided.",
+          "translation": "영업 경력자는 우대하며, 교육은 회사에서 제공합니다.",
+          "chunks": [
+            "Experience in sales",
+            "is preferred,",
+            "and training",
+            "will be provided."
+          ]
+        },
+        {
+          "text": "Lindell Paper has been our preferred supplier for over ten years.",
+          "translation": "린델 페이퍼는 10년 넘게 저희의 우선 거래처였습니다."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t03-w18",
+      "lang": "en",
+      "kind": "word",
+      "text": "personnel",
+      "pos": "명사",
+      "meaning": "(집합) 직원, 인원; 인사과",
+      "note": "빈출: the personnel department(인사부), qualified personnel(자격을 갖춘 인력) · 형용사 personal(개인의)과 철자가 비슷해 Part 5에 자주 나와요. 집합명사라 personnels로 쓰지 않아요. · 유의: staff, employees, human resources",
+      "examples": [
+        {
+          "text": "Questions about vacation policy should be directed to the personnel department.",
+          "translation": "휴가 정책에 관한 문의는 인사부로 해 주세요.",
+          "chunks": [
+            "Questions about vacation policy",
+            "should be directed",
+            "to the personnel department."
+          ]
+        },
+        {
+          "text": "Only qualified personnel may operate the heavy machinery.",
+          "translation": "자격을 갖춘 인원만 중장비를 조작할 수 있습니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Mr. Cho works in the personal department.",
+          "right": "Mr. Cho works in the personnel department.",
+          "why": "인사부는 personnel department예요. personal은 '개인의'라는 형용사예요."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t03-w19",
+      "lang": "en",
+      "kind": "word",
+      "text": "supervise",
+      "pos": "동사",
+      "meaning": "감독하다, 관리하다",
+      "note": "빈출: supervise a team of ten(10명으로 구성된 팀을 관리하다), under the supervision of(~의 감독 아래) · 파생: supervisor(명 감독자, 상사: 사람), supervision(명 감독: 행위) · 유의: oversee, manage",
+      "examples": [
+        {
+          "text": "The new shift leader will supervise a team of ten warehouse workers.",
+          "translation": "새 교대조 책임자는 창고 직원 10명으로 이루어진 팀을 관리하게 됩니다.",
+          "chunks": [
+            "The new shift leader",
+            "will supervise",
+            "a team of ten",
+            "warehouse workers."
+          ]
+        },
+        {
+          "text": "Ms. Diaz will supervise the installation of the new equipment.",
+          "translation": "디아스 씨가 새 장비 설치를 감독할 것입니다."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t03-w20",
+      "lang": "en",
+      "kind": "word",
+      "text": "outgoing",
+      "pos": "형용사",
+      "meaning": "퇴임하는, 떠나는; 외향적인",
+      "note": "빈출: the outgoing president(퇴임하는 회장), an outgoing personality(외향적인 성격) · 직책 앞에서는 '물러나는'이라는 뜻이에요. · 유의: departing, retiring, sociable · 반의: incoming(새로 부임하는)",
+      "examples": [
+        {
+          "text": "A farewell dinner will be held in honor of the outgoing president.",
+          "translation": "퇴임하는 회장을 기리는 송별 만찬이 열립니다.",
+          "chunks": [
+            "A farewell dinner",
+            "will be held",
+            "in honor of",
+            "the outgoing president."
+          ]
+        },
+        {
+          "text": "We are looking for an outgoing person to greet visitors at the front desk.",
+          "translation": "안내 데스크에서 방문객을 맞이할 외향적인 사람을 찾고 있습니다."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t03-w21",
+      "lang": "en",
+      "kind": "word",
+      "text": "extensive",
+      "pos": "형용사",
+      "meaning": "폭넓은, 광범위한; 대규모의",
+      "note": "빈출: extensive experience in sales(폭넓은 영업 경력), extensive renovations(대규모 보수 공사) · intensive(집중적인)와 혼동하지 마세요. · 파생: extend(동 연장하다; 확장하다), extensively(부 광범위하게) · 유의: broad, wide-ranging, considerable",
+      "examples": [
+        {
+          "text": "Ms. Moreno has extensive experience in sales and customer relations.",
+          "translation": "모레노 씨는 영업과 고객 관리 분야에서 폭넓은 경력을 갖고 있습니다.",
+          "chunks": [
+            "Ms. Moreno has",
+            "extensive experience",
+            "in sales",
+            "and customer relations."
+          ]
+        },
+        {
+          "text": "The museum will be closed for six months while it undergoes extensive renovations.",
+          "translation": "박물관은 대규모 보수 공사를 하는 6개월 동안 문을 닫습니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "He has intensive experience in international trade.",
+          "right": "He has extensive experience in international trade.",
+          "why": "경력이 '폭넓은'은 extensive예요. intensive는 '집중적인'이라는 뜻이에요(an intensive course)."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t03-w22",
+      "lang": "en",
+      "kind": "word",
+      "text": "seasoned",
+      "pos": "형용사",
+      "meaning": "노련한, 경험 많은",
+      "note": "빈출: a seasoned professional(노련한 전문가), seasoned sales staff(경험 많은 영업 직원) · Part 7에서 experienced의 패러프레이즈로 자주 나와요. · 유의: experienced, veteran, well-versed",
+      "examples": [
+        {
+          "text": "The workshop will be led by a seasoned professional with 20 years in the hotel industry.",
+          "translation": "워크숍은 호텔 업계에서 20년을 일한 노련한 전문가가 진행합니다.",
+          "chunks": [
+            "The workshop will be led",
+            "by a seasoned professional",
+            "with 20 years",
+            "in the hotel industry."
+          ]
+        },
+        {
+          "text": "Our seasoned sales staff can help you choose the right software package.",
+          "translation": "경험 많은 저희 영업 직원이 알맞은 소프트웨어 패키지를 고르도록 도와드립니다."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-t03-x01",
+      "type": "fill",
+      "sentence": "All ___ for the marketing coordinator position must submit a writing sample by May 15.",
+      "translation": "마케팅 코디네이터 직 지원자는 모두 5월 15일까지 작문 샘플을 제출해야 합니다.",
+      "choices": [
+        "applications",
+        "applying",
+        "applies",
+        "applicants"
+      ],
+      "answer": 3,
+      "itemIds": [
+        "en-t03-w01"
+      ],
+      "explanation": "All 뒤 주어 자리이고 샘플을 '제출하는' 주체가 필요하므로 사람 명사 applicants(지원자들)가 정답이에요. applications(지원서)는 사물이라 submit의 주어로 어울리지 않고, applying은 동명사, applies는 동사예요."
+    },
+    {
+      "id": "en-t03-x02",
+      "type": "fill",
+      "sentence": "New employees will work under the ___ of an experienced team leader during their first three months.",
+      "translation": "신입 사원은 처음 3개월 동안 경험 많은 팀장의 감독 아래 근무합니다.",
+      "choices": [
+        "supervisor",
+        "supervision",
+        "supervise",
+        "supervised"
+      ],
+      "answer": 1,
+      "itemIds": [
+        "en-t03-w19"
+      ],
+      "explanation": "under the supervision of(~의 감독 아래)는 굳어진 표현으로, the 뒤에는 '감독'이라는 행위 명사 supervision이 와요. supervisor는 '감독자'라는 사람 명사라 뜻이 맞지 않고, supervise와 supervised는 동사 형태예요."
+    },
+    {
+      "id": "en-t03-x03",
+      "type": "fill",
+      "sentence": "Employees with at least two years of service are eligible ___ for the overseas training program.",
+      "translation": "근속 2년 이상인 직원은 해외 연수 프로그램에 지원할 수 있습니다.",
+      "choices": [
+        "applying",
+        "applied",
+        "to apply",
+        "application"
+      ],
+      "answer": 2,
+      "itemIds": [
+        "en-t03-w04"
+      ],
+      "explanation": "be eligible 뒤에 동사가 올 때는 to부정사를 써서 be eligible to apply(지원할 수 있다)가 돼요. 명사가 올 때는 be eligible for a promotion처럼 for를 써요. applying, applied, application은 eligible 바로 뒤에 올 수 없어요."
+    },
+    {
+      "id": "en-t03-x04",
+      "type": "fill",
+      "sentence": "After only two years with the firm, Mr. Okafor was ___ to senior account manager.",
+      "translation": "오카포 씨는 입사한 지 2년 만에 수석 고객 관리자로 승진했습니다.",
+      "choices": [
+        "promoted",
+        "promotion",
+        "promoting",
+        "promotes"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t03-w08"
+      ],
+      "explanation": "주어가 승진을 '시키는' 쪽이 아니라 '되는' 쪽이므로 수동태 was promoted가 맞아요. be promoted to + 직위(~로 승진하다)로 기억하세요. promotion은 명사, promoting은 능동 진행형, promotes는 3인칭 단수 현재형이에요."
+    },
+    {
+      "id": "en-t03-x05",
+      "type": "fill",
+      "sentence": "Please submit your signed employment contract to the ___ department by Friday.",
+      "translation": "서명한 근로 계약서를 금요일까지 인사부에 제출해 주세요.",
+      "choices": [
+        "personal",
+        "personnel",
+        "personality",
+        "personally"
+      ],
+      "answer": 1,
+      "itemIds": [
+        "en-t03-w18"
+      ],
+      "explanation": "'인사부'는 the personnel department예요. personal은 '개인의'라는 형용사로, 철자가 비슷해 자주 나오는 함정이에요. personality(성격)와 personally(개인적으로)도 뜻이 맞지 않아요."
+    },
+    {
+      "id": "en-t03-x06",
+      "type": "fill",
+      "sentence": "Only five of the 120 applicants were ___ for the final round of interviews.",
+      "translation": "지원자 120명 중 5명만 최종 면접 대상자로 선정되었습니다.",
+      "choices": [
+        "shortlist",
+        "shortlisting",
+        "shortlisted",
+        "shortlists"
+      ],
+      "answer": 2,
+      "itemIds": [
+        "en-t03-w14"
+      ],
+      "explanation": "지원자는 명단에 '선정되는' 대상이므로 수동태 were shortlisted(최종 후보로 선정되다)가 맞아요. were shortlisting은 지원자가 직접 후보를 고른다는 뜻이 되고, shortlist와 shortlists는 were 뒤에 쓸 수 없는 형태예요."
+    },
+    {
+      "id": "en-t03-x07",
+      "type": "fill",
+      "sentence": "Applicants for the position should have ___ experience in managing large construction projects.",
+      "translation": "이 직책 지원자는 대규모 건설 프로젝트를 관리한 경험이 풍부해야 합니다.",
+      "choices": [
+        "extensive",
+        "extend",
+        "extensively",
+        "extension"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t03-w21"
+      ],
+      "explanation": "명사 experience를 꾸미는 형용사 자리라 extensive(폭넓은, 풍부한)가 정답이에요. extend는 동사, extensively는 부사, extension은 명사예요. 뜻이 다른 형용사 intensive(집중적인)와도 구별해 두세요."
+    },
+    {
+      "id": "en-t03-x08",
+      "type": "fill",
+      "sentence": "A master's degree in finance is ___ but not required for this position.",
+      "translation": "이 직책은 재무 석사 학위 소지자를 우대하지만 필수 조건은 아닙니다.",
+      "choices": [
+        "preference",
+        "prefer",
+        "preferring",
+        "preferred"
+      ],
+      "answer": 3,
+      "itemIds": [
+        "en-t03-w17"
+      ],
+      "explanation": "not required(필수는 아닌)와 나란히 쓰인 보어 자리로, '우대되는'이라는 뜻의 preferred가 정답이에요. 채용 공고에서 required(필수)와 preferred(우대)는 짝으로 자주 나와요. preference는 명사, prefer는 동사원형, preferring은 현재분사예요."
+    }
+  ]
+}

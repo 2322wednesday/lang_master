@@ -1,0 +1,773 @@
+{
+  "id": "en-t05",
+  "title": "사무·업무 일반",
+  "theme": "Office & General Work",
+  "items": [
+    {
+      "id": "en-t05-w01",
+      "lang": "en",
+      "kind": "word",
+      "text": "stationery",
+      "pos": "명사",
+      "meaning": "문구류, 사무용품; 편지지",
+      "register": "neutral",
+      "note": "빈출: office stationery(사무용 문구), order stationery(문구류를 주문하다) · 파생: stationer(문구점) · 유의/패러프레이즈: office supplies · 형용사 stationary(정지된)와 혼동 주의: 문구류는 -ery로 끝나요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Please order office stationery through the online supply portal.",
+          "translation": "사무용 문구류는 온라인 비품 포털을 통해 주문해 주세요.",
+          "chunks": [
+            "Please order",
+            "office stationery",
+            "through the online supply portal."
+          ]
+        },
+        {
+          "text": "The new stationery features the company's updated logo.",
+          "translation": "새 편지지에는 회사의 바뀐 로고가 들어가 있습니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "We need to order more office stationary.",
+          "right": "We need to order more office stationery.",
+          "why": "'문구류'는 명사 stationery예요. stationary는 '움직이지 않는, 정지된'이라는 형용사예요."
+        }
+      ]
+    },
+    {
+      "id": "en-t05-w02",
+      "lang": "en",
+      "kind": "expression",
+      "text": "filing cabinet",
+      "pos": "명사",
+      "meaning": "서류 캐비닛, 서류함",
+      "register": "neutral",
+      "note": "빈출: a locked filing cabinet(잠긴 서류 캐비닛), the top drawer of the filing cabinet(서류 캐비닛 맨 위 서랍) · 파생: file(서류철; 철하다), filing(서류 정리) · 유의/패러프레이즈: file drawer, storage cabinet",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Confidential client records are kept in a locked filing cabinet.",
+          "translation": "기밀 고객 기록은 잠긴 서류 캐비닛에 보관됩니다.",
+          "chunks": [
+            "Confidential client records",
+            "are kept",
+            "in a locked filing cabinet."
+          ]
+        },
+        {
+          "text": "The spare keys are in the top drawer of the filing cabinet.",
+          "translation": "여분 열쇠는 서류 캐비닛 맨 위 서랍에 있습니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t05-w03",
+      "lang": "en",
+      "kind": "expression",
+      "text": "meet the deadline",
+      "pos": "구",
+      "meaning": "마감 기한을 맞추다",
+      "register": "neutral",
+      "note": "빈출: meet a tight deadline(빠듯한 마감을 맞추다), struggle to meet the deadline(마감을 맞추느라 애쓰다) · 유의/패러프레이즈: finish on time · 반의: miss the deadline(마감을 놓치다) · '마감을 지키다'는 keep이 아니라 meet을 써요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "The design team is struggling to meet the deadline for the new catalog.",
+          "translation": "디자인팀은 새 카탈로그의 마감 기한을 맞추느라 애쓰고 있습니다.",
+          "chunks": [
+            "The design team",
+            "is struggling",
+            "to meet the deadline",
+            "for the new catalog."
+          ]
+        },
+        {
+          "text": "If you cannot meet the deadline, please inform your supervisor in advance.",
+          "translation": "마감 기한을 맞출 수 없다면 미리 상사에게 알려 주세요."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "We worked overtime to keep the deadline.",
+          "right": "We worked overtime to meet the deadline.",
+          "why": "'마감을 지키다, 맞추다'는 meet the deadline이에요. keep the deadline은 한국어를 직역한 어색한 표현이에요."
+        }
+      ]
+    },
+    {
+      "id": "en-t05-w04",
+      "lang": "en",
+      "kind": "word",
+      "text": "timesheet",
+      "pos": "명사",
+      "meaning": "근무 시간 기록표",
+      "register": "neutral",
+      "note": "빈출: submit your timesheet by Friday(금요일까지 근무 시간 기록표를 제출하다), a weekly timesheet(주간 근무 시간 기록표) · 유의/패러프레이즈: time card, hours record",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Please submit your timesheet by Friday so that payroll can be processed on time.",
+          "translation": "급여가 제때 처리될 수 있도록 금요일까지 근무 시간 기록표를 제출해 주세요.",
+          "chunks": [
+            "Please submit your timesheet",
+            "by Friday",
+            "so that payroll",
+            "can be processed on time."
+          ]
+        },
+        {
+          "text": "Part-time staff must fill out a weekly timesheet.",
+          "translation": "시간제 직원은 주간 근무 시간 기록표를 작성해야 합니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t05-w05",
+      "lang": "en",
+      "kind": "word",
+      "text": "proofread",
+      "pos": "동사",
+      "meaning": "교정을 보다, 오탈자를 검토하다",
+      "register": "neutral",
+      "note": "빈출: proofread the report before submitting it(제출 전에 보고서를 교정하다) · 파생: proofreader(교정자), proofreading(교정 작업) · 유의/패러프레이즈: check, review, edit · 과거·과거분사도 proofread예요(read처럼 변해요).",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Be sure to proofread the report before submitting it to the client.",
+          "translation": "고객에게 제출하기 전에 보고서를 꼭 교정해 주세요.",
+          "chunks": [
+            "Be sure",
+            "to proofread the report",
+            "before submitting it",
+            "to the client."
+          ]
+        },
+        {
+          "text": "Could you proofread this press release for spelling errors?",
+          "translation": "이 보도 자료에 철자 오류가 없는지 검토해 주시겠어요?"
+        }
+      ]
+    },
+    {
+      "id": "en-t05-w06",
+      "lang": "en",
+      "kind": "word",
+      "text": "assign",
+      "pos": "동사",
+      "meaning": "(업무를) 배정하다, 맡기다",
+      "register": "neutral",
+      "note": "빈출: be assigned to a new project(새 프로젝트에 배정되다), assign tasks(업무를 배정하다) · 파생: assignment(맡은 업무, 과제; 배정) · 유의/패러프레이즈: allocate, give · assign A to B, be assigned to B의 전치사 to가 Part 5에 나와요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "The project manager will assign tasks to each team member on Monday.",
+          "translation": "프로젝트 관리자가 월요일에 팀원마다 업무를 배정할 것입니다.",
+          "chunks": [
+            "The project manager",
+            "will assign tasks",
+            "to each team member",
+            "on Monday."
+          ]
+        },
+        {
+          "text": "Management decided to assign Ms. Reyes to the new marketing project.",
+          "translation": "경영진은 레예스 씨를 새 마케팅 프로젝트에 배정하기로 결정했습니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t05-w07",
+      "lang": "en",
+      "kind": "word",
+      "text": "enclose",
+      "pos": "동사",
+      "meaning": "동봉하다",
+      "register": "formal",
+      "note": "빈출: Enclosed is a copy of the contract.(계약서 사본을 동봉합니다), Please find enclosed ~(~을 동봉하오니 확인 바랍니다) · 파생: enclosure(동봉물), enclosed(동봉된) · 유의/패러프레이즈: include, attach(이메일 첨부는 attach) · Enclosed is/are는 뒤에 오는 주어에 수를 맞춰요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "We enclose a copy of the contract for your records.",
+          "translation": "보관용으로 계약서 사본을 동봉합니다.",
+          "chunks": [
+            "We enclose",
+            "a copy of the contract",
+            "for your records."
+          ]
+        },
+        {
+          "text": "Please enclose a copy of your receipt with the returned item.",
+          "translation": "반품하실 상품에 영수증 사본을 동봉해 주세요."
+        }
+      ]
+    },
+    {
+      "id": "en-t05-w08",
+      "lang": "en",
+      "kind": "word",
+      "text": "duplicate",
+      "pos": "명사·동사·형용사",
+      "meaning": "사본; 복사하다, 중복하다; 중복된",
+      "register": "neutral",
+      "note": "빈출: make a duplicate(사본을 만들다), in duplicate(같은 서류 2부로) · 파생: duplication(중복; 복제) · 유의/패러프레이즈: copy(사본), replicate(복제하다), identical(똑같은) · duplicate payment(이중 결제)도 자주 나와요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Please make a duplicate of this invoice for our files.",
+          "translation": "보관용으로 이 청구서의 사본을 한 부 만들어 주세요.",
+          "chunks": [
+            "Please make a duplicate",
+            "of this invoice",
+            "for our files."
+          ]
+        },
+        {
+          "text": "All application forms must be submitted in duplicate.",
+          "translation": "모든 신청서는 2부씩 제출해야 합니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t05-w09",
+      "lang": "en",
+      "kind": "word",
+      "text": "file",
+      "pos": "동사·명사",
+      "meaning": "(서류를) 철하여 보관하다; (불만·소송을) 제기하다; (신고서를) 제출하다",
+      "register": "neutral",
+      "note": "빈출: file the documents(서류를 철해 두다), file a complaint(불만을 제기하다) · file a tax return(세금 신고서를 제출하다)까지 세 가지 쓰임을 함께 기억하세요. · 파생: filing(서류 정리; 제출) · 유의/패러프레이즈: store(보관하다), submit, lodge(제출하다, 제기하다)",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Please file the documents in alphabetical order.",
+          "translation": "서류를 알파벳 순서로 정리해 보관해 주세요.",
+          "chunks": [
+            "Please file",
+            "the documents",
+            "in alphabetical order."
+          ]
+        },
+        {
+          "text": "Customers who wish to file a complaint should contact our service center.",
+          "translation": "불만을 접수하고 싶은 고객은 서비스 센터로 연락하시기 바랍니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "She decided to file a complain about the late delivery.",
+          "right": "She decided to file a complaint about the late delivery.",
+          "why": "file 뒤에는 명사가 와야 해요. complain은 동사(불평하다)이고, 명사는 complaint(불만, 항의)예요."
+        }
+      ]
+    },
+    {
+      "id": "en-t05-w10",
+      "lang": "en",
+      "kind": "word",
+      "text": "extension",
+      "pos": "명사",
+      "meaning": "내선 (번호); 기한 연장; 증축",
+      "register": "neutral",
+      "note": "빈출: call extension 214(내선 214번으로 전화하다), request an extension(기한 연장을 요청하다) · 파생: extend(연장하다), extensive(광범위한) · 유의/패러프레이즈: ext.(내선 약어), more time(연장), annex(증축 건물)",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "For technical support, please call extension 214.",
+          "translation": "기술 지원이 필요하시면 내선 214번으로 전화해 주세요.",
+          "chunks": [
+            "For technical support,",
+            "please call",
+            "extension 214."
+          ]
+        },
+        {
+          "text": "If you need more time, you may request an extension from your manager.",
+          "translation": "시간이 더 필요하면 관리자에게 기한 연장을 요청할 수 있습니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t05-w11",
+      "lang": "en",
+      "kind": "word",
+      "text": "workstation",
+      "pos": "명사",
+      "meaning": "(개인) 업무 공간, 작업대",
+      "register": "neutral",
+      "note": "빈출: keep your workstation tidy(업무 공간을 깔끔하게 유지하다), ergonomic workstations(인체 공학적 업무 공간) · 유의/패러프레이즈: desk, work area",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Please keep your workstation tidy and free of clutter.",
+          "translation": "업무 공간을 어지럽히지 말고 깔끔하게 유지해 주세요.",
+          "chunks": [
+            "Please keep",
+            "your workstation",
+            "tidy and free of clutter."
+          ]
+        },
+        {
+          "text": "Every employee will be provided with an ergonomic workstation.",
+          "translation": "모든 직원에게 인체 공학적으로 설계된 업무 공간이 제공됩니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t05-w12",
+      "lang": "en",
+      "kind": "word",
+      "text": "productivity",
+      "pos": "명사",
+      "meaning": "생산성",
+      "register": "neutral",
+      "note": "빈출: increase productivity(생산성을 높이다), boost worker productivity(직원 생산성을 끌어올리다) · 파생: productive(생산적인), produce(생산하다) · 유의/패러프레이즈: efficiency, output",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "The new scheduling software is expected to increase productivity.",
+          "translation": "새 일정 관리 소프트웨어는 생산성을 높일 것으로 기대됩니다.",
+          "chunks": [
+            "The new scheduling software",
+            "is expected",
+            "to increase productivity."
+          ]
+        },
+        {
+          "text": "Flexible hours can help boost worker productivity.",
+          "translation": "유연 근무제는 직원 생산성을 끌어올리는 데 도움이 될 수 있습니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t05-w13",
+      "lang": "en",
+      "kind": "expression",
+      "text": "hard copy",
+      "pos": "명사",
+      "meaning": "(종이) 출력본, 인쇄본",
+      "register": "neutral",
+      "note": "빈출: submit a hard copy(출력본을 제출하다), hard copies of the report(보고서 출력본) · 유의/패러프레이즈: printout, paper copy · 반의: electronic copy(전자 파일)",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Please submit a hard copy of your application to the front desk.",
+          "translation": "지원서 출력본을 안내 데스크에 제출해 주세요.",
+          "chunks": [
+            "Please submit",
+            "a hard copy",
+            "of your application",
+            "to the front desk."
+          ]
+        },
+        {
+          "text": "A hard copy of the report will be mailed to each board member.",
+          "translation": "보고서 출력본은 이사회 구성원 각자에게 우편으로 발송됩니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t05-w14",
+      "lang": "en",
+      "kind": "word",
+      "text": "paperwork",
+      "pos": "명사",
+      "meaning": "서류 작업, 서류",
+      "register": "neutral",
+      "note": "빈출: complete the paperwork(서류 작업을 마치다), reduce paperwork(서류 업무를 줄이다) · 유의/패러프레이즈: documents, forms · 셀 수 없는 명사라 paperworks, a paperwork로 쓰지 않아요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "New employees must complete the paperwork before their first day.",
+          "translation": "신입 직원은 첫 출근일 전에 서류 작업을 마쳐야 합니다.",
+          "chunks": [
+            "New employees",
+            "must complete the paperwork",
+            "before their first day."
+          ]
+        },
+        {
+          "text": "The online system will help reduce paperwork for the accounting team.",
+          "translation": "온라인 시스템은 회계팀의 서류 업무를 줄이는 데 도움이 될 것입니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "I still have a lot of paperworks to finish.",
+          "right": "I still have a lot of paperwork to finish.",
+          "why": "paperwork는 셀 수 없는 명사라 -s를 붙이지 않아요."
+        }
+      ]
+    },
+    {
+      "id": "en-t05-w15",
+      "lang": "en",
+      "kind": "word",
+      "text": "clerical",
+      "pos": "형용사",
+      "meaning": "사무(직)의",
+      "register": "neutral",
+      "note": "빈출: clerical work(사무 업무), a clerical error(사무상의 착오) · 파생: clerk(사무원; 점원) · 유의/패러프레이즈: administrative, office · a clerical error는 청구서·주문 오류 사과문에 자주 나와요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "The billing mistake was caused by a clerical error.",
+          "translation": "청구 오류는 사무상의 착오로 발생했습니다.",
+          "chunks": [
+            "The billing mistake",
+            "was caused",
+            "by a clerical error."
+          ]
+        },
+        {
+          "text": "The position mainly involves clerical work, such as data entry and filing.",
+          "translation": "그 직무는 주로 데이터 입력과 서류 정리 같은 사무 업무입니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t05-w16",
+      "lang": "en",
+      "kind": "word",
+      "text": "administrative",
+      "pos": "형용사",
+      "meaning": "행정의, 관리의",
+      "register": "neutral",
+      "note": "빈출: an administrative assistant(행정 보조원), administrative costs(행정 비용, 관리비) · 파생: administer(관리하다), administration(행정; 경영진), administrator(관리자) · 유의/패러프레이즈: clerical, managerial",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "We are hiring an administrative assistant for our Seoul office.",
+          "translation": "서울 사무소에서 근무할 행정 보조원을 채용하고 있습니다.",
+          "chunks": [
+            "We are hiring",
+            "an administrative assistant",
+            "for our Seoul office."
+          ]
+        },
+        {
+          "text": "Switching to digital records will lower our administrative costs.",
+          "translation": "디지털 기록으로 전환하면 행정 비용이 줄어들 것입니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t05-w17",
+      "lang": "en",
+      "kind": "expression",
+      "text": "keep track of",
+      "pos": "구",
+      "meaning": "(계속) 기록하다, 파악하고 있다",
+      "register": "neutral",
+      "note": "빈출: keep track of expenses(경비를 기록·관리하다), keep track of working hours(근무 시간을 기록하다) · 파생: track(추적하다) · 유의/패러프레이즈: monitor, record · 반의: lose track of(~을 놓치다, 잊다)",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "This app makes it easy to keep track of expenses during business trips.",
+          "translation": "이 앱을 쓰면 출장 중 경비를 쉽게 기록하고 관리할 수 있습니다.",
+          "chunks": [
+            "This app makes it easy",
+            "to keep track of expenses",
+            "during business trips."
+          ]
+        },
+        {
+          "text": "Managers use the new system to keep track of working hours.",
+          "translation": "관리자들은 근무 시간을 기록하고 관리하기 위해 새 시스템을 사용합니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Please keep track on your daily expenses.",
+          "right": "Please keep track of your daily expenses.",
+          "why": "keep track 뒤에는 전치사 of를 써요."
+        }
+      ]
+    },
+    {
+      "id": "en-t05-w18",
+      "lang": "en",
+      "kind": "word",
+      "text": "shift",
+      "pos": "명사·동사",
+      "meaning": "교대 근무 (시간); (초점·위치를) 바꾸다, 옮기다",
+      "register": "neutral",
+      "note": "빈출: work the night shift(야간 근무를 하다), shift the focus to(초점을 ~로 옮기다) · 유의/패러프레이즈: work period(근무 시간대), change, move(바꾸다, 옮기다) · cover a shift(대신 근무하다)도 함께 기억하세요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Mr. Fischer has agreed to work the night shift this week.",
+          "translation": "피셔 씨가 이번 주에 야간 근무를 하기로 했습니다.",
+          "chunks": [
+            "Mr. Fischer has agreed",
+            "to work the night shift",
+            "this week."
+          ]
+        },
+        {
+          "text": "The company plans to shift its focus to online sales next year.",
+          "translation": "회사는 내년에 사업의 초점을 온라인 판매로 옮길 계획입니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t05-w19",
+      "lang": "en",
+      "kind": "word",
+      "text": "verify",
+      "pos": "동사",
+      "meaning": "(사실인지) 확인하다, 검증하다",
+      "register": "neutral",
+      "note": "빈출: verify the information(정보를 확인하다), verify your identity(본인 확인을 하다) · 파생: verification(확인, 검증) · 유의/패러프레이즈: confirm, check",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Please verify the information below before submitting your order.",
+          "translation": "주문을 제출하기 전에 아래 정보를 확인해 주세요.",
+          "chunks": [
+            "Please verify",
+            "the information below",
+            "before submitting your order."
+          ]
+        },
+        {
+          "text": "You will be asked to verify your identity when you log in from a new device.",
+          "translation": "새 기기에서 로그인하면 본인 확인을 요청받게 됩니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t05-w20",
+      "lang": "en",
+      "kind": "word",
+      "text": "accuracy",
+      "pos": "명사",
+      "meaning": "정확성",
+      "register": "neutral",
+      "note": "빈출: ensure accuracy(정확성을 보장하다), check for accuracy(정확한지 확인하다) · 파생: accurate(정확한), accurately(정확하게) · 유의/패러프레이즈: precision, correctness",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Please review all figures carefully to ensure accuracy.",
+          "translation": "정확성을 위해 모든 수치를 꼼꼼히 검토해 주세요.",
+          "chunks": [
+            "Please review",
+            "all figures carefully",
+            "to ensure accuracy."
+          ]
+        },
+        {
+          "text": "An editor will check the article for accuracy before it is published.",
+          "translation": "기사가 게재되기 전에 편집자가 내용이 정확한지 확인할 것입니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t05-w21",
+      "lang": "en",
+      "kind": "word",
+      "text": "forward",
+      "pos": "동사",
+      "meaning": "(이메일·우편물을) 전달하다, 보내다",
+      "register": "neutral",
+      "note": "빈출: forward the e-mail to the team(이메일을 팀에 전달하다), forward your résumé to Ms. Lee(이력서를 이 씨에게 보내다) · 파생: forwarding address(우편물 전송 주소) · 유의/패러프레이즈: send on, pass on, redirect · forward A to B 구조로 써요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Could you forward the e-mail to the rest of the team?",
+          "translation": "그 이메일을 나머지 팀원들에게 전달해 주시겠어요?",
+          "chunks": [
+            "Could you forward",
+            "the e-mail",
+            "to the rest of the team?"
+          ]
+        },
+        {
+          "text": "Please forward your résumé to Ms. Vargas in Human Resources by May 10.",
+          "translation": "5월 10일까지 인사부의 바르가스 씨에게 이력서를 보내 주세요."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-t05-x01",
+      "type": "fill",
+      "sentence": "Please make sure that all expenses are recorded ___ in the system.",
+      "translation": "모든 경비가 시스템에 정확하게 기록되도록 해 주세요.",
+      "choices": [
+        "accurately",
+        "accurate",
+        "accuracy",
+        "accurateness"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t05-w20"
+      ],
+      "explanation": "수동태 동사 are recorded를 꾸미는 자리이므로 부사 accurately가 정답이에요. accurate는 형용사, accuracy와 accurateness는 명사라 동사를 수식할 수 없어요."
+    },
+    {
+      "id": "en-t05-x02",
+      "type": "fill",
+      "sentence": "The new office layout has greatly improved employee ___.",
+      "translation": "새 사무실 배치 덕분에 직원 생산성이 크게 향상되었습니다.",
+      "choices": [
+        "productivity",
+        "productive",
+        "productively",
+        "produce"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t05-w12"
+      ],
+      "explanation": "타동사 improved의 목적어 자리이고, employee가 앞에서 꾸며 주는 명사(employee productivity)가 필요하므로 productivity가 정답이에요. productive는 형용사, productively는 부사예요. produce는 동사이고, 명사로 쓰면 '농산물'이라 뜻이 맞지 않아요."
+    },
+    {
+      "id": "en-t05-x03",
+      "type": "fill",
+      "sentence": "Ms. Tran has been assigned ___ the new client account in Vancouver.",
+      "translation": "트랜 씨는 밴쿠버의 신규 고객사 담당으로 배정되었습니다.",
+      "choices": [
+        "to",
+        "at",
+        "of",
+        "by"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t05-w06"
+      ],
+      "explanation": "be assigned to + 업무·부서는 '~에 배정되다'예요(assign A to B의 수동태). at과 of는 assign과 이런 뜻으로 쓰이지 않고, by 뒤에는 배정한 사람이 와야 해요."
+    },
+    {
+      "id": "en-t05-x04",
+      "type": "fill",
+      "sentence": "Please ___ track of all business expenses and submit receipts by the end of the month.",
+      "translation": "모든 업무 경비를 기록해 두고 월말까지 영수증을 제출해 주세요.",
+      "choices": [
+        "keep",
+        "hold",
+        "take",
+        "make"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t05-w17"
+      ],
+      "explanation": "'~을 기록하다, 놓치지 않고 파악하다'는 keep track of로 동사가 keep으로 정해져 있어요. hold, take, make는 track of와 결합하지 않아요."
+    },
+    {
+      "id": "en-t05-x05",
+      "type": "fill",
+      "sentence": "___ is a copy of the signed contract for your records.",
+      "translation": "보관용으로 서명된 계약서 사본을 동봉합니다.",
+      "choices": [
+        "Enclosed",
+        "Enclose",
+        "Enclosing",
+        "Enclosure"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t05-w07"
+      ],
+      "explanation": "Enclosed is + 주어는 '~을 동봉합니다'라는 편지 공식 표현이에요. A copy ... is enclosed에서 과거분사 enclosed가 문장 앞으로 나간 도치 구문이에요. Enclose는 동사원형, Enclosing은 -ing형, Enclosure는 '동봉물'이라는 명사라 이 자리에 맞지 않아요."
+    },
+    {
+      "id": "en-t05-x06",
+      "type": "fill",
+      "sentence": "Please use the official company ___ when writing to clients.",
+      "translation": "고객에게 서신을 보낼 때는 회사 공식 편지지를 사용해 주세요.",
+      "choices": [
+        "stationery",
+        "stationary",
+        "stationer",
+        "station"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t05-w01"
+      ],
+      "explanation": "'회사 공식 편지지, 문구류'는 명사 stationery예요. stationary는 '정지된'이라는 형용사, stationer는 '문구점, 문구 상인', station은 '역, 정거장'이에요. 문구류는 -ery로 끝난다고 기억하세요."
+    },
+    {
+      "id": "en-t05-x07",
+      "type": "fill",
+      "sentence": "Please ___ this e-mail to anyone on your team who might be interested in the workshop.",
+      "translation": "워크숍에 관심이 있을 만한 팀원이 있으면 이 이메일을 전달해 주세요.",
+      "choices": [
+        "forward",
+        "inform",
+        "notify",
+        "contact"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t05-w21"
+      ],
+      "explanation": "forward A to B는 'A(이메일·서류)를 B(사람)에게 전달하다'예요. inform, notify, contact는 사람을 목적어로 받는 동사라 this e-mail을 목적어로 쓸 수 없어요(inform A of B, notify A of B)."
+    },
+    {
+      "id": "en-t05-x08",
+      "type": "fill",
+      "sentence": "We apologize for the incorrect charge, which was the result of a ___ error.",
+      "translation": "사무상의 착오로 요금이 잘못 청구된 점 사과드립니다.",
+      "choices": [
+        "clerical",
+        "punctual",
+        "spacious",
+        "vacant"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t05-w15"
+      ],
+      "explanation": "a clerical error는 '사무상의 착오(입력·기재 실수)'로, 청구·주문 오류를 사과하는 글에 자주 나와요. punctual은 '시간을 잘 지키는', spacious는 '널찍한', vacant는 '비어 있는'이라 error와 어울리지 않아요."
+    }
+  ]
+}

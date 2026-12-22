@@ -1,0 +1,49 @@
+# Lang Master
+
+Personal daily study app (PWA) for English and Japanese. Korean UI, used on an iPhone from the home screen, offline-first, no API key. It is deployed to GitHub Pages by `.github/workflows/deploy.yml` on every push to `main`.
+
+- Spec: `docs/SPEC.md`. Content model: `src/types/content.ts`. Curriculum blueprints: `docs/curriculum/{ja,en,toeic}.json` (+ `*.review.md`). Research notes: `docs/research/`.
+- Stack: Vite + React + TypeScript, zustand, idb-keyval, ts-fsrs, vite-plugin-pwa, vitest.
+
+## Commands
+
+```bash
+npm run dev                                   # local dev server
+npm test                                      # vitest
+npm run typecheck                             # tsc --noEmit
+npm run build                                 # typecheck + production build (BASE_PATH=/<repo>/ in CI)
+node scripts/validate-content.mjs [files…]    # content rules (exit 1 on errors); CONTENT_DIR=<dir> to check a staging tree
+node scripts/validate-practice.mjs <file>     # langmaster.practice.v1 packs
+node scripts/sections-from-curriculum.mjs     # docs/curriculum → src/content/sections.json (course outline)
+node scripts/build-manifest.mjs               # sections.json + content files → src/content/manifest.json
+```
+
+Run `build-manifest` after adding or removing any unit, deck set or checkpoint file; units listed in `sections.json` without a file show as "준비 중".
+
+## Content layout
+
+```
+src/content/ja/kana.json                 kana chars + kana lessons
+src/content/ja/units/ja-uNN.json         Japanese units (UnitContent)
+src/content/ja/checkpoints/ja-cpNN.json  JLPT-style checkpoint tests
+src/content/en/units/en-{c,a,b}NN.json   English units: c = conversation, a = academic, b = business
+src/content/en/deck/en-tNN.json          TOEIC 850 deck sets; en-dNN = C1 deck sets
+src/content/<lang>/practice/<unit>.json  extra practice packs (langmaster.practice.v1)
+```
+
+Ids follow `docs/SPEC.md` §7 (items `<unit>-w01/-e01/-k01`, exercises `<unit>-x01`, lessons `<unit>-l1`, practice items `<unit>-ai01`…). Never change an existing item id: learners' review cards are keyed by it.
+
+## Requests pasted from the app
+
+The app's "Claude Code에 보내기" button produces a block that starts with `[Lang Master → Claude Code]`, followed by `요청:` (numbered requests and questions) and `학습 현황` (progress summary: finished units, weak cards, recent mistakes, JLPT scores). When one is pasted:
+
+1. **질문** — answer in Korean in the chat. If the question exposes a mistake in built-in content, fix the content file too.
+2. **연습 문제 요청** (more practice for a unit, a weak area, recent mistakes) — add items to `src/content/<lang>/practice/<unit_id>.json` (create it if missing; keep existing items and continue the id sequence). Use only material taught up to that unit (check the unit file and the curriculum); JA sentences use ruby markup `{漢字|かんじ}`; every item has exactly one correct answer and a Korean `explain_ko`. Target the weak cards and mistakes listed in the progress summary. Validate with `validate-practice.mjs`.
+3. **대화 예문·새 콘텐츠 요청** — follow the blueprint in `docs/curriculum/` and the content model; validate with `validate-content.mjs`, then run `build-manifest`.
+4. Then run `npm test` and `npm run build`. The learner has approved deploying without asking: when validation, tests and build all pass, commit and push to `main` (pushing deploys; the app shows a "새 버전" prompt on next open), then summarize in Korean what changed. If any check fails, fix it or report it instead of pushing.
+
+## Rules
+
+- The repository is public (GitHub Pages). Never commit personal details (name, email, test scores, school or employer). The learner's own profile text lives only in the app's settings on the phone.
+- Content quality is the product: natural sentences, correct readings, natural Korean, one correct answer per exercise. Write original sentences; do not copy textbooks or word books.
+- Study-day logic uses Asia/Seoul with a 04:00 rollover (`src/lib/dates.ts`); keep tests timezone-independent.

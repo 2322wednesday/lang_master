@@ -1,0 +1,692 @@
+{
+  "id": "en-d02",
+  "title": "비즈니스 핵심 어휘",
+  "theme": "C1 어휘 · 운영, 재무, 경영 회의와 보고서에 나오는 비즈니스 핵심어",
+  "items": [
+    {
+      "id": "en-d02-w01",
+      "lang": "en",
+      "kind": "word",
+      "text": "streamline",
+      "pos": "동사",
+      "meaning": "(절차를) 간소화하다, 효율화하다",
+      "register": "neutral",
+      "note": "streamline the process/workflow/operations처럼 불필요한 단계를 걷어 내 '군더더기 없이' 만든다는 뜻이에요. 회의·보고서에서 두루 쓰는 비즈니스 표준어이고, 회사 공지에서는 인력 감축을 완곡하게 말할 때도 써요.",
+      "examples": [
+        {
+          "text": "We need to streamline the approval process for small purchases.",
+          "translation": "소액 구매 승인 절차를 간소화해야 합니다.",
+          "chunks": [
+            "We need to",
+            "streamline",
+            "the approval process",
+            "for small purchases."
+          ]
+        },
+        {
+          "text": "A shared template would streamline the way we report experiment results.",
+          "translation": "공용 템플릿이 있으면 실험 결과를 보고하는 방식이 한결 간편해질 것이다."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d02-w02",
+      "lang": "en",
+      "kind": "word",
+      "text": "allocate",
+      "pos": "동사",
+      "meaning": "(예산·자원을) 배분하다, 할당하다",
+      "register": "neutral",
+      "note": "allocate A to B(A를 B에 배정하다)로 예산·자원·시간·인력을 '목적에 맞게 나눠 준다'고 할 때 써요. 수동태 be allocated to도 흔하고, 명사는 allocation(배분)이에요. 업무 회의와 문서에서 두루 쓰는 말이에요.",
+      "examples": [
+        {
+          "text": "We plan to allocate more GPU hours to the speech team next month.",
+          "translation": "다음 달에는 음성팀에 GPU 사용 시간을 더 배정할 계획이다.",
+          "chunks": [
+            "We plan to",
+            "allocate more GPU hours",
+            "to the speech team",
+            "next month."
+          ]
+        },
+        {
+          "text": "How should we allocate the remaining budget between equipment and travel?",
+          "translation": "남은 예산을 장비와 출장비에 어떻게 나눠 배정해야 할까요?"
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d02-w03",
+      "lang": "en",
+      "kind": "word",
+      "text": "benchmark",
+      "pos": "명사",
+      "meaning": "기준, 비교 지표",
+      "register": "neutral",
+      "note": "serve as a benchmark(기준이 되다), set a benchmark(기준을 세우다), an industry benchmark(업계 기준)처럼 성과를 재는 '기준점'을 뜻해요. 연구에서는 성능 비교용 벤치마크이고, 동사로 benchmark A against B(A를 B와 비교 평가하다)도 써요. 업무와 연구에서 두루 쓰는 말이에요.",
+      "examples": [
+        {
+          "text": "Last year's sales figures will serve as a benchmark for the new team.",
+          "translation": "작년 매출 수치가 새 팀의 성과를 재는 기준이 될 것이다.",
+          "chunks": [
+            "Last year's sales figures",
+            "will serve as",
+            "a benchmark",
+            "for the new team."
+          ]
+        },
+        {
+          "text": "Their two-hour response time has become the benchmark for customer service in our industry.",
+          "translation": "두 시간 안에 답하는 그 회사의 응대 속도는 우리 업계 고객 서비스의 기준이 되었다."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d02-w04",
+      "lang": "en",
+      "kind": "word",
+      "text": "forecast",
+      "pos": "명사",
+      "meaning": "예측, 전망",
+      "register": "neutral",
+      "note": "a sales/demand forecast, revise a forecast(전망을 수정하다), beat the forecast(전망치를 웃돌다)처럼 수치에 근거한 '전망'에 써요. 날씨 '예보'도 같은 단어이고 동사로도 써요. 보고서·뉴스에서 흔한 중립적인 말이에요.",
+      "examples": [
+        {
+          "text": "We revised our sales forecast after a weak second quarter.",
+          "translation": "2분기 실적이 부진해서 매출 전망을 수정했다.",
+          "chunks": [
+            "We revised",
+            "our sales forecast",
+            "after a weak second quarter."
+          ]
+        },
+        {
+          "text": "The latest forecast suggests that demand for memory chips will recover next year.",
+          "translation": "최신 전망에 따르면 메모리 반도체 수요는 내년에 회복될 것으로 보인다."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d02-w05",
+      "lang": "en",
+      "kind": "word",
+      "text": "incentive",
+      "pos": "명사",
+      "meaning": "유인책, 동기 부여 수단",
+      "register": "neutral",
+      "note": "an incentive to do / an incentive for sb to do(~하게 만드는 동기), tax incentives(세제 혜택)처럼 행동을 끌어내는 '유인' 전반을 가리켜요. 한국어 '인센티브'처럼 성과급만 뜻하는 말이 아니에요. 업무·정책 논의에서 두루 써요.",
+      "examples": [
+        {
+          "text": "There is little incentive for teams to share their data.",
+          "translation": "팀들이 데이터를 공유할 유인이 거의 없다.",
+          "chunks": [
+            "There is",
+            "little incentive",
+            "for teams",
+            "to share their data."
+          ]
+        },
+        {
+          "text": "The new bonus scheme gives staff a real incentive to cut costs.",
+          "translation": "새 보너스 제도는 직원들이 비용을 줄이도록 하는 실질적인 동기가 된다."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d02-w06",
+      "lang": "en",
+      "kind": "word",
+      "text": "revenue",
+      "pos": "명사",
+      "meaning": "매출, 수입",
+      "register": "neutral",
+      "note": "비용을 빼기 전에 들어온 돈 전체(매출)를 말하고, 비용을 뺀 이익은 profit이에요. generate/boost revenue, revenue growth, annual revenue처럼 쓰는 재무 표준어이고, 주로 불가산 명사로 써요.",
+      "examples": [
+        {
+          "text": "Revenue from our cloud business grew by 18 percent last year.",
+          "translation": "작년 클라우드 사업 매출은 18% 늘었다.",
+          "chunks": [
+            "Revenue",
+            "from our cloud business",
+            "grew by 18 percent",
+            "last year."
+          ]
+        },
+        {
+          "text": "Higher revenue doesn't always mean higher profit.",
+          "translation": "매출이 늘었다고 해서 이익도 늘어나는 것은 아니다."
+        }
+      ],
+      "confusables": [
+        "en-d02-w17"
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d02-w07",
+      "lang": "en",
+      "kind": "word",
+      "text": "margin",
+      "pos": "명사",
+      "meaning": "이익률, 마진",
+      "register": "neutral",
+      "note": "profit margin(이익률), a thin margin(낮은 이익률), high-margin products(고마진 제품)처럼 써요. '차이·여유'라는 뜻도 있어서 by a wide margin(큰 차이로), margin of error(오차 범위)도 자주 써요. 업무·연구 모두에서 쓰는 중립적인 말이에요.",
+      "examples": [
+        {
+          "text": "The margin on our entry-level model is less than five percent.",
+          "translation": "보급형 모델의 이익률은 5%도 안 된다.",
+          "chunks": [
+            "The margin",
+            "on our entry-level model",
+            "is less than",
+            "five percent."
+          ]
+        },
+        {
+          "text": "We're operating on a razor-thin margin, so we can't offer a bigger discount.",
+          "translation": "이익률이 아주 낮아서 할인을 더 해 드릴 수는 없어요."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d02-w08",
+      "lang": "en",
+      "kind": "word",
+      "text": "headcount",
+      "pos": "명사",
+      "meaning": "인원수, 직원 수",
+      "register": "neutral",
+      "note": "회사의 '인원(정원)'을 가리키는 업무 용어예요: add/cut headcount(인원을 늘리다·줄이다), a headcount freeze(채용 동결). 행사·회의에서 '인원수 파악'(do a headcount)이라는 뜻으로도 써요.",
+      "examples": [
+        {
+          "text": "We can't add headcount until the next fiscal year.",
+          "translation": "다음 회계 연도 전까지는 인원을 늘릴 수 없다.",
+          "chunks": [
+            "We can't add",
+            "headcount",
+            "until the next fiscal year."
+          ]
+        },
+        {
+          "text": "Let's do a quick headcount before we order lunch.",
+          "translation": "점심 주문하기 전에 인원이 몇 명인지 빨리 세어 봅시다."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d02-w09",
+      "lang": "en",
+      "kind": "word",
+      "text": "vendor",
+      "pos": "명사",
+      "meaning": "공급업체, 판매업체",
+      "register": "neutral",
+      "note": "기업에 제품·서비스를 파는 업체를 말해요: a software/cloud vendor, switch vendors(업체를 바꾸다), vendor lock-in(특정 업체 종속). supplier가 주로 원자재·부품을 대는 업체라면 vendor는 판매 업체 전반에 넓게 쓰는 업무 용어예요.",
+      "examples": [
+        {
+          "text": "We're evaluating a new vendor for our cloud storage.",
+          "translation": "클라우드 스토리지를 맡길 새 업체를 검토하고 있습니다.",
+          "chunks": [
+            "We're evaluating",
+            "a new vendor",
+            "for our cloud storage."
+          ]
+        },
+        {
+          "text": "Relying on a single vendor makes us vulnerable to sudden price increases.",
+          "translation": "업체 한 곳에만 의존하면 갑작스러운 가격 인상에 취약해진다."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d02-w10",
+      "lang": "en",
+      "kind": "word",
+      "text": "lead time",
+      "pos": "명사구",
+      "meaning": "(주문부터 납품까지의) 소요 시간",
+      "register": "neutral",
+      "note": "주문부터 납품까지 걸리는 시간을 말하는 업무 용어예요: the lead time for an order, long/short lead times. 행사·프로젝트에 필요한 '사전 준비 기간'으로도 쓰고, 여기서 lead는 [리드]로 발음해요.",
+      "examples": [
+        {
+          "text": "The lead time for custom chips is now about sixteen weeks.",
+          "translation": "맞춤형 칩은 지금 주문부터 납품까지 16주 정도 걸린다.",
+          "chunks": [
+            "The lead time",
+            "for custom chips",
+            "is now about",
+            "sixteen weeks."
+          ]
+        },
+        {
+          "text": "Please give us at least two weeks' lead time for large orders.",
+          "translation": "대량 주문은 최소 2주 여유를 두고 미리 알려 주세요."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d02-w11",
+      "lang": "en",
+      "kind": "word",
+      "text": "procurement",
+      "pos": "명사",
+      "meaning": "조달, 구매",
+      "register": "formal",
+      "note": "회사·기관이 정해진 절차로 물품·서비스를 사들이는 업무를 말하는 격식어예요: the procurement process, a procurement team, public procurement(공공 조달). 개인의 '쇼핑·구매'에는 쓰지 않아요.",
+      "examples": [
+        {
+          "text": "The procurement process for new lab equipment can take three months.",
+          "translation": "새 실험 장비의 조달 절차는 석 달이 걸리기도 한다.",
+          "chunks": [
+            "The procurement process",
+            "for new lab equipment",
+            "can take",
+            "three months."
+          ]
+        },
+        {
+          "text": "Anything over ten thousand dollars has to go through procurement.",
+          "translation": "1만 달러가 넘는 건은 모두 구매 부서를 거쳐야 한다."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d02-w12",
+      "lang": "en",
+      "kind": "word",
+      "text": "compliance",
+      "pos": "명사",
+      "meaning": "(법규·규정) 준수",
+      "register": "formal",
+      "note": "compliance with regulations/standards(규정 준수)처럼 전치사 with와 짝을 이뤄요. in compliance with(~을 준수하여), a compliance team(준법 감시 부서)으로 자주 쓰는 격식어이고, 동사는 comply with예요.",
+      "examples": [
+        {
+          "text": "All new products must be in full compliance with EU safety standards.",
+          "translation": "모든 신제품은 EU 안전 기준을 완전히 준수해야 한다.",
+          "chunks": [
+            "All new products",
+            "must be",
+            "in full compliance",
+            "with EU safety standards."
+          ]
+        },
+        {
+          "text": "The ethics board checks compliance with data protection rules.",
+          "translation": "윤리위원회는 개인정보 보호 규정을 지키는지 점검한다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "The audit confirmed our compliance to the new data protection rules.",
+          "right": "The audit confirmed our compliance with the new data protection rules.",
+          "why": "compliance는 with와 짝을 이뤄요(compliance with ~, in compliance with ~). to나 of를 쓰지 않고, 동사도 comply with예요."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d02-w13",
+      "lang": "en",
+      "kind": "word",
+      "text": "liability",
+      "pos": "명사",
+      "meaning": "법적 책임, 부채",
+      "register": "formal",
+      "note": "accept/deny liability(책임을 인정·부인하다), limited liability(유한 책임)처럼 법적 책임을 말하는 격식어예요. 회계에서는 '부채'(assets and liabilities)이고, 일상에서는 a liability가 '골칫거리, 짐이 되는 존재'라는 뜻이에요.",
+      "examples": [
+        {
+          "text": "The supplier has accepted liability for the damaged shipment.",
+          "translation": "공급업체가 파손된 화물에 대한 책임을 인정했다.",
+          "chunks": [
+            "The supplier",
+            "has accepted liability",
+            "for the damaged shipment."
+          ]
+        },
+        {
+          "text": "That old server is becoming more of a liability than an asset.",
+          "translation": "그 낡은 서버는 이제 자산이라기보다 골칫거리가 되어 가고 있다."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d02-w14",
+      "lang": "en",
+      "kind": "word",
+      "text": "consolidate",
+      "pos": "동사",
+      "meaning": "통합하다, (입지를) 굳히다",
+      "register": "neutral",
+      "note": "consolidate A into B(A를 B로 통합하다)처럼 흩어진 조직·데이터·업체를 하나로 합칠 때 써요. consolidate its position(입지를 굳히다)도 자주 쓰고, 명사 consolidation은 '통합, 업계 재편'이에요. 경영 회의와 경제 기사에 흔한 말이에요.",
+      "examples": [
+        {
+          "text": "We plan to consolidate our three data centers into one.",
+          "translation": "데이터 센터 세 곳을 하나로 통합할 계획이다.",
+          "chunks": [
+            "We plan to",
+            "consolidate",
+            "our three data centers",
+            "into one."
+          ]
+        },
+        {
+          "text": "The acquisition will help the company consolidate its position in the memory market.",
+          "translation": "이번 인수로 그 회사는 메모리 시장에서 입지를 굳히게 될 것이다."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d02-w15",
+      "lang": "en",
+      "kind": "word",
+      "text": "quarterly",
+      "pos": "형용사",
+      "meaning": "분기별의, 분기마다",
+      "register": "neutral",
+      "note": "quarterly report/earnings/results/review처럼 '석 달마다, 분기별로' 하는 일에 써요(1년 = 4 quarters, Q1~Q4). 부사로도 써서 be paid quarterly(분기마다 지급되다)라고 해요. 업무·재무 표준어예요.",
+      "examples": [
+        {
+          "text": "The quarterly report is due at the end of next week.",
+          "translation": "분기 보고서는 다음 주 말까지 내야 한다.",
+          "chunks": [
+            "The quarterly report",
+            "is due",
+            "at the end of next week."
+          ]
+        },
+        {
+          "text": "The company posted record quarterly earnings despite the chip shortage.",
+          "translation": "그 회사는 반도체 공급 부족 속에서도 사상 최대 분기 실적을 냈다."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d02-w16",
+      "lang": "en",
+      "kind": "word",
+      "text": "fiscal year",
+      "pos": "명사구",
+      "meaning": "회계 연도",
+      "register": "neutral",
+      "note": "회사·정부가 예산과 실적을 집계하는 1년 단위로, 달력상 연도와 다를 수 있어요. the current/next fiscal year처럼 쓰고 FY2026처럼 줄여 쓰는 재무 용어예요. 영국에서는 financial year라고도 해요.",
+      "examples": [
+        {
+          "text": "Our fiscal year starts in April, not January.",
+          "translation": "우리 회사의 회계 연도는 1월이 아니라 4월에 시작한다.",
+          "chunks": [
+            "Our fiscal year",
+            "starts in April,",
+            "not January."
+          ]
+        },
+        {
+          "text": "We have to spend the remaining budget before the fiscal year ends.",
+          "translation": "회계 연도가 끝나기 전에 남은 예산을 써야 한다."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d02-w17",
+      "lang": "en",
+      "kind": "word",
+      "text": "turnover",
+      "pos": "명사",
+      "meaning": "이직률, (영국) 매출액",
+      "register": "neutral",
+      "note": "미국 비즈니스 영어에서는 주로 staff/employee turnover(직원 이직률)를 뜻해요: high/low turnover, reduce turnover. 영국에서는 회사의 '매출액'(annual turnover)을 뜻하니 문맥으로 구별해요.",
+      "examples": [
+        {
+          "text": "Staff turnover has dropped since we introduced flexible hours.",
+          "translation": "유연 근무제를 도입한 뒤로 직원 이직률이 떨어졌다.",
+          "chunks": [
+            "Staff turnover",
+            "has dropped",
+            "since we introduced",
+            "flexible hours."
+          ]
+        },
+        {
+          "text": "The firm has an annual turnover of about £50 million.",
+          "translation": "그 회사의 연 매출액은 약 5천만 파운드다."
+        }
+      ],
+      "confusables": [
+        "en-d02-w06"
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d02-w18",
+      "lang": "en",
+      "kind": "word",
+      "text": "outsource",
+      "pos": "동사",
+      "meaning": "외주를 주다, 외부에 맡기다",
+      "register": "neutral",
+      "note": "outsource A to B(A를 B에 외주 주다)로 써요: outsource payroll/customer support/manufacturing. 반대로 외주 주던 일을 사내로 가져오는 것은 bring in-house라고 해요. 경영 회의와 기사에서 흔한 중립적인 말이에요.",
+      "examples": [
+        {
+          "text": "Many startups outsource payroll to a specialist firm.",
+          "translation": "많은 스타트업이 급여 업무를 전문 업체에 외주로 맡긴다.",
+          "chunks": [
+            "Many startups",
+            "outsource payroll",
+            "to a specialist firm."
+          ]
+        },
+        {
+          "text": "We decided not to outsource the chip design because it's our core strength.",
+          "translation": "칩 설계는 우리의 핵심 역량이라 외주를 주지 않기로 했다."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d02-w19",
+      "lang": "en",
+      "kind": "word",
+      "text": "cost-effective",
+      "pos": "형용사",
+      "meaning": "비용 대비 효과가 좋은",
+      "register": "neutral",
+      "note": "a cost-effective solution/way/option처럼 들인 비용에 비해 효과가 큰 것을 말하는 긍정적인 평가어예요. 품질이 낮다는 느낌을 줄 수 있는 cheap과 달리 제안서·보고서에 쓰기 좋고, 보통 하이픈을 넣어 써요.",
+      "examples": [
+        {
+          "text": "Renting GPUs in the cloud is more cost-effective for short projects.",
+          "translation": "단기 프로젝트라면 클라우드에서 GPU를 빌려 쓰는 편이 비용 대비 효과가 더 좋다.",
+          "chunks": [
+            "Renting GPUs in the cloud",
+            "is more cost-effective",
+            "for short projects."
+          ]
+        },
+        {
+          "text": "We propose a cost-effective way to test chips at scale.",
+          "translation": "우리는 칩을 대량으로, 비용 대비 효과적으로 시험하는 방법을 제안한다."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    },
+    {
+      "id": "en-d02-w20",
+      "lang": "en",
+      "kind": "expression",
+      "text": "sign off on",
+      "pos": "구동사",
+      "meaning": "~을 최종 승인하다, 결재하다",
+      "register": "neutral",
+      "note": "sign off on the budget/plan/design처럼 결재권자가 '최종 승인한다'는 업무 구어예요. 영국에서는 on 없이 sign off the budget라고도 해요. sign off만 쓰면 '(방송·편지를) 마치다, 업무를 마치다'라는 뜻이 돼요.",
+      "examples": [
+        {
+          "text": "The director has to sign off on the budget before we can order anything.",
+          "translation": "이사님이 예산을 최종 승인해야 뭐든 주문할 수 있어요.",
+          "chunks": [
+            "The director",
+            "has to sign off on",
+            "the budget",
+            "before we can order anything."
+          ]
+        },
+        {
+          "text": "My advisor needs to sign off on the final draft before I submit it.",
+          "translation": "제출하기 전에 지도교수님이 최종 원고를 승인해 주셔야 해요."
+        }
+      ],
+      "tags": [
+        "c1"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-d02-x01",
+      "type": "fill",
+      "sentence": "All suppliers must operate in full compliance ___ local labor laws.",
+      "translation": "모든 공급업체는 현지 노동법을 철저히 준수하며 운영해야 한다.",
+      "choices": [
+        "with",
+        "of",
+        "for",
+        "on"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-d02-w12"
+      ],
+      "explanation": "'~을 준수하여'는 in compliance with예요. 동사 comply도 with와 함께 써요(comply with the law)."
+    },
+    {
+      "id": "en-d02-x02",
+      "type": "fill",
+      "sentence": "We have decided to ___ an extra $20,000 to the testing team.",
+      "translation": "테스트팀에 2만 달러를 추가로 배정하기로 했습니다.",
+      "choices": [
+        "allocate",
+        "outsource",
+        "consolidate",
+        "streamline"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-d02-w02"
+      ],
+      "explanation": "allocate A to B(A를 B에 배정하다)는 예산·자원·시간을 나눠 줄 때 써요. outsource는 업무를 외부에 맡기는 것, consolidate는 하나로 통합하는 것, streamline은 절차를 간소화하는 것이에요."
+    },
+    {
+      "id": "en-d02-x03",
+      "type": "mcq",
+      "prompt": "‘The company reported an annual turnover of £40 million.’에서 turnover의 뜻으로 알맞은 것은?",
+      "choices": [
+        "매출액",
+        "직원 이직률",
+        "순이익",
+        "재고 회전율"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-d02-w17"
+      ],
+      "explanation": "금액(£40 million)과 함께 쓰인 turnover는 영국식 '매출액'이에요. 미국 비즈니스 영어에서는 주로 직원 '이직률'(staff turnover)을 뜻해요. 비용을 뺀 이익은 profit이에요."
+    },
+    {
+      "id": "en-d02-x04",
+      "type": "fill",
+      "sentence": "We can't place the order until the director signs ___ the budget.",
+      "translation": "이사님이 예산을 최종 승인하기 전까지는 주문을 넣을 수 없어요.",
+      "choices": [
+        "off on",
+        "up for",
+        "out of",
+        "in on"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-d02-w20"
+      ],
+      "explanation": "sign off on ~(~을 최종 승인하다)이에요. sign up for는 '~에 등록·가입하다', sign out of는 '(계정에서) 로그아웃하다'라는 전혀 다른 뜻이에요."
+    },
+    {
+      "id": "en-d02-x05",
+      "type": "mcq",
+      "prompt": "Revenue grew by 20%, but costs grew even faster. What happened to the profit margin?",
+      "choices": [
+        "It shrank.",
+        "It grew.",
+        "It stayed the same."
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-d02-w07",
+        "en-d02-w06"
+      ],
+      "explanation": "margin(이익률)은 매출에서 비용을 빼고 남은 이익이 매출에서 차지하는 비율이에요. 비용이 매출보다 빨리 늘면 이익률은 줄어들어요(shrink). revenue는 비용을 빼기 전의 '매출'이에요."
+    },
+    {
+      "id": "en-d02-x06",
+      "type": "mcq",
+      "prompt": "고객에게 보내는 제안서에 ‘저희 솔루션은 비용 대비 효과가 매우 좋습니다’라고 쓸 때 가장 알맞은 것은?",
+      "choices": [
+        "Our solution is highly cost-effective.",
+        "Our solution is super cheap.",
+        "Our solution is very cost-effectively."
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-d02-w19"
+      ],
+      "explanation": "제안서에는 cost-effective(비용 대비 효과가 좋은)가 알맞아요. cheap은 '싸구려'처럼 품질이 낮다는 느낌을 줄 수 있고 super는 구어체예요. cost-effectively는 부사라 be동사 뒤 보어 자리에 쓸 수 없어요."
+    }
+  ]
+}

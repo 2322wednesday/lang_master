@@ -1,0 +1,1153 @@
+{
+  "id": "en-a01",
+  "lang": "en",
+  "title": "교수·연구자에게 이메일 보내기",
+  "canDo": "처음 연락하는 교수나 다른 연구실 연구자에게 코드·데이터 요청, 짧은 미팅 제안, 팔로업 메일을 정중하고 간결하게 쓸 수 있어요.",
+  "strand": "academic",
+  "intro": "처음 연락하는 교수나 다른 연구실 연구자에게 보내는 메일은 짧고, 목적이 분명하고, 상대가 부담 없이 답할 수 있어야 해요. 이 유닛에서는 첫 문장, 부탁, 완충 문장, 마무리, 팔로업까지 메일 한 통의 흐름을 익혀요. 표현을 소리 내어 읽으며 연음도 연습해요: reaching out [리칭아웃], came across [케이머크로스], would you [우쥬], cc'd [씨씨드].",
+  "items": [
+    {
+      "id": "en-a01-e01",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "I hope this email finds you well.",
+      "meaning": "잘 지내고 계시길 바랍니다",
+      "register": "formal",
+      "situation": "처음 연락하는 해외 교수에게 보내는 메일의 첫 문장을 쓸 때",
+      "note": "처음 보내는 메일의 첫 문장으로 흔해요. 다만 상투적이라고 느끼는 사람도 많아서, 생략하고 바로 목적(I'm reaching out to ~)을 밝혀도 전혀 무례하지 않아요. 여러 번 주고받는 사이에서는 빼는 게 자연스럽고, 조금 덜 딱딱하게는 'I hope you're doing well.'이라고 해요.",
+      "examples": [
+        {
+          "text": "Dear Dr. Chen, I hope this email finds you well.",
+          "translation": "Chen 박사님께, 잘 지내고 계시길 바랍니다.",
+          "chunks": [
+            "Dear Dr. Chen,",
+            "I hope",
+            "this email",
+            "finds you well."
+          ]
+        },
+        {
+          "text": "I hope this email finds you well. My name is Jiwoo Park, and I'm a PhD student at Seoul National University.",
+          "translation": "잘 지내고 계시길 바랍니다. 저는 서울대학교 박사과정 학생 박지우입니다."
+        },
+        {
+          "text": "I hope this email finds you well. I'm writing on behalf of the organizing committee of the KCS Workshop.",
+          "translation": "잘 지내고 계시길 바랍니다. KCS 워크숍 조직위원회를 대표해 연락드립니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Dear Professor Kim Minsu, I hope this email finds you well.",
+          "right": "Dear Professor Kim, I hope this email finds you well.",
+          "why": "Professor 뒤에는 성(last name)만 써요. 풀네임이나 이름(first name)만 붙이면 어색해요."
+        }
+      ]
+    },
+    {
+      "id": "en-a01-e02",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "I'm reaching out to ask whether ~",
+      "meaning": "~인지 여쭤보려고 연락드립니다",
+      "register": "neutral",
+      "situation": "메일 첫 줄에서 방문 연구 자리가 있는지 바로 묻고 싶을 때",
+      "note": "메일의 목적을 첫 줄에 바로 밝히는 표현이에요. 'I am writing to ~'보다 부드럽고 요즘 많이 써요. whether 뒤에는 평서문 어순(주어 + 동사)이 와요: whether you have ~ (✗ whether do you have). whether 대신 if도 되고, 명사로 받으려면 'I'm reaching out about ~'이라고 해요.",
+      "examples": [
+        {
+          "text": "I'm reaching out to ask whether the code is available.",
+          "translation": "코드를 받아 볼 수 있는지 여쭤보려고 연락드립니다.",
+          "chunks": [
+            "I'm reaching out",
+            "to ask whether",
+            "the code",
+            "is available."
+          ]
+        },
+        {
+          "text": "I'm reaching out to ask whether you'd consider giving a talk at our seminar.",
+          "translation": "혹시 저희 세미나에서 발표해 주실 수 있는지 여쭤보려고 연락드립니다."
+        },
+        {
+          "text": "I'm reaching out to ask whether your team would be interested in a joint evaluation.",
+          "translation": "혹시 공동 평가에 관심이 있으신지 여쭤보려고 연락드립니다."
+        }
+      ]
+    },
+    {
+      "id": "en-a01-e03",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "I came across your recent paper on ~",
+      "meaning": "최근 ~에 관한 논문을 읽게 되었습니다",
+      "register": "neutral",
+      "situation": "콜드 메일에서 연락하게 된 계기를 밝힐 때",
+      "note": "연락한 계기를 밝힐 때 써요. come across는 '(우연히) 발견하다, 접하다'예요. 논문 주제나 학회명(at ISCA)을 구체적으로 적으면 신뢰가 올라가요. 'I recently read your paper on ~'이라고 해도 되고, 'I really enjoyed your recent paper on ~'처럼 감상을 더해도 좋아요.",
+      "examples": [
+        {
+          "text": "I came across your recent paper on in-memory computing.",
+          "translation": "인메모리 컴퓨팅에 관한 최근 논문을 읽게 되었습니다.",
+          "chunks": [
+            "I came across",
+            "your recent paper",
+            "on in-memory computing."
+          ]
+        },
+        {
+          "text": "I came across your recent paper on low-bit quantization, and the error analysis was especially helpful.",
+          "translation": "저비트 양자화에 관한 최근 논문을 읽었는데, 특히 오차 분석이 큰 도움이 되었습니다."
+        },
+        {
+          "text": "I came across your recent paper on chiplet interconnects while preparing our related work section.",
+          "translation": "관련 연구 섹션을 준비하다가 칩렛 인터커넥트에 관한 최근 논문을 읽게 되었습니다."
+        }
+      ]
+    },
+    {
+      "id": "en-a01-w01",
+      "lang": "en",
+      "kind": "word",
+      "text": "cold email",
+      "pos": "명사",
+      "meaning": "(모르는 사람에게 보내는) 첫 연락 메일, 콜드 메일",
+      "note": "아는 사이가 아닌 사람에게 처음 보내는 메일이에요. 동사로도 써요: cold-email a professor(교수에게 콜드 메일을 보내다). 좋은 콜드 메일은 짧고, 내가 누구인지와 부탁이 첫 문단에 보여요.",
+      "examples": [
+        {
+          "text": "Writing a good cold email is a skill in itself.",
+          "translation": "좋은 콜드 메일을 쓰는 것 자체가 하나의 기술이다.",
+          "chunks": [
+            "Writing",
+            "a good cold email",
+            "is a skill",
+            "in itself."
+          ]
+        },
+        {
+          "text": "Keep your cold email short: who you are, why you're writing, and one clear ask.",
+          "translation": "콜드 메일은 짧게 쓰세요. 내가 누구인지, 왜 연락하는지, 그리고 분명한 부탁 하나."
+        },
+        {
+          "text": "My cold email to the first author turned into a summer internship.",
+          "translation": "1저자에게 보낸 콜드 메일이 여름 인턴십으로 이어졌다."
+        }
+      ]
+    },
+    {
+      "id": "en-a01-w02",
+      "lang": "en",
+      "kind": "word",
+      "text": "affiliation",
+      "pos": "명사",
+      "meaning": "소속 (기관)",
+      "note": "논문·학회 등록·서명에서 '소속'을 뜻해요: name and affiliation(이름과 소속). be affiliated with ~(~에 소속되다)도 자주 써요. 학교 이름은 공식 영문명으로 정확히 적어요.",
+      "examples": [
+        {
+          "text": "Please include your name and affiliation in your signature.",
+          "translation": "서명에 이름과 소속을 넣어 주세요.",
+          "chunks": [
+            "Please include",
+            "your name",
+            "and affiliation",
+            "in your signature."
+          ]
+        },
+        {
+          "text": "Her affiliation changed when she moved to an industry lab.",
+          "translation": "그녀는 기업 연구소로 옮기면서 소속이 바뀌었다."
+        },
+        {
+          "text": "List every author's affiliation on the first page.",
+          "translation": "첫 페이지에 모든 저자의 소속을 적으세요."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "I am a master student of Seoul University.",
+          "right": "I'm a master's student at Seoul National University.",
+          "why": "석사과정 학생은 master's student(소유격 's)이고, 소속 학교 앞에는 at을 써요. 학교 이름도 공식 영문명으로 정확히 적어요."
+        }
+      ]
+    },
+    {
+      "id": "en-a01-e04",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "I was wondering if you would be open to ~",
+      "meaning": "혹시 ~해 주실 의향이 있으신지요",
+      "register": "formal",
+      "situation": "모르는 교수에게 15분 정도 화상 미팅을 부탁할 때",
+      "note": "부탁을 가장 정중하게 꺼내는 틀이에요. 과거진행형 was wondering이 공손함을 더해요. open to 뒤에는 명사나 -ing가 와요: open to a short call / open to sharing the code. 'I was wondering if you could ~'도 같은 급의 공손한 부탁이에요.",
+      "examples": [
+        {
+          "text": "I was wondering if you would be open to a short call.",
+          "translation": "혹시 짧게 통화해 주실 의향이 있으신지요.",
+          "chunks": [
+            "I was wondering",
+            "if you would be open",
+            "to a short call."
+          ]
+        },
+        {
+          "text": "I was wondering if you would be open to sharing your evaluation scripts.",
+          "translation": "혹시 평가 스크립트를 공유해 주실 의향이 있으신지 여쭙고 싶습니다."
+        },
+        {
+          "text": "I was wondering if you would be open to co-supervising my summer project.",
+          "translation": "혹시 제 여름 프로젝트를 공동으로 지도해 주실 의향이 있으신지요."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "I was wondering if you would be open to share the code.",
+          "right": "I was wondering if you would be open to sharing the code.",
+          "why": "open to의 to는 전치사라서 뒤에 동사원형이 아니라 -ing나 명사가 와요."
+        }
+      ]
+    },
+    {
+      "id": "en-a01-e05",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Would you be willing to share ~",
+      "meaning": "~을 공유해 주실 수 있을까요?",
+      "register": "formal",
+      "situation": "논문 저자에게 공개되지 않은 학습 코드를 요청할 때",
+      "note": "코드·데이터·체크포인트를 요청할 때 딱 맞는 표현이에요. 상대가 선택할 수 있다는 느낌을 줘서 'Can you give me ~?'보다 훨씬 정중해요. 뒤에 공유받고 싶은 것을 넣고 물음표로 끝내요: Would you be willing to share the checkpoints?",
+      "examples": [
+        {
+          "text": "Would you be willing to share the training code?",
+          "translation": "학습 코드를 공유해 주실 수 있을까요?",
+          "chunks": [
+            "Would you",
+            "be willing",
+            "to share",
+            "the training code?"
+          ]
+        },
+        {
+          "text": "Would you be willing to share the hyperparameters you used for the 7B model?",
+          "translation": "7B 모델에 사용하신 하이퍼파라미터를 공유해 주실 수 있을까요?"
+        },
+        {
+          "text": "Would you be willing to share a few sample files so we can test the format?",
+          "translation": "형식을 테스트해 볼 수 있게 샘플 파일 몇 개를 공유해 주실 수 있을까요?"
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Please send me the code.",
+          "right": "Would you be willing to share the code?",
+          "why": "please가 있어도 명령문은 요구처럼 들려요. 처음 연락하는 사이에는 의문문이나 가정법으로 부드럽게 부탁해요."
+        }
+      ]
+    },
+    {
+      "id": "en-a01-e06",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "I completely understand if this isn't possible.",
+      "meaning": "어려우시다면 충분히 이해합니다",
+      "register": "neutral",
+      "situation": "코드 공유를 부탁한 문장 바로 뒤에 부담을 덜어 주는 한 줄을 붙일 때",
+      "note": "부탁 뒤에 붙여 상대에게 거절할 여지를 주는 완충 문장이에요. 상대가 부담을 덜 느껴서 오히려 답장 확률이 올라가요. 'I understand if that's not feasible.'도 비슷하게 써요. 길게 사과하지 말고 이 한 줄이면 충분해요.",
+      "examples": [
+        {
+          "text": "I completely understand if this isn't possible. Even a partial release would be very helpful.",
+          "translation": "어려우시다면 충분히 이해합니다. 일부만 공개해 주셔도 큰 도움이 될 것 같습니다.",
+          "chunks": [
+            "I completely understand",
+            "if this isn't possible.",
+            "Even a partial release",
+            "would be very helpful."
+          ]
+        },
+        {
+          "text": "Of course, I completely understand if this isn't possible.",
+          "translation": "물론 어려우시다면 충분히 이해합니다."
+        },
+        {
+          "text": "I realize the data may be covered by an NDA, so I completely understand if this isn't possible.",
+          "translation": "데이터가 비밀유지계약(NDA)에 묶여 있을 수도 있다는 점 알고 있으니, 어려우시다면 충분히 이해합니다."
+        }
+      ]
+    },
+    {
+      "id": "en-a01-w03",
+      "lang": "en",
+      "kind": "word",
+      "text": "proprietary",
+      "pos": "형용사",
+      "meaning": "독점 소유의, 비공개의",
+      "note": "회사·기관이 권리를 가지고 있어 공개할 수 없는 것을 말해요: proprietary data / software / format. 오픈소스(open-source)의 반대 느낌이에요. 발음은 [프러프라이어테리]예요.",
+      "examples": [
+        {
+          "text": "Unfortunately, the dataset is proprietary.",
+          "translation": "안타깝게도 그 데이터셋은 비공개 자산입니다.",
+          "chunks": [
+            "Unfortunately,",
+            "the dataset",
+            "is proprietary."
+          ]
+        },
+        {
+          "text": "We can share the model weights, but the training data is proprietary.",
+          "translation": "모델 가중치는 공유할 수 있지만, 학습 데이터는 회사 소유라 공개할 수 없습니다."
+        },
+        {
+          "text": "The chip uses a proprietary interconnect, so third-party tools don't support it.",
+          "translation": "그 칩은 독자 규격 인터커넥트를 써서 외부 도구로는 지원이 안 된다."
+        }
+      ]
+    },
+    {
+      "id": "en-a01-w04",
+      "lang": "en",
+      "kind": "word",
+      "text": "solicit",
+      "pos": "동사",
+      "meaning": "(의견·도움을) 구하다, 요청하다",
+      "note": "격식 있는 말로 feedback, input, comments, papers와 자주 함께 써요: solicit feedback from users. 'unsolicited advice(청하지도 않은 조언)'처럼 형용사형도 흔해요. 개인에게 직접 부탁할 때는 ask for가 더 자연스러워요.",
+      "examples": [
+        {
+          "text": "We solicit feedback from every lab member before submission.",
+          "translation": "우리는 제출 전에 모든 랩 구성원에게 피드백을 구한다.",
+          "chunks": [
+            "We solicit feedback",
+            "from every lab member",
+            "before submission."
+          ]
+        },
+        {
+          "text": "The workshop will solicit short papers on hardware for AI.",
+          "translation": "그 워크숍은 AI 하드웨어에 관한 짧은 논문을 모집한다."
+        },
+        {
+          "text": "It's common to solicit input from collaborators before finalizing the design.",
+          "translation": "설계를 확정하기 전에 공동연구자들의 의견을 구하는 것이 일반적이다."
+        }
+      ]
+    },
+    {
+      "id": "en-a01-e07",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "I'd be grateful for any pointers",
+      "meaning": "방향만이라도 조언해 주시면 감사하겠습니다",
+      "register": "neutral",
+      "situation": "재현 실험이 잘 안 돼 저자에게 큰 부담 없이 조언을 구할 때",
+      "note": "pointers는 '짧은 조언, 참고할 곳'이에요. 상대에게 큰 부담을 주지 않고 도움을 청할 때 좋아요. 주제는 on으로 붙여요: any pointers on tuning the learning rate. 'Any pointers would be greatly appreciated.'처럼 바꿔 말할 수도 있어요.",
+      "examples": [
+        {
+          "text": "I'm new to FPGA design, so I'd be grateful for any pointers.",
+          "translation": "FPGA 설계는 처음이라, 방향만이라도 조언해 주시면 감사하겠습니다.",
+          "chunks": [
+            "I'm new to",
+            "FPGA design,",
+            "so I'd be grateful",
+            "for any pointers."
+          ]
+        },
+        {
+          "text": "I'd be grateful for any pointers on tuning the learning rate.",
+          "translation": "학습률 튜닝에 관해 조언해 주시면 감사하겠습니다."
+        },
+        {
+          "text": "If you have a moment, I'd be grateful for any pointers.",
+          "translation": "시간이 되신다면, 방향만이라도 조언해 주시면 감사하겠습니다."
+        }
+      ]
+    },
+    {
+      "id": "en-a01-e08",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Please let me know if a short call would be easier.",
+      "meaning": "짧게 통화하는 편이 편하시면 말씀해 주세요",
+      "register": "neutral",
+      "situation": "질문이 길어질 것 같아 메일 대신 화상 통화를 제안할 때",
+      "note": "긴 메일 대신 화상 통화를 제안하는 배려 표현이에요. 'I'm happy to set up a quick Zoom.'처럼 수단을 덧붙여도 좋아요. 상대가 바쁜 교수라면 15분처럼 시간을 짧게 제시하면 수락하기 쉬워요.",
+      "examples": [
+        {
+          "text": "Please let me know if a short call would be easier. I'm happy to work around your schedule.",
+          "translation": "짧게 통화하는 편이 편하시면 말씀해 주세요. 일정은 맞춰 드리겠습니다.",
+          "chunks": [
+            "Please let me know",
+            "if a short call",
+            "would be easier.",
+            "I'm happy to work",
+            "around your schedule."
+          ]
+        },
+        {
+          "text": "I'm happy to explain this further by email, but please let me know if a short call would be easier.",
+          "translation": "메일로 더 자세히 설명드려도 되지만, 짧게 통화하는 편이 편하시면 말씀해 주세요."
+        },
+        {
+          "text": "The setup is a bit complicated. Please let me know if a short call would be easier.",
+          "translation": "설정이 조금 복잡합니다. 짧게 통화하는 편이 편하시면 말씀해 주세요."
+        }
+      ]
+    },
+    {
+      "id": "en-a01-e09",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Thank you for your time and consideration.",
+      "meaning": "시간 내어 검토해 주셔서 감사합니다",
+      "register": "formal",
+      "situation": "교수에게 보내는 부탁 메일의 마지막 문장을 쓸 때",
+      "note": "부탁·지원 메일의 마무리 문장이에요. 바로 아래에 'Best regards,'와 이름을 써요. 덜 격식 있게는 'Thanks for your time.'이라고 해요. 이미 도움을 받은 뒤라면 'Thank you again for your help.'가 더 자연스러워요.",
+      "examples": [
+        {
+          "text": "Thank you for your time and consideration. I look forward to hearing from you.",
+          "translation": "시간 내어 검토해 주셔서 감사합니다. 답장 기다리겠습니다.",
+          "chunks": [
+            "Thank you",
+            "for your time",
+            "and consideration.",
+            "I look forward",
+            "to hearing from you."
+          ]
+        },
+        {
+          "text": "I've attached my CV and transcript. Thank you for your time and consideration.",
+          "translation": "이력서와 성적증명서를 첨부했습니다. 시간 내어 검토해 주셔서 감사합니다."
+        },
+        {
+          "text": "Thank you for your time and consideration. I know this is a busy time of year.",
+          "translation": "시간 내어 검토해 주셔서 감사합니다. 한창 바쁘신 시기라는 것을 잘 알고 있습니다."
+        }
+      ]
+    },
+    {
+      "id": "en-a01-w05",
+      "lang": "en",
+      "kind": "word",
+      "text": "courtesy",
+      "pos": "명사",
+      "meaning": "예의, 호의",
+      "note": "as a courtesy(예의상, 호의로), common courtesy(기본 예의), a courtesy copy(참고용 사본)처럼 써요. 형용사는 courteous(예의 바른)예요.",
+      "examples": [
+        {
+          "text": "As a courtesy, let the authors know before you post their code.",
+          "translation": "예의상, 저자들의 코드를 올리기 전에 미리 알려 주세요.",
+          "chunks": [
+            "As a courtesy,",
+            "let the authors know",
+            "before you post",
+            "their code."
+          ]
+        },
+        {
+          "text": "It's common courtesy to reply within a few days.",
+          "translation": "며칠 안에 답장하는 것은 기본 예의다."
+        },
+        {
+          "text": "They sent us an early draft as a courtesy.",
+          "translation": "그들은 호의로 초안을 미리 보내 주었다."
+        }
+      ]
+    },
+    {
+      "id": "en-a01-w06",
+      "lang": "en",
+      "kind": "word",
+      "text": "prospective",
+      "pos": "형용사",
+      "meaning": "장래의, ~이 될 예정인",
+      "note": "명사 앞에 써요: prospective student(지원 예정 학생), prospective advisor(지도교수가 될 수도 있는 분), prospective client(잠재 고객). perspective(관점)와 철자·발음을 혼동하지 마세요.",
+      "examples": [
+        {
+          "text": "The department hosts a visit day for prospective students in March.",
+          "translation": "학과는 3월에 지원 예정 학생들을 위한 방문의 날을 연다.",
+          "chunks": [
+            "The department hosts",
+            "a visit day",
+            "for prospective students",
+            "in March."
+          ]
+        },
+        {
+          "text": "Many prospective students email professors before they apply.",
+          "translation": "지원 예정 학생 중 상당수가 지원 전에 교수에게 메일을 보낸다."
+        },
+        {
+          "text": "We're meeting a prospective client from Singapore next week.",
+          "translation": "다음 주에 싱가포르의 잠재 고객사와 미팅이 있다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "I'm a perspective PhD student.",
+          "right": "I'm a prospective PhD student.",
+          "why": "perspective는 '관점'이에요. '지원 예정인, 장래의'는 prospective예요."
+        }
+      ]
+    },
+    {
+      "id": "en-a01-e10",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "I wanted to follow up on my previous email",
+      "meaning": "지난번 보내 드린 메일로 다시 연락드립니다",
+      "register": "formal",
+      "situation": "코드 요청 메일에 일주일째 답이 없어 정중하게 다시 연락할 때",
+      "note": "1~2주 답이 없을 때 쓰는 정중한 팔로업 문장이에요. 과거형 wanted가 부드러운 느낌을 줘요. 뒤에 regarding ~(~ 관련)을 붙여 무슨 메일인지 밝히고(regarding the training code), regarding 대신 about도 써요. 상대를 탓하지 말고 원래 메일을 아래에 그대로 남겨 두세요(I've included it below for reference).",
+      "examples": [
+        {
+          "text": "I wanted to follow up on my previous email regarding the training code.",
+          "translation": "학습 코드 관련해 지난번 보내 드린 메일로 다시 연락드립니다.",
+          "chunks": [
+            "I wanted to",
+            "follow up on",
+            "my previous email",
+            "regarding the training code."
+          ]
+        },
+        {
+          "text": "I wanted to follow up on my previous email regarding a possible visit in May. I've included it below for reference.",
+          "translation": "5월 방문 가능 여부와 관련해 지난번 메일로 다시 연락드립니다. 참고하시도록 원래 메일을 아래에 붙여 두었습니다."
+        },
+        {
+          "text": "Hi Dr. Chen, I wanted to follow up on my previous email.",
+          "translation": "Chen 박사님, 안녕하세요. 지난번 보내 드린 메일로 다시 연락드립니다."
+        }
+      ]
+    },
+    {
+      "id": "en-a01-e11",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Apologies for the delayed reply.",
+      "meaning": "답장이 늦어 죄송합니다",
+      "register": "formal",
+      "situation": "학회 출장 때문에 일주일 늦게 답장할 때",
+      "note": "늦게 답할 때 첫 줄에 써요. 변명은 한 줄 이내로 짧게 해요(I was at a conference last week.). 덜 격식 있게는 'Sorry for the late reply.'라고 해요. 어느 쪽이든 관사 the를 빼먹지 않도록 주의하세요.",
+      "examples": [
+        {
+          "text": "Apologies for the delayed reply. I was traveling last week.",
+          "translation": "답장이 늦어 죄송합니다. 지난주에 출장 중이었습니다.",
+          "chunks": [
+            "Apologies",
+            "for the delayed reply.",
+            "I was traveling",
+            "last week."
+          ]
+        },
+        {
+          "text": "Apologies for the delayed reply. Your suggestion worked perfectly, by the way.",
+          "translation": "답장이 늦어 죄송합니다. 그리고 말씀해 주신 방법이 완벽하게 통했습니다."
+        },
+        {
+          "text": "Apologies for the delayed reply. We needed approval from our legal team before sharing the files.",
+          "translation": "답장이 늦어 죄송합니다. 파일을 공유하기 전에 법무팀 승인이 필요했습니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Sorry for late reply.",
+          "right": "Sorry for the late reply.",
+          "why": "reply처럼 셀 수 있는 단수 명사 앞에는 관사(the)가 필요해요. 한국인 메일에서 가장 흔한 실수 중 하나예요. 더 격식 있게는 Apologies for the late reply.라고 해요."
+        }
+      ]
+    },
+    {
+      "id": "en-a01-e12",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "I've cc'd my advisor on this email.",
+      "ttsText": "I've CC'd my advisor on this email.",
+      "meaning": "지도교수님을 이 메일 참조에 넣었습니다",
+      "register": "neutral",
+      "situation": "공동연구 논의 메일에 지도교수님도 함께 보시도록 참조를 걸 때",
+      "note": "cc는 동사로도 써요(cc'd = 참조에 넣었다). 실제 메일에서는 'I've cc'd my advisor, Prof. Kim, on this email.'처럼 이름을 넣고, 왜 넣었는지 한마디 덧붙이면 상대가 맥락을 이해하기 쉬워요. 'I've copied my advisor on this email.'도 같은 뜻이에요.",
+      "examples": [
+        {
+          "text": "I've cc'd my advisor on this email. She'd love to join the call.",
+          "translation": "지도교수님을 이 메일 참조에 넣었습니다. 교수님도 통화에 함께하고 싶어 하십니다.",
+          "chunks": [
+            "I've cc'd",
+            "my advisor",
+            "on this email.",
+            "She'd love to",
+            "join the call."
+          ]
+        },
+        {
+          "text": "I've cc'd my advisor on this email. He's the PI on the project.",
+          "translation": "지도교수님을 참조에 넣었습니다. 이 과제의 책임연구자이십니다."
+        },
+        {
+          "text": "Also, I've cc'd my advisor on this email.",
+          "translation": "그리고 지도교수님도 이 메일 참조에 넣었습니다."
+        }
+      ]
+    },
+    {
+      "id": "en-a01-w07",
+      "lang": "en",
+      "kind": "word",
+      "text": "correspondence",
+      "pos": "명사",
+      "meaning": "서신 왕래, 주고받은 메일",
+      "note": "주고받은 편지·메일 전체를 가리키는 격식 있는 말로, 보통 셀 수 없는 명사로 써요: our previous correspondence(이전에 주고받은 메일). 논문의 'corresponding author'는 교신 저자예요.",
+      "examples": [
+        {
+          "text": "I've attached our previous correspondence for reference.",
+          "translation": "참고하시도록 이전에 주고받은 메일을 첨부했습니다.",
+          "chunks": [
+            "I've attached",
+            "our previous correspondence",
+            "for reference."
+          ]
+        },
+        {
+          "text": "Please keep all correspondence with the reviewers in one thread.",
+          "translation": "리뷰어와 주고받는 메일은 모두 한 스레드에 모아 두세요."
+        },
+        {
+          "text": "Please address all correspondence to the first author.",
+          "translation": "모든 서신은 제1저자에게 보내 주십시오."
+        }
+      ]
+    },
+    {
+      "id": "en-a01-w08",
+      "lang": "en",
+      "kind": "word",
+      "text": "inquiry",
+      "pos": "명사",
+      "meaning": "문의",
+      "note": "격식 있는 '문의'예요: an inquiry about ~(~에 관한 문의), in response to your inquiry(문의하신 건에 대해). 영국식 철자는 enquiry, 동사는 inquire예요.",
+      "examples": [
+        {
+          "text": "Thank you for your inquiry about our summer program.",
+          "translation": "여름 프로그램에 관해 문의해 주셔서 감사합니다.",
+          "chunks": [
+            "Thank you",
+            "for your inquiry",
+            "about our",
+            "summer program."
+          ]
+        },
+        {
+          "text": "I received an inquiry from a student in Germany about our dataset.",
+          "translation": "독일의 한 학생에게서 우리 데이터셋에 관한 문의를 받았다."
+        },
+        {
+          "text": "We usually respond to every inquiry within two business days.",
+          "translation": "모든 문의에는 보통 영업일 기준 이틀 안에 답변드립니다."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "en-a01-g1",
+      "title": "메일 첫머리 — 호칭, 소개, 목적",
+      "explanation": "처음 연락하는 메일의 첫머리는 짧게 세 단계로 써요.\n**① 호칭**: **Dear Professor + 성,** (Dear Prof. Kim,) / 박사 학위가 있는 연구자는 **Dear Dr. + 성,** — 이름(first name)이나 풀네임은 쓰지 않아요.\n**② 나는 누구인지**: I'm a PhD student **at** Seoul National University, working on ~ (소속 학교 앞에는 **at**)\n**③ 왜 연락하는지**: **I'm reaching out to ask whether ~** / **I came across your recent paper on ~**\n인사 문장(I hope this email finds you well.)은 넣어도 빼도 괜찮아요. 핵심은 두 문장 안에 목적이 보이는 거예요.",
+      "examples": [
+        {
+          "text": "Dear Professor Lee,",
+          "translation": "이 교수님께,"
+        },
+        {
+          "text": "I'm a second-year PhD student at KAIST, working on hardware accelerators for LLMs.",
+          "translation": "저는 KAIST 박사과정 2년 차로, LLM용 하드웨어 가속기를 연구하고 있습니다."
+        },
+        {
+          "text": "I'm reaching out to ask whether you have any openings for summer interns.",
+          "translation": "혹시 여름 인턴 자리가 있는지 여쭤보려고 연락드립니다."
+        }
+      ]
+    },
+    {
+      "id": "en-a01-g2",
+      "title": "부탁의 공손함 사다리 — 요구에서 정중한 부탁까지",
+      "explanation": "처음 연락하는 교수·연구자에게는 명령문이나 Can you ~?보다 한두 단계 부드러운 틀을 써요.\n**Please send me ~.** 명령문이라 please가 있어도 요구처럼 들려요 ✗\n**Can you ~?** 친한 동료 사이\n**Could you ~?** 일반적인 공손함\n**Would you be willing to ~?** 상대의 선택을 존중하는 정중한 부탁\n**I was wondering if you would be open to ~** 가장 조심스러운 부탁이에요. 과거진행형 was wondering이 공손함을 더해요.\n부탁 바로 뒤에 **I completely understand if this isn't possible.**을 붙이면 거절할 여지를 줘서 오히려 답장을 받기 쉬워요.",
+      "examples": [
+        {
+          "text": "Could you send me the config file?",
+          "translation": "설정 파일을 보내 주실 수 있나요?"
+        },
+        {
+          "text": "Would you be willing to share your preprocessing scripts?",
+          "translation": "전처리 스크립트를 공유해 주실 수 있을까요?"
+        },
+        {
+          "text": "I was wondering if you would be open to a quick chat next week.",
+          "translation": "혹시 다음 주에 잠깐 이야기 나눠 주실 수 있을지 여쭙고 싶습니다."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "en-a01-l1",
+      "title": "첫 메일 열기: 인사·소개·목적",
+      "newItems": [
+        "en-a01-e01",
+        "en-a01-e02",
+        "en-a01-e03",
+        "en-a01-w01",
+        "en-a01-w02"
+      ],
+      "grammar": [
+        "en-a01-g1"
+      ],
+      "exercises": [
+        "en-a01-x01",
+        "en-a01-x02",
+        "en-a01-x03"
+      ]
+    },
+    {
+      "id": "en-a01-l2",
+      "title": "정중하게 부탁하기",
+      "newItems": [
+        "en-a01-e04",
+        "en-a01-e05",
+        "en-a01-e06",
+        "en-a01-w03",
+        "en-a01-w04"
+      ],
+      "grammar": [
+        "en-a01-g2"
+      ],
+      "exercises": [
+        "en-a01-x04",
+        "en-a01-x05",
+        "en-a01-x06",
+        "en-a01-x07"
+      ]
+    },
+    {
+      "id": "en-a01-l3",
+      "title": "조언 구하고 마무리하기",
+      "newItems": [
+        "en-a01-e07",
+        "en-a01-e08",
+        "en-a01-e09",
+        "en-a01-w05",
+        "en-a01-w06"
+      ],
+      "exercises": [
+        "en-a01-x08",
+        "en-a01-x09",
+        "en-a01-x10",
+        "en-a01-x11"
+      ]
+    },
+    {
+      "id": "en-a01-l4",
+      "title": "팔로업과 답장",
+      "newItems": [
+        "en-a01-e10",
+        "en-a01-e11",
+        "en-a01-e12",
+        "en-a01-w07",
+        "en-a01-w08"
+      ],
+      "exercises": [
+        "en-a01-x12",
+        "en-a01-x13",
+        "en-a01-x14"
+      ]
+    },
+    {
+      "id": "en-a01-l5",
+      "title": "이야기: 코드 요청 메일 스레드",
+      "newItems": [],
+      "dialogue": "en-a01-d1"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "en-a01-d1",
+      "title": "코드 요청 메일 스레드",
+      "setting": "다른 대학의 박사후연구원 Dr. Chen에게 논문 코드와 하이퍼파라미터를 요청하는 메일 스레드예요. 일주일 뒤 팔로업을 보내고 답장을 받아요. 대사 하나가 메일의 한 단락이에요.",
+      "speakers": {
+        "me": {
+          "name": "나 (Jiwoo)"
+        },
+        "chen": {
+          "name": "Dr. Chen",
+          "gender": "f"
+        }
+      },
+      "lines": [
+        {
+          "speaker": "me",
+          "text": "Dear Dr. Chen, I hope this email finds you well. I'm a PhD student at Seoul National University working on efficient LLM inference.",
+          "translation": "Chen 박사님께, 잘 지내고 계시길 바랍니다. 저는 서울대학교에서 효율적인 LLM 추론을 연구하는 박사과정 학생입니다."
+        },
+        {
+          "speaker": "me",
+          "text": "I came across your recent paper on low-bit KV-cache compression, and I'm trying to reproduce your results on our hardware.",
+          "translation": "최근 저비트 KV 캐시 압축에 관한 박사님의 논문을 읽고, 저희 하드웨어에서 결과를 재현해 보려 하고 있습니다."
+        },
+        {
+          "speaker": "me",
+          "text": "Would you be willing to share the training code and the hyperparameters for the 7B model? I completely understand if this isn't possible.",
+          "translation": "7B 모델의 학습 코드와 하이퍼파라미터를 공유해 주실 수 있을까요? 어려우시다면 충분히 이해합니다."
+        },
+        {
+          "speaker": "me",
+          "text": "Thank you for your time and consideration. Best regards, Jiwoo Park",
+          "translation": "시간 내어 검토해 주셔서 감사합니다. 박지우 드림"
+        },
+        {
+          "speaker": "me",
+          "text": "Hi Dr. Chen, I wanted to follow up on my previous email regarding the training code. I've included it below for reference.",
+          "translation": "Chen 박사님, 안녕하세요. 학습 코드 관련해 지난번 보내 드린 메일로 다시 연락드립니다. 참고하시도록 원래 메일을 아래에 붙여 두었습니다."
+        },
+        {
+          "speaker": "chen",
+          "text": "Hi Jiwoo, apologies for the delayed reply. I was at a conference all last week.",
+          "translation": "지우 씨, 답장이 늦어서 미안해요. 지난주 내내 학회에 가 있었어요."
+        },
+        {
+          "speaker": "chen",
+          "text": "I can share the training scripts and configs, but the calibration data is proprietary. It comes from an industry partner.",
+          "translation": "학습 스크립트와 설정 파일은 공유할 수 있어요. 하지만 보정(calibration) 데이터는 비공개 자료예요. 산업체 파트너에게서 받은 거라서요."
+        },
+        {
+          "speaker": "chen",
+          "text": "Please let me know if a short call would be easier. I'm happy to go over the setup with you.",
+          "translation": "짧게 통화하는 게 편하면 말해 줘요. 설정을 같이 살펴봐 줄 수 있어요."
+        },
+        {
+          "speaker": "me",
+          "text": "Thank you so much, that would be wonderful! I've CC'd my advisor, Professor Kim, on this email, since she'd like to join the call.",
+          "translation": "정말 감사합니다. 그러면 정말 좋겠어요! 지도교수님이신 김 교수님도 통화에 함께하고 싶어 하셔서 이 메일 참조에 넣었습니다."
+        },
+        {
+          "speaker": "me",
+          "text": "Any time on Thursday or Friday works for us, so please pick whatever suits you best.",
+          "translation": "목요일이나 금요일은 언제든 괜찮으니, 가장 편하신 시간으로 정해 주세요."
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-a01-d1q1",
+          "type": "mcq",
+          "prompt": "Dr. Chen이 공유할 수 없다고 한 것은?",
+          "choices": [
+            "보정(calibration) 데이터",
+            "학습 스크립트",
+            "설정(config) 파일"
+          ],
+          "answer": 0,
+          "explanation": "the calibration data is proprietary — 산업체 파트너에게서 받은 비공개 자료라서 공유할 수 없다고 했어요. 학습 스크립트와 설정 파일은 공유할 수 있다고 했어요."
+        },
+        {
+          "id": "en-a01-d1q2",
+          "type": "listen",
+          "audio": [
+            "Hi Jiwoo, apologies for the delayed reply. I was at a conference all last week."
+          ],
+          "question": "Dr. Chen의 답장이 늦은 이유는?",
+          "choices": [
+            "지난주 내내 학회에 가 있어서",
+            "메일이 스팸함에 들어가서",
+            "코드를 정리하느라 바빠서"
+          ],
+          "answer": 0,
+          "explanation": "I was at a conference all last week. — 지난주 내내 학회에 가 있었다고 했어요. 늦은 이유는 이렇게 한 줄로 짧게 밝혀요."
+        },
+        {
+          "id": "en-a01-d1q3",
+          "type": "respond",
+          "situation": "Dr. Chen이 짧은 통화를 제안했어요. 지도교수님도 통화에 함께하고 싶어 하세요. 가장 알맞은 답장은?",
+          "line": "Please let me know if a short call would be easier. I'm happy to go over the setup with you.",
+          "choices": [
+            "Thank you so much! I've cc'd my advisor on this email, since she'd like to join the call.",
+            "OK. Call me tomorrow at 9.",
+            "No need. Just send me the data.",
+            "Gotcha, thx!"
+          ],
+          "answer": 0,
+          "itemIds": [
+            "en-a01-e12"
+          ],
+          "explanation": "감사 인사와 함께 참조에 넣은 사람과 이유를 밝히면 자연스러워요. 일방적으로 시간을 정하거나(Call me tomorrow at 9) 공유할 수 없다고 한 데이터를 다시 요구하는 건 무례하고, Gotcha, thx!는 처음 연락하는 연구자에게 너무 캐주얼해요."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-a01-x01",
+      "type": "fix",
+      "prompt": "김민수 교수님께 처음 보내는 메일의 첫 줄로 가장 알맞은 것은?",
+      "wrong": "Dear Professor Kim Minsu,",
+      "choices": [
+        "Dear Professor Kim,",
+        "Dear Professor Minsu,",
+        "Dear Professor Kim Minsu,"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-a01-e01"
+      ],
+      "explanation": "Professor 뒤에는 성(last name)만 써요. 이름(first name)만 쓰거나 풀네임을 붙이면 어색해요. Dear Prof. Kim,이라고 줄여 써도 좋아요."
+    },
+    {
+      "id": "en-a01-x02",
+      "type": "build",
+      "prompt": "혹시 방문 연구원 자리가 있는지 여쭤보려고 연락드립니다.",
+      "answer": [
+        "I'm reaching out",
+        "to ask whether",
+        "you have",
+        "any openings",
+        "for visiting researchers."
+      ],
+      "distractors": [
+        "do you have",
+        "are there"
+      ],
+      "itemIds": [
+        "en-a01-e02"
+      ],
+      "explanation": "whether 뒤에는 의문문 어순이 아니라 평서문 어순(주어 + 동사)이 와요: whether you have ~ (✗ whether do you have, ✗ whether are there)."
+    },
+    {
+      "id": "en-a01-x03",
+      "type": "fill",
+      "sentence": "I ___ your recent paper on analog in-memory computing during our lab's reading group.",
+      "translation": "랩 논문 읽기 모임에서 아날로그 인메모리 컴퓨팅에 관한 최근 논문을 읽게 되었습니다.",
+      "choices": [
+        "came across",
+        "came over",
+        "came up with"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-a01-e03"
+      ],
+      "explanation": "come across는 '(우연히) 발견하다, 접하다'예요. come over는 '들르다', come up with는 '(아이디어를) 생각해 내다'라서 논문 앞에 쓰지 않아요."
+    },
+    {
+      "id": "en-a01-x04",
+      "type": "fix",
+      "prompt": "처음 연락하는 논문 저자에게 코드를 부탁하는 문장으로 가장 알맞은 것은?",
+      "wrong": "Please send me the code.",
+      "choices": [
+        "Would you be willing to share the code?",
+        "Please send me the code quickly.",
+        "You should share the code with me."
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-a01-e05"
+      ],
+      "explanation": "please가 있어도 명령문은 요구처럼 들려요. 처음 연락하는 사이에는 Would you be willing to ~?처럼 의문문으로 부드럽게 부탁해요. quickly를 붙이면 더 재촉하는 느낌이고, You should ~는 상대에게 의무를 지우는 말이에요."
+    },
+    {
+      "id": "en-a01-x05",
+      "type": "fill",
+      "sentence": "I was wondering if you would be open to ___ a short talk at our group seminar.",
+      "translation": "혹시 저희 그룹 세미나에서 짧게 발표해 주실 의향이 있으신지요.",
+      "choices": [
+        "giving",
+        "give",
+        "gave"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-a01-e04"
+      ],
+      "explanation": "open to의 to는 전치사라서 뒤에 동사원형이 아니라 -ing나 명사가 와요(open to giving a talk / open to a short call)."
+    },
+    {
+      "id": "en-a01-x06",
+      "type": "mcq",
+      "prompt": "Dr. Chen이 'The calibration data is proprietary.'라고 했어요. 무슨 뜻일까요?",
+      "choices": [
+        "회사·기관 소유라 공개할 수 없는 데이터다",
+        "아직 정리되지 않은 데이터다",
+        "누구나 무료로 쓸 수 있는 데이터다"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-a01-w03"
+      ],
+      "explanation": "proprietary는 '독점 소유의, 비공개의'예요. 오픈소스(open-source)의 반대 느낌이라, 공유를 부탁해도 받기 어려운 자료라는 뜻이에요."
+    },
+    {
+      "id": "en-a01-x07",
+      "type": "respond",
+      "situation": "코드 공유를 부탁하자 교수님이 이렇게 답장했어요.",
+      "line": "Unfortunately, the code depends on a proprietary simulator, so I can't release it.",
+      "choices": [
+        "I completely understand. Thank you for letting me know.",
+        "Why not? It's for research.",
+        "Then could you send me the simulator too?",
+        "OK."
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-a01-e06",
+        "en-a01-w03"
+      ],
+      "explanation": "거절에는 이해한다고 답하고 감사로 마무리해요. Why not?은 따지는 말이고, 시뮬레이터까지 달라는 건 상대의 사정을 무시하는 요구예요. OK.만 쓰면 퉁명스러워요."
+    },
+    {
+      "id": "en-a01-x08",
+      "type": "fill",
+      "sentence": "We still can't match your reported accuracy, so I'd be grateful for any ___ on the learning-rate schedule.",
+      "translation": "보고하신 정확도가 아직 재현되지 않아서, 학습률 스케줄에 관해 조언해 주시면 감사하겠습니다.",
+      "choices": [
+        "pointers",
+        "points",
+        "indicators"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-a01-e07"
+      ],
+      "explanation": "pointers는 '짧은 조언, 참고할 곳'이에요(보통 복수형). points는 '요점, 점수', indicators는 '지표'라 뜻이 달라요."
+    },
+    {
+      "id": "en-a01-x09",
+      "type": "mcq",
+      "prompt": "처음 연락한 교수님께 보내는 부탁 메일의 마지막 문장으로 가장 알맞은 것은?",
+      "choices": [
+        "Thank you for your time and consideration.",
+        "Thanks a bunch!",
+        "Please answer soon!!",
+        "Thank you for your consider."
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-a01-e09"
+      ],
+      "explanation": "Thanks a bunch!는 친구 사이 말투이고, Please answer soon!!은 재촉하는 느낌이에요. consider는 동사라서 your 뒤에는 명사 consideration을 써야 해요."
+    },
+    {
+      "id": "en-a01-x10",
+      "type": "build",
+      "prompt": "저는 교수님 연구실에 관심 있는 박사과정 지원 예정자입니다.",
+      "answer": [
+        "I'm a",
+        "prospective PhD student",
+        "interested in",
+        "your lab."
+      ],
+      "distractors": [
+        "perspective PhD student",
+        "interesting in"
+      ],
+      "itemIds": [
+        "en-a01-w06"
+      ],
+      "explanation": "'지원 예정인'은 prospective예요(perspective는 '관점'). '~에 관심 있는'은 interested in이에요(interesting은 '흥미로운')."
+    },
+    {
+      "id": "en-a01-x11",
+      "type": "respond",
+      "situation": "Dr. Chen이 메일로 설정을 설명하다가 이렇게 썼어요.",
+      "line": "There are quite a few moving parts in the setup, and it's hard to explain everything over email.",
+      "choices": [
+        "Please let me know if a short call would be easier. I'm happy to work around your schedule.",
+        "Then could you write a longer email?",
+        "Call me right now, please.",
+        "Gotcha."
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-a01-e08"
+      ],
+      "explanation": "메일로 설명하기 어렵다고 하면 짧은 통화를 제안하는 게 배려예요. 더 길게 써 달라는 건 상대에게 부담을 주고, 지금 당장 전화하라는 건 무례해요. Gotcha.는 처음 연락하는 연구자에게 쓰기엔 너무 캐주얼해요."
+    },
+    {
+      "id": "en-a01-x12",
+      "type": "mcq",
+      "prompt": "일주일째 답이 없는 교수님께 보내는 팔로업 메일의 첫 문장으로 가장 알맞은 것은?",
+      "choices": [
+        "I wanted to follow up on my previous email regarding the training code.",
+        "Why haven't you answered my email yet?",
+        "Did you read my email? Please check it.",
+        "I'm sending the same email again."
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-a01-e10"
+      ],
+      "explanation": "팔로업은 상대를 탓하지 않고 I wanted to follow up on ~으로 정중하게 시작해요. 왜 답장을 안 했냐고 묻거나 메일을 읽었는지 확인하는 말은 따지는 느낌이 들고, 같은 메일을 다시 보낸다고만 쓰면 무엇을 원하는지 불분명해요."
+    },
+    {
+      "id": "en-a01-x13",
+      "type": "fix",
+      "prompt": "답장이 늦었을 때 메일 첫 줄로 가장 자연스러운 것은?",
+      "wrong": "Sorry for late reply.",
+      "choices": [
+        "Apologies for the late reply.",
+        "Sorry for late replying.",
+        "Apologize for late reply."
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-a01-e11"
+      ],
+      "explanation": "reply 같은 단수 명사 앞에는 관사 the가 필요해요. Sorry for late replying은 어색한 어순이라, 동사로 말하려면 Sorry for replying late.라고 해요. Apologize는 동사라 주어 없이 쓰면 명령문처럼 어색해서, 명사 Apologies로 써요."
+    },
+    {
+      "id": "en-a01-x14",
+      "type": "listen",
+      "audio": [
+        "Hi Dr. Chen, thank you so much for the quick reply.",
+        "I've CC'd my advisor on this email, since she'd like to join our call."
+      ],
+      "question": "메일을 쓴 사람이 한 일은?",
+      "choices": [
+        "지도교수님을 메일 참조(cc)에 넣었다",
+        "통화를 취소했다",
+        "지도교수님께 메일을 전달(forward)만 했다"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-a01-e12"
+      ],
+      "explanation": "cc'd는 '참조(cc)에 넣었다'는 뜻이에요. forward(전달)와는 달라요. 참조한 이유(she'd like to join our call)도 덧붙였어요."
+    }
+  ],
+  "roleplay": {
+    "title": "해외 교수에게 첫 연락 메일 보내기",
+    "scenario": "관심 논문의 교신 저자인 미국 대학 교수에게 처음 메일을 보내요. 공개되지 않은 코드 공유나 방문 연구 가능성을 물어볼 거예요. 교수는 바쁘고 조건이 까다로울 수 있어요. 내가 메일을 쓰면 교수가 답장하고, 끝나면 내 메일의 톤·간결성·공손함을 첨삭해 줘요.",
+    "myRole": "처음 연락하는 한국인 박사과정 학생",
+    "aiRole": "바쁘지만 친절한 미국 대학 교수(논문 교신 저자)",
+    "goals": [
+      "첫 두 문장 안에 내 소개와 연락 목적 밝히기",
+      "의문문으로 정중하게 부탁하고 거절할 여지 주기",
+      "답장에 맞춰 짧은 통화 같은 다음 단계 제안하기"
+    ],
+    "targetExpressions": [
+      "I'm reaching out to ask whether ~",
+      "I came across your recent paper on ~",
+      "Would you be willing to share ~",
+      "I completely understand if this isn't possible."
+    ]
+  },
+  "writing": {
+    "title": "논문 저자에게 코드 요청 메일 쓰기",
+    "task": "관심 논문의 1저자(다른 대학 박사후연구원)에게 데이터 전처리 코드 공유를 부탁하는 메일을 120~150단어로 써 보세요. 내 소개와 연락 계기, 구체적인 요청, 거절할 여지를 주는 문장, 감사 인사를 넣어요. 이어서 1주 뒤에 보낼 2~3문장짜리 팔로업 메일도 써 보세요.",
+    "tips": [
+      "첫머리에서 I came across your recent paper on ~으로 계기를, I'm reaching out to ask whether ~로 목적을 밝혀요.",
+      "부탁은 Would you be willing to share ~?로 하고, 바로 뒤에 I completely understand if this isn't possible.을 붙여요.",
+      "팔로업은 I wanted to follow up on my previous email regarding ~로 시작하고, 원래 메일을 아래에 남겨 둬요."
+    ]
+  }
+}

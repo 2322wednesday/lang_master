@@ -1,0 +1,780 @@
+{
+  "id": "en-t02",
+  "title": "사내 공지·정책·규정",
+  "theme": "Company Policies & Announcements",
+  "items": [
+    {
+      "id": "en-t02-w01",
+      "lang": "en",
+      "kind": "expression",
+      "text": "comply with",
+      "pos": "구동사",
+      "meaning": "(규정을) 준수하다, (요청에) 응하다",
+      "note": "빈출: comply with safety regulations, comply with the request(요청에 응하다) · comply는 자동사라 with가 꼭 필요해요. 같은 뜻의 observe는 타동사라 전치사 없이 써요(observe the rules). · 파생: compliance(명 준수: in compliance with), compliant(형 준수하는) · 유의: adhere to, abide by, follow",
+      "examples": [
+        {
+          "text": "All visitors must comply with safety regulations while touring the factory.",
+          "translation": "모든 방문객은 공장 견학 중 안전 규정을 준수해야 합니다.",
+          "chunks": [
+            "All visitors",
+            "must comply with",
+            "safety regulations",
+            "while touring the factory."
+          ]
+        },
+        {
+          "text": "Unfortunately, we are unable to comply with your request for a full refund.",
+          "translation": "죄송하지만 전액 환불 요청에는 응해 드릴 수 없습니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "All employees must comply the new security rules.",
+          "right": "All employees must comply with the new security rules.",
+          "why": "comply는 자동사라 목적어 앞에 with가 필요해요. 전치사 없이 쓰려면 observe를 써요(observe the rules)."
+        }
+      ],
+      "confusables": [
+        "en-t02-w02"
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t02-w02",
+      "lang": "en",
+      "kind": "expression",
+      "text": "abide by",
+      "pos": "구동사",
+      "meaning": "(규칙·결정을) 지키다, 따르다",
+      "register": "formal",
+      "note": "빈출: abide by the rules, abide by the terms of the agreement(계약 조건을 따르다) · by까지 한 덩어리로 외우세요. · 유의: comply with, follow, observe",
+      "examples": [
+        {
+          "text": "All participants are expected to abide by the rules of the competition.",
+          "translation": "모든 참가자는 대회 규칙을 지켜야 합니다.",
+          "chunks": [
+            "All participants",
+            "are expected to",
+            "abide by",
+            "the rules of the competition."
+          ]
+        },
+        {
+          "text": "Management and the union have agreed to abide by the results of the employee vote.",
+          "translation": "경영진과 노조는 직원 투표 결과를 따르기로 합의했습니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "All tenants must abide the building rules.",
+          "right": "All tenants must abide by the building rules.",
+          "why": "'규칙을 지키다'라는 뜻일 때 abide는 by와 함께 써요."
+        }
+      ],
+      "confusables": [
+        "en-t02-w01"
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t02-w03",
+      "lang": "en",
+      "kind": "expression",
+      "text": "refrain from",
+      "pos": "구동사",
+      "meaning": "(~하는 것을) 삼가다",
+      "register": "formal",
+      "note": "빈출: please refrain from using mobile phones, refrain from smoking · from 뒤에는 명사나 -ing가 와요. · 유의: avoid, hold back from",
+      "examples": [
+        {
+          "text": "Please refrain from using mobile phones during the presentation.",
+          "translation": "발표 중에는 휴대 전화 사용을 삼가 주십시오.",
+          "chunks": [
+            "Please refrain from",
+            "using mobile phones",
+            "during the presentation."
+          ]
+        },
+        {
+          "text": "Guests are asked to refrain from smoking anywhere on the hotel grounds.",
+          "translation": "투숙객께서는 호텔 구내 어디에서도 흡연을 삼가 주시기 바랍니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Please refrain to talk during the performance.",
+          "right": "Please refrain from talking during the performance.",
+          "why": "refrain은 to부정사가 아니라 from + -ing와 함께 써요."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t02-w04",
+      "lang": "en",
+      "kind": "word",
+      "text": "regulation",
+      "pos": "명사",
+      "meaning": "규정, 규제",
+      "note": "빈출: safety regulations(안전 규정), under the new regulations(새 규정에 따라) · 규정 전반을 말할 때는 복수형 regulations를 많이 써요. · 파생: regulate(동 규제하다), regulatory(형 규제의) · 유의: rule, requirement",
+      "examples": [
+        {
+          "text": "A new safety regulation requires all warehouse workers to wear hard hats.",
+          "translation": "새 안전 규정에 따라 모든 창고 작업자는 안전모를 착용해야 합니다.",
+          "chunks": [
+            "A new safety regulation",
+            "requires",
+            "all warehouse workers",
+            "to wear hard hats."
+          ]
+        },
+        {
+          "text": "Under the new regulation, restaurants must display calorie information on their menus.",
+          "translation": "새 규정상 식당은 메뉴에 칼로리 정보를 표시해야 합니다."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t02-w05",
+      "lang": "en",
+      "kind": "word",
+      "text": "mandatory",
+      "pos": "형용사",
+      "meaning": "의무적인, 필수의",
+      "note": "빈출: a mandatory training session(필수 교육), attendance is mandatory(참석 필수) · 파생: mandate(명 권한, 지시 / 동 의무화하다) · 유의: compulsory, required, obligatory · 반의: optional(선택의)",
+      "examples": [
+        {
+          "text": "New employees will take part in a mandatory training session on their first day.",
+          "translation": "신입 사원은 첫 출근일에 필수 교육에 참여합니다.",
+          "chunks": [
+            "New employees",
+            "will take part in",
+            "a mandatory training session",
+            "on their first day."
+          ]
+        },
+        {
+          "text": "The budget meeting starts at 10 A.M., and attendance is mandatory for all department heads.",
+          "translation": "예산 회의는 오전 10시에 시작하며, 모든 부서장은 의무적으로 참석해야 합니다."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t02-w06",
+      "lang": "en",
+      "kind": "word",
+      "text": "prohibit",
+      "pos": "동사",
+      "meaning": "(법·규정으로) 금지하다",
+      "note": "빈출: be prohibited from smoking(흡연이 금지되다), strictly prohibited(엄격히 금지된) · prohibit A from -ing(A가 ~하는 것을 금지하다) 구조로 써요. · 파생: prohibition(명 금지) · 유의: ban, forbid",
+      "examples": [
+        {
+          "text": "Company rules prohibit employees from smoking inside the building.",
+          "translation": "회사 규정은 직원의 건물 내 흡연을 금지합니다.",
+          "chunks": [
+            "Company rules",
+            "prohibit employees",
+            "from smoking",
+            "inside the building."
+          ]
+        },
+        {
+          "text": "We strictly prohibit the sharing of login passwords with anyone outside the company.",
+          "translation": "로그인 비밀번호를 회사 외부인과 공유하는 것을 엄격히 금지합니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Visitors are prohibited to take photos in the laboratory.",
+          "right": "Visitors are prohibited from taking photos in the laboratory.",
+          "why": "prohibit은 prohibit A from -ing 구조라서 수동태도 be prohibited from -ing로 써요."
+        }
+      ],
+      "confusables": [
+        "en-t02-w14"
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t02-w07",
+      "lang": "en",
+      "kind": "word",
+      "text": "effective",
+      "pos": "형용사",
+      "meaning": "(규정·변경이) 시행되는, 발효되는; 효과적인",
+      "note": "빈출: effective immediately(즉시 시행), effective July 1(7월 1일부로 시행) · 공지에서 날짜 앞에 오면 '~부로 시행되는'이라는 뜻이에요. · 파생: effect(명 효력: take effect 시행되다), effectively(부 효과적으로; 사실상) · 유의: in effect, valid, starting",
+      "examples": [
+        {
+          "text": "Effective immediately, all visitors must sign in at the front desk.",
+          "translation": "이 조치는 즉시 시행되며, 모든 방문객은 안내 데스크에서 방문 등록을 해야 합니다.",
+          "chunks": [
+            "Effective immediately,",
+            "all visitors",
+            "must sign in",
+            "at the front desk."
+          ]
+        },
+        {
+          "text": "The revised parking rates will be effective July 1.",
+          "translation": "개정된 주차 요금은 7월 1일부로 적용됩니다."
+        }
+      ],
+      "confusables": [
+        "en-t02-w20"
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t02-w08",
+      "lang": "en",
+      "kind": "expression",
+      "text": "until further notice",
+      "pos": "구",
+      "meaning": "추후 공지가 있을 때까지",
+      "note": "빈출: closed until further notice, suspended until further notice · 상태가 계속되는 것이므로 by가 아니라 until을 써요. · 유의: indefinitely, for the time being",
+      "examples": [
+        {
+          "text": "The staff cafeteria will be closed until further notice.",
+          "translation": "직원 식당은 추후 공지가 있을 때까지 문을 닫습니다.",
+          "chunks": [
+            "The staff cafeteria",
+            "will be closed",
+            "until further notice."
+          ]
+        },
+        {
+          "text": "Shuttle bus service to the airport has been suspended until further notice.",
+          "translation": "공항행 셔틀버스 운행이 추후 공지가 있을 때까지 중단되었습니다."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t02-w09",
+      "lang": "en",
+      "kind": "word",
+      "text": "enforce",
+      "pos": "동사",
+      "meaning": "(규칙·법을) 집행하다, 엄격히 적용하다",
+      "note": "빈출: strictly enforce the dress code(복장 규정을 엄격히 적용하다), enforce the rules · 파생: enforcement(명 집행, 시행: law enforcement 법 집행 기관) · 유의: apply, implement, carry out",
+      "examples": [
+        {
+          "text": "Starting next month, the company will strictly enforce the dress code.",
+          "translation": "다음 달부터 회사는 복장 규정을 엄격하게 적용합니다.",
+          "chunks": [
+            "Starting next month,",
+            "the company will",
+            "strictly enforce",
+            "the dress code."
+          ]
+        },
+        {
+          "text": "Supervisors must enforce the rules fairly and consistently.",
+          "translation": "관리자는 규칙을 공정하고 일관되게 적용해야 합니다."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t02-w10",
+      "lang": "en",
+      "kind": "word",
+      "text": "revise",
+      "pos": "동사",
+      "meaning": "개정하다, 수정하다",
+      "note": "빈출: the revised policy(개정된 정책), revise the employee handbook · 파생: revision(명 개정, 수정) · 유의: amend, update, modify",
+      "examples": [
+        {
+          "text": "The HR department plans to revise the employee handbook later this year.",
+          "translation": "인사부는 올해 안에 직원 핸드북을 개정할 계획입니다.",
+          "chunks": [
+            "The HR department",
+            "plans to revise",
+            "the employee handbook",
+            "later this year."
+          ]
+        },
+        {
+          "text": "Please revise the budget proposal and send it back to me by Friday.",
+          "translation": "예산안을 수정해서 금요일까지 다시 보내 주세요."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t02-w11",
+      "lang": "en",
+      "kind": "word",
+      "text": "notify",
+      "pos": "동사",
+      "meaning": "(공식적으로) 알리다, 통지하다",
+      "note": "빈출: notify employees of the change(직원들에게 변경 사항을 알리다), notify A that ~ · 알릴 대상(사람)을 목적어로 받아요: notify + 사람 + of + 내용. 내용을 목적어로 받는 announce와 구별하세요. · 파생: notification(명 통지) · 유의: inform, advise",
+      "examples": [
+        {
+          "text": "Please notify all employees of the change in office hours.",
+          "translation": "변경된 근무 시간을 전 직원에게 알려 주세요.",
+          "chunks": [
+            "Please notify",
+            "all employees",
+            "of the change",
+            "in office hours."
+          ]
+        },
+        {
+          "text": "We will notify you by e-mail as soon as your order has shipped.",
+          "translation": "주문하신 상품이 발송되는 즉시 이메일로 알려 드리겠습니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Please notify the schedule change to all staff.",
+          "right": "Please notify all staff of the schedule change.",
+          "why": "notify는 보통 알릴 사람을 목적어로 받아 notify + 사람 + of + 내용으로 써요. 내용을 목적어로 하려면 announce가 자연스러워요."
+        }
+      ],
+      "confusables": [
+        "en-t02-w12"
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t02-w12",
+      "lang": "en",
+      "kind": "expression",
+      "text": "be advised that",
+      "pos": "구",
+      "meaning": "~임을 알려 드립니다",
+      "register": "formal",
+      "note": "빈출: Please be advised that the office will close at 3 P.M. · 공지·이메일에서 Please be advised that ~ 형태로 써요. · 파생: advise(동 알리다; 조언하다), advisory(명 주의보, 권고) · 유의: please note that, be informed that",
+      "examples": [
+        {
+          "text": "Please be advised that the office will close at 3 P.M. on Friday.",
+          "translation": "금요일에는 사무실이 오후 3시에 문을 닫는다는 점을 알려 드립니다.",
+          "chunks": [
+            "Please be advised that",
+            "the office will close",
+            "at 3 P.M. on Friday."
+          ]
+        },
+        {
+          "text": "Please be advised that the parking garage will be closed for cleaning this weekend.",
+          "translation": "이번 주말에는 청소 작업으로 주차장이 폐쇄됨을 알려 드립니다."
+        }
+      ],
+      "confusables": [
+        "en-t02-w11"
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t02-w13",
+      "lang": "en",
+      "kind": "word",
+      "text": "authorize",
+      "pos": "동사",
+      "meaning": "권한을 부여하다, 승인하다",
+      "note": "빈출: authorized personnel only(관계자 외 출입 금지), be authorized to sign contracts(계약서에 서명할 권한이 있다) · authorize A to V(A에게 ~할 권한을 주다) · 파생: authorization(명 승인, 허가), authority(명 권한), unauthorized(형 허가받지 않은, 무단의) · 유의: approve, permit, empower",
+      "examples": [
+        {
+          "text": "The board voted to authorize Ms. Patel to sign contracts on behalf of the company.",
+          "translation": "이사회는 파텔 씨에게 회사를 대표해 계약서에 서명할 권한을 부여하기로 의결했습니다.",
+          "chunks": [
+            "The board voted",
+            "to authorize Ms. Patel",
+            "to sign contracts",
+            "on behalf of the company."
+          ]
+        },
+        {
+          "text": "Only the finance director can authorize payments over $10,000.",
+          "translation": "1만 달러가 넘는 지급은 재무 이사만 승인할 수 있습니다."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t02-w14",
+      "lang": "en",
+      "kind": "word",
+      "text": "restricted",
+      "pos": "형용사",
+      "meaning": "(출입·사용이) 제한된",
+      "note": "빈출: a restricted area(출입 제한 구역), access is restricted to staff(직원만 출입 가능) · be restricted to + 대상(~로 제한되다) · 파생: restrict(동 제한하다), restriction(명 제한) · 유의: limited, off-limits",
+      "examples": [
+        {
+          "text": "This is a restricted area, so visitors must be accompanied by a staff member.",
+          "translation": "이곳은 출입 제한 구역이므로 방문객은 반드시 직원과 동행해야 합니다.",
+          "chunks": [
+            "This is",
+            "a restricted area,",
+            "so visitors must be accompanied",
+            "by a staff member."
+          ]
+        },
+        {
+          "text": "Access to the rooftop is restricted to maintenance staff.",
+          "translation": "옥상은 시설 관리 직원만 출입할 수 있습니다."
+        }
+      ],
+      "confusables": [
+        "en-t02-w06"
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t02-w15",
+      "lang": "en",
+      "kind": "word",
+      "text": "procedure",
+      "pos": "명사",
+      "meaning": "절차, 순서",
+      "note": "빈출: follow standard procedures(표준 절차를 따르다), safety procedures(안전 수칙) · 파생: procedural(형 절차상의), proceed(동 진행하다) · 유의: process, protocol",
+      "examples": [
+        {
+          "text": "Please follow the standard procedure when reporting a lost access card.",
+          "translation": "출입 카드 분실 신고 시에는 표준 절차를 따라 주세요.",
+          "chunks": [
+            "Please follow",
+            "the standard procedure",
+            "when reporting",
+            "a lost access card."
+          ]
+        },
+        {
+          "text": "The procedure for requesting time off has been simplified.",
+          "translation": "휴가 신청 절차가 간소화되었습니다."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t02-w16",
+      "lang": "en",
+      "kind": "word",
+      "text": "exempt",
+      "pos": "형용사",
+      "meaning": "(의무·세금이) 면제된",
+      "note": "빈출: be exempt from the requirement(요건이 면제되다), tax-exempt(면세의) · from과 짝을 이뤄요. · 파생: exemption(명 면제) · 유의: free from, excused",
+      "examples": [
+        {
+          "text": "Part-time employees are exempt from the requirement to attend the weekly meeting.",
+          "translation": "시간제 직원은 주간 회의 참석 의무가 면제됩니다.",
+          "chunks": [
+            "Part-time employees",
+            "are exempt",
+            "from the requirement",
+            "to attend the weekly meeting."
+          ]
+        },
+        {
+          "text": "Purchases made by registered charities are exempt from sales tax.",
+          "translation": "등록된 자선 단체의 구매품은 판매세가 면제됩니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Students are exempt of the entrance fee.",
+          "right": "Students are exempt from the entrance fee.",
+          "why": "exempt는 from과 함께 써서 '~이 면제된'이라는 뜻이 돼요."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t02-w17",
+      "lang": "en",
+      "kind": "word",
+      "text": "violation",
+      "pos": "명사",
+      "meaning": "위반",
+      "note": "빈출: in violation of the policy(정책을 위반하여), a safety violation(안전 규정 위반) · 파생: violate(동 위반하다) · 유의: breach, infringement",
+      "examples": [
+        {
+          "text": "Using company vehicles for personal errands is in violation of company policy.",
+          "translation": "회사 차량을 개인 용무에 사용하는 것은 회사 정책 위반입니다.",
+          "chunks": [
+            "Using company vehicles",
+            "for personal errands",
+            "is in violation of",
+            "company policy."
+          ]
+        },
+        {
+          "text": "The inspector found one minor safety violation at the plant.",
+          "translation": "점검관은 공장에서 경미한 안전 규정 위반 사항을 한 건 발견했습니다."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t02-w18",
+      "lang": "en",
+      "kind": "word",
+      "text": "attire",
+      "pos": "명사",
+      "meaning": "복장, 옷차림",
+      "register": "formal",
+      "note": "빈출: business attire(정장 차림), appropriate attire(적절한 복장) · 셀 수 없는 명사라 복수형으로 쓰지 않아요. · 유의: dress, clothing, outfit",
+      "examples": [
+        {
+          "text": "Business attire is required for all employees attending the client dinner.",
+          "translation": "고객 만찬에 참석하는 직원은 모두 정장 차림을 해야 합니다.",
+          "chunks": [
+            "Business attire",
+            "is required",
+            "for all employees",
+            "attending the client dinner."
+          ]
+        },
+        {
+          "text": "Please wear appropriate attire and closed-toe shoes in the laboratory.",
+          "translation": "실험실에서는 적절한 복장과 앞이 막힌 신발을 착용해 주세요."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Please wear business attires to the awards ceremony.",
+          "right": "Please wear business attire to the awards ceremony.",
+          "why": "attire는 셀 수 없는 명사라 복수형(-s)을 쓰지 않아요."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t02-w19",
+      "lang": "en",
+      "kind": "word",
+      "text": "commence",
+      "pos": "동사",
+      "meaning": "(공식적으로) 시작하다, 개시되다",
+      "register": "formal",
+      "note": "빈출: construction will commence on June 1(공사는 6월 1일에 시작된다), commence operations(가동·영업을 시작하다) · 파생: commencement(명 개시; (미) 졸업식) · 유의: begin, start, get under way",
+      "examples": [
+        {
+          "text": "Construction of the new parking garage will commence on June 1.",
+          "translation": "새 주차 건물 공사는 6월 1일에 시작됩니다.",
+          "chunks": [
+            "Construction of",
+            "the new parking garage",
+            "will commence",
+            "on June 1."
+          ]
+        },
+        {
+          "text": "The new plant is scheduled to commence operations in early spring.",
+          "translation": "새 공장은 초봄에 가동을 시작할 예정입니다."
+        }
+      ],
+      "tags": [
+        "toeic"
+      ]
+    },
+    {
+      "id": "en-t02-w20",
+      "lang": "en",
+      "kind": "expression",
+      "text": "as of",
+      "pos": "전치사",
+      "meaning": "~일자로, ~부터",
+      "note": "빈출: as of May 1(5월 1일부로), as of today(오늘부로) · 공지에서 변경이 시작되는 날짜 앞에 써요. as of last Friday(지난 금요일 기준)처럼 '~ 현재'라는 뜻도 있어요. · 유의: starting, effective, from",
+      "examples": [
+        {
+          "text": "As of May 1, all employees will receive their pay statements electronically.",
+          "translation": "5월 1일부로 모든 직원은 급여 명세서를 전자 문서로 받게 됩니다.",
+          "chunks": [
+            "As of May 1,",
+            "all employees",
+            "will receive their pay statements",
+            "electronically."
+          ]
+        },
+        {
+          "text": "As of today, the north entrance is open to the public again.",
+          "translation": "오늘부터 북쪽 출입구가 다시 일반에 개방됩니다."
+        }
+      ],
+      "confusables": [
+        "en-t02-w07"
+      ],
+      "tags": [
+        "toeic"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-t02-x01",
+      "type": "fill",
+      "sentence": "Restaurants that fail to ___ with the city's hygiene standards may be fined.",
+      "translation": "시의 위생 기준을 준수하지 않는 식당은 벌금을 물 수 있습니다.",
+      "choices": [
+        "abide",
+        "comply",
+        "observe",
+        "follow"
+      ],
+      "answer": 1,
+      "itemIds": [
+        "en-t02-w01"
+      ],
+      "explanation": "빈칸 뒤 with와 짝을 이루는 동사는 comply예요(comply with 준수하다). abide는 by와 함께 쓰고(abide by), observe와 follow는 타동사라 전치사 없이 바로 목적어를 받아요."
+    },
+    {
+      "id": "en-t02-x02",
+      "type": "fill",
+      "sentence": "Audience members are kindly asked to refrain from ___ photographs during the performance.",
+      "translation": "관객 여러분께서는 공연 중 사진 촬영을 삼가 주시기 바랍니다.",
+      "choices": [
+        "take",
+        "to take",
+        "taken",
+        "taking"
+      ],
+      "answer": 3,
+      "itemIds": [
+        "en-t02-w03"
+      ],
+      "explanation": "refrain from(~을 삼가다)의 from은 전치사라 뒤에 동명사 taking이 와요. 동사원형 take, to부정사 to take, 과거분사 taken은 전치사 뒤에 올 수 없어요."
+    },
+    {
+      "id": "en-t02-x03",
+      "type": "fill",
+      "sentence": "Employees are prohibited ___ sharing customer data with outside parties.",
+      "translation": "직원은 고객 데이터를 외부에 공유하는 것이 금지되어 있습니다.",
+      "choices": [
+        "from",
+        "to",
+        "of",
+        "against"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t02-w06"
+      ],
+      "explanation": "prohibit A from -ing(A가 ~하는 것을 금지하다)를 수동태로 쓰면 be prohibited from -ing가 돼요. to, of, against는 prohibit과 이 구조로 쓰지 않아요."
+    },
+    {
+      "id": "en-t02-x04",
+      "type": "fill",
+      "sentence": "Access to the server room by ___ personnel is strictly prohibited.",
+      "translation": "서버실은 관계자 외 출입이 엄격히 금지됩니다.",
+      "choices": [
+        "authorized",
+        "authorization",
+        "unauthorized",
+        "authorize"
+      ],
+      "answer": 2,
+      "itemIds": [
+        "en-t02-w13"
+      ],
+      "explanation": "출입이 '금지된다'고 했으므로 '허가받지 않은'을 뜻하는 unauthorized가 정답이에요. authorized(권한을 받은)를 넣으면 뜻이 정반대가 되고, authorization(승인)은 명사, authorize는 동사라 personnel을 꾸밀 수 없어요. 표지판의 Authorized personnel only도 '관계자 외 출입 금지'라는 뜻이에요."
+    },
+    {
+      "id": "en-t02-x05",
+      "type": "fill",
+      "sentence": "The ___ of the construction project has been postponed until the city approves the final plans.",
+      "translation": "공사 착수는 시에서 최종 설계안을 승인할 때까지 연기되었습니다.",
+      "choices": [
+        "commence",
+        "commenced",
+        "commencement",
+        "commences"
+      ],
+      "answer": 2,
+      "itemIds": [
+        "en-t02-w19"
+      ],
+      "explanation": "관사 The와 전치사 of 사이는 명사 자리이므로 commencement(개시, 착수)가 정답이에요. commence는 동사원형, commenced는 과거형·과거분사, commences는 3인칭 단수 현재형이에요."
+    },
+    {
+      "id": "en-t02-x06",
+      "type": "fill",
+      "sentence": "The revised travel policy is ___ immediately, so please read it carefully before booking your next trip.",
+      "translation": "개정된 출장 정책은 즉시 시행되니 다음 출장을 예약하기 전에 꼼꼼히 읽어 보시기 바랍니다.",
+      "choices": [
+        "effective",
+        "effect",
+        "effectively",
+        "effectiveness"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t02-w07"
+      ],
+      "explanation": "be동사 is 뒤 보어 자리에 형용사 effective(시행되는)가 와요. effective immediately(즉시 시행), effective July 1(7월 1일부로 시행)처럼 공지에 자주 나와요. effect는 명사(take effect 시행되다), effectively는 부사, effectiveness는 명사(효과성)예요."
+    },
+    {
+      "id": "en-t02-x07",
+      "type": "fill",
+      "sentence": "Due to a water leak, the second-floor restrooms will be out of service ___ further notice.",
+      "translation": "누수로 인해 2층 화장실은 추후 공지가 있을 때까지 사용할 수 없습니다.",
+      "choices": [
+        "by",
+        "for",
+        "since",
+        "until"
+      ],
+      "answer": 3,
+      "itemIds": [
+        "en-t02-w08"
+      ],
+      "explanation": "'추후 공지가 있을 때까지 계속' 사용할 수 없다는 상태의 지속이므로 until을 써서 until further notice가 돼요. by는 '~까지 (완료)'라는 기한, for는 기간의 길이, since는 '~ 이후로'를 나타내요."
+    },
+    {
+      "id": "en-t02-x08",
+      "type": "fill",
+      "sentence": "The hotel will ___ guests of any changes to the pool's operating hours by text message.",
+      "translation": "호텔은 수영장 운영 시간이 바뀌면 문자 메시지로 투숙객에게 알려 드립니다.",
+      "choices": [
+        "announce",
+        "notify",
+        "explain",
+        "report"
+      ],
+      "answer": 1,
+      "itemIds": [
+        "en-t02-w11"
+      ],
+      "explanation": "'사람 + of + 내용' 구조로 쓰는 동사는 notify예요(notify A of B: A에게 B를 알리다). announce, explain, report는 알리는 '내용'을 목적어로 받기 때문에(announce the change to guests) 사람 + of 구조로 쓸 수 없어요."
+    }
+  ]
+}

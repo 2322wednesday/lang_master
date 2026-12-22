@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" fill="#0F172A"/>
+  <g transform="translate(0 0) scale(1)">
+    <rect x="140" y="150" width="500" height="410" rx="130" fill="#3366FF"/>
+    <path d="M250 520 L215 680 L380 548 Z" fill="#3366FF"/>
+    <text x="390" y="462" font-family="'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-weight="700" font-size="310" fill="#fff" text-anchor="middle">A</text>
+    <g stroke="#0F172A" stroke-width="28" stroke-linejoin="round">
+      <rect x="390" y="420" width="500" height="410" rx="130" fill="#F2542D"/>
+      <path d="M780 790 L815 945 L650 818 Z" fill="#F2542D"/>
+    </g>
+    <rect x="390" y="420" width="500" height="410" rx="130" fill="#F2542D"/>
+    <path d="M770 780 L815 945 L640 800 Z" fill="#F2542D"/>
+    <text x="640" y="728" font-family="'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-weight="700" font-size="290" fill="#fff" text-anchor="middle">あ</text>
+  </g>
+</svg>

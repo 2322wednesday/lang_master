@@ -1,0 +1,134 @@
+// Small building blocks shared by the step views.
+import { useState, type ReactNode } from 'react';
+import type { Dialogue, Lang } from '../../types/content';
+import type { TextLang } from '../../engine/types';
+import { audioText } from '../../engine/build';
+import { plain } from '../../lib/ruby';
+import { TargetText } from '../../components/ui';
+import { Icon } from '../../components/Icon';
+import { AudioPair, SpeakButton } from '../audio';
+
+/** Korean text as is; target-language text through TargetText (lang attribute + furigana). */
+export function TextIn({ text, lang, className }: { text: string; lang: TextLang; className?: string }) {
+  if (lang === 'ko') return <span className={className}>{text}</span>;
+  return <TargetText text={text} lang={lang} className={className} />;
+}
+
+/** Size class of a target-language prompt: single kana, word, or sentence. */
+export function promptSize(text: string, lang: TextLang): 'ss-t-kana' | 'ss-t-word' | 'ss-t-sentence' {
+  const n = [...plain(text)].length;
+  if (lang === 'ja' && n <= 2) return 'ss-t-kana';
+  if (n <= (lang === 'ja' ? 10 : 22)) return 'ss-t-word';
+  return 'ss-t-sentence';
+}
+
+export function Instruction({ text }: { text?: string }) {
+  return text ? <p className="ss-instruction">{text}</p> : null;
+}
+
+/** Big target-language prompt with ▶ / 🐢. */
+export function TargetPrompt({ text, lang, audio, onPlay }: { text: string; lang: Lang; audio?: readonly string[]; onPlay?: () => void }) {
+  return (
+    <div className="ss-target-prompt">
+      <TargetText text={text} lang={lang} className={promptSize(text, lang)} />
+      {audio && audio.length > 0 && <AudioPair lines={audio} lang={lang} onPlay={onPlay} />}
+    </div>
+  );
+}
+
+/** Audio-only prompt: a big speaker (the text appears after answering). */
+export function ListenPrompt({ lines, lang, caption, onPlay }: { lines: readonly string[]; lang: Lang; caption?: string; onPlay?: () => void }) {
+  return (
+    <div className="ss-listen">
+      <AudioPair lines={lines} lang={lang} size="lg" onPlay={onPlay} />
+      {caption && <p className="small muted">{caption}</p>}
+    </div>
+  );
+}
+
+/** Sentence with a "___" blank; `children` fills the blank (choice preview, typed input …). */
+export function Cloze({ sentence, lang, children, className }: { sentence: string; lang: Lang; children?: ReactNode; className?: string }) {
+  const at = sentence.indexOf('___');
+  const before = at < 0 ? sentence : sentence.slice(0, at);
+  const after = at < 0 ? '' : sentence.slice(at + 3);
+  return (
+    <p className={`ss-cloze ${lang} ${className ?? ''}`}>
+      {before && <TargetText text={before} lang={lang} />}
+      <span className="ss-blank">{children ?? <span className="ss-blank-empty" aria-label="빈칸" />}</span>
+      {after && <TargetText text={after} lang={lang} />}
+    </p>
+  );
+}
+
+/** Listening transcript revealed after answering. */
+export function Transcript({ lines, lang }: { lines: readonly string[]; lang: Lang }) {
+  return (
+    <div className="ss-transcript">
+      <span className="ss-label">
+        <Icon name="headphones" size={16} /> 들은 내용
+      </span>
+      {lines.map((l, i) => (
+        <p key={i}>
+          <TargetText text={l} lang={lang} />
+        </p>
+      ))}
+    </div>
+  );
+}
+
+/** Speaker keys in order of first appearance (left / right bubbles). */
+function speakerOrder(d: Dialogue): string[] {
+  const out: string[] = [];
+  for (const l of d.lines) if (!out.includes(l.speaker)) out.push(l.speaker);
+  return out;
+}
+
+/** Dialogue lines as chat bubbles, each with ▶. */
+export function DialogueLines({
+  dialogue,
+  lang,
+  count,
+  showTranslation,
+  showKoPron,
+}: {
+  dialogue: Dialogue;
+  lang: Lang;
+  count?: number;
+  showTranslation: boolean;
+  showKoPron: boolean;
+}) {
+  const order = speakerOrder(dialogue);
+  return (
+    <div className="ss-dialogue">
+      {dialogue.lines.slice(0, count ?? dialogue.lines.length).map((line, i) => {
+        const side = order.indexOf(line.speaker) % 2 === 0 ? 'left' : 'right';
+        return (
+          <div key={i} className={`ss-line ${side}`}>
+            <span className="ss-line-name">{dialogue.speakers[line.speaker]?.name ?? line.speaker}</span>
+            <div className="ss-line-bubble">
+              <div className="ss-line-main">
+                <TargetText text={line.text} lang={lang} className="ss-line-text" />
+                <SpeakButton lines={[audioText(line.text, lang)]} lang={lang} label="이 대사 듣기" />
+              </div>
+              {showKoPron && line.koPron && <div className="ss-kopron">{line.koPron}</div>}
+              {showTranslation && <div className="ss-line-tr">{line.translation}</div>}
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
+/** Story questions: the dialogue can be read again. */
+export function DialogueRecall({ dialogue, lang }: { dialogue: Dialogue; lang: Lang }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <div className="ss-recall">
+      <button type="button" className="chip" aria-expanded={open} onClick={() => setOpen(!open)}>
+        <Icon name="chat" size={16} /> {open ? '대화 접기' : '대화 다시 보기'}
+      </button>
+      {open && <DialogueLines dialogue={dialogue} lang={lang} showTranslation={false} showKoPron={false} />}
+    </div>
+  );
+}

@@ -1,0 +1,76 @@
+{
+  "id": "ja-u00",
+  "lang": "ja",
+  "title": "카페에서 주문하기 (예시)",
+  "canDo": "카페에서 음료를 하나 골라 공손하게 주문할 수 있어요.",
+  "jlpt": "N5",
+  "showKoPron": true,
+  "intro": "일본 카페에서는 주문할 때 「〜をください」나 「〜をお願いします」를 많이 써요.",
+  "items": [
+    {
+      "id": "ja-u00-w01", "lang": "ja", "kind": "word",
+      "text": "{水|みず}", "reading": "みず", "koPron": "미즈", "meaning": "물", "pos": "명사",
+      "note": "한자 水(물 수)를 씁니다. お水(おみず)라고 공손하게 말하는 경우가 많아요.",
+      "examples": [
+        { "text": "{水|みず}をください。", "translation": "물 주세요.", "koPron": "미즈오 쿠다사이", "chunks": ["{水|みず}を", "ください。"] }
+      ]
+    },
+    {
+      "id": "ja-u00-w02", "lang": "ja", "kind": "word",
+      "text": "コーヒー", "reading": "コーヒー", "koPron": "코-히-", "meaning": "커피", "pos": "명사",
+      "note": "가타카나 외래어예요. 장음(ー)을 한 박자 길게 발음해요.",
+      "examples": [
+        { "text": "コーヒーを{一|ひと}つください。", "translation": "커피 하나 주세요.", "koPron": "코-히-오 히토츠 쿠다사이", "chunks": ["コーヒーを", "{一|ひと}つ", "ください。"] }
+      ]
+    },
+    {
+      "id": "ja-u00-e01", "lang": "ja", "kind": "expression",
+      "text": "〜をください", "reading": "〜をください", "koPron": "~오 쿠다사이", "meaning": "~을/를 주세요", "pos": "표현",
+      "note": "물건을 달라고 할 때 쓰는 기본 표현. を는 '오'로 발음해요.",
+      "examples": [
+        { "text": "これをください。", "translation": "이것을 주세요.", "koPron": "코레오 쿠다사이", "chunks": ["これを", "ください。"] }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "ja-u00-g01",
+      "title": "〜をください — ~을/를 주세요",
+      "explanation": "명사 뒤에 **を**(목적격 조사, 발음은 '오')를 붙이고 **ください**를 말하면 '~을 주세요'가 돼요.",
+      "examples": [ { "text": "{水|みず}をください。", "translation": "물 주세요.", "koPron": "미즈오 쿠다사이" } ]
+    }
+  ],
+  "lessons": [
+    { "id": "ja-u00-l1", "title": "음료 이름", "newItems": ["ja-u00-w01", "ja-u00-w02"], "exercises": ["ja-u00-x01"] },
+    { "id": "ja-u00-l2", "title": "주문하기", "newItems": ["ja-u00-e01"], "grammar": ["ja-u00-g01"], "exercises": ["ja-u00-x02", "ja-u00-x03"] },
+    { "id": "ja-u00-l3", "title": "이야기: 카페에서", "newItems": [], "dialogue": "ja-u00-d01" }
+  ],
+  "dialogues": [
+    {
+      "id": "ja-u00-d01", "title": "카페에서", "setting": "카페 카운터에서 커피를 주문해요.",
+      "speakers": { "staff": { "name": "점원", "gender": "f" }, "me": { "name": "나" } },
+      "lines": [
+        { "speaker": "staff", "text": "いらっしゃいませ。", "translation": "어서 오세요.", "koPron": "이랏샤이마세" },
+        { "speaker": "me", "text": "コーヒーをください。", "translation": "커피 주세요.", "koPron": "코-히-오 쿠다사이" },
+        { "speaker": "staff", "text": "はい、{三百円|さんびゃくえん}です。", "translation": "네, 300엔입니다.", "koPron": "하이, 삼뱌쿠엔데스" },
+        { "speaker": "me", "text": "{水|みず}もください。", "translation": "물도 주세요.", "koPron": "미즈모 쿠다사이" }
+      ],
+      "questions": [
+        { "id": "ja-u00-d01-q1", "type": "mcq", "prompt": "손님이 처음 주문한 것은?", "choices": ["커피", "물", "차"], "answer": 0 },
+        { "id": "ja-u00-d01-q2", "type": "listen", "audio": ["はい、三百円です。"], "question": "가격은 얼마인가요?", "choices": ["100엔", "300엔", "3000엔"], "answer": 1 }
+      ]
+    }
+  ],
+  "exercises": [
+    { "id": "ja-u00-x01", "type": "mcq", "prompt": "'물'은 일본어로?", "choices": ["{水|みず}", "コーヒー", "これ"], "answer": 0, "itemIds": ["ja-u00-w01"] },
+    { "id": "ja-u00-x02", "type": "fill", "sentence": "コーヒー___ください。", "translation": "커피 주세요.", "choices": ["を", "は", "に"], "answer": 0, "itemIds": ["ja-u00-e01"], "explanation": "목적어 뒤에는 を를 써요." },
+    { "id": "ja-u00-x03", "type": "build", "prompt": "물 주세요.", "answer": ["{水|みず}を", "ください。"], "distractors": ["コーヒーを", "です。"], "itemIds": ["ja-u00-w01", "ja-u00-e01"] }
+  ],
+  "roleplay": {
+    "title": "카페에서 주문하기",
+    "scenario": "일본 카페에서 점원과 대화하며 음료를 주문해요.",
+    "myRole": "손님",
+    "aiRole": "카페 점원",
+    "goals": ["음료 하나 주문하기", "물 달라고 하기"]
+  }
+}

@@ -1,0 +1,786 @@
+{
+  "id": "en-t04",
+  "title": "TOEIC다운 다의어",
+  "theme": "TOEIC Polysemy (Business Senses)",
+  "items": [
+    {
+      "id": "en-t04-w01",
+      "lang": "en",
+      "kind": "word",
+      "text": "address",
+      "pos": "동사·명사",
+      "meaning": "(문제를) 다루다, 처리하다; 연설(하다)",
+      "register": "neutral",
+      "note": "빈출: address customer complaints(고객 불만을 처리하다), address the audience(청중에게 연설하다) · 유의/패러프레이즈: deal with, handle(처리하다), speak to(연설하다) · 타동사라 전치사 없이 목적어를 받아요(address about ✗).",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Our support team will address customer complaints within 24 hours.",
+          "translation": "저희 고객 지원팀은 24시간 이내에 고객 불만을 처리해 드립니다.",
+          "chunks": [
+            "Our support team",
+            "will address",
+            "customer complaints",
+            "within 24 hours."
+          ]
+        },
+        {
+          "text": "The CEO will address the audience at the opening session.",
+          "translation": "최고경영자가 개회 세션에서 청중에게 연설할 예정입니다."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "We need to address about this problem right away.",
+          "right": "We need to address this problem right away.",
+          "why": "address(처리하다)는 타동사라 about 없이 바로 목적어를 써요."
+        }
+      ]
+    },
+    {
+      "id": "en-t04-w02",
+      "lang": "en",
+      "kind": "word",
+      "text": "issue",
+      "pos": "명사·동사",
+      "meaning": "(잡지의) 호; 발행하다, 발급하다; 문제, 사안",
+      "register": "neutral",
+      "note": "빈출: the latest issue of the magazine(잡지 최신호), issue a refund(환불해 주다) · 유의/패러프레이즈: edition(호), release, distribute(발행·배포하다), problem(문제) · issue a permit(허가증을 발급하다)처럼 '발급하다' 뜻도 자주 나와요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "The latest issue of the magazine features an interview with our CEO.",
+          "translation": "그 잡지의 최신호에 우리 회사 최고경영자의 인터뷰가 실렸습니다.",
+          "chunks": [
+            "The latest issue",
+            "of the magazine",
+            "features an interview",
+            "with our CEO."
+          ]
+        },
+        {
+          "text": "We will issue a refund as soon as we receive the returned item.",
+          "translation": "반품된 상품을 받는 즉시 환불해 드리겠습니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t04-w03",
+      "lang": "en",
+      "kind": "word",
+      "text": "settle",
+      "pos": "동사",
+      "meaning": "(비용을) 정산하다; (분쟁을) 해결하다; 정착하다",
+      "register": "neutral",
+      "note": "빈출: settle the bill(요금을 정산하다), settle a dispute(분쟁을 해결하다) · 파생: settlement(합의, 해결; 정산) · 유의/패러프레이즈: pay(지불하다), resolve(해결하다)",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Guests are asked to settle the bill at the front desk before checking out.",
+          "translation": "투숙객께서는 체크아웃 전에 프런트에서 요금을 정산해 주시기 바랍니다.",
+          "chunks": [
+            "Guests are asked",
+            "to settle the bill",
+            "at the front desk",
+            "before checking out."
+          ]
+        },
+        {
+          "text": "The two companies hope to settle the dispute without going to court.",
+          "translation": "두 회사는 법정까지 가지 않고 분쟁을 해결하기를 바라고 있습니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t04-w04",
+      "lang": "en",
+      "kind": "word",
+      "text": "assume",
+      "pos": "동사",
+      "meaning": "(직책·책임을) 맡다; (사실이라고) 가정하다",
+      "register": "neutral",
+      "note": "빈출: assume the role of manager(관리자 역할을 맡다), assume responsibility(책임을 지다) · 파생: assumption(가정; (직책·책임의) 인수) · 유의/패러프레이즈: take on, undertake(맡다), suppose(가정하다)",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Ms. Romero will assume the role of regional manager next month.",
+          "translation": "로메로 씨가 다음 달부터 지역 관리자 역할을 맡습니다.",
+          "chunks": [
+            "Ms. Romero",
+            "will assume",
+            "the role of regional manager",
+            "next month."
+          ]
+        },
+        {
+          "text": "The contractor will assume responsibility for any damage caused during the renovation.",
+          "translation": "보수 공사 중 발생한 모든 손상은 시공업체가 책임집니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t04-w05",
+      "lang": "en",
+      "kind": "word",
+      "text": "term",
+      "pos": "명사",
+      "meaning": "(계약) 조건(terms); (계약·임기) 기간; 용어",
+      "register": "neutral",
+      "note": "빈출: the terms of the agreement(계약 조건), a two-year term(2년 임기·기간) · '조건' 뜻일 때는 보통 복수 terms로 써요(payment terms, terms and conditions). · 유의/패러프레이즈: conditions(조건), period(기간)",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Mr. Haddad will serve a two-year term as president of the association.",
+          "translation": "하다드 씨는 협회장으로서 2년 임기를 맡게 됩니다.",
+          "chunks": [
+            "Mr. Haddad will serve",
+            "a two-year term",
+            "as president",
+            "of the association."
+          ]
+        },
+        {
+          "text": "A key term of the agreement is that all orders must be delivered within five business days.",
+          "translation": "그 계약의 핵심 조건은 모든 주문을 영업일 기준 5일 이내에 배송해야 한다는 것입니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t04-w06",
+      "lang": "en",
+      "kind": "word",
+      "text": "fill",
+      "pos": "동사",
+      "meaning": "(주문을) 처리하다; (공석을) 충원하다; (처방약을) 조제하다",
+      "register": "neutral",
+      "note": "빈출: fill an order(주문을 처리하다), fill a position(공석을 충원하다) · 유의/패러프레이즈: process(처리하다), staff(충원하다), dispense(조제하다) · fill a prescription(처방약을 조제하다)도 LC에 자주 나와요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Our warehouse can fill an order of this size within two business days.",
+          "translation": "저희 창고는 이 정도 규모의 주문을 영업일 기준 이틀 안에 처리할 수 있습니다.",
+          "chunks": [
+            "Our warehouse",
+            "can fill an order",
+            "of this size",
+            "within two business days."
+          ]
+        },
+        {
+          "text": "The company hopes to fill the position before the end of the month.",
+          "translation": "회사는 이달 말 전에 그 자리를 충원하기를 바랍니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t04-w07",
+      "lang": "en",
+      "kind": "word",
+      "text": "field",
+      "pos": "명사·동사",
+      "meaning": "분야, 현장; (질문에) 답하다, 응대하다",
+      "register": "neutral",
+      "note": "빈출: in the field of finance(금융 분야에서), field questions from reporters(기자들의 질문에 답하다) · 유의/패러프레이즈: area, sector(분야), handle(처리하다) · field experience(현장 경험)도 자주 나와요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Ms. Cho has over ten years of experience in the field of finance.",
+          "translation": "조 씨는 금융 분야에서 10년 넘게 일한 경력이 있습니다.",
+          "chunks": [
+            "Ms. Cho has",
+            "over ten years of experience",
+            "in the field of finance."
+          ]
+        },
+        {
+          "text": "After the presentation, the spokesperson will field questions from reporters.",
+          "translation": "발표가 끝나면 대변인이 기자들의 질문에 답할 예정입니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t04-w08",
+      "lang": "en",
+      "kind": "word",
+      "text": "accommodate",
+      "pos": "동사",
+      "meaning": "(인원을) 수용하다; 숙박을 제공하다",
+      "register": "neutral",
+      "note": "빈출: accommodate up to 200 guests(최대 200명을 수용하다), The hall can accommodate 500 people.(그 홀은 500명을 수용할 수 있다) · 파생: accommodation(숙박 시설; 수용) · 유의/패러프레이즈: hold, seat(수용하다), house(묵게 하다)",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "The banquet hall can accommodate up to 200 guests.",
+          "translation": "그 연회장은 최대 200명의 손님을 수용할 수 있습니다.",
+          "chunks": [
+            "The banquet hall",
+            "can accommodate",
+            "up to 200 guests."
+          ]
+        },
+        {
+          "text": "The hotel can accommodate all 80 conference participants for three nights.",
+          "translation": "그 호텔은 회의 참가자 80명 전원에게 3박 숙박을 제공할 수 있습니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t04-w09",
+      "lang": "en",
+      "kind": "word",
+      "text": "observe",
+      "pos": "동사",
+      "meaning": "(규칙·기념일을) 준수하다, 지키다; 관찰하다",
+      "register": "formal",
+      "note": "빈출: observe the safety regulations(안전 규정을 준수하다), observe a national holiday(국경일을 지키다) · 파생: observance(준수; 기념), observation(관찰) · 유의/패러프레이즈: comply with, follow(준수하다), watch(관찰하다) · in observance of(~을 기념하여)는 휴무 공지 단골 표현이에요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "All visitors must observe the safety regulations while on the factory floor.",
+          "translation": "모든 방문객은 공장 작업장 안에서 안전 규정을 준수해야 합니다.",
+          "chunks": [
+            "All visitors",
+            "must observe",
+            "the safety regulations",
+            "while on the factory floor."
+          ]
+        },
+        {
+          "text": "Our offices will be closed on Monday to observe a national holiday.",
+          "translation": "저희 사무실은 국경일을 맞아 월요일에 휴무합니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t04-w10",
+      "lang": "en",
+      "kind": "word",
+      "text": "reserve",
+      "pos": "동사·명사",
+      "meaning": "(권리를) 보유하다; 예약하다; 따로 남겨 두다",
+      "register": "neutral",
+      "note": "빈출: reserve the right to refuse service(서비스를 거부할 권리가 있다), reserve a table for four(4인 테이블을 예약하다) · 파생: reservation(예약), reserved(예약된; 지정된) · 유의/패러프레이즈: retain(보유하다), book(예약하다), set aside(따로 두다) · 명사로는 '비축(분)'이에요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "We reserve the right to refuse service to any guest who disturbs others.",
+          "translation": "다른 손님에게 불편을 주는 손님에게는 서비스 제공을 거절할 권리가 있습니다.",
+          "chunks": [
+            "We reserve the right",
+            "to refuse service",
+            "to any guest",
+            "who disturbs others."
+          ]
+        },
+        {
+          "text": "I'd like to reserve a table for four at 7 P.M. on Friday.",
+          "translation": "금요일 저녁 7시에 4인 테이블을 예약하고 싶습니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t04-w11",
+      "lang": "en",
+      "kind": "word",
+      "text": "figure",
+      "pos": "명사",
+      "meaning": "수치, 숫자; (중요한) 인물",
+      "register": "neutral",
+      "note": "빈출: sales figures(매출 수치), a leading figure in the industry(업계의 주요 인물) · 유의/패러프레이즈: number, statistic(수치), prominent person(인물) · 수치 뜻일 때는 sales figures처럼 복수로 자주 써요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Could you double-check this figure before we send the report to the client?",
+          "translation": "고객에게 보고서를 보내기 전에 이 수치를 다시 한번 확인해 주시겠어요?",
+          "chunks": [
+            "Could you double-check",
+            "this figure",
+            "before we send",
+            "the report",
+            "to the client?"
+          ]
+        },
+        {
+          "text": "Dr. Mensah is a leading figure in the renewable energy industry.",
+          "translation": "멘사 박사는 재생 에너지 업계의 대표적인 인물입니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t04-w12",
+      "lang": "en",
+      "kind": "word",
+      "text": "party",
+      "pos": "명사",
+      "meaning": "(계약 등의) 당사자, 측; 일행",
+      "register": "neutral",
+      "note": "빈출: both parties(양측, 쌍방), a party of four(4명 일행) · 유의/패러프레이즈: side(측), group(일행) · 계약서의 either party(어느 한쪽), a third party(제3자)도 자주 나와요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Either party may cancel the contract with 30 days' written notice.",
+          "translation": "어느 쪽 당사자든 30일 전에 서면으로 통보하면 계약을 해지할 수 있습니다.",
+          "chunks": [
+            "Either party",
+            "may cancel the contract",
+            "with 30 days' written notice."
+          ]
+        },
+        {
+          "text": "The host seated our party of four at a table by the window.",
+          "translation": "직원이 우리 일행 4명을 창가 테이블로 안내했습니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t04-w13",
+      "lang": "en",
+      "kind": "word",
+      "text": "carry",
+      "pos": "동사",
+      "meaning": "(상품을) 취급하다, 팔다",
+      "register": "neutral",
+      "note": "빈출: carry a wide range of products(다양한 제품을 취급하다), carry the item in stock(그 상품을 재고로 갖추다) · 유의/패러프레이즈: stock, sell, offer · Part 7 동의어 문제에서 carry = stock으로 자주 나와요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Our stores carry a wide range of products for home and office use.",
+          "translation": "저희 매장은 가정용·사무용 제품을 폭넓게 취급합니다.",
+          "chunks": [
+            "Our stores",
+            "carry a wide range of products",
+            "for home and office use."
+          ]
+        },
+        {
+          "text": "We no longer carry that model in stock, but we can order it for you.",
+          "translation": "그 모델은 이제 재고로 두지 않지만, 주문해 드릴 수는 있습니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t04-w14",
+      "lang": "en",
+      "kind": "word",
+      "text": "run",
+      "pos": "동사",
+      "meaning": "운영하다; (광고를) 싣다; (기간 동안) 계속되다",
+      "register": "neutral",
+      "note": "빈출: run an ad in the paper(신문에 광고를 싣다), The exhibit runs until May 3.(전시는 5월 3일까지 열린다) · 유의/패러프레이즈: operate(운영하다), publish(싣다), last(계속되다)",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "We plan to run an ad in the local paper next week.",
+          "translation": "다음 주에 지역 신문에 광고를 실을 계획입니다.",
+          "chunks": [
+            "We plan",
+            "to run an ad",
+            "in the local paper",
+            "next week."
+          ]
+        },
+        {
+          "text": "The photography exhibit will run until May 3.",
+          "translation": "그 사진 전시회는 5월 3일까지 열립니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t04-w15",
+      "lang": "en",
+      "kind": "word",
+      "text": "cover",
+      "pos": "동사",
+      "meaning": "(비용을) 부담하다; (근무를) 대신하다; (주제를) 다루다",
+      "register": "neutral",
+      "note": "빈출: cover travel costs(출장비를 부담하다), cover a shift for a coworker(동료 대신 근무하다) · 파생: coverage(보장 범위; 보도) · 유의/패러프레이즈: pay for(부담하다), fill in for(대신하다), report on(취재하다)",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "The company will cover travel costs for all workshop participants.",
+          "translation": "회사가 모든 워크숍 참가자의 출장비를 부담합니다.",
+          "chunks": [
+            "The company",
+            "will cover travel costs",
+            "for all workshop participants."
+          ]
+        },
+        {
+          "text": "Could you cover my shift on Saturday morning?",
+          "translation": "토요일 오전에 제 근무를 대신해 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-t04-w16",
+      "lang": "en",
+      "kind": "word",
+      "text": "honor",
+      "pos": "동사",
+      "meaning": "(약속·계약을) 이행하다; (쿠폰·가격을) 인정해 주다; 기리다",
+      "register": "neutral",
+      "note": "빈출: honor the warranty(품질 보증을 이행하다), honor a discount coupon(할인 쿠폰을 받아 주다) · 파생: honorary(명예의) · 유의/패러프레이즈: fulfill(이행하다), accept(받아 주다), respect(기리다, 존중하다)",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "The manufacturer has agreed to honor the warranty and replace the damaged parts.",
+          "translation": "제조사는 품질 보증 내용을 이행해 손상된 부품을 교체해 주기로 했습니다.",
+          "chunks": [
+            "The manufacturer has agreed",
+            "to honor the warranty",
+            "and replace the damaged parts."
+          ]
+        },
+        {
+          "text": "All of our locations will honor this discount coupon until June 30.",
+          "translation": "모든 지점에서 6월 30일까지 이 할인 쿠폰을 사용하실 수 있습니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t04-w17",
+      "lang": "en",
+      "kind": "word",
+      "text": "credit",
+      "pos": "명사·동사",
+      "meaning": "공로, 인정; 신용; 적립금; (계좌에) 입금하다",
+      "register": "neutral",
+      "note": "빈출: take credit for the success(성공의 공을 차지하다), credit the refund to your account(환불금을 계좌로 입금하다) · 파생: creditor(채권자) · 유의/패러프레이즈: recognition(인정), store voucher(적립금), deposit(입금하다) · store credit(매장 적립금)은 환불 규정에 자주 나와요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Ms. Grant refused to take credit for the success of the campaign.",
+          "translation": "그랜트 씨는 캠페인 성공을 자기 공으로 돌리기를 사양했습니다.",
+          "chunks": [
+            "Ms. Grant refused",
+            "to take credit",
+            "for the success of the campaign."
+          ]
+        },
+        {
+          "text": "We will credit the refund to your account within five business days.",
+          "translation": "환불 금액은 영업일 기준 5일 이내에 고객님 계좌로 입금됩니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t04-w18",
+      "lang": "en",
+      "kind": "word",
+      "text": "post",
+      "pos": "동사·명사",
+      "meaning": "게시하다; 배치하다; 직책",
+      "register": "neutral",
+      "note": "빈출: post a notice on the board(게시판에 공지를 붙이다), a managerial post(관리직) · 파생: posting(게시물; 채용 공고) · 유의/패러프레이즈: announce(공지하다), assign(배치하다), position(직책)",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Please post a notice on the board about the elevator repairs.",
+          "translation": "엘리베이터 수리에 관한 공지를 게시판에 붙여 주세요.",
+          "chunks": [
+            "Please post a notice",
+            "on the board",
+            "about the elevator repairs."
+          ]
+        },
+        {
+          "text": "Mr. Dubois left the company to accept a managerial post in Singapore.",
+          "translation": "뒤부아 씨는 싱가포르의 관리직을 맡기 위해 회사를 떠났습니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t04-w19",
+      "lang": "en",
+      "kind": "word",
+      "text": "statement",
+      "pos": "명사",
+      "meaning": "(은행·계좌) 명세서; 성명(서)",
+      "register": "neutral",
+      "note": "빈출: a monthly bank statement(월별 은행 거래 내역서), issue a statement(성명을 발표하다) · 파생: state(진술하다, 명시하다) · 유의/패러프레이즈: account summary(명세서), announcement(성명)",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Your monthly bank statement is now available online.",
+          "translation": "월별 은행 거래 내역서를 이제 온라인에서 확인하실 수 있습니다.",
+          "chunks": [
+            "Your monthly bank statement",
+            "is now available",
+            "online."
+          ]
+        },
+        {
+          "text": "The company will issue a statement about the merger later today.",
+          "translation": "회사는 오늘 중으로 합병에 관한 성명을 발표할 예정입니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t04-w20",
+      "lang": "en",
+      "kind": "word",
+      "text": "direct",
+      "pos": "동사",
+      "meaning": "(문의를) ~에게 보내다; 지휘하다, 감독하다",
+      "register": "neutral",
+      "note": "빈출: direct all inquiries to Mr. Park(모든 문의를 박 씨에게 보내다), direct a project(프로젝트를 지휘하다) · 파생: direction(지시; 방향), directly(직접) · 유의/패러프레이즈: refer, forward(보내다), manage(감독하다) · direct A to B 구조로 써요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "Please direct all inquiries about the event to Ms. Yamada.",
+          "translation": "행사에 관한 모든 문의는 야마다 씨에게 해 주세요.",
+          "chunks": [
+            "Please direct",
+            "all inquiries about the event",
+            "to Ms. Yamada."
+          ]
+        },
+        {
+          "text": "Dr. Novak will direct the project from our Boston office.",
+          "translation": "노박 박사가 보스턴 사무소에서 그 프로젝트를 총괄할 예정입니다."
+        }
+      ]
+    },
+    {
+      "id": "en-t04-w21",
+      "lang": "en",
+      "kind": "word",
+      "text": "raise",
+      "pos": "동사·명사",
+      "meaning": "(자금을) 모으다; (문제를) 제기하다; 임금 인상",
+      "register": "neutral",
+      "note": "빈출: raise funds for charity(자선 기금을 모으다), raise a concern(우려를 제기하다) · 유의/패러프레이즈: collect(모으다), bring up(제기하다), pay increase(임금 인상) · 타동사 raise(올리다) vs 자동사 rise(오르다)를 구별하세요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "The company holds a dinner every year to raise funds for charity.",
+          "translation": "회사는 자선 기금을 모으기 위해 매년 만찬을 엽니다.",
+          "chunks": [
+            "The company holds a dinner",
+            "every year",
+            "to raise funds for charity."
+          ]
+        },
+        {
+          "text": "Feel free to raise any concerns at Thursday's staff meeting.",
+          "translation": "목요일 직원회의에서 우려되는 점이 있으면 편하게 말씀해 주세요."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "The company held a concert to rise funds for the hospital.",
+          "right": "The company held a concert to raise funds for the hospital.",
+          "why": "'(자금을) 모으다'는 타동사 raise예요. rise는 '오르다'라는 자동사라 목적어를 쓸 수 없어요."
+        }
+      ]
+    },
+    {
+      "id": "en-t04-w22",
+      "lang": "en",
+      "kind": "word",
+      "text": "draw",
+      "pos": "동사",
+      "meaning": "(사람·관심을) 끌다; (계약서를) 작성하다",
+      "register": "neutral",
+      "note": "빈출: draw a large crowd(많은 사람을 끌어모으다), draw up a contract(계약서를 작성하다) · 파생: drawing(추첨; 그림) · 유의/패러프레이즈: attract(끌다), prepare(작성하다) · '작성하다' 뜻은 draw up으로 써요.",
+      "tags": [
+        "toeic"
+      ],
+      "examples": [
+        {
+          "text": "The outdoor concert is expected to draw a large crowd.",
+          "translation": "그 야외 콘서트에는 많은 관객이 몰릴 것으로 예상됩니다.",
+          "chunks": [
+            "The outdoor concert",
+            "is expected",
+            "to draw a large crowd."
+          ]
+        },
+        {
+          "text": "Our lawyer will draw up a contract for both parties to sign.",
+          "translation": "저희 변호사가 양측이 서명할 계약서를 작성할 것입니다."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-t04-x01",
+      "type": "fill",
+      "sentence": "The new customer service manager is expected to ___ the complaints about late deliveries.",
+      "translation": "새 고객 서비스 관리자가 배송 지연에 관한 불만을 처리할 것으로 기대됩니다.",
+      "choices": [
+        "address",
+        "respond",
+        "reply",
+        "deal"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t04-w01"
+      ],
+      "explanation": "빈칸 뒤에 전치사 없이 목적어(the complaints)가 바로 오므로 타동사 address(처리하다 = deal with, handle)가 정답이에요. respond와 reply는 to, deal은 with가 있어야 목적어를 받을 수 있어요(respond to, reply to, deal with)."
+    },
+    {
+      "id": "en-t04-x02",
+      "type": "fill",
+      "sentence": "Wilton Hardware ___ a wide selection of garden tools at reasonable prices.",
+      "translation": "윌턴 하드웨어는 다양한 원예 도구를 합리적인 가격에 판매합니다.",
+      "choices": [
+        "carries",
+        "transports",
+        "conveys",
+        "loads"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t04-w13"
+      ],
+      "explanation": "매장이 상품을 '합리적인 가격에' 갖추고 판다는 뜻이므로 '(상품을) 취급하다'라는 carries가 정답이에요(carry = stock, sell). transports·conveys·loads는 carry의 기본 뜻 '나르다, 싣다'와 비슷한 말이라 판매한다는 의미가 없어요."
+    },
+    {
+      "id": "en-t04-x03",
+      "type": "fill",
+      "sentence": "We regret that we cannot ___ coupons that have passed their expiration date.",
+      "translation": "죄송하지만 유효 기간이 지난 쿠폰은 받아 드릴 수 없습니다.",
+      "choices": [
+        "honor",
+        "respect",
+        "award",
+        "admire"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t04-w16"
+      ],
+      "explanation": "'쿠폰을 인정해 주다, 받아 주다'는 honor예요(honor a coupon = accept). respect와 admire는 사람이나 가치를 '존중·존경하다', award는 '(상을) 수여하다'라서 쿠폰과 어울리지 않아요."
+    },
+    {
+      "id": "en-t04-x04",
+      "type": "fill",
+      "sentence": "The newly renovated ballroom can ___ up to 300 guests for banquets and receptions.",
+      "translation": "새로 단장한 연회장은 만찬과 리셉션 때 최대 300명의 손님을 수용할 수 있습니다.",
+      "choices": [
+        "accommodate",
+        "attend",
+        "afford",
+        "assemble"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t04-w08"
+      ],
+      "explanation": "공간이 주어이고 '최대 300명을 수용하다'라는 뜻이므로 accommodate(= hold)가 정답이에요. attend는 '참석하다', afford는 '(비용을) 감당하다', assemble은 '모으다; 조립하다'라서 연회장이 손님을 받는다는 뜻이 되지 않아요."
+    },
+    {
+      "id": "en-t04-x05",
+      "type": "fill",
+      "sentence": "The two firms reached a ___ after months of negotiations.",
+      "translation": "두 회사는 몇 달간의 협상 끝에 합의에 이르렀습니다.",
+      "choices": [
+        "settlement",
+        "settle",
+        "settled",
+        "settling"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t04-w03"
+      ],
+      "explanation": "관사 a 뒤의 명사 자리이므로 settlement(합의, 해결)가 정답이에요. reach a settlement(합의에 이르다)는 분쟁 기사에 자주 나와요. settle은 동사원형, settled는 과거·과거분사, settling은 -ing형이라 명사 자리에 맞지 않아요."
+    },
+    {
+      "id": "en-t04-x06",
+      "type": "fill",
+      "sentence": "The organizers ___ the right to change the program without prior notice.",
+      "translation": "주최 측은 사전 통보 없이 프로그램을 변경할 권리가 있습니다.",
+      "choices": [
+        "reserve",
+        "conserve",
+        "reverse",
+        "resume"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t04-w10"
+      ],
+      "explanation": "reserve the right to V는 '~할 권리를 보유하다(~할 수 있다)'라는 공지문 고정 표현이에요. conserve는 '(자원을) 아끼다', reverse는 '뒤집다', resume은 '재개하다'라서 the right to와 어울리지 않아요."
+    },
+    {
+      "id": "en-t04-x07",
+      "type": "fill",
+      "sentence": "The vacant sales position must be ___ before the busy holiday season.",
+      "translation": "공석인 영업직은 바쁜 연휴 시즌 전에 충원되어야 합니다.",
+      "choices": [
+        "filled",
+        "packed",
+        "loaded",
+        "stuffed"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t04-w06"
+      ],
+      "explanation": "'공석을 채우다 = 충원하다'는 fill을 써요(fill a position). packed·loaded·stuffed는 물건을 '가득 채우다, 싣다'는 물리적인 뜻이라 직책과 어울리지 않아요. fill an order(주문을 처리하다)도 함께 기억하세요."
+    },
+    {
+      "id": "en-t04-x08",
+      "type": "fill",
+      "sentence": "The annual food festival is expected to ___ more than 50,000 visitors to the city.",
+      "translation": "연례 음식 축제는 5만 명이 넘는 방문객을 도시로 끌어모을 것으로 예상됩니다.",
+      "choices": [
+        "draw",
+        "sketch",
+        "paint",
+        "trace"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-t04-w22"
+      ],
+      "explanation": "'(사람을) 끌어모으다'는 draw예요(draw visitors = attract visitors, draw a large crowd). sketch·paint·trace는 draw의 기본 뜻 '그리다'와 비슷한 말이라 사람을 모은다는 뜻이 없어요."
+    }
+  ]
+}

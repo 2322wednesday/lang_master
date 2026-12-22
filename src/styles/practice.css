@@ -1,0 +1,637 @@
+/* practice screens — see docs/SPEC.md §3.7–§3.10, §3.14
+   연습 tab: Practice, Notes (오답 노트), Weak (약점 카드), Words (내 단어), ItemDetail, Deck, DeckSet, DeckTriage.
+   Every class is prefixed "pr-". Colors come from the global tokens so light and dark both work;
+   text tinted green/red/orange is mixed toward --ink so it stays readable on either background. */
+
+/* ---------------------------------------------------------------- shared */
+.pr-screen .btn svg,
+.pr-tri .btn svg {
+  width: 20px;
+  height: 20px;
+  flex: none;
+}
+.pr-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+.pr-ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.pr-list,
+.pr-cards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.pr-chev {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  color: var(--ink-3);
+}
+.pr-chev svg {
+  width: 20px;
+  height: 20px;
+}
+.pr-two {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.btn.pr-sm {
+  min-height: 44px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  font-size: 15px;
+}
+.btn.text.pr-sm {
+  padding: 8px 10px;
+}
+.pr-lead {
+  margin: 0 2px 12px;
+}
+.pr-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  padding: 0 2px;
+}
+.pr-error .btn {
+  align-self: center;
+}
+.pr-conf {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+}
+
+/* ---------------------------------------------------------------- 연습 hub (#/practice) */
+.pr-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.card.pr-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-height: 136px;
+}
+.pr-tile-count {
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.pr-tile-count.zero {
+  color: var(--ink-3);
+}
+.pr-ico {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--ink-2);
+}
+.pr-ico svg {
+  width: 22px;
+  height: 22px;
+}
+.pr-ico.en {
+  background: var(--en-soft);
+  color: var(--en);
+}
+.pr-ico.ja {
+  background: var(--ja-soft);
+  color: var(--ja);
+}
+.pr-ico.bad {
+  background: var(--bad-soft);
+  color: var(--bad);
+}
+.pr-ico.ok {
+  background: var(--ok-soft);
+  color: var(--ok);
+}
+.pr-ico.xp {
+  background: color-mix(in srgb, var(--xp) 16%, var(--card));
+  color: var(--xp);
+}
+.pr-ico.purple {
+  background: var(--purple-soft);
+  color: var(--purple);
+}
+.card.pr-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 72px;
+  padding: 14px;
+}
+.pr-focus {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ---------------------------------------------------------------- 오답 노트 / 약점 카드: per-language actions */
+.pr-langact {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.btn.ghost.pr-claude-ghost {
+  --b-fg: color-mix(in srgb, var(--purple) 80%, var(--ink));
+}
+.pr-langact.en {
+  border-color: color-mix(in srgb, var(--en) 35%, var(--line));
+}
+.pr-langact.ja {
+  border-color: color-mix(in srgb, var(--ja) 35%, var(--line));
+}
+
+/* ---------------------------------------------------------------- 오답 노트 rows */
+.pr-mistake {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 14px 10px;
+}
+.pr-mistake.en {
+  box-shadow: inset 3px 0 0 var(--en);
+}
+.pr-mistake.ja {
+  box-shadow: inset 3px 0 0 var(--ja);
+}
+.pr-mhead {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+.pr-mhead .pill {
+  flex: none;
+  margin-top: 2px;
+}
+.pr-mq {
+  font-size: 17px;
+  font-weight: 650;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.pr-answers {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+}
+.pr-ans {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr);
+  gap: 8px;
+  align-items: baseline;
+}
+.pr-ans dt {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.pr-ans dt svg {
+  flex: none;
+}
+.pr-ans dd {
+  margin: 0;
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
+.pr-ans.bad dt,
+.pr-ans.bad dd {
+  color: color-mix(in srgb, var(--bad) 65%, var(--ink));
+}
+.pr-ans.ok dt,
+.pr-ans.ok dd {
+  color: color-mix(in srgb, var(--ok) 65%, var(--ink));
+}
+.pr-mrow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+}
+.pr-fixed {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 8px;
+}
+.pr-fixed svg {
+  color: var(--ok);
+}
+
+/* ---------------------------------------------------------------- 약점 카드 */
+.pr-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.pr-leech {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.pr-leech.en {
+  box-shadow: inset 4px 0 0 var(--en);
+}
+.pr-leech.ja {
+  box-shadow: inset 4px 0 0 var(--ja);
+}
+.pr-leech-head {
+  align-items: flex-start;
+}
+.pr-leech-text {
+  display: inline-block;
+  font-size: 24px;
+  font-weight: 750;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.pr-leech-meaning {
+  margin-top: 2px;
+  font-size: 16px;
+  font-weight: 600;
+}
+.pr-leech-meta {
+  gap: 6px 8px;
+}
+.pr-note .textarea {
+  min-height: 88px;
+}
+
+/* ---------------------------------------------------------------- 내 단어 */
+.pr-search {
+  position: relative;
+  display: block;
+}
+.pr-search svg {
+  position: absolute;
+  top: 50%;
+  left: 14px;
+  transform: translateY(-50%);
+  color: var(--ink-3);
+  pointer-events: none;
+}
+.pr-search .input {
+  padding-left: 44px;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.pr-word.en {
+  box-shadow: inset 3px 0 0 var(--en);
+}
+.pr-word.ja {
+  box-shadow: inset 3px 0 0 var(--ja);
+}
+.pr-word-text {
+  font-size: 18px;
+  font-weight: 650;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.pr-bm-mark {
+  display: inline-grid;
+  flex: none;
+  color: var(--xp);
+}
+.pr-bm-mark svg {
+  fill: currentColor;
+}
+
+/* ---------------------------------------------------------------- item page */
+.pr-bm.on {
+  color: var(--xp);
+}
+.pr-bm.on svg {
+  fill: currentColor;
+}
+.pr-hero {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.pr-hero.en {
+  border-color: color-mix(in srgb, var(--en) 35%, var(--line));
+}
+.pr-hero.ja {
+  border-color: color-mix(in srgb, var(--ja) 35%, var(--line));
+}
+.pr-tags {
+  gap: 6px;
+}
+.pr-hero-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.pr-hero-text {
+  font-size: 34px;
+  font-weight: 750;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.pr-audio {
+  gap: 2px;
+}
+.pr-reading {
+  font-size: 17px;
+  color: var(--ink-2);
+}
+.pr-kopron {
+  color: color-mix(in srgb, var(--ja) 70%, var(--ink));
+  font-weight: 600;
+}
+.pr-hero-meaning {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.pr-note-text {
+  color: var(--ink-2);
+  white-space: pre-line;
+}
+.pr-origin {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 6px;
+  min-height: 44px;
+  color: var(--ink-2);
+  font-weight: 600;
+}
+.pr-dl {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+}
+.pr-dl > div {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 8px;
+  align-items: baseline;
+}
+.pr-dl dt {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+.pr-dl dd {
+  margin: 0;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+.pr-ex {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 12px 6px 12px 14px;
+}
+.pr-ex-text {
+  display: block;
+  font-size: 17px;
+  line-height: 1.6;
+}
+.pr-avoid {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px 14px;
+}
+.pr-avoid-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 16px;
+}
+.pr-avoid-line svg {
+  flex: none;
+  margin-top: 3px;
+}
+.pr-avoid-line.bad {
+  color: color-mix(in srgb, var(--bad) 65%, var(--ink));
+}
+.pr-avoid-line.ok {
+  color: color-mix(in srgb, var(--ok) 65%, var(--ink));
+}
+
+/* ---------------------------------------------------------------- 단어장 */
+.pr-deck-head {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border-color: color-mix(in srgb, var(--en) 35%, var(--line));
+}
+.pr-group-head .section-title {
+  margin-bottom: 8px;
+}
+.pr-set.next {
+  background: color-mix(in srgb, var(--en) 7%, var(--card));
+}
+.pr-set.pending {
+  opacity: 0.65;
+}
+.stack.pr-set-main {
+  gap: 4px;
+}
+.pr-set-title {
+  font-weight: 700;
+  line-height: 1.35;
+}
+.pr-set-progress {
+  gap: 10px;
+}
+.pr-set-progress .progress {
+  flex: 1;
+}
+.pr-set-head {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.pr-dword {
+  align-items: flex-start;
+}
+.pr-dword > .strength {
+  margin-top: 8px;
+}
+.pr-dword-head {
+  gap: 2px 8px;
+}
+.pr-dword-text {
+  font-size: 18px;
+  font-weight: 700;
+}
+.pr-pos {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-3);
+}
+.pr-colloc {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.pr-colloc b {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+/* ---------------------------------------------------------------- 아는 단어 고르기 (fullscreen) */
+.pr-tri {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  padding: calc(var(--safe-top) + 6px) 16px 0;
+}
+.pr-tri .btn svg {
+  width: 18px;
+  height: 18px;
+}
+.pr-tri-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 52px;
+}
+.pr-tri-progress {
+  gap: 10px;
+}
+.pr-tri-progress .progress {
+  flex: 1;
+}
+.pr-tri-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 16px;
+  padding: 12px 0 20px;
+}
+/* the yes/no question sits in the optical middle of the screen */
+.pr-tri-body.ask {
+  justify-content: center;
+  padding-bottom: 10vh;
+}
+.pr-tri-word {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 0 20px;
+  text-align: center;
+}
+.pr-tri-word.compact {
+  gap: 8px;
+  padding: 4px 0;
+}
+.pr-tri-text {
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.pr-tri-word.compact .pr-tri-text {
+  font-size: 30px;
+}
+.pr-tri-sub {
+  justify-content: center;
+}
+.pr-tri-choices .choice {
+  font-size: 16px;
+}
+.pr-tri-fb {
+  text-align: center;
+  font-weight: 700;
+}
+.pr-tri-fb.ok {
+  color: color-mix(in srgb, var(--ok) 65%, var(--ink));
+}
+.pr-tri-fb.bad {
+  color: var(--ink-2);
+}
+.pr-tri-foot {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0 -16px;
+  padding: 12px 16px calc(var(--safe-bottom) + 16px);
+  background: var(--bg);
+}
+.pr-tri-meta {
+  min-height: 44px;
+}
+.pr-tri-sum {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 20px 0 4px;
+}
+.pr-tri-sum-icon {
+  color: var(--ok);
+}
+.pr-tri-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  width: 100%;
+  margin-top: 8px;
+}
+.pr-tri-stats > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
+.pr-tri-stats b {
+  font-size: 28px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+.card.pr-toggle {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+.pr-known {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+  padding: 12px 14px;
+}
+.pr-known-text {
+  font-weight: 700;
+}

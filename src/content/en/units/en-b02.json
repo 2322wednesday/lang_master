@@ -1,0 +1,1118 @@
+{
+  "id": "en-b02",
+  "lang": "en",
+  "title": "일정 조율과 화상회의 기본기",
+  "canDo": "회의 시간을 제안·변경·확정하고, 화상회의에서 생기는 음소거, 화면 공유, 연결 끊김, 동시 발언 같은 상황을 매끄럽게 처리할 수 있어요.",
+  "strand": "business",
+  "intro": "해외 협력사와 일하면 시차를 고려해 회의 시간을 제안·변경·확정하고, 화상회의에서 음소거·화면 공유·연결 끊김·동시 발언 같은 상황을 넘기는 일이 매일 생겨요. 이 유닛에서는 회의를 잡는 표현과 화상회의 첫 몇 분을 매끄럽게 진행하는 표현을 익혀요. 발음은 'Does Tuesday at 3 work for you?'의 for를 [퍼]로 약하게, 'You're on mute'는 [유어런뮤트]처럼 이어서, 'hard stop'은 d를 세게 터뜨리지 말고 [하드스탑]처럼 한 덩어리로 짧게 말해 보세요.",
+  "items": [
+    {
+      "id": "en-b02-e01",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Does Tuesday at 3 work for you?",
+      "meaning": "화요일 3시 괜찮으세요?",
+      "register": "neutral",
+      "note": "일정을 제안하는 기본형이에요. 'Are you available ~?'보다 조금 더 가볍고 부드러운 느낌이에요. 요일과 시간을 바꿔 'Does tomorrow morning work for you?'처럼 쓰고, 이미 말한 시간이면 'Does that work for you?'라고 해요. 사람이 아니라 '시간'이 주어라는 점이 핵심이에요.",
+      "situation": "같은 팀 동료와 다음 주에 30분 정도 회의를 잡고 싶을 때",
+      "examples": [
+        {
+          "text": "Does Tuesday at 3 work for you? If not, I'm free Wednesday morning.",
+          "translation": "화요일 3시 괜찮으세요? 안 되면 저는 수요일 오전도 괜찮아요.",
+          "chunks": [
+            "Does Tuesday at 3",
+            "work for you?",
+            "If not,",
+            "I'm free",
+            "Wednesday morning."
+          ]
+        },
+        {
+          "text": "I'd like to go over the test results together. Does Tuesday at 3 work for you?",
+          "translation": "테스트 결과를 같이 검토하고 싶은데요. 화요일 3시 괜찮으세요?"
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Are you possible tomorrow?",
+          "right": "Does tomorrow work for you?",
+          "why": "possible은 사람을 주어로 쓰지 않으니, '가능하세요?'는 사람이면 available, 시간이면 work for you로 말해요."
+        },
+        {
+          "wrong": "Let's have a meeting on 3 PM Tuesday.",
+          "right": "Let's meet on Tuesday at 3 p.m.",
+          "why": "요일 앞에는 on, 시각 앞에는 at을 쓰고, 'on Tuesday at 3 p.m.'처럼 요일을 먼저 말하는 경우가 많아요."
+        }
+      ]
+    },
+    {
+      "id": "en-b02-e02",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "I'm flexible on timing",
+      "meaning": "시간은 맞춰 드릴 수 있어요",
+      "register": "neutral",
+      "note": "상대에게 시간 선택권을 넘길 때 써요. 뒤에 'Just let me know what works best.'를 붙이면 자연스러워요. 짧게 'I'm flexible.'이라고 해도 되고, 'My schedule is pretty open next week.'도 비슷한 뜻이에요.",
+      "situation": "협력사가 다음 주에 회의를 하자는데, 내 일정이 여유로워 상대에게 시간을 고르게 하고 싶을 때",
+      "examples": [
+        {
+          "text": "I'm flexible on timing, so just let me know what works best.",
+          "translation": "시간은 맞춰 드릴 수 있으니, 편한 시간 알려 주세요.",
+          "chunks": [
+            "I'm flexible",
+            "on timing,",
+            "so just let me know",
+            "what works best."
+          ]
+        },
+        {
+          "text": "We'd love to meet sometime next week, and I'm flexible on timing.",
+          "translation": "다음 주 중에 뵙고 싶은데, 시간은 맞춰 드릴게요."
+        }
+      ]
+    },
+    {
+      "id": "en-b02-e03",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Would you mind if we rescheduled?",
+      "meaning": "일정을 다시 잡아도 괜찮을까요?",
+      "register": "neutral",
+      "note": "일정 변경을 정중하게 부탁하는 표현이에요. if 뒤에 과거형(rescheduled)을 쓰면 더 공손하게 들려요. 이유를 짧게 덧붙이고 대안 시간을 두세 개 제시하세요. 상대가 'Not at all.'이라고 답하면 '전혀요, 괜찮아요'라는 뜻이에요.",
+      "situation": "내일 회의 직전에 급한 고객 이슈가 생겨 회의 시간을 바꿔야 할 때",
+      "examples": [
+        {
+          "text": "I'm dealing with an urgent customer issue. Would you mind if we rescheduled?",
+          "translation": "급한 고객 이슈를 처리하고 있어서요. 일정을 다시 잡아도 괜찮을까요?",
+          "chunks": [
+            "I'm dealing with",
+            "an urgent customer issue.",
+            "Would you mind",
+            "if we rescheduled?"
+          ]
+        },
+        {
+          "text": "Would you mind if we rescheduled? I could do Thursday or Friday instead.",
+          "translation": "일정을 다시 잡아도 괜찮을까요? 대신 목요일이나 금요일은 가능해요."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Would you mind to reschedule?",
+          "right": "Would you mind if we rescheduled?",
+          "why": "mind 뒤에는 to부정사를 쓰지 않아요. 우리 쪽 사정으로 바꾸고 싶으면 'Would you mind if we rescheduled?', 상대에게 바꿔 달라고 할 때는 'Would you mind rescheduling?'처럼 -ing를 써요."
+        }
+      ]
+    },
+    {
+      "id": "en-b02-e04",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "I'll send over a calendar invite",
+      "meaning": "캘린더 초대 보내 드릴게요",
+      "register": "neutral",
+      "note": "일정이 확정된 뒤 대화를 마무리하는 말이에요. send over는 '보내 주다'의 구어적 표현이고, invite는 여기서 명사(초대)라 IN-vite처럼 앞에 강세를 둬요(동사는 in-VITE). 격식을 갖춘 메일에서는 'I'll send you a calendar invitation.'이라고도 해요.",
+      "situation": "통화로 다음 회의 시간을 정한 뒤, 내가 회의를 등록하겠다고 말할 때",
+      "examples": [
+        {
+          "text": "Great, I'll send over a calendar invite with the Zoom link.",
+          "translation": "좋아요, Zoom 링크 넣어서 캘린더 초대 보내 드릴게요.",
+          "chunks": [
+            "Great,",
+            "I'll send over",
+            "a calendar invite",
+            "with the Zoom link."
+          ]
+        },
+        {
+          "text": "Thursday at 9 it is. I'll send over a calendar invite.",
+          "translation": "목요일 9시로 하죠. 캘린더 초대 보내 드릴게요."
+        }
+      ]
+    },
+    {
+      "id": "en-b02-e05",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Let's touch base next week",
+      "meaning": "다음 주에 다시 이야기 나눠요",
+      "register": "neutral",
+      "note": "짧게 연락해 상황을 확인하자는 비즈니스 관용 표현이에요. 긴 회의보다는 가벼운 확인에 어울리고, 'I just wanted to touch base about the demo.'처럼 메일 첫 줄에도 자주 써요.",
+      "situation": "아직 결정이 나지 않은 안건이 있어서, 다음 주에 짧게 다시 확인하자고 할 때",
+      "examples": [
+        {
+          "text": "Let's touch base next week once you've had a chance to review the specs.",
+          "translation": "사양서를 검토해 보신 뒤에 다음 주에 다시 이야기 나눠요.",
+          "chunks": [
+            "Let's touch base",
+            "next week",
+            "once you've had a chance",
+            "to review the specs."
+          ]
+        },
+        {
+          "text": "We don't have a decision yet, so let's touch base next week.",
+          "translation": "아직 결정이 안 났으니, 다음 주에 다시 이야기해요."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Let's touch base next week Monday.",
+          "right": "Let's touch base on Monday next week.",
+          "why": "'next week Monday'는 한국어 어순 그대로라 어색하니, 'on Monday next week'나 'next Monday'라고 해요."
+        }
+      ]
+    },
+    {
+      "id": "en-b02-e06",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "You're on mute",
+      "meaning": "음소거 되어 있어요",
+      "register": "neutral",
+      "note": "화상회의 필수 표현이에요. 'I think you're still on mute.'처럼 I think를 붙이면 더 부드러워요. 내가 음소거를 깜빡했다면 'Sorry, I was on mute.'라고 하면 돼요. [유어런뮤트]처럼 이어서 발음해요.",
+      "situation": "화상회의에서 상대 입은 움직이는데 소리가 전혀 들리지 않을 때",
+      "examples": [
+        {
+          "text": "Sorry, Mike, I think you're on mute.",
+          "translation": "죄송한데 Mike, 음소거 되어 있는 것 같아요.",
+          "chunks": [
+            "Sorry, Mike,",
+            "I think",
+            "you're on mute."
+          ]
+        },
+        {
+          "text": "You're on mute. We can't hear you.",
+          "translation": "음소거 되어 있어요. 소리가 안 들려요."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "You are mute.",
+          "right": "You're on mute.",
+          "why": "on을 빼고 'You are mute.'라고 하면 '말을 못 하는 사람'이라는 뜻이 되어 실례가 될 수 있어요."
+        }
+      ]
+    },
+    {
+      "id": "en-b02-e07",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Can everyone see my screen?",
+      "meaning": "제 화면 다들 보이시나요?",
+      "register": "neutral",
+      "note": "화면 공유를 시작한 직후 확인하는 질문이에요. 상대가 한 명이면 'Can you see my screen okay?'라고 해요. 공유를 마칠 때는 'Let me stop sharing.'이라고 해요.",
+      "situation": "화상회의에서 슬라이드 화면 공유를 시작한 직후",
+      "examples": [
+        {
+          "text": "Okay, I'm sharing now. Can everyone see my screen?",
+          "translation": "자, 지금 공유할게요. 제 화면 다들 보이시나요?",
+          "chunks": [
+            "Okay,",
+            "I'm sharing now.",
+            "Can everyone",
+            "see my screen?"
+          ]
+        },
+        {
+          "text": "Can everyone see my screen? You should see the test schedule.",
+          "translation": "제 화면 다들 보이시나요? 테스트 일정표가 보여야 해요."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "My voice is hearing?",
+          "right": "Can you hear me okay?",
+          "why": "'제 목소리 들리세요?'를 그대로 옮기면 주어와 태가 어긋나니, 듣는 사람(you)을 주어로 'Can you hear me okay?'라고 물어요."
+        }
+      ]
+    },
+    {
+      "id": "en-b02-e08",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "You cut out for a second",
+      "meaning": "잠깐 소리가 끊겼어요",
+      "register": "neutral",
+      "note": "연결이 불안정해 상대 목소리가 잠깐 끊겼을 때 써요. cut out은 '(소리·신호가) 끊기다'예요. 'Could you repeat the last part?'를 이어 말하면 자연스럽고, 계속 끊기면 'You're breaking up.'(소리가 자꾸 끊겨요)이라고 해요.",
+      "situation": "화상회의 중 상대의 마지막 문장이 끊겨서 못 들었을 때",
+      "examples": [
+        {
+          "text": "Sorry, you cut out for a second. Could you repeat the last part?",
+          "translation": "죄송해요, 잠깐 소리가 끊겼어요. 마지막 부분 다시 말씀해 주시겠어요?",
+          "chunks": [
+            "Sorry,",
+            "you cut out",
+            "for a second.",
+            "Could you repeat",
+            "the last part?"
+          ]
+        },
+        {
+          "text": "You cut out for a second there. Did you say Thursday or Friday?",
+          "translation": "방금 잠깐 소리가 끊겼어요. 목요일이라고 하셨어요, 금요일이라고 하셨어요?"
+        }
+      ]
+    },
+    {
+      "id": "en-b02-e09",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Sorry, go ahead",
+      "meaning": "아, 먼저 말씀하세요",
+      "register": "neutral",
+      "note": "두 사람이 동시에 말을 시작했을 때 양보하는 말이에요. 화상회의에서는 지연 때문에 거의 매번 생기는 일이에요. 상대도 양보하면 'No, you go ahead.'라고 한 번 더 권하거나, 'Thanks. I was just going to say ~'로 이어 가요.",
+      "situation": "화상회의에서 상대와 동시에 말을 꺼내 서로 말이 겹쳤을 때",
+      "examples": [
+        {
+          "text": "Oh, sorry, go ahead. Mine can wait.",
+          "translation": "아, 죄송해요. 먼저 말씀하세요. 제 얘기는 나중에 해도 돼요.",
+          "chunks": [
+            "Oh,",
+            "sorry, go ahead.",
+            "Mine",
+            "can wait."
+          ]
+        },
+        {
+          "text": "Sorry, go ahead. You were saying?",
+          "translation": "죄송해요, 먼저 하세요. 뭐라고 하시던 중이었죠?"
+        }
+      ]
+    },
+    {
+      "id": "en-b02-e10",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "I have a hard stop at 4",
+      "meaning": "4시에는 꼭 나가야 해요",
+      "register": "neutral",
+      "note": "hard stop은 더 연장할 수 없는 종료 시각이에요. 회의를 시작할 때 미리 말해 두면 예의 바르고, 진행자도 시간을 배분하기 쉬워요. [하드스탑]을 한 덩어리로 짧게 발음해요.",
+      "situation": "4시에 다른 회의가 잡혀 있어서, 회의를 시작할 때 미리 알려 두고 싶을 때",
+      "examples": [
+        {
+          "text": "Just so you know, I have a hard stop at 4.",
+          "translation": "미리 말씀드리면, 저는 4시에는 꼭 나가야 해요.",
+          "chunks": [
+            "Just so you know,",
+            "I have",
+            "a hard stop",
+            "at 4."
+          ]
+        },
+        {
+          "text": "I have a hard stop at 4, so let's start with the budget.",
+          "translation": "제가 4시에는 꼭 나가야 해서, 예산 이야기부터 시작하죠."
+        }
+      ],
+      "confusables": [
+        "en-b02-e12"
+      ]
+    },
+    {
+      "id": "en-b02-e11",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "Let's give it a couple more minutes",
+      "meaning": "2~3분만 더 기다려 보죠",
+      "register": "neutral",
+      "note": "회의 시작 시간이 됐는데 참석자가 다 들어오지 않았을 때 쓰는 대기 멘트예요. 'for others to join'(다른 분들이 들어오도록)을 붙여 이유를 밝히고, 기다린 뒤에는 'Okay, let's get started.'로 시작해요. a couple은 '두어 개'라 2~3분 정도를 뜻해요.",
+      "situation": "회의 시작 시간이 됐는데 참석자 다섯 명 중 두 명만 들어와 있을 때",
+      "examples": [
+        {
+          "text": "Let's give it a couple more minutes for others to join.",
+          "translation": "다른 분들 들어오실 때까지 2~3분만 더 기다리죠.",
+          "chunks": [
+            "Let's give it",
+            "a couple more minutes",
+            "for others",
+            "to join."
+          ]
+        },
+        {
+          "text": "Looks like Sarah isn't on yet. Let's give it a couple more minutes.",
+          "translation": "Sarah가 아직 안 들어왔네요. 2~3분만 더 기다려 보죠."
+        }
+      ]
+    },
+    {
+      "id": "en-b02-e12",
+      "lang": "en",
+      "kind": "expression",
+      "pos": "표현",
+      "text": "I need to drop off a few minutes early",
+      "meaning": "몇 분 일찍 나가 봐야 해요",
+      "register": "neutral",
+      "note": "화상회의가 끝나기 전에 먼저 나가야 할 때 써요. drop off는 '(통화·회의에서) 빠지다'예요. 회의 초반에 미리 양해를 구하고, 나갈 때는 'I have to drop off now. Thanks, everyone!'이라고 인사해요.",
+      "situation": "오늘 회의 도중에 다른 일정이 있어서, 시작할 때 먼저 나간다고 양해를 구할 때",
+      "examples": [
+        {
+          "text": "Sorry, I need to drop off a few minutes early today.",
+          "translation": "죄송하지만 오늘은 몇 분 일찍 나가 봐야 해요.",
+          "chunks": [
+            "Sorry,",
+            "I need to",
+            "drop off",
+            "a few minutes early",
+            "today."
+          ]
+        },
+        {
+          "text": "I need to drop off a few minutes early, so I'll catch up on the notes later.",
+          "translation": "몇 분 일찍 나가 봐야 해서, 회의록은 나중에 확인할게요."
+        }
+      ],
+      "confusables": [
+        "en-b02-e10"
+      ],
+      "avoid": [
+        {
+          "wrong": "Sorry, I need to go out a few minutes early.",
+          "right": "Sorry, I need to drop off a few minutes early.",
+          "why": "'나가다'를 go out으로 옮기면 '외출하다, 놀러 나가다'처럼 들려요. 화상회의에서 먼저 빠질 때는 drop off(또는 hop off)를 써요."
+        }
+      ]
+    },
+    {
+      "id": "en-b02-w01",
+      "lang": "en",
+      "kind": "word",
+      "text": "availability",
+      "pos": "명사",
+      "meaning": "(일정상) 가능한 시간",
+      "note": "일정을 잡을 때 '되는 시간'을 말해요. 'share your availability', 'check everyone's availability'처럼 써요. 형용사 available(시간이 되는)도 함께 알아 두세요. 'Are you available tomorrow?'처럼 사람에게는 available을 써요.",
+      "examples": [
+        {
+          "text": "Could you share your availability for next week?",
+          "translation": "다음 주에 가능한 시간을 알려 주시겠어요?",
+          "chunks": [
+            "Could you share",
+            "your availability",
+            "for next week?"
+          ]
+        },
+        {
+          "text": "I've checked everyone's availability, and Thursday looks best.",
+          "translation": "모두의 가능한 시간을 확인해 봤는데, 목요일이 제일 좋아 보여요."
+        }
+      ]
+    },
+    {
+      "id": "en-b02-w02",
+      "lang": "en",
+      "kind": "word",
+      "text": "tentative",
+      "pos": "형용사",
+      "meaning": "잠정적인, 임시로 정한",
+      "note": "아직 확정되지 않은 일정이나 계획을 말해요. 'a tentative date', 'a tentative plan'처럼 쓰고, 일정을 잠정적으로 잡아 둔다는 'pencil in'과 잘 어울려요. '임시'라고 temporary를 쓰면 '일시적인'이라는 뜻이 돼서 어색해요.",
+      "examples": [
+        {
+          "text": "Let's pencil in Friday as a tentative date.",
+          "translation": "일단 금요일을 잠정 날짜로 잡아 두죠.",
+          "chunks": [
+            "Let's pencil in",
+            "Friday",
+            "as a tentative date."
+          ]
+        },
+        {
+          "text": "The schedule is still tentative, so please don't book flights yet.",
+          "translation": "일정이 아직 잠정적이니 항공권은 아직 예약하지 마세요."
+        }
+      ]
+    },
+    {
+      "id": "en-b02-w03",
+      "lang": "en",
+      "kind": "word",
+      "text": "scheduling conflict",
+      "pos": "명사",
+      "meaning": "일정 겹침",
+      "note": "두 일정이 같은 시간에 잡혀 한쪽에 참석할 수 없는 상황이에요. 'I have a scheduling conflict.'는 '그 시간에 다른 일정이 있어요'를 정중하게 말하는 표현이에요. 짧게 'I have a conflict.'라고도 해요.",
+      "examples": [
+        {
+          "text": "I have a scheduling conflict on Monday morning.",
+          "translation": "월요일 오전에는 일정이 겹쳐요.",
+          "chunks": [
+            "I have",
+            "a scheduling conflict",
+            "on Monday morning."
+          ]
+        },
+        {
+          "text": "Sorry, I just noticed a scheduling conflict. Could we move to 2 p.m.?",
+          "translation": "죄송해요, 방금 일정이 겹치는 걸 알았어요. 오후 2시로 옮길 수 있을까요?"
+        }
+      ]
+    },
+    {
+      "id": "en-b02-w04",
+      "lang": "en",
+      "kind": "word",
+      "text": "time zone difference",
+      "pos": "명사",
+      "meaning": "시차",
+      "note": "두 지역 사이의 시간 차이예요. 'Given the time zone difference, ~'(시차를 고려하면)처럼 쓰고, 짧게 'time difference'라고도 해요. 한국어 '시차'를 jet lag로 옮기기 쉬운데, jet lag는 비행 후 몸이 겪는 시차 피로예요.",
+      "examples": [
+        {
+          "text": "Given the time zone difference, mornings work best for us.",
+          "translation": "시차를 고려하면 저희는 오전이 제일 좋아요.",
+          "chunks": [
+            "Given",
+            "the time zone difference,",
+            "mornings work best",
+            "for us."
+          ]
+        },
+        {
+          "text": "The time zone difference makes it hard to find a good slot.",
+          "translation": "시차 때문에 좋은 시간대를 찾기가 어려워요."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "There's a 17-hour jet lag between Seoul and San Jose.",
+          "right": "There's a 17-hour time zone difference between Seoul and San Jose.",
+          "why": "jet lag는 비행 후 몸이 겪는 시차 피로이고, 두 지역의 시간 차이는 time zone difference라고 해요."
+        }
+      ]
+    },
+    {
+      "id": "en-b02-w05",
+      "lang": "en",
+      "kind": "word",
+      "text": "recurring",
+      "pos": "형용사",
+      "meaning": "정기적으로 반복되는",
+      "note": "정해진 간격으로 반복되는 일정을 말해요. 'a recurring meeting'(정기 회의), 'a recurring invite'(반복 일정 초대)처럼 써요. 업무 문맥에서는 'a recurring issue'(반복되는 문제)처럼도 써요.",
+      "examples": [
+        {
+          "text": "Let's set up a recurring meeting every other Thursday.",
+          "translation": "격주 목요일마다 정기 회의를 잡죠.",
+          "chunks": [
+            "Let's set up",
+            "a recurring meeting",
+            "every other Thursday."
+          ]
+        },
+        {
+          "text": "I'll cancel our recurring meetings while you're on vacation.",
+          "translation": "휴가 가 계신 동안 잡혀 있는 정기 회의는 취소해 둘게요."
+        }
+      ]
+    },
+    {
+      "id": "en-b02-w06",
+      "lang": "en",
+      "kind": "word",
+      "text": "attendee",
+      "pos": "명사",
+      "meaning": "참석자",
+      "note": "회의나 행사에 참석하는 사람이에요. 'add an attendee to the invite', 'an optional attendee'(선택 참석자)처럼 써요. 강세가 끝음절에 있어 [어텐디]처럼 -dee를 강하게 발음해요.",
+      "examples": [
+        {
+          "text": "Could you add one more attendee to the invite?",
+          "translation": "초대에 참석자 한 명만 더 추가해 주시겠어요?",
+          "chunks": [
+            "Could you add",
+            "one more attendee",
+            "to the invite?"
+          ]
+        },
+        {
+          "text": "Each attendee will get the slides after the meeting.",
+          "translation": "참석자 모두 회의가 끝난 뒤 슬라이드를 받게 돼요."
+        }
+      ]
+    },
+    {
+      "id": "en-b02-w07",
+      "lang": "en",
+      "kind": "word",
+      "text": "asynchronous",
+      "pos": "형용사",
+      "meaning": "비동기의, 실시간이 아닌",
+      "note": "모두가 같은 시간에 모이지 않고 각자 편한 때 참여하는 방식이에요. 시차가 큰 팀은 'asynchronous updates'(메시지·문서로 주고받는 업데이트)를 많이 쓰고, 구어에서는 줄여서 async라고 해요. 반대말은 synchronous(실시간의)예요.",
+      "examples": [
+        {
+          "text": "Most of our updates are asynchronous, so we only meet once a week.",
+          "translation": "업데이트는 대부분 비동기로 주고받아서, 회의는 일주일에 한 번만 해요.",
+          "chunks": [
+            "Most of our updates",
+            "are asynchronous,",
+            "so we only meet",
+            "once a week."
+          ]
+        },
+        {
+          "text": "Let's keep the design review asynchronous and leave comments in the doc.",
+          "translation": "설계 리뷰는 비동기로 진행하고 문서에 코멘트를 남기죠."
+        }
+      ]
+    },
+    {
+      "id": "en-b02-w08",
+      "lang": "en",
+      "kind": "word",
+      "text": "dial in",
+      "pos": "구동사",
+      "meaning": "(회의에) 전화·온라인으로 접속하다",
+      "note": "원래는 전화로 회의에 접속한다는 뜻인데, 지금은 온라인 접속까지 넓게 써요. 'dial in to the meeting', 'dial-in details'(접속 정보)처럼 쓰고, join으로 바꿔 말해도 돼요.",
+      "examples": [
+        {
+          "text": "I'll dial in from the airport if my flight is delayed.",
+          "translation": "비행기가 지연되면 공항에서 접속할게요.",
+          "chunks": [
+            "I'll dial in",
+            "from the airport",
+            "if my flight",
+            "is delayed."
+          ]
+        },
+        {
+          "text": "Can you dial in, or should we move the meeting?",
+          "translation": "접속하실 수 있으세요, 아니면 회의를 옮길까요?"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "en-b02-g1",
+      "title": "일정 말하기 — on Tuesday at 3, 그리고 '시간'이 주어",
+      "explanation": "영어로 일정을 말할 때는 **요일·날짜 앞에 on**, **시각 앞에 at**을 써요. 'on Tuesday at 3'처럼 요일을 먼저 말하는 경우가 많지만 'at 3 on Tuesday'도 자연스러워요. 순서보다 전치사가 핵심이에요.\n**on** Tuesday / **on** March 3 / **at** 3 p.m. / **at** noon / **in** the morning\n**next** Monday, **this** Friday처럼 next·this가 붙으면 보통 전치사 없이 말해요.\n'가능하세요?'는 **사람이면 available**, **시간이면 work for you**로 말해요. possible은 사람을 주어로 쓰지 않아요(✗ Are you possible?).",
+      "examples": [
+        {
+          "text": "Let's meet on Tuesday at 3 p.m.",
+          "translation": "화요일 오후 3시에 만나요."
+        },
+        {
+          "text": "Are you available this Friday at noon?",
+          "translation": "이번 주 금요일 정오에 시간 되세요?"
+        },
+        {
+          "text": "Does Monday morning next week work for you?",
+          "translation": "다음 주 월요일 오전 괜찮으세요?"
+        }
+      ]
+    },
+    {
+      "id": "en-b02-g2",
+      "title": "Would you mind ~?에 대답하기 — 'No'가 '좋아요'",
+      "explanation": "mind는 '꺼리다'라는 뜻이라, **Would you mind if we rescheduled?**는 '일정을 바꾸면 꺼려지세요?'라고 묻는 셈이에요. 그래서 괜찮다면 부정으로 답해요.\n**괜찮을 때**: Not at all. / No problem. / Of course not. (일상 대화에서는 Sure도 흔히 써요)\n**곤란할 때**: Actually, I'd prefer to keep it if possible.\n'Yes.'라고만 답하면 '네, 꺼려요(안 돼요)'로 들릴 수 있어요. 괜찮다고 답한 뒤에는 대안 시간을 바로 제안하면 일정이 빨리 정리돼요.",
+      "examples": [
+        {
+          "text": "Not at all. Does Thursday morning work for you instead?",
+          "translation": "전혀요, 괜찮아요. 대신 목요일 오전 괜찮으세요?"
+        },
+        {
+          "text": "Actually, I'd prefer to keep it if possible. We need the numbers by Friday.",
+          "translation": "사실은 가능하면 그대로 했으면 해요. 금요일까지 수치가 필요하거든요."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "en-b02-l1",
+      "title": "회의 시간 제안하기",
+      "newItems": [
+        "en-b02-e01",
+        "en-b02-e02",
+        "en-b02-w01",
+        "en-b02-w04",
+        "en-b02-w02"
+      ],
+      "grammar": [
+        "en-b02-g1"
+      ],
+      "exercises": [
+        "en-b02-x01",
+        "en-b02-x02",
+        "en-b02-x03",
+        "en-b02-x04"
+      ]
+    },
+    {
+      "id": "en-b02-l2",
+      "title": "일정 바꾸고 확정하기",
+      "newItems": [
+        "en-b02-e03",
+        "en-b02-e04",
+        "en-b02-e05",
+        "en-b02-w03",
+        "en-b02-w05"
+      ],
+      "grammar": [
+        "en-b02-g2"
+      ],
+      "exercises": [
+        "en-b02-x05",
+        "en-b02-x06",
+        "en-b02-x07"
+      ]
+    },
+    {
+      "id": "en-b02-l3",
+      "title": "화상회의 시작과 소리·화면 문제",
+      "newItems": [
+        "en-b02-e11",
+        "en-b02-e06",
+        "en-b02-e07",
+        "en-b02-e08",
+        "en-b02-w08"
+      ],
+      "exercises": [
+        "en-b02-x08",
+        "en-b02-x09",
+        "en-b02-x10",
+        "en-b02-x11"
+      ]
+    },
+    {
+      "id": "en-b02-l4",
+      "title": "말이 겹칠 때와 먼저 나갈 때",
+      "newItems": [
+        "en-b02-e09",
+        "en-b02-e10",
+        "en-b02-e12",
+        "en-b02-w06",
+        "en-b02-w07"
+      ],
+      "exercises": [
+        "en-b02-x12",
+        "en-b02-x13",
+        "en-b02-x14"
+      ]
+    },
+    {
+      "id": "en-b02-l5",
+      "title": "이야기: 미국 협력사와의 첫 화상회의",
+      "newItems": [],
+      "dialogue": "en-b02-d1"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "en-b02-d1",
+      "title": "미국 협력사와의 첫 화상회의",
+      "setting": "미국 서부의 협력사와 처음 하는 화상회의예요. 한국은 오전 9시, 상대는 전날 오후 4시예요. 내가 회의를 진행해요.",
+      "speakers": {
+        "mike": {
+          "name": "Mike",
+          "gender": "m"
+        },
+        "lena": {
+          "name": "Lena",
+          "gender": "f"
+        },
+        "me": {
+          "name": "나"
+        }
+      },
+      "lines": [
+        {
+          "speaker": "me",
+          "text": "Hi, Mike! Good to see you. Let's give it a couple more minutes for others to join.",
+          "translation": "안녕하세요, Mike! 반가워요. 다른 분들 들어오실 때까지 2~3분만 더 기다릴게요."
+        },
+        {
+          "speaker": "mike",
+          "text": "Sure. Just so you know, I have a hard stop at 5 my time.",
+          "translation": "네. 미리 말씀드리면, 저는 제 쪽 시간으로 5시에는 꼭 나가야 해요."
+        },
+        {
+          "speaker": "me",
+          "text": "Got it. Oh, hi, Lena! I think you're on mute.",
+          "translation": "알겠습니다. 아, 안녕하세요, Lena! 음소거 되어 있는 것 같아요."
+        },
+        {
+          "speaker": "lena",
+          "text": "Oops, sorry! Can you hear me now?",
+          "translation": "앗, 죄송해요! 이제 들리세요?"
+        },
+        {
+          "speaker": "me",
+          "text": "Loud and clear. Okay, let me share the test plan. Can everyone see my screen?",
+          "translation": "아주 잘 들려요. 자, 테스트 계획 공유할게요. 제 화면 다들 보이시나요?"
+        },
+        {
+          "speaker": "lena",
+          "text": "Yep, we can see the test plan. Quick question about—",
+          "translation": "네, 테스트 계획이 보여요. 잠깐 질문이 있는데—"
+        },
+        {
+          "speaker": "me",
+          "text": "So the first item is— Oh, sorry, go ahead.",
+          "translation": "그럼 첫 번째 안건은— (말이 겹쳐서) 아, 죄송해요. 먼저 말씀하세요."
+        },
+        {
+          "speaker": "lena",
+          "text": "Thanks! When does the second board ship?",
+          "translation": "감사해요! 두 번째 보드는 언제 출고돼요?"
+        },
+        {
+          "speaker": "mike",
+          "text": "We're aiming for the 15th, but it depends on—",
+          "translation": "15일을 목표로 하고 있는데, 상황에 따라—(소리 끊김)"
+        },
+        {
+          "speaker": "me",
+          "text": "Sorry, Mike, you cut out for a second. Could you repeat the last part?",
+          "translation": "죄송해요, Mike, 잠깐 소리가 끊겼어요. 마지막 부분 다시 말씀해 주시겠어요?"
+        },
+        {
+          "speaker": "mike",
+          "text": "Sure. It depends on our parts supplier. Let's touch base next week once we hear back from them.",
+          "translation": "네. 부품 공급업체에 달려 있어요. 그쪽 답을 받으면 다음 주에 다시 이야기 나누죠."
+        },
+        {
+          "speaker": "me",
+          "text": "Sounds good. I'll send over a calendar invite for Tuesday morning, my time.",
+          "translation": "좋아요. 제 쪽 시간으로 화요일 오전으로 캘린더 초대 보내 드릴게요."
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-b02-d1q1",
+          "type": "listen",
+          "audio": [
+            "Sure. Just so you know, I have a hard stop at 5 my time."
+          ],
+          "question": "Mike가 회의 초반에 미리 알린 것은?",
+          "choices": [
+            "자기 쪽 시간으로 5시에는 꼭 나가야 한다",
+            "5분 늦게 들어올 것이다",
+            "5시에 회의를 시작하고 싶다",
+            "회의를 5분만 할 수 있다"
+          ],
+          "answer": 0,
+          "itemIds": [
+            "en-b02-e10"
+          ],
+          "explanation": "hard stop은 더 연장할 수 없는 종료 시각이에요. my time은 '제 쪽 시간(현지 시간)으로'라는 뜻이에요."
+        },
+        {
+          "id": "en-b02-d1q2",
+          "type": "mcq",
+          "prompt": "Lena가 처음 들어왔을 때 무슨 문제가 있었나요?",
+          "choices": [
+            "음소거 상태였다",
+            "화면 공유가 안 됐다",
+            "카메라가 꺼져 있었다",
+            "회의 링크를 못 찾았다"
+          ],
+          "answer": 0,
+          "itemIds": [
+            "en-b02-e06"
+          ],
+          "explanation": "'I think you're on mute.'라고 알려 주자 Lena가 'Can you hear me now?'라고 다시 확인했어요."
+        },
+        {
+          "id": "en-b02-d1q3",
+          "type": "respond",
+          "situation": "Mike의 말이 중간에 끊겨서 무슨 말인지 못 들었어요.",
+          "line": "We're aiming for the 15th, but it depends on—",
+          "choices": [
+            "Sorry, Mike, you cut out for a second. Could you repeat the last part?",
+            "What? I can't understand your English.",
+            "My voice is hearing?",
+            "Okay, the 15th. Bye!"
+          ],
+          "answer": 0,
+          "itemIds": [
+            "en-b02-e08"
+          ],
+          "explanation": "연결 문제로 못 들었을 때는 'You cut out for a second.'로 상황을 알리고 다시 말해 달라고 해요. 두 번째 답은 상대의 영어를 탓하는 무례한 말이고, 세 번째는 틀린 직역이며, 마지막 답은 못 들은 내용을 확인하지 않고 끝내 버려요."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-b02-x01",
+      "type": "fix",
+      "prompt": "내일 회의가 가능한지 묻고 싶어요. 가장 자연스러운 질문은?",
+      "wrong": "Are you possible tomorrow?",
+      "choices": [
+        "Does tomorrow work for you?",
+        "Does tomorrow possible for you?",
+        "Do you possible tomorrow?"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-b02-e01"
+      ],
+      "explanation": "possible은 형용사라 동사처럼 쓸 수 없고, 사람을 주어로 쓰지도 않아요. 시간을 주어로 'Does tomorrow work for you?'라고 묻거나, 사람을 주어로 'Are you available tomorrow?'라고 해요."
+    },
+    {
+      "id": "en-b02-x02",
+      "type": "build",
+      "prompt": "화요일 오후 3시에 만나요.",
+      "answer": [
+        "Let's meet",
+        "on Tuesday",
+        "at 3 p.m."
+      ],
+      "alternatives": [
+        [
+          "Let's meet",
+          "at 3 p.m.",
+          "on Tuesday"
+        ]
+      ],
+      "distractors": [
+        "on 3 p.m.",
+        "at Tuesday"
+      ],
+      "itemIds": [
+        "en-b02-e01"
+      ],
+      "explanation": "요일 앞에는 on, 시각 앞에는 at을 써요. 'on Tuesday at 3 p.m.'처럼 요일을 먼저 말하는 경우가 많지만 'at 3 p.m. on Tuesday'도 자연스러워요."
+    },
+    {
+      "id": "en-b02-x03",
+      "type": "respond",
+      "situation": "미국 협력사 담당자가 다음 주에 통화하자며 가능한 시간을 물어요. 내 일정은 꽤 여유가 있어요.",
+      "line": "We'd love to set up a call next week. What does your availability look like?",
+      "choices": [
+        "I'm flexible on timing, so just let me know what works best for your team.",
+        "I am possible anytime.",
+        "Anytime is okay. You decide it.",
+        "Next week? Maybe. I'm not sure."
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-b02-e02",
+        "en-b02-w01"
+      ],
+      "explanation": "'I'm flexible on timing'으로 선택권을 넘기고 'what works best'로 상대 편의를 묻는 게 자연스러워요. 'I am possible'은 틀린 표현이고, 'You decide it.'은 명령처럼 들리며, 마지막 답은 너무 모호해서 일정을 잡을 수 없어요."
+    },
+    {
+      "id": "en-b02-x04",
+      "type": "fill",
+      "sentence": "We have a ___ date of March 12 for the design review, but it might change.",
+      "translation": "설계 검토는 3월 12일로 잠정적으로 잡혀 있지만, 바뀔 수도 있어요.",
+      "choices": [
+        "tentative",
+        "temporary",
+        "tentatively"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-b02-w02"
+      ],
+      "explanation": "아직 확정되지 않은 '잠정적인' 날짜는 tentative date예요. temporary는 '일시적인'(temporary password)이라는 뜻이라 어색하고, tentatively는 부사라 명사 앞에 올 수 없어요."
+    },
+    {
+      "id": "en-b02-x05",
+      "type": "respond",
+      "situation": "협력사 담당자가 내일 통화를 미뤄도 되는지 물어요. 나는 괜찮고, 목요일이 좋아요.",
+      "line": "Would you mind if we rescheduled tomorrow's call?",
+      "choices": [
+        "Not at all. Does Thursday work for you instead?",
+        "Yes, I would. Does Thursday work for you instead?",
+        "Why? Tomorrow is better for me.",
+        "Are you possible on Thursday?"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-b02-e03"
+      ],
+      "explanation": "'Would you mind ~?'는 '꺼리세요?'라는 질문이라 괜찮으면 'Not at all.'처럼 부정으로 답해요. 'Yes, I would.'는 '네, 싫어요'라는 뜻이라 뒤의 대안 제시와 모순되고, 'Why?'는 비협조적으로 들려요. 'Are you possible'은 틀린 표현이에요."
+    },
+    {
+      "id": "en-b02-x06",
+      "type": "fix",
+      "prompt": "'다음 주 월요일에 다시 이야기 나눠요'를 영어로 할 때 가장 자연스러운 것은?",
+      "wrong": "Let's touch base next week Monday.",
+      "choices": [
+        "Let's touch base on Monday next week.",
+        "Let's touch base on next week Monday.",
+        "Let's touch base at Monday next week."
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-b02-e05"
+      ],
+      "explanation": "'next week Monday'는 한국어 어순 그대로라 어색해요. 'on Monday next week'나 'next Monday'라고 해요. 요일 앞 전치사는 at이 아니라 on이에요."
+    },
+    {
+      "id": "en-b02-x07",
+      "type": "listen",
+      "audio": [
+        "Let's touch base next week. If the pilot goes well, we can set up a recurring meeting every other Monday."
+      ],
+      "question": "화자가 제안한 것은?",
+      "choices": [
+        "다음 주에 다시 이야기하고, 시범 운영이 잘되면 격주 월요일 정기 회의를 잡자",
+        "다음 주부터 매주 월요일에 회의하자",
+        "이번 주에 회의를 끝내고 더는 만나지 말자",
+        "다음 달에 딱 한 번만 다시 만나자"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-b02-e05",
+        "en-b02-w05"
+      ],
+      "explanation": "touch base는 '짧게 연락해 상황을 확인하다', recurring meeting은 '정기 회의', every other Monday는 '격주 월요일'이에요."
+    },
+    {
+      "id": "en-b02-x08",
+      "type": "fix",
+      "prompt": "화상회의에서 내 목소리가 잘 들리는지 확인하고 싶어요. 가장 자연스러운 질문은?",
+      "wrong": "My voice is hearing?",
+      "choices": [
+        "Can you hear me okay?",
+        "Are you hearing my voice well?",
+        "Can you listen to me?"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-b02-e07"
+      ],
+      "explanation": "'제 목소리 들리세요?'는 듣는 사람을 주어로 'Can you hear me okay?'라고 물어요. 'Are you hearing my voice well?'은 어색한 직역이고, 'Can you listen to me?'는 '제 말 좀 들어 주실래요?'라는 전혀 다른 뜻이에요."
+    },
+    {
+      "id": "en-b02-x09",
+      "type": "respond",
+      "situation": "화상회의에서 Tom의 입은 움직이는데 소리가 안 들려요. 다른 참석자 Amy가 물어요.",
+      "line": "Is it just me, or can nobody hear Tom?",
+      "choices": [
+        "It's not just you. Tom, I think you're on mute.",
+        "Tom, you are mute.",
+        "Tom's voice is not hearing.",
+        "Tom, please speak louder."
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-b02-e06"
+      ],
+      "explanation": "음소거 상태는 'You're on mute.'라고 알려 줘요. on을 빼고 'You are mute.'라고 하면 '말을 못 하는 사람'이라는 뜻이 되어 실례이고, 'voice is not hearing'은 틀린 직역이에요. 음소거 상태에서는 크게 말해도 들리지 않으니 'speak louder'도 맞지 않아요."
+    },
+    {
+      "id": "en-b02-x10",
+      "type": "fill",
+      "sentence": "Sorry, you ___ out for a second. Could you say that again?",
+      "translation": "죄송해요, 잠깐 소리가 끊겼어요. 다시 말씀해 주시겠어요?",
+      "choices": [
+        "cut",
+        "left",
+        "broke"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-b02-e08"
+      ],
+      "explanation": "'(소리·신호가) 잠깐 끊기다'는 cut out이에요. left out은 '빠뜨렸다, 소외시켰다', broke out은 '(전쟁·화재가) 일어났다'라는 뜻이라 맞지 않아요. 소리가 계속 끊길 때는 'You're breaking up.'이라고 해요."
+    },
+    {
+      "id": "en-b02-x11",
+      "type": "mcq",
+      "prompt": "회의 시작 시간이 됐는데 참석자가 절반만 들어왔어요. 진행자로서 가장 자연스러운 말은?",
+      "choices": [
+        "Let's give it a couple more minutes for others to join.",
+        "Everyone is late. We will wait.",
+        "Why is nobody here yet?",
+        "Please wait a couple minutes more for others joining."
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-b02-e11"
+      ],
+      "explanation": "'Let's give it a couple more minutes'는 기다리자는 제안을 부드럽게 하는 표현이에요. 'Everyone is late.'는 탓하는 말처럼, 'Why is nobody here yet?'은 짜증 섞인 말처럼 들리고, 마지막 문장은 어순과 형태가 어색해요(for others to join)."
+    },
+    {
+      "id": "en-b02-x12",
+      "type": "respond",
+      "situation": "화상회의에서 상대와 동시에 말을 시작했어요. 상대가 하려던 말을 먼저 듣고 싶어요.",
+      "line": "So I think we should— oh, sorry.",
+      "choices": [
+        "Sorry, go ahead.",
+        "Wait, I'm talking now.",
+        "Okay. Speak.",
+        "Why did you interrupt me?"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-b02-e09"
+      ],
+      "explanation": "말이 겹쳤을 때는 'Sorry, go ahead.'로 짧게 양보하면 돼요. 'Wait, I'm talking now.'와 'Why did you interrupt me?'는 무례하게 들리고, 'Okay. Speak.'은 명령처럼 퉁명스러워요."
+    },
+    {
+      "id": "en-b02-x13",
+      "type": "mcq",
+      "prompt": "회의 초반에 상대가 'I have a hard stop at 4.'라고 했어요. 무슨 뜻일까요?",
+      "choices": [
+        "4시에는 반드시 회의를 끝내고 나가야 한다",
+        "4시까지 일이 아주 힘들다",
+        "4시에 회의를 시작하고 싶다",
+        "4시 이후에는 시간이 많다"
+      ],
+      "answer": 0,
+      "itemIds": [
+        "en-b02-e10"
+      ],
+      "explanation": "hard stop은 더 연장할 수 없는 종료 시각이에요. 진행자는 이 말을 듣고 중요한 안건을 4시 전에 끝내도록 시간을 배분해요."
+    },
+    {
+      "id": "en-b02-x14",
+      "type": "build",
+      "prompt": "다른 회의 때문에 10분 일찍 나가 봐야 할 것 같아요.",
+      "answer": [
+        "I might need to",
+        "drop off",
+        "ten minutes",
+        "early",
+        "for another meeting."
+      ],
+      "distractors": [
+        "fall off",
+        "for other meeting."
+      ],
+      "itemIds": [
+        "en-b02-e12"
+      ],
+      "explanation": "'(회의에서) 빠지다'는 drop off예요. '10분 일찍'은 ten minutes early처럼 시간이 early 앞에 와요. other를 쓰려면 복수(other meetings)가 필요하니 단수일 때는 another meeting이라고 해요."
+    }
+  ],
+  "roleplay": {
+    "title": "미국 협력사와 회의 시간 잡고 화상회의 열기",
+    "scenario": "미국 서부(산호세)에 있는 협력사 매니저 Mike(Claude)와 다음 주 기술 검토 회의 시간을 잡아야 해요. 한국과는 16~17시간 시차(서머타임에 따라 달라요)가 있어서 양쪽 모두 무리 없는 시간을 찾아야 하고, Mike는 중간에 일부러 조건을 두 번 바꿔요(예: 그날 고객 미팅이 새로 잡혔다). 나는 대안을 제시하며 일정을 확정한 뒤 캘린더 초대를 보내겠다고 말해요. 이어서 실제 화상회의의 첫 2분(소리 확인, 화면 공유, 늦는 사람 기다리기)을 연습해요.",
+    "myRole": "한국 본사의 하드웨어 엔지니어(회의 주최자)",
+    "aiRole": "미국 서부 협력사의 프로젝트 매니저 Mike",
+    "goals": [
+      "양쪽 시간대를 함께 말하며 후보 시간 두세 개 제안하기",
+      "조건이 바뀌어도 정중하게 대안을 내고 일정 확정하기",
+      "화상회의 첫 2분 동안 소리·화면 확인과 대기 멘트를 자연스럽게 하기"
+    ],
+    "targetExpressions": [
+      "Does Tuesday at 3 work for you?",
+      "Would you mind if we rescheduled?",
+      "I'll send over a calendar invite",
+      "Let's give it a couple more minutes",
+      "Can everyone see my screen?"
+    ]
+  },
+  "writing": {
+    "title": "시차를 고려한 회의 시간 제안 메일",
+    "task": "미국 서부 협력사 담당자에게 다음 주 회의 후보 시간 세 개를 제안하는 메일(60~80단어)을 영어로 써 보세요. 후보 시간마다 한국 시간과 상대 시간을 함께 적어요. 이어서, 확정된 회의를 하루 미뤄야 할 때 보낼 짧은 메시지(2~3문장)도 써요. 두 글을 합쳐 80~150단어예요.",
+    "tips": [
+      "후보 시간은 'Does Tuesday at 9 a.m. KST (Monday 4 p.m. PST) work for you?'처럼 양쪽 시간을 함께 적어요.",
+      "'I'm flexible on timing'으로 선택권을 넘기고, 'I'll send over a calendar invite'로 다음 단계를 알려요.",
+      "일정 변경 메시지는 'Would you mind if we rescheduled?'에 짧은 이유와 대안 시간 두 개를 붙여요."
+    ]
+  }
+}
