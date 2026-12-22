@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import type { MatchStep } from '../../engine/types';
 import { audioText } from '../../engine/build';
+import { silentKana } from '../../engine/kana';
 import { shuffle } from '../../lib/id';
 import { plain } from '../../lib/ruby';
 import { speak } from '../../lib/tts';
@@ -37,7 +38,8 @@ export function MatchView({ step, autoplay, onDone }: { step: MatchStep; autopla
     if (!pair) return;
     const text = side === 'l' ? pair.left : pair.right;
     const tl = side === 'l' ? pair.leftLang : pair.rightLang;
-    if (autoplay && tl !== 'ko') void speak(audioText(text, tl), tl);
+    // っ / ー alone make no sound: nothing to say
+    if (autoplay && tl !== 'ko' && !silentKana(text)) void speak(audioText(text, tl), tl);
     if (!sel || sel.side === side) {
       setSel(sel && sel.side === side && sel.id === id ? null : { side, id });
       return;
@@ -90,7 +92,7 @@ export function MatchView({ step, autoplay, onDone }: { step: MatchStep; autopla
     <div className="step">
       <div className="step-body">
         <div className="spread">
-          <Instruction text={step.instruction || '짝을 맞추세요'} />
+          <Instruction text={step.instruction || '짝을 맞추세요'} lang={step.lang} />
           <span className="pill" aria-live="polite">
             {matched.size}/{total}
           </span>

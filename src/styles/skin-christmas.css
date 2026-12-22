@@ -1,0 +1,864 @@
+/* Lang Master — "크리스마스 에디션" skin.
+   Every rule is scoped to <html data-skin="christmas">: without that attribute (or with data-skin="default")
+   nothing here matches and the default design is untouched. Two deliberate exceptions, both only for the
+   skin's own ".xm-*" elements: the .xm-swatch previews of the Settings picker (shown under either skin), and
+   one rule that hides the Seasonal.tsx decorations while the skin is off. Light/dark follow the same three
+   selectors as global.css (system dark unless data-theme="light", or a forced data-theme="dark").
+
+   Palette (contrast + colour-distance table: see the integration report of this skin)
+   - surfaces: snow-white cards on a warm cream page (light) / a deep pine night (dark)
+   - English = winter-night sapphire; Japanese = persimmon (hue ~20°), deliberately further from the error red
+     than the default orange-red (CIEDE2000 button fill 4.7 → 9.6), so wrong-answer red stays unmistakable
+   - right / wrong keep the default green / red on purpose (the learner's habit); they always come with an icon
+     and text anyway
+   - warm gold for XP, rings and achievements; cranberry, pine and snow only in decorations (--xm-*)
+   Decorations: snow caps on hero cards, candy-cane stripes on progress bars and the XP ring tracks, gold glints
+   on achievements and the level badge, Santa hats on the first-day glyphs, a holly sprig on the lesson result,
+   festive empty states, and the pieces of src/components/Seasonal.tsx (.xm-*). Sessions stay calm: tokens and
+   static stripes only — nothing moves while answering. */
+
+/* ================================================================ tokens — light */
+html[data-skin='christmas'] {
+  color-scheme: light;
+  --bg: #fbf8f2;
+  --surface: #f3eee4;
+  --card: #ffffff;
+  --ink: #1e1b17;
+  --ink-2: #4c463f;
+  --ink-3: #675f55; /* ≥ 5.3:1 on --bg, --surface and every *-soft tint */
+  --line: #ebe3d6;
+  --line-2: #d9cebc;
+
+  --en: #2d62e3;
+  --en-ink: #1f48b8;
+  --en-soft: #e9eefb;
+  --ja: #eb6428;
+  --ja-ink: #ac4714;
+  --ja-soft: #fdefe6;
+  /* right / wrong: the default values on purpose */
+  --ok: #12b76a;
+  --ok-ink: #067647;
+  --ok-soft: #e3f8ee;
+  --bad: #e5484d;
+  --bad-ink: #b42318;
+  --bad-soft: #fdecec;
+  --xp: #e39b0b;
+  --streak: #ff7a00;
+  --gold: #f0ac17;
+  --purple: #7a5af8;
+  --purple-soft: #efeafd;
+  --purple-ink: #6544e6;
+  --en-fill: #2b5bd6;
+  --en-edge: #1b3f9e;
+  --ja-fill: #c24f17;
+  --ja-edge: #92380c;
+  --ok-fill: #07884e;
+  --ok-edge: #05603a;
+  --bad-fill: #d92d20;
+  --bad-edge: #a51f15;
+  --shadow: 0 1px 2px rgba(70, 48, 20, 0.05), 0 2px 8px rgba(70, 48, 20, 0.07);
+
+  /* decoration only (never for right/wrong) */
+  --xm-red: #c8243d;
+  --xm-red-soft: #fbe7ea;
+  --xm-red-ink: #a51d33;
+  --xm-green: #1f6b4a;
+  --xm-green-soft: #e4f0e8;
+  --xm-green-ink: #17573b;
+  --xm-gold: #e2a713;
+  --xm-gold-ink: #835a00;
+  --xm-ja-text: var(--ja-fill); /* the Japanese accent used as text (4.75:1 on cards) */
+  --xm-glint: #e8a90f;
+  --xm-snow-drop: rgba(70, 95, 130, 0.22);
+  --xm-flake: #ffffff;
+  --xm-flake-glow: rgba(84, 120, 166, 0.6);
+  --xm-crystal: #a6bdd6;
+  --xm-wire: #2f4d3e;
+  --xm-socket: #3d5a4b;
+  --xm-candy-a: color-mix(in srgb, var(--xm-red) 26%, var(--card));
+  --xm-candy-b: color-mix(in srgb, var(--xm-red) 4%, var(--card));
+  --xm-glow-gold: color-mix(in srgb, var(--xm-gold) 17%, transparent);
+  --xm-glow-green: color-mix(in srgb, var(--xm-green) 10%, transparent);
+  --xm-stripe: rgba(255, 255, 255, 0.3);
+  --xm-snow-m: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 28' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='s' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffffff'/%3E%3Cstop offset='1' stop-color='%23edf2f8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 11.5 C4 11.5 8.5 6 14.5 6 C20 6 22.5 10.2 27 10.2 C32 10.2 36.5 3.6 45 3.6 C53 3.6 56 9.6 61 9.6 C66 9.6 69 6.4 74.5 6.4 C80 6.4 82.5 10.4 87 10.4 C92 10.4 96 5 102.5 5 C109.5 5 114.5 11.5 120 11.5 L120 18 L99.5 18 C99.5 22 98.2 25.4 96 25.4 C93.8 25.4 92.5 22 92.5 18 L69 18 C69 20.4 68.2 22 67 22 C65.8 22 65 20.4 65 18 L42 18 C42 21.4 40.8 23.6 39 23.6 C37.2 23.6 36 21.4 36 18 L0 18 Z' fill='%23bfcddd' transform='translate(0 1.6)'/%3E%3Cpath d='M0 11.5 C4 11.5 8.5 6 14.5 6 C20 6 22.5 10.2 27 10.2 C32 10.2 36.5 3.6 45 3.6 C53 3.6 56 9.6 61 9.6 C66 9.6 69 6.4 74.5 6.4 C80 6.4 82.5 10.4 87 10.4 C92 10.4 96 5 102.5 5 C109.5 5 114.5 11.5 120 11.5 L120 18 L99.5 18 C99.5 22 98.2 25.4 96 25.4 C93.8 25.4 92.5 22 92.5 18 L69 18 C69 20.4 68.2 22 67 22 C65.8 22 65 20.4 65 18 L42 18 C42 21.4 40.8 23.6 39 23.6 C37.2 23.6 36 21.4 36 18 L0 18 Z' fill='url(%23s)'/%3E%3Cpath d='M0 11.5 C4 11.5 8.5 6 14.5 6 C20 6 22.5 10.2 27 10.2 C32 10.2 36.5 3.6 45 3.6 C53 3.6 56 9.6 61 9.6 C66 9.6 69 6.4 74.5 6.4 C80 6.4 82.5 10.4 87 10.4 C92 10.4 96 5 102.5 5 C109.5 5 114.5 11.5 120 11.5' fill='none' stroke='%23cad6e3' stroke-width='1' stroke-linecap='round'/%3E%3C/svg%3E");
+  --xm-snow-l: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 28' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='s' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffffff'/%3E%3Cstop offset='1' stop-color='%23edf2f8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M24 11.5 C19.5 11.5 16.5 8.2 11.6 8.4 C6 8.6 2.2 12.4 2 15.4 C1.9 17.2 3 18 5 18 L24 18 Z' fill='%23bfcddd' transform='translate(0 1.6)'/%3E%3Cpath d='M24 11.5 C19.5 11.5 16.5 8.2 11.6 8.4 C6 8.6 2.2 12.4 2 15.4 C1.9 17.2 3 18 5 18 L24 18 Z' fill='url(%23s)'/%3E%3Cpath d='M24 11.5 C19.5 11.5 16.5 8.2 11.6 8.4 C6 8.6 2.2 12.4 2 15.4 C1.9 17.2 3 18 5 18' fill='none' stroke='%23cad6e3' stroke-width='1' stroke-linecap='round'/%3E%3C/svg%3E");
+  --xm-snow-r: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 28' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='s' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffffff'/%3E%3Cstop offset='1' stop-color='%23edf2f8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg transform='translate(24 0) scale(-1 1)'%3E%3Cpath d='M24 11.5 C19.5 11.5 16.5 8.2 11.6 8.4 C6 8.6 2.2 12.4 2 15.4 C1.9 17.2 3 18 5 18 L24 18 Z' fill='%23bfcddd' transform='translate(0 1.6)'/%3E%3Cpath d='M24 11.5 C19.5 11.5 16.5 8.2 11.6 8.4 C6 8.6 2.2 12.4 2 15.4 C1.9 17.2 3 18 5 18 L24 18 Z' fill='url(%23s)'/%3E%3Cpath d='M24 11.5 C19.5 11.5 16.5 8.2 11.6 8.4 C6 8.6 2.2 12.4 2 15.4 C1.9 17.2 3 18 5 18' fill='none' stroke='%23cad6e3' stroke-width='1' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E");
+  --xm-hat: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 34'%3E%3Cpath d='M6.5 26 C7 15.5 13.5 6.5 23.5 5.4 C29.5 4.8 34 8 35.2 13.4 L31.6 14.2 C30.6 11.6 28.2 10.6 26.2 11.6 C23.6 13 25 19.5 30.2 26 Z' fill='%23d42a3f'/%3E%3Cpath d='M10.5 24.5 C11.8 16 16.2 9.8 22.6 8.4 C18.4 11.4 15.6 17 15.4 24.5 Z' fill='%23ffffff' fill-opacity='.18'/%3E%3Cpath d='M26.2 11.6 C28.2 10.6 30.6 11.6 31.6 14.2 L29.6 14.6 C28.9 13 27.6 12.3 26.2 11.6 Z' fill='%239c1b2f'/%3E%3Crect x='3' y='23.4' width='30' height='8.6' rx='4.3' fill='%23ffffff'/%3E%3Crect x='3' y='28.6' width='30' height='3.4' rx='1.7' fill='%23dfe7ef'/%3E%3Ccircle cx='34.6' cy='14.4' r='4.2' fill='%23ffffff'/%3E%3Ccircle cx='35.4' cy='15.4' r='2.6' fill='%23e6edf3'/%3E%3C/svg%3E");
+  --xm-holly: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 24'%3E%3Cpath d='M15 13 C12 7 6.5 5 1.5 6.5 C3.5 7.6 3.2 9.4 2.2 10.6 C4.4 10.6 5.4 12.2 5 14.2 C7 13.4 8.6 14.2 9 16.2 C10.6 14.4 13 13.6 15 13 Z' fill='%23217a4f'/%3E%3Cpath d='M17 13 C20 7 25.5 5 30.5 6.5 C28.5 7.6 28.8 9.4 29.8 10.6 C27.6 10.6 26.6 12.2 27 14.2 C25 13.4 23.4 14.2 23 16.2 C21.4 14.4 19 13.6 17 13 Z' fill='%23196341'/%3E%3Cpath d='M14.6 12.6 C10.6 10 6.8 8.6 3.4 7.6' stroke='%2314502f' stroke-width='.8' fill='none' stroke-linecap='round'/%3E%3Cpath d='M17.4 12.6 C21.4 10 25.2 8.6 28.6 7.6' stroke='%23103f26' stroke-width='.8' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='13.2' cy='15.6' r='3.3' fill='%23d42a3f'/%3E%3Ccircle cx='18.8' cy='15.6' r='3.3' fill='%23c8243d'/%3E%3Ccircle cx='16' cy='19.6' r='3.3' fill='%23e03a4f'/%3E%3Ccircle cx='12.2' cy='14.6' r='1' fill='%23ffffff' fill-opacity='.7'/%3E%3Ccircle cx='17.8' cy='14.6' r='1' fill='%23ffffff' fill-opacity='.7'/%3E%3Ccircle cx='15' cy='18.6' r='1' fill='%23ffffff' fill-opacity='.7'/%3E%3C/svg%3E");
+  --xm-flake-img: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg stroke='%23000' stroke-width='1.7' stroke-linecap='round' fill='none'%3E%3Cg transform='rotate(0 12 12)'%3E%3Cpath d='M12 2v20'/%3E%3Cpath d='M9.2 4.4 12 6.8l2.8-2.4M9.2 19.6 12 17.2l2.8 2.4'/%3E%3C/g%3E%3Cg transform='rotate(60 12 12)'%3E%3Cpath d='M12 2v20'/%3E%3Cpath d='M9.2 4.4 12 6.8l2.8-2.4M9.2 19.6 12 17.2l2.8 2.4'/%3E%3C/g%3E%3Cg transform='rotate(120 12 12)'%3E%3Cpath d='M12 2v20'/%3E%3Cpath d='M9.2 4.4 12 6.8l2.8-2.4M9.2 19.6 12 17.2l2.8 2.4'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  --xm-sparkle: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0.5C12.9 7.6 16.4 11.1 23.5 12C16.4 12.9 12.9 16.4 12 23.5C11.1 16.4 7.6 12.9 0.5 12C7.6 11.1 11.1 7.6 12 0.5Z'/%3E%3C/svg%3E");
+  --xm-star: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-2 -2 28 28'%3E%3Cpath d='M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5 1.4-7.1-5.3-5 7.2-.9z' fill='%23f2b21b' stroke='%23ffffff' stroke-width='2.4' stroke-linejoin='round' paint-order='stroke'/%3E%3Cpath d='M12 5.2l1.9 4.1' stroke='%23fff3c4' stroke-width='1.4' stroke-linecap='round'/%3E%3C/svg%3E");
+
+  /* pet area (the 치즈냥이 card): read with fallbacks, e.g. background: var(--pet-stage-bg, var(--surface)) */
+  --pet-stage-bg: linear-gradient(180deg, #dbe6f3 0%, #e8eef5 55%, #f1eee8 100%);
+  --pet-ground: #ffffff;
+  --pet-ground-shade: #d5dfea;
+  --pet-ground-edge: rgba(112, 140, 175, 0.32);
+  --pet-ring: var(--xp);
+  --pet-ring-track: repeating-conic-gradient(var(--xm-candy-a) 0deg 7.5deg, var(--xm-candy-b) 7.5deg 15deg);
+  --pet-bar-fill: var(--xp);
+  --pet-name-ink: var(--ink);
+  --pet-sub-ink: var(--ink-2);
+  --pet-bubble-bg: var(--card);
+  --pet-bubble-ink: var(--ink);
+  --pet-bubble-line: color-mix(in srgb, var(--xm-gold) 45%, var(--line));
+  --pet-glow: color-mix(in srgb, var(--xm-gold) 38%, transparent);
+  --pet-accent: var(--xm-red);
+}
+
+/* ================================================================ tokens — dark (system, unless forced light) */
+@media (prefers-color-scheme: dark) {
+  html[data-skin='christmas']:not([data-theme='light']) {
+    color-scheme: dark;
+    --bg: #0e1714;
+    --surface: #14211c;
+    --card: #192922;
+    --ink: #f5f1e8;
+    --ink-2: #c9d1ca;
+    --ink-3: #9aaaa1;
+    --line: #26392f;
+    --line-2: #34493f;
+    --en: #6b93ff;
+    --en-ink: #93b1ff;
+    --en-soft: #1a2a45;
+    --ja: #ff7a45;
+    --ja-ink: #ffa27a;
+    --ja-soft: #3a2418;
+    --ok-ink: #4fd08f;
+    --ok-soft: #13412d;
+    --bad-ink: #fa7a70;
+    --bad-soft: #40191b;
+    --xp: #f2b53a;
+    --streak: #ff8a1f;
+    --gold: #ffc84a;
+    --purple-soft: #2a2248;
+    --purple-ink: #a99afc;
+    --en-fill: #3b67e8;
+    --en-edge: #2445ae;
+    --ja-fill: #c24f17;
+    --ja-edge: #92380c;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+    --xm-red: #d63a50;
+    --xm-red-soft: #3d1a20;
+    --xm-red-ink: #ff98a6;
+    --xm-green: #3f9d70;
+    --xm-green-soft: #173a2c;
+    --xm-green-ink: #8fd6b0;
+    --xm-gold: #f2c14e;
+    --xm-gold-ink: #f6cd6a;
+    --xm-ja-text: var(--ja);
+    --xm-glint: #ffd76a;
+    --xm-snow-drop: rgba(0, 0, 0, 0.35);
+    --xm-flake: #ffffff;
+    --xm-flake-glow: rgba(255, 255, 255, 0.45);
+    --xm-crystal: #dfe9f3;
+    --xm-wire: #6f8f7e;
+    --xm-socket: #87a594;
+    --xm-candy-a: color-mix(in srgb, var(--xm-red) 42%, var(--card));
+    --xm-candy-b: color-mix(in srgb, #ffffff 10%, var(--card));
+    --xm-glow-gold: color-mix(in srgb, var(--xm-gold) 10%, transparent);
+    --xm-glow-green: color-mix(in srgb, var(--xm-green) 14%, transparent);
+    --xm-stripe: rgba(255, 255, 255, 0.24);
+    --xm-snow-m: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 28' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='s' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23f6f9fb'/%3E%3Cstop offset='1' stop-color='%23d7e1ea'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 11.5 C4 11.5 8.5 6 14.5 6 C20 6 22.5 10.2 27 10.2 C32 10.2 36.5 3.6 45 3.6 C53 3.6 56 9.6 61 9.6 C66 9.6 69 6.4 74.5 6.4 C80 6.4 82.5 10.4 87 10.4 C92 10.4 96 5 102.5 5 C109.5 5 114.5 11.5 120 11.5 L120 18 L99.5 18 C99.5 22 98.2 25.4 96 25.4 C93.8 25.4 92.5 22 92.5 18 L69 18 C69 20.4 68.2 22 67 22 C65.8 22 65 20.4 65 18 L42 18 C42 21.4 40.8 23.6 39 23.6 C37.2 23.6 36 21.4 36 18 L0 18 Z' fill='%236d8597' transform='translate(0 1.6)'/%3E%3Cpath d='M0 11.5 C4 11.5 8.5 6 14.5 6 C20 6 22.5 10.2 27 10.2 C32 10.2 36.5 3.6 45 3.6 C53 3.6 56 9.6 61 9.6 C66 9.6 69 6.4 74.5 6.4 C80 6.4 82.5 10.4 87 10.4 C92 10.4 96 5 102.5 5 C109.5 5 114.5 11.5 120 11.5 L120 18 L99.5 18 C99.5 22 98.2 25.4 96 25.4 C93.8 25.4 92.5 22 92.5 18 L69 18 C69 20.4 68.2 22 67 22 C65.8 22 65 20.4 65 18 L42 18 C42 21.4 40.8 23.6 39 23.6 C37.2 23.6 36 21.4 36 18 L0 18 Z' fill='url(%23s)'/%3E%3Cpath d='M9 9.5 C12 7.6 15 7.2 18 8 M38 6.6 C42 5 47 5 51 6.4 M97 7.6 C100 6.4 103 6.2 106 7' stroke='%23ffffff' stroke-width='1.2' stroke-linecap='round' fill='none'/%3E%3C/svg%3E");
+    --xm-snow-l: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 28' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='s' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23f6f9fb'/%3E%3Cstop offset='1' stop-color='%23d7e1ea'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M24 11.5 C19.5 11.5 16.5 8.2 11.6 8.4 C6 8.6 2.2 12.4 2 15.4 C1.9 17.2 3 18 5 18 L24 18 Z' fill='%236d8597' transform='translate(0 1.6)'/%3E%3Cpath d='M24 11.5 C19.5 11.5 16.5 8.2 11.6 8.4 C6 8.6 2.2 12.4 2 15.4 C1.9 17.2 3 18 5 18 L24 18 Z' fill='url(%23s)'/%3E%3C/svg%3E");
+    --xm-snow-r: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 28' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='s' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23f6f9fb'/%3E%3Cstop offset='1' stop-color='%23d7e1ea'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg transform='translate(24 0) scale(-1 1)'%3E%3Cpath d='M24 11.5 C19.5 11.5 16.5 8.2 11.6 8.4 C6 8.6 2.2 12.4 2 15.4 C1.9 17.2 3 18 5 18 L24 18 Z' fill='%236d8597' transform='translate(0 1.6)'/%3E%3Cpath d='M24 11.5 C19.5 11.5 16.5 8.2 11.6 8.4 C6 8.6 2.2 12.4 2 15.4 C1.9 17.2 3 18 5 18 L24 18 Z' fill='url(%23s)'/%3E%3C/g%3E%3C/svg%3E");
+    --pet-stage-bg: linear-gradient(180deg, #13243a 0%, #142520 70%, var(--card) 100%);
+    --pet-ground: #e8eef4;
+    --pet-ground-shade: #8ea3b6;
+    --pet-ground-edge: rgba(255, 255, 255, 0.55);
+  }
+}
+html[data-skin='christmas'][data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0e1714;
+  --surface: #14211c;
+  --card: #192922;
+  --ink: #f5f1e8;
+  --ink-2: #c9d1ca;
+  --ink-3: #9aaaa1;
+  --line: #26392f;
+  --line-2: #34493f;
+  --en: #6b93ff;
+  --en-ink: #93b1ff;
+  --en-soft: #1a2a45;
+  --ja: #ff7a45;
+  --ja-ink: #ffa27a;
+  --ja-soft: #3a2418;
+  --ok-ink: #4fd08f;
+  --ok-soft: #13412d;
+  --bad-ink: #fa7a70;
+  --bad-soft: #40191b;
+  --xp: #f2b53a;
+  --streak: #ff8a1f;
+  --gold: #ffc84a;
+  --purple-soft: #2a2248;
+  --purple-ink: #a99afc;
+  --en-fill: #3b67e8;
+  --en-edge: #2445ae;
+  --ja-fill: #c24f17;
+  --ja-edge: #92380c;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+  --xm-red: #d63a50;
+  --xm-red-soft: #3d1a20;
+  --xm-red-ink: #ff98a6;
+  --xm-green: #3f9d70;
+  --xm-green-soft: #173a2c;
+  --xm-green-ink: #8fd6b0;
+  --xm-gold: #f2c14e;
+  --xm-gold-ink: #f6cd6a;
+  --xm-ja-text: var(--ja);
+  --xm-glint: #ffd76a;
+  --xm-snow-drop: rgba(0, 0, 0, 0.35);
+  --xm-flake: #ffffff;
+  --xm-flake-glow: rgba(255, 255, 255, 0.45);
+  --xm-crystal: #dfe9f3;
+  --xm-wire: #6f8f7e;
+  --xm-socket: #87a594;
+  --xm-candy-a: color-mix(in srgb, var(--xm-red) 42%, var(--card));
+  --xm-candy-b: color-mix(in srgb, #ffffff 10%, var(--card));
+  --xm-glow-gold: color-mix(in srgb, var(--xm-gold) 10%, transparent);
+  --xm-glow-green: color-mix(in srgb, var(--xm-green) 14%, transparent);
+  --xm-stripe: rgba(255, 255, 255, 0.24);
+  --xm-snow-m: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 28' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='s' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23f6f9fb'/%3E%3Cstop offset='1' stop-color='%23d7e1ea'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 11.5 C4 11.5 8.5 6 14.5 6 C20 6 22.5 10.2 27 10.2 C32 10.2 36.5 3.6 45 3.6 C53 3.6 56 9.6 61 9.6 C66 9.6 69 6.4 74.5 6.4 C80 6.4 82.5 10.4 87 10.4 C92 10.4 96 5 102.5 5 C109.5 5 114.5 11.5 120 11.5 L120 18 L99.5 18 C99.5 22 98.2 25.4 96 25.4 C93.8 25.4 92.5 22 92.5 18 L69 18 C69 20.4 68.2 22 67 22 C65.8 22 65 20.4 65 18 L42 18 C42 21.4 40.8 23.6 39 23.6 C37.2 23.6 36 21.4 36 18 L0 18 Z' fill='%236d8597' transform='translate(0 1.6)'/%3E%3Cpath d='M0 11.5 C4 11.5 8.5 6 14.5 6 C20 6 22.5 10.2 27 10.2 C32 10.2 36.5 3.6 45 3.6 C53 3.6 56 9.6 61 9.6 C66 9.6 69 6.4 74.5 6.4 C80 6.4 82.5 10.4 87 10.4 C92 10.4 96 5 102.5 5 C109.5 5 114.5 11.5 120 11.5 L120 18 L99.5 18 C99.5 22 98.2 25.4 96 25.4 C93.8 25.4 92.5 22 92.5 18 L69 18 C69 20.4 68.2 22 67 22 C65.8 22 65 20.4 65 18 L42 18 C42 21.4 40.8 23.6 39 23.6 C37.2 23.6 36 21.4 36 18 L0 18 Z' fill='url(%23s)'/%3E%3Cpath d='M9 9.5 C12 7.6 15 7.2 18 8 M38 6.6 C42 5 47 5 51 6.4 M97 7.6 C100 6.4 103 6.2 106 7' stroke='%23ffffff' stroke-width='1.2' stroke-linecap='round' fill='none'/%3E%3C/svg%3E");
+  --xm-snow-l: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 28' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='s' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23f6f9fb'/%3E%3Cstop offset='1' stop-color='%23d7e1ea'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M24 11.5 C19.5 11.5 16.5 8.2 11.6 8.4 C6 8.6 2.2 12.4 2 15.4 C1.9 17.2 3 18 5 18 L24 18 Z' fill='%236d8597' transform='translate(0 1.6)'/%3E%3Cpath d='M24 11.5 C19.5 11.5 16.5 8.2 11.6 8.4 C6 8.6 2.2 12.4 2 15.4 C1.9 17.2 3 18 5 18 L24 18 Z' fill='url(%23s)'/%3E%3C/svg%3E");
+  --xm-snow-r: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 28' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='s' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23f6f9fb'/%3E%3Cstop offset='1' stop-color='%23d7e1ea'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg transform='translate(24 0) scale(-1 1)'%3E%3Cpath d='M24 11.5 C19.5 11.5 16.5 8.2 11.6 8.4 C6 8.6 2.2 12.4 2 15.4 C1.9 17.2 3 18 5 18 L24 18 Z' fill='%236d8597' transform='translate(0 1.6)'/%3E%3Cpath d='M24 11.5 C19.5 11.5 16.5 8.2 11.6 8.4 C6 8.6 2.2 12.4 2 15.4 C1.9 17.2 3 18 5 18 L24 18 Z' fill='url(%23s)'/%3E%3C/g%3E%3C/svg%3E");
+  --pet-stage-bg: linear-gradient(180deg, #13243a 0%, #142520 70%, var(--card) 100%);
+  --pet-ground: #e8eef4;
+  --pet-ground-shade: #8ea3b6;
+  --pet-ground-edge: rgba(255, 255, 255, 0.55);
+}
+
+/* ================================================================ page */
+/* html paints the page colour; a transparent body lets <Snowfall/> (fixed, z-index -1) sit between the page and
+   the content, so flakes drift behind cards and text instead of over them */
+html[data-skin='christmas'] body {
+  background: transparent;
+}
+
+/* ================================================================ legibility of accent-coloured text
+   (the default skin colours these with raw accents; the persimmon accent is lighter, so use the ink tones) */
+html[data-skin='christmas'] .tab.on.en {
+  color: var(--en-ink);
+}
+html[data-skin='christmas'] .tab.on.ja {
+  color: var(--ja-ink);
+}
+html[data-skin='christmas'] .me-hero-kicker,
+html[data-skin='christmas'] .lp-node.cp.available .lp-dot {
+  color: var(--xm-gold-ink);
+}
+html[data-skin='christmas'] .kn-cell.s-mature .kn-ko {
+  color: #fff;
+}
+html[data-skin='christmas'] .session {
+  --ss-near-text: color-mix(in srgb, var(--xp) 50%, var(--ink));
+}
+html[data-skin='christmas'] :is(.ss-tip-body, .ss-fb-expl, .ss-review-expl) strong {
+  color: var(--ss-accent-ink, var(--ink));
+}
+/* the picked word in a Japanese cloze blank and the big kana's reading are drawn in the accent: large text, so
+   3.3:1 would pass, but the strokes are thin; the deeper persimmon keeps them at 4.75:1 in light */
+html[data-skin='christmas'] .session.ja :is(.ss-blank-fill:not(.ok), .ss-kana-ko) {
+  color: var(--xm-ja-text, var(--ss-accent));
+}
+
+/* ================================================================ snow caps on the hero cards
+   The top card of each main screen (Today goal, Path feature, Unit head, Kana summary, Deck heads, 나 hero).
+   .xm-snowcap opts any other card in (e.g. the pet card). Uses ::before: the host must not use it already.
+   Three layers: rounded left/right ends + a drift tile stretched to fit a whole number of times. */
+html[data-skin='christmas'] :is(.td-goal, .me-hero, .un-head, .lp-feature, .kn-summary, .pr-deck-head, .pr-set-head, .xm-snowcap) {
+  position: relative;
+}
+html[data-skin='christmas'] :is(.td-goal, .me-hero, .un-head, .lp-feature, .kn-summary, .pr-deck-head, .pr-set-head, .xm-snowcap)::before {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  top: -11px;
+  left: 14px;
+  right: 14px;
+  height: 28px;
+  box-sizing: border-box;
+  padding: 0 24px;
+  background:
+    var(--xm-snow-l) left top / 24px 28px no-repeat border-box,
+    var(--xm-snow-r) right top / 24px 28px no-repeat border-box,
+    var(--xm-snow-m) left top / 120px 28px round no-repeat content-box;
+  filter: drop-shadow(0 1px 1px var(--xm-snow-drop));
+  pointer-events: none;
+}
+
+/* ================================================================ Today (home.css .td-*) */
+html[data-skin='christmas'] .td-goal {
+  border-color: color-mix(in srgb, var(--xm-gold) 42%, var(--line));
+  background:
+    radial-gradient(130% 150% at 0% 0%, var(--xm-glow-gold) 0%, transparent 62%),
+    radial-gradient(90% 120% at 100% 100%, var(--xm-glow-green) 0%, transparent 70%),
+    var(--card);
+}
+html[data-skin='christmas'] .td-goal.met {
+  border-color: color-mix(in srgb, var(--ok) 32%, var(--line));
+  background:
+    radial-gradient(130% 150% at 0% 0%, color-mix(in srgb, var(--ok) 15%, transparent) 0%, transparent 62%),
+    radial-gradient(90% 120% at 100% 100%, color-mix(in srgb, var(--xm-gold) 12%, transparent) 0%, transparent 70%),
+    var(--card);
+}
+/* peppermint track under the XP ring (GoalRing: 92px, stroke 10) */
+html[data-skin='christmas'] .td-ring::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: repeating-conic-gradient(var(--xm-candy-a) 0deg 7.5deg, var(--xm-candy-b) 7.5deg 15deg);
+  -webkit-mask: radial-gradient(closest-side, transparent calc(100% - 10px), #000 calc(100% - 9.5px));
+  mask: radial-gradient(closest-side, transparent calc(100% - 10px), #000 calc(100% - 9.5px));
+}
+html[data-skin='christmas'] .td-ring svg {
+  position: relative;
+}
+html[data-skin='christmas'] .td-ring .track {
+  stroke: transparent;
+}
+/* first day: the あ / A tiles wear Santa hats (on their outer corners, flopping outwards) */
+html[data-skin='christmas'] .td-hero {
+  border-color: color-mix(in srgb, var(--xm-red) 24%, var(--line));
+  background:
+    radial-gradient(90% 90% at 0% 0%, color-mix(in srgb, var(--ja) 12%, transparent), transparent 70%),
+    radial-gradient(90% 90% at 100% 0%, color-mix(in srgb, var(--xm-green) 12%, transparent), transparent 70%),
+    var(--card);
+}
+html[data-skin='christmas'] .td-hero-glyphs {
+  padding-top: 6px;
+}
+html[data-skin='christmas'] .td-hero-glyph {
+  position: relative;
+}
+html[data-skin='christmas'] .td-hero-glyph::after {
+  content: '';
+  position: absolute;
+  top: -25px;
+  width: 46px;
+  height: 39px;
+  background: var(--xm-hat) center / contain no-repeat;
+  pointer-events: none;
+}
+html[data-skin='christmas'] .td-hero-glyph.ja::after {
+  left: -15px;
+  transform: scaleX(-1) rotate(12deg);
+}
+html[data-skin='christmas'] .td-hero-glyph.en::after {
+  right: -15px;
+  transform: rotate(12deg);
+}
+/* the greeting chip under the date (<HolidayRibbon/>) */
+html[data-skin='christmas'] .td-head .xm-ribbon {
+  margin: 5px 0 3px;
+}
+
+/* ================================================================ progress bars: candy-cane stripes (static) */
+html[data-skin='christmas'] .progress > i {
+  background-image: repeating-linear-gradient(-45deg, var(--xm-stripe) 0 6px, transparent 6px 12px);
+}
+html[data-skin='christmas'] .progress.thin > i {
+  background-image: repeating-linear-gradient(-45deg, var(--xm-stripe) 0 4px, transparent 4px 8px);
+}
+
+/* ================================================================ Path / Unit / Kana (learn.css) */
+html[data-skin='christmas'] .lp-h1::after {
+  width: 46px;
+  height: 6px;
+  background: repeating-linear-gradient(-45deg, var(--lc) 0 4px, color-mix(in srgb, var(--lc) 16%, var(--card)) 4px 8px);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--lc) 40%, transparent);
+}
+/* "you are here": a gold star on the current unit's dot, like a tree topper */
+html[data-skin='christmas'] .lp-node.current .lp-dot::after {
+  content: '';
+  position: absolute;
+  top: -11px;
+  right: -11px;
+  width: 22px;
+  height: 22px;
+  background: var(--xm-star) center / contain no-repeat;
+  pointer-events: none;
+}
+
+/* ================================================================ 나 (me.css): level badge, achievements */
+html[data-skin='christmas'] .me-hero {
+  background:
+    radial-gradient(120% 140% at 0% 0%, var(--xm-glow-gold), transparent 62%),
+    radial-gradient(120% 140% at 100% 100%, var(--xm-glow-green), transparent 62%),
+    var(--card);
+}
+html[data-skin='christmas'] .me-lv-ring {
+  background:
+    conic-gradient(var(--xp) var(--p), transparent 0),
+    repeating-conic-gradient(var(--xm-candy-a) 0deg 7.5deg, var(--xm-candy-b) 7.5deg 15deg);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--xm-gold) 30%, transparent);
+}
+html[data-skin='christmas'] .me-ach-tile.on {
+  background: linear-gradient(160deg, color-mix(in srgb, var(--xm-gold) 9%, var(--card)), var(--card) 62%);
+}
+html[data-skin='christmas'] :is(.me-ach-summary-icon, .ss-achievement-icon, .xm-sparkle) {
+  position: relative;
+}
+/* gold glints (four-point sparkles) */
+html[data-skin='christmas'] :is(.me-lv-ring, .me-ach-icon.on, .me-ach-summary-icon, .ss-achievement-icon, .xm-sparkle)::after {
+  content: '';
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  width: 16px;
+  height: 16px;
+  background: var(--xm-glint);
+  -webkit-mask: var(--xm-sparkle) center / contain no-repeat;
+  mask: var(--xm-sparkle) center / contain no-repeat;
+  animation: xm-glint 4.2s ease-in-out infinite;
+  pointer-events: none;
+}
+html[data-skin='christmas'] .me-lv-ring::after {
+  top: 2px;
+  right: 2px;
+  width: 20px;
+  height: 20px;
+}
+html[data-skin='christmas'] .me-ach-mini-item:nth-child(2n) .me-ach-icon.on::after {
+  animation-delay: -2.1s;
+}
+@keyframes xm-glint {
+  0%,
+  64%,
+  100% {
+    opacity: 0.55;
+    transform: scale(0.6) rotate(0deg);
+  }
+  80% {
+    opacity: 1;
+    transform: scale(1.05) rotate(45deg);
+  }
+}
+
+/* ================================================================ session (session.css): calm
+   Only tokens and the static stripes reach the lesson steps. The result view (after answering) gets a holly
+   sprig on its badge and still glints. */
+html[data-skin='christmas'] .ss-result-badge {
+  position: relative;
+  box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--xm-gold) 36%, transparent);
+}
+html[data-skin='christmas'] .ss-result-badge::after {
+  content: '';
+  position: absolute;
+  right: -14px;
+  bottom: -8px;
+  width: 44px;
+  height: 33px;
+  background: var(--xm-holly) center / contain no-repeat;
+  transform: rotate(-12deg);
+  pointer-events: none;
+}
+html[data-skin='christmas'] .ss-achievement-icon::after {
+  animation: none;
+  opacity: 0.9;
+  transform: scale(0.85);
+}
+
+/* ================================================================ empty states: a few snowflakes above
+   Only <EmptyState/> (".empty.stack" without a role) outside lessons; loading and error states stay plain. */
+html[data-skin='christmas'] :not(.ss-center) > .empty.stack:not([role])::before {
+  content: '';
+  display: block;
+  width: 64px;
+  height: 22px;
+  margin: 0 auto 2px;
+  background: var(--xm-crystal);
+  -webkit-mask:
+    var(--xm-flake-img) 0 70% / 14px 14px no-repeat,
+    var(--xm-flake-img) 50% 0 / 20px 20px no-repeat,
+    var(--xm-flake-img) 100% 80% / 12px 12px no-repeat;
+  mask:
+    var(--xm-flake-img) 0 70% / 14px 14px no-repeat,
+    var(--xm-flake-img) 50% 0 / 20px 20px no-repeat,
+    var(--xm-flake-img) 100% 80% / 12px 12px no-repeat;
+}
+html[data-skin='christmas'] :not(.ss-center) > .empty.stack:not([role]) > svg {
+  color: var(--xm-green);
+}
+
+/* ================================================================ Seasonal.tsx decorations while the skin is off
+   They are only rendered under the Christmas skin; this keeps a stray render (e.g. the frame before
+   applySkin) from ever showing an unstyled 300×150 garland or a bare list of flakes. */
+:root:not([data-skin='christmas']) :is(.xm-snow, .xm-garland, .xm-ribbon) {
+  display: none;
+}
+
+/* ================================================================ <Snowfall/> (src/components/Seasonal.tsx) */
+html[data-skin='christmas'] .xm-snow {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  contain: strict;
+}
+html[data-skin='christmas'] .xm-flake {
+  position: absolute;
+  top: -18px;
+  left: var(--x);
+  width: var(--s);
+  height: var(--s);
+  border-radius: 50%;
+  background: var(--xm-flake);
+  box-shadow: 0 0 2.5px 0.5px var(--xm-flake-glow);
+  opacity: var(--o);
+  animation:
+    xm-fall var(--t) linear var(--delay) infinite,
+    xm-sway var(--st) ease-in-out var(--delay) infinite alternate;
+  will-change: transform;
+}
+html[data-skin='christmas'] .xm-flake.crystal {
+  border-radius: 0;
+  background: var(--xm-crystal);
+  box-shadow: none;
+  -webkit-mask: var(--xm-flake-img) center / contain no-repeat;
+  mask: var(--xm-flake-img) center / contain no-repeat;
+  animation:
+    xm-fall var(--t) linear var(--delay) infinite,
+    xm-sway var(--st) ease-in-out var(--delay) infinite alternate,
+    xm-spin calc(var(--t) * 0.9) linear var(--delay) infinite;
+}
+html[data-skin='christmas'] .xm-snow[data-paused] .xm-flake {
+  animation-play-state: paused;
+}
+@keyframes xm-fall {
+  to {
+    transform: translate3d(0, calc(100vh + 40px), 0);
+  }
+}
+@keyframes xm-sway {
+  from {
+    translate: calc(var(--sw) * -1) 0;
+  }
+  to {
+    translate: var(--sw) 0;
+  }
+}
+@keyframes xm-spin {
+  to {
+    rotate: 1turn;
+  }
+}
+
+/* ================================================================ <Garland/> — top of the Today header */
+html[data-skin='christmas'] .xm-garland {
+  position: relative;
+  height: 34px;
+  margin: -6px -16px -10px;
+  pointer-events: none;
+}
+html[data-skin='christmas'] .xm-garland-wire {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+html[data-skin='christmas'] .xm-garland-wire path {
+  fill: none;
+  stroke: var(--xm-wire);
+  stroke-width: 1.6px;
+  stroke-linecap: round;
+}
+html[data-skin='christmas'] .xm-bulb {
+  --c: var(--xm-red);
+  position: absolute;
+  top: var(--y);
+  left: var(--x);
+  width: 9px;
+  height: 14px;
+  margin-left: -4.5px;
+  transform: rotate(var(--r));
+  transform-origin: 50% 0;
+}
+html[data-skin='christmas'] .xm-bulb::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 2px;
+  width: 5px;
+  height: 4px;
+  border-radius: 1.5px 1.5px 1px 1px;
+  background: var(--xm-socket);
+}
+html[data-skin='christmas'] .xm-bulb::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 0;
+  width: 9px;
+  height: 11px;
+  border-radius: 50% 50% 50% 50% / 42% 42% 58% 58%;
+  background: radial-gradient(circle at 34% 30%, rgba(255, 255, 255, 0.85) 0 16%, transparent 34%), var(--c);
+  box-shadow:
+    0 0 6px 1px color-mix(in srgb, var(--c) 70%, transparent),
+    0 0 14px 3px color-mix(in srgb, var(--c) 28%, transparent);
+  animation: xm-twinkle var(--t) ease-in-out var(--d) infinite alternate;
+}
+html[data-skin='christmas'] .xm-bulb.c1 {
+  --c: #f6c33b;
+}
+html[data-skin='christmas'] .xm-bulb.c2 {
+  --c: #2fa36b;
+}
+html[data-skin='christmas'] .xm-bulb.c3 {
+  --c: #4b82f0;
+}
+html[data-skin='christmas'] .xm-bulb.c4 {
+  --c: #fff1c7;
+}
+html[data-skin='christmas'] .xm-garland[data-paused] .xm-bulb::after {
+  animation-play-state: paused;
+}
+@keyframes xm-twinkle {
+  from {
+    opacity: 0.5;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ================================================================ <HolidayRibbon/> — a greeting chip */
+html[data-skin='christmas'] .xm-ribbon {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  max-width: 100%;
+  min-height: 26px;
+  padding: 2px 10px 2px 7px;
+  border-radius: 999px;
+  background: var(--xm-red-soft);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--xm-red) 24%, transparent);
+  color: var(--xm-red-ink);
+  font-size: 13px;
+  font-weight: 750;
+  line-height: 1.3;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+html[data-skin='christmas'] .xm-ribbon > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+html[data-skin='christmas'] .xm-ribbon svg {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  fill: var(--xm-gold);
+}
+html[data-skin='christmas'] .xm-ribbon.green {
+  background: var(--xm-green-soft);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--xm-green) 26%, transparent);
+  color: var(--xm-green-ink);
+}
+html[data-skin='christmas'] .xm-ribbon.gold {
+  background: color-mix(in srgb, var(--xm-gold) 16%, var(--card));
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--xm-gold) 40%, transparent);
+  color: var(--xm-gold-ink);
+}
+html[data-skin='christmas'] .xm-ribbon.gold svg {
+  fill: var(--xm-red);
+}
+/* 320-px phones: the Today header's text column is ~153 px next to the streak chips */
+@media (max-width: 359px) {
+  html[data-skin='christmas'] .xm-ribbon {
+    gap: 4px;
+    padding: 2px 8px 2px 6px;
+    font-size: 12px;
+  }
+  html[data-skin='christmas'] .xm-ribbon svg {
+    width: 12px;
+    height: 12px;
+  }
+}
+
+/* ================================================================ <SkinSwatch/> / <SkinPicker/> — Settings › 화면.
+   Not scoped by skin on purpose: Settings shows both previews under either skin. The previews follow light/dark. */
+.xm-swatch {
+  --sw-bg: #f4f6fa;
+  --sw-card: #ffffff;
+  --sw-line: rgba(16, 24, 40, 0.12);
+  --sw-a: #3366ff;
+  --sw-b: #f2542d;
+  --sw-c: #12b76a;
+  --sw-snow: transparent;
+  --sw-snow-line: transparent;
+  position: relative;
+  display: block;
+  flex: none;
+  width: 56px;
+  height: 40px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--sw-bg);
+  box-shadow: inset 0 0 0 1px var(--sw-line);
+}
+.xm-swatch.christmas {
+  --sw-bg: #fbf3e4;
+  --sw-card: #ffffff;
+  --sw-line: rgba(156, 27, 47, 0.22);
+  --sw-a: #c8243d;
+  --sw-b: #1f6b4a;
+  --sw-c: #e2a713;
+  --sw-snow: #ffffff;
+  --sw-snow-line: #c6d4e3;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .xm-swatch {
+    --sw-bg: #0e1116;
+    --sw-card: #1b212b;
+    --sw-line: rgba(255, 255, 255, 0.14);
+    --sw-a: #5b86ff;
+    --sw-b: #ff6b47;
+    --sw-c: #47cd89;
+  }
+  :root:not([data-theme='light']) .xm-swatch.christmas {
+    --sw-bg: #0e1714;
+    --sw-card: #192922;
+    --sw-line: rgba(242, 193, 78, 0.3);
+    --sw-a: #d63a50;
+    --sw-b: #3f9d70;
+    --sw-c: #f2c14e;
+    --sw-snow: #eef3f7;
+    --sw-snow-line: transparent;
+  }
+}
+:root[data-theme='dark'] .xm-swatch {
+  --sw-bg: #0e1116;
+  --sw-card: #1b212b;
+  --sw-line: rgba(255, 255, 255, 0.14);
+  --sw-a: #5b86ff;
+  --sw-b: #ff6b47;
+  --sw-c: #47cd89;
+}
+:root[data-theme='dark'] .xm-swatch.christmas {
+  --sw-bg: #0e1714;
+  --sw-card: #192922;
+  --sw-line: rgba(242, 193, 78, 0.3);
+  --sw-a: #d63a50;
+  --sw-b: #3f9d70;
+  --sw-c: #f2c14e;
+  --sw-snow: #eef3f7;
+  --sw-snow-line: transparent;
+}
+.xm-swatch > i {
+  position: absolute;
+}
+.xm-swatch-card {
+  left: 7px;
+  right: 7px;
+  top: 13px;
+  height: 20px;
+  border-radius: 6px;
+  background: var(--sw-card);
+  box-shadow:
+    0 -2px 0 0 var(--sw-snow),
+    0 -3px 0 0 var(--sw-snow-line);
+}
+.xm-swatch-dot {
+  top: 19px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+.xm-swatch-dot.a {
+  left: 14px;
+  background: var(--sw-a);
+}
+.xm-swatch-dot.b {
+  left: 24px;
+  background: var(--sw-b);
+}
+.xm-swatch-dot.c {
+  left: 34px;
+  background: var(--sw-c);
+}
+/* a tiny string of lights across the top of the Christmas preview */
+.xm-swatch.christmas::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 50px;
+  height: 6px;
+  background:
+    radial-gradient(circle at 5px 3px, var(--sw-a) 0 1.6px, transparent 2.2px) 0 0 / 20px 6px repeat-x,
+    radial-gradient(circle at 15px 3px, var(--sw-c) 0 1.6px, transparent 2.2px) 0 0 / 20px 6px repeat-x;
+}
+.xm-skin-opt .xm-swatch {
+  margin-bottom: 4px;
+}
+
+/* ================================================================ pet card (the 치즈냥이 UI comes later)
+   Tokens, set above for light and dark — read them with fallbacks so the default skin keeps its own look,
+   e.g. background: var(--pet-stage-bg, var(--surface)):
+     --pet-stage-bg (box the cat sits in) · --pet-ground / -ground-shade / -ground-edge (its snow bank)
+     --pet-ring / --pet-ring-track (XP ring + peppermint track) · --pet-bar-fill (XP bar)
+     --pet-name-ink / --pet-sub-ink (name, stage line) · --pet-bubble-bg / -ink / -line (speech bubble)
+     --pet-glow (soft glow for a hatch / evolve moment) · --pet-accent (small cranberry accents)
+   Opt-in classes (they draw with their host's pseudo-elements, so give each one its own element):
+     .xm-snowcap (::before) snow on top of the card · .xm-pet-stage (::before + ::after) wintry sky, a snow
+     bank and two resting flakes behind the sprite · .xm-sparkle (::after) gold glint at the top-right
+     corner (a slow twinkle; steady under reduced motion) · .xm-candy peppermint stripes on a ring/bar track.
+     Everything else here is static, so the card stays calm. */
+html[data-skin='christmas'] .xm-pet-stage {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--pet-stage-bg);
+}
+html[data-skin='christmas'] .xm-pet-stage::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  left: -12%;
+  right: -12%;
+  bottom: 0;
+  height: 24%;
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+  background: linear-gradient(180deg, var(--pet-ground) 0 50%, var(--pet-ground-shade));
+  box-shadow: 0 -1px 0 var(--pet-ground-edge);
+  pointer-events: none;
+}
+html[data-skin='christmas'] .xm-pet-stage::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 8px 8px auto;
+  height: 16px;
+  background: var(--xm-crystal);
+  opacity: 0.8;
+  -webkit-mask:
+    var(--xm-flake-img) 0 0 / 11px 11px no-repeat,
+    var(--xm-flake-img) 100% 100% / 9px 9px no-repeat;
+  mask:
+    var(--xm-flake-img) 0 0 / 11px 11px no-repeat,
+    var(--xm-flake-img) 100% 100% / 9px 9px no-repeat;
+  pointer-events: none;
+}
+html[data-skin='christmas'] .xm-candy {
+  background-image: var(--pet-ring-track);
+}
+
+/* ================================================================ reduced motion: no snowfall, steady lights and glints */
+@media (prefers-reduced-motion: reduce) {
+  html[data-skin='christmas'] .xm-snow {
+    display: none;
+  }
+  html[data-skin='christmas'] .xm-bulb::after {
+    animation: none;
+    opacity: 0.92;
+  }
+  html[data-skin='christmas'] :is(.me-lv-ring, .me-ach-icon.on, .me-ach-summary-icon, .ss-achievement-icon, .xm-sparkle)::after {
+    animation: none;
+    opacity: 0.9;
+    transform: scale(0.85);
+  }
+}

@@ -24,6 +24,8 @@ import {
 } from '../lib/gamify';
 import { dayKey } from '../lib/dates';
 import { uid } from '../lib/id';
+import { sanitizeSkinSettings } from '../lib/season';
+import { clampPetName, markGrowthSeen, newPet, sanitizePet, type PetStage, type PetState } from '../pet/pet';
 
 export const SCHEMA_VERSION = 2;
 const MAX_MISTAKES = 400;
@@ -58,6 +60,9 @@ export function initialState(): PersistedState {
     bookmarks: { items: {} },
     practice: {},
     itemNotes: {},
+    // no record = the egg, not named yet. The key is listed (undefined) on purpose: zustand's set() merges,
+    // so `set({ ...initialState() })` (resetAll, tests) must overwrite an old cat instead of keeping it.
+    pet: undefined,
   };
 }
 
@@ -82,6 +87,7 @@ export function migrate(raw: Partial<PersistedState> | null | undefined): Persis
       voiceURI: { ...(rs.voiceURI ?? {}) },
       firstReviewNextDay: { ...base.settings.firstReviewNextDay, ...(rs.firstReviewNextDay ?? {}) },
       claude: { ...base.settings.claude, ...(rs.claude ?? {}) },
+      ...sanitizeSkinSettings(rs),
     },
     progress: { ...base.progress, ...(raw.progress ?? {}) },
     cards,
@@ -98,6 +104,8 @@ export function migrate(raw: Partial<PersistedState> | null | undefined): Persis
     bookmarks: { items: { ...(raw.bookmarks?.items ?? {}) } },
     practice: { ...(raw.practice ?? {}) },
     itemNotes: { ...(raw.itemNotes ?? {}) },
+    // pet.ts sanitizePet: absent → undefined (the egg, not named yet); a seenStage from the six-stage draft → 3
+    pet: sanitizePet((raw as { pet?: unknown }).pet),
   };
 }
 
@@ -134,6 +142,12 @@ export interface AppStore extends PersistedState {
   hydrated: boolean;
   hydrate(): Promise<void>;
   setSettings(patch: Partial<Settings>): void;
+  /** create or replace the pet record — undefined removes it (the egg shows again) */
+  setPet(pet: PetState | undefined): void;
+  /** name (or rename) the pet; creates the record when there is none yet */
+  namePet(name: string): void;
+  /** the hatch / evolution celebration for `stage` was shown (creates the record with the default name if needed) */
+  markPetSeen(stage: PetStage): void;
   upsertCards(patch: Record<string, CardState>): void;
   removeCards(ids: string[]): void;
   /** XP, time, streak, both-languages bonus and repair for a finished session. */
@@ -167,6 +181,8 @@ export interface AppStore extends PersistedState {
 }
 
 const saver = createSaver();
+/** the one hydrate() run of this page (see hydrate) */
+let hydrating: Promise<void> | null = null;
 
 function pick(s: AppStore): PersistedState {
   return {
@@ -180,6 +196,7 @@ function pick(s: AppStore): PersistedState {
     bookmarks: s.bookmarks,
     practice: s.practice,
     itemNotes: s.itemNotes,
+    pet: s.pet,
   };
 }
 
@@ -187,14 +204,34 @@ export const useStore = create<AppStore>()((set, get) => ({
   ...initialState(),
   hydrated: false,
 
-  async hydrate() {
-    const loaded = await loadState();
-    set({ ...migrate(loaded), hydrated: true });
-    void requestPersistence();
+  hydrate() {
+    // once per page load: React StrictMode runs the mount effect twice in development, and a second load
+    // landing after the first one's follow-up changes (e.g. App's season skin patch) would overwrite them
+    hydrating ??= (async () => {
+      const loaded = await loadState();
+      set({ ...migrate(loaded), hydrated: true });
+      void requestPersistence();
+    })();
+    return hydrating;
   },
 
   setSettings(patch) {
     set((s) => ({ settings: { ...s.settings, ...patch } }));
+  },
+
+  setPet(pet) {
+    set({ pet });
+  },
+
+  namePet(name) {
+    set((s) => ({ pet: s.pet ? { ...s.pet, name: clampPetName(name) } : newPet(name) }));
+  },
+
+  markPetSeen(stage) {
+    set((s) => {
+      const next = markGrowthSeen(s.pet ?? newPet(), stage);
+      return next === s.pet ? {} : { pet: next };
+    });
   },
 
   upsertCards(patch) {
@@ -405,6 +442,7 @@ export const useStore = create<AppStore>()((set, get) => ({
 
   async resetAll() {
     await clearState();
+    // every persisted field, the pet included (initialState lists it as undefined): a fresh start gets a new egg
     set({ ...initialState(), hydrated: true });
   },
 
@@ -425,7 +463,8 @@ useStore.subscribe((s, prev) => {
     s.requests !== prev.requests ||
     s.bookmarks !== prev.bookmarks ||
     s.practice !== prev.practice ||
-    s.itemNotes !== prev.itemNotes
+    s.itemNotes !== prev.itemNotes ||
+    s.pet !== prev.pet
   ) {
     saver.schedule(pick(s));
   }

@@ -15,6 +15,7 @@ import { DECK_NEW_PER_SESSION } from '../engine/prepare';
 import { EmptyState, ProgressBar, TargetText, TopBar } from '../components/ui';
 import { confirmSheet, STRENGTH_LABEL, StrengthDot } from '../components/common';
 import { Icon } from '../components/Icon';
+import { RichText } from '../session/RichText';
 import { collocationSnippet, hasHangul } from '../practice/helpers';
 import { deckGroupLabel, deckMeta } from '../practice/source';
 import { useNow, useRetry } from '../practice/hooks';
@@ -149,7 +150,12 @@ function SetView({ set }: { set: DeckSetContent }) {
 function Collocation({ item }: { item: Item }) {
   const ex = item.examples[0];
   const snippet = useMemo(() => (ex ? collocationSnippet(ex.text, item.text) : null), [ex, item.text]);
-  if (!ex) return item.note ? <div className="tiny muted pr-ellipsis">{item.note}</div> : null;
+  if (!ex)
+    return item.note ? (
+      <div className="tiny muted pr-ellipsis">
+        <RichText text={item.note.replace(/\s*\n+\s*/g, ' ')} lang="en" />
+      </div>
+    ) : null;
   if (!snippet)
     return (
       <div className="tiny muted pr-ellipsis" lang="en">

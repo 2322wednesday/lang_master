@@ -1,5 +1,6 @@
 // Shared UI primitives: TopBar, TabBar, Sheet, Toast, ProgressBar, TargetText (ruby-aware), MixedText, EmptyState.
 import { Fragment, useEffect, type ReactNode } from 'react';
+import { createPortal } from 'react-dom';
 import { create } from 'zustand';
 import type { Lang } from '../types/content';
 import { segments, plain } from '../lib/ruby';
@@ -75,7 +76,7 @@ export function Sheet({ open, onClose, children, label }: { open: boolean; onClo
     return () => window.removeEventListener('keydown', onKey);
   }, [open, onClose]);
   if (!open) return null;
-  return (
+  const sheet = (
     <>
       <div className="scrim" onClick={onClose} />
       <div className="sheet" role="dialog" aria-modal="true" aria-label={label}>
@@ -84,6 +85,8 @@ export function Sheet({ open, onClose, children, label }: { open: boolean; onClo
       </div>
     </>
   );
+  // into <body>: an ancestor with a transform (a session step's slide-in) would trap the fixed sheet and scrim
+  return typeof document === 'undefined' ? sheet : createPortal(sheet, document.body);
 }
 
 // ---------------------------------------------------------------- Toast

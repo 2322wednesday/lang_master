@@ -9,7 +9,7 @@ import { TargetText } from '../../components/ui';
 import { ActionBar, BarLink } from '../ActionBar';
 import { AudioPair, useAutoplay } from '../audio';
 import type { GradedViewProps } from '../types';
-import { Instruction, ListenPrompt, TargetPrompt, TextIn } from './parts';
+import { Instruction, KoPrompt, ListenPrompt, TargetPrompt, TextIn } from './parts';
 
 export function BuildView({ step, revealed, exam, autoplay, onPlay, onAutoplay, onSubmit }: GradedViewProps<BuildStep>) {
   const [sel, setSel] = useState<number[]>([]);
@@ -45,14 +45,14 @@ export function BuildView({ step, revealed, exam, autoplay, onPlay, onAutoplay, 
   return (
     <div className="step">
       <div className="step-body">
-        <Instruction text={step.instruction} />
+        <Instruction text={step.instruction} lang={lang} />
         {hidden ? (
           <ListenPrompt lines={audio} lang={lang} onPlay={onPlay} caption="들리는 대로 배열하세요" />
         ) : step.listenOnly || step.promptLang !== 'ko' ? (
           <TargetPrompt text={step.prompt} lang={step.promptLang === 'ko' ? lang : step.promptLang} audio={audio} onPlay={onPlay} />
         ) : (
           <div className="ss-ko-row">
-            <p className="ss-ko-prompt">{step.prompt}</p>
+            <KoPrompt text={step.prompt} lang={lang} />
             {audio.length > 0 && <AudioPair lines={audio} lang={lang} onPlay={onPlay} />}
           </div>
         )}

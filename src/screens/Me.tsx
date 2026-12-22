@@ -1,4 +1,4 @@
-// 나 (docs/SPEC.md §3.15): level + title, streak / longest / protections, a 12-week calendar,
+// 나 (docs/SPEC.md §3.15): the 치즈냥이 profile, level + title, streak / longest / protections, a 12-week calendar,
 // per-language stats (cards, 장기 기억, true retention of the last 30 days, minutes this week),
 // achievements preview and links to the weekly report and settings.
 import { useMemo, type CSSProperties } from 'react';
@@ -16,6 +16,7 @@ import { CalendarHeatmap } from '../me/Heatmap';
 import { LinkRow } from '../me/controls';
 import { achievementViews } from '../me/achievementInfo';
 import { useStudyDay } from '../me/platform';
+import { MePetCard } from '../petui/MePetCard';
 import {
   MIN_RETENTION_N,
   dayRange,
@@ -182,6 +183,7 @@ export default function Me({ route: _route }: { route: Route }) {
         }
       />
       <div className="me-page">
+        <MePetCard today={today} />
         <LevelCard totalXp={totalXp} />
         <StreakTiles today={today} />
 

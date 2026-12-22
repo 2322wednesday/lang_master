@@ -63,7 +63,12 @@ async function drive(): Promise<boolean> {
   if (intro) return click(intro).then(() => true);
   const choice = buttons('button.ss-choice')[0];
   if (choice) {
-    const texts = buttons('button.ss-choice').map((b) => (b.textContent ?? '').replace(/^\s*\d\s*/, '').trim());
+    // option text without the number-key hint (<span class="key">, list layout only)
+    const texts = buttons('button.ss-choice').map((b) => {
+      const c = b.cloneNode(true) as HTMLElement;
+      c.querySelectorAll('.key').forEach((k) => k.remove());
+      return (c.textContent ?? '').trim();
+    });
     if (new Set(texts).size !== texts.length) dupes.push(`${current}: ${texts.join(' | ')}`);
     await click(choice);
     await click(button('확인') ?? button('다음')!);
@@ -122,7 +127,12 @@ async function play(prepare: () => Promise<import('../engine/types').Session>, r
     ),
   );
   await flush();
-  const start = button('시작하기');
+  // the first load of a content file can take a while in the test environment
+  let start = button('시작하기');
+  for (let i = 0; !start && i < 100 && host.textContent?.includes('준비하고 있어요'); i++) {
+    await flush(50);
+    start = button('시작하기');
+  }
   if (!start) throw new Error(`no start button: ${host.textContent}`);
   await click(start);
   let guard = 0;
@@ -169,11 +179,19 @@ describe.skipIf(PLAY.size === 0)('every bundled session plays to the end', () =>
     }
   }
   for (const k of on('kana') ? kana : []) {
-    it(`kana ${k.id}`, async () => {
-      current = k.id;
-      await play(() => prepareKana(k.id), `#/kana/${k.id}`);
-      expect(host.querySelector('.ss-result')).not.toBeNull();
-    }, 120_000);
+    it(`kana ${k.id} (every part)`, async () => {
+      // a long lesson is played in parts: each finished part is recorded and the next session continues
+      for (let part = 1; part <= 8 && !(useStore.getState().progress.kana[k.id] > 0); part++) {
+        if (part > 1) {
+          await act(async () => root!.unmount());
+          host.remove();
+        }
+        current = `${k.id} part ${part}`;
+        await play(() => prepareKana(k.id), `#/kana/${k.id}`);
+        expect(host.querySelector('.ss-result')).not.toBeNull();
+      }
+      expect(useStore.getState().progress.kana[k.id]).toBeGreaterThan(0);
+    }, 300_000);
   }
   for (const d of on('deck') ? decks : []) {
     it(`deck ${d}`, async () => {

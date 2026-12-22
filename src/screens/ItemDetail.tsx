@@ -10,6 +10,8 @@ import { plain } from '../lib/ruby';
 import { dayKey, formatKoDate } from '../lib/dates';
 import { retrievability } from '../lib/srs';
 import { audioText } from '../engine/build';
+import { silentKana } from '../engine/kana';
+import { RichText } from '../session/RichText';
 import { enQuestion, jaQuestion } from '../ai/templates';
 import { LangPill, TargetText, TopBar, toast } from '../components/ui';
 import { AudioButton, StrengthDot } from '../components/common';
@@ -136,10 +138,13 @@ function ItemView({ item, unitShowsKoPron }: Detail) {
           </div>
           <div className="pr-hero-main">
             <TargetText text={item.text} lang={item.lang} className={item.kind === 'kana' ? 'kana-big' : 'pr-hero-text'} />
-            <div className="row pr-audio">
-              <AudioButton text={speech} lang={item.lang} />
-              <AudioButton text={speech} lang={item.lang} slow />
-            </div>
+            {/* っ / ー make no sound on their own */}
+            {!(item.kind === 'kana' && silentKana(item.text)) && (
+              <div className="row pr-audio">
+                <AudioButton text={speech} lang={item.lang} />
+                <AudioButton text={speech} lang={item.lang} slow />
+              </div>
+            )}
           </div>
           {reading && (
             <div className="pr-reading" lang="ja">
@@ -149,7 +154,11 @@ function ItemView({ item, unitShowsKoPron }: Detail) {
           {/* kana: the meaning line already is "시 (shi)" */}
           {item.kind !== 'kana' && item.koPron && showPron && <div className="pr-kopron">{item.koPron}</div>}
           <div className="pr-hero-meaning">{item.meaning}</div>
-          {item.note && <p className="small pr-note-text">{item.note}</p>}
+          {item.note && (
+            <p className="small pr-note-text">
+              <RichText text={item.note} lang={item.lang} />
+            </p>
+          )}
           {origin?.href && (
             <a className="pr-origin tiny" href={origin.href}>
               <Icon name={origin.type === 'deck' ? 'cards' : origin.type === 'kana' ? 'ja' : 'book'} size={16} /> {origin.label}

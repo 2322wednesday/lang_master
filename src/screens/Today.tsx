@@ -1,6 +1,7 @@
-// Today (#/): greeting, streak, XP goal ring, repair mission, weekly report, one block per language
-// (docs/SPEC.md §3.2). The plan is engine/plan.ts todayPlan(), recomputed when the store changes,
-// when the app returns to the foreground and at the 04:00 rollover (useNow).
+// Today (#/): greeting, streak, the 치즈냥이 card, XP goal ring, repair mission, weekly report, one block
+// per language (docs/SPEC.md §3.2). In the Christmas skin: garland, snowfall and the greeting ribbon.
+// The plan is engine/plan.ts todayPlan(), recomputed when the store changes, when the app returns to
+// the foreground and at the 04:00 rollover (useNow).
 import { useCallback, useMemo, type MouseEvent } from 'react';
 import { navigate, type Route } from '../lib/router';
 import { useStore } from '../state/store';
@@ -10,6 +11,9 @@ import { deckQuotaLeft } from '../engine/prepare';
 import { confirmSheet } from '../components/common';
 import { formatKoDate, kstHour } from '../lib/dates';
 import { normDay } from '../lib/gamify';
+import { resolveSkin } from '../lib/season';
+import { Garland, HolidayRibbon, Snowfall } from '../components/Seasonal';
+import { TodayPet } from '../petui/TodayPet';
 import type { Lang } from '../types/content';
 import { scrollToElementWhenReady, useNow, useScrollTop } from '../home/hooks';
 import {
@@ -61,6 +65,7 @@ export default function Today({ route: _route }: { route: Route }) {
   const stats = useStore((s) => s.stats);
   const mistakes = useStore((s) => s.mistakes);
   const now = useNow();
+  const xmas = useStore((s) => resolveSkin(s.settings, now)) === 'christmas';
 
   // the slices above are the dependencies: any change yields a fresh snapshot and plan
   const snap = useMemo(() => useStore.getState().snapshot(), [settings, progress, cards, stats, mistakes]);
@@ -99,14 +104,23 @@ export default function Today({ route: _route }: { route: Route }) {
 
   return (
     <div className="td">
+      {xmas && (
+        <>
+          <Garland />
+          <Snowfall />
+        </>
+      )}
       <header className="td-head">
         <div className="td-head-text">
           <div className="td-date">{formatKoDate(plan.today)}</div>
+          {xmas && <HolidayRibbon now={now} />}
           <h1 className="td-hello">{greeting(kstHour(now))}</h1>
           <div className="td-streak-cap">{streakCaption(plan.streak, !!stats.streak.lastDay)}</div>
         </div>
         <StreakChips streak={plan.streak} />
       </header>
+
+      <TodayPet now={now} />
 
       <GoalCard plan={plan} tier={settings.goalTier} next={next} block={nextBlock} onTask={onTask} />
 

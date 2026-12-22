@@ -11,7 +11,8 @@ import { Icon } from '../../components/Icon';
 import { ActionBar } from '../ActionBar';
 import { AudioPair, useAutoplay } from '../audio';
 import type { GradedViewProps } from '../types';
-import { Cloze, DialogueRecall, Instruction, ListenPrompt, TargetPrompt, TextIn, Transcript } from './parts';
+import { RichText } from '../RichText';
+import { Cloze, DialogueRecall, Instruction, KoPrompt, ListenPrompt, TargetPrompt, TextIn, Transcript } from './parts';
 
 export function ChoiceView({
   step,
@@ -51,7 +52,7 @@ export function ChoiceView({
   let prompt: ReactNode = null;
   if (hidden) prompt = <ListenPrompt lines={audio} lang={lang} onPlay={onPlay} caption="잘 듣고 골라 보세요" />;
   else if (step.prompt) {
-    if (promptLang === 'ko') prompt = <p className="ss-ko-prompt">{step.prompt}</p>;
+    if (promptLang === 'ko') prompt = <KoPrompt text={step.prompt} lang={lang} />;
     else if (step.mode === 'respond')
       prompt = (
         <div className="ss-bubble-row">
@@ -74,11 +75,11 @@ export function ChoiceView({
   return (
     <div className="step">
       <div className="step-body">
-        <Instruction text={step.instruction} />
+        <Instruction text={step.instruction} lang={lang} />
         {step.situation && (
           <div className="ss-situation">
             <Icon name="info" size={18} />
-            <span>{step.situation}</span>
+            <RichText text={step.situation} lang={lang} />
           </div>
         )}
         {step.passage && (

@@ -1,6 +1,7 @@
-// 설정 (docs/SPEC.md §3.16): 학습 · 일본어 표시 · 소리 · 말하기 · 화면 · 백업 (#backup) · Claude · 진단 · 정보 · 초기화.
+// 설정 (docs/SPEC.md §3.16): 학습 · 일본어 표시 · 소리 · 말하기 · 화면 (테마, 스킨) · 치즈냥이 (이름) · 백업 (#backup) ·
+// 나를 소개하기 (Claude 질문에 붙는 소개, settings.profile) · Claude · 진단 · 정보 · 초기화.
 // Every control writes straight to settings through setSettings (persisted by the store).
-import { useEffect, useState } from 'react';
+import { useEffect, useId, useState } from 'react';
 import type { Lang } from '../types/content';
 import type { Settings as SettingsState } from '../types/state';
 import { useStore } from '../state/store';
@@ -9,6 +10,14 @@ import { dayKey } from '../lib/dates';
 import { clearRevlog } from '../lib/revlog';
 import { recognitionSupported } from '../lib/speech';
 import { manifest } from '../lib/content';
+import { skinChoicePatch } from '../lib/season';
+import { CAPS, LEARNER_PROFILE } from '../ai/templates';
+import { DEFAULT_PET_NAME, eggCrackFor, validatePetName } from '../pet/pet';
+import { PixelPet } from '../pet/PixelPet';
+import { PetNameField } from '../petui/NameField';
+import { shownStage } from '../petui/model';
+import { useSkin } from '../petui/hooks';
+import { SkinPicker } from '../components/Seasonal';
 import { TopBar, TargetText, toast } from '../components/ui';
 import { confirmSheet } from '../components/common';
 import { Icon } from '../components/Icon';
@@ -143,11 +152,109 @@ function SpeakingGroup() {
 
 function ScreenGroup() {
   const theme = useStore((s) => s.settings.theme);
+  const skin = useSkin();
   return (
     <SettingsGroup title="화면">
       <ControlRow stacked title="테마" desc="시스템을 고르면 iPhone의 밝기 모드를 따라가요.">
         <Segmented label="테마" value={theme} options={THEME_OPTIONS} onChange={(v) => set({ theme: v })} />
       </ControlRow>
+      <ControlRow stacked title="스킨" desc="12월 1일~1월 6일에는 크리스마스 에디션이 저절로 켜져요. 여기서 고르면 고른 스킨을 계속 써요.">
+        <SkinPicker value={skin} onChange={(v) => set(skinChoicePatch(v))} />
+      </ControlRow>
+    </SettingsGroup>
+  );
+}
+
+function PetGroup() {
+  const pet = useStore((s) => s.pet);
+  const saved = pet?.name ?? DEFAULT_PET_NAME;
+  const totalXp = useStore((s) => s.stats.totalXp);
+  const skin = useSkin();
+  const [draft, setDraft] = useState(saved);
+  const [error, setError] = useState<string | null>(null);
+  useEffect(() => {
+    setDraft(saved);
+    setError(null);
+  }, [saved]);
+  const check = validatePetName(draft);
+  const dirty = !check.ok || check.name !== saved;
+  const save = () => {
+    const c = validatePetName(draft);
+    if (!c.ok) {
+      setError(c.error);
+      return;
+    }
+    useStore.getState().namePet(c.name);
+    setDraft(c.name);
+    toast('이름을 바꿨어요');
+  };
+  const stage = shownStage(pet, totalXp); // not grown ahead of its celebration (it replays on 오늘)
+  return (
+    <SettingsGroup title="치즈냥이">
+      <div className="me-row stacked">
+        <div className="pt-set">
+          <span className="pt-set-pet" aria-hidden="true">
+            <PixelPet stage={stage} eggCrack={eggCrackFor(totalXp)} skin={skin} size={64} motion="none" />
+          </span>
+          <PetNameField
+            value={draft}
+            error={error}
+            onSubmit={save}
+            onChange={(v) => {
+              setDraft(v);
+              setError(null);
+            }}
+          />
+        </div>
+        <button type="button" className="btn ok block" disabled={!dirty} onClick={save}>
+          이름 저장
+        </button>
+      </div>
+    </SettingsGroup>
+  );
+}
+
+const PROFILE_MAX = CAPS.learner_profile;
+
+function ProfileField({ lang }: { lang: Lang }) {
+  const id = useId();
+  const value = useStore((s) => s.settings.profile?.[lang] ?? '');
+  const onChange = (v: string) => {
+    const cur = useStore.getState().settings.profile ?? {};
+    set({ profile: { ...cur, [lang]: v.trim() ? v : undefined } });
+  };
+  return (
+    <div className="me-row stacked">
+      <span className="me-row-text">
+        <label className="me-row-title" htmlFor={id}>
+          {LANG_NAME[lang]} 질문에 붙는 소개
+        </label>
+        <span className="me-row-desc">비워 두면 기본 소개를 써요.</span>
+      </span>
+      <textarea
+        id={id}
+        className="textarea pt-profile"
+        rows={3}
+        maxLength={PROFILE_MAX}
+        value={value}
+        placeholder={`기본: ${LEARNER_PROFILE[lang]}`}
+        onChange={(e) => onChange(e.currentTarget.value)}
+      />
+      <span className="pt-profile-count" aria-live="off">
+        {Array.from(value).length}/{PROFILE_MAX}
+      </span>
+    </div>
+  );
+}
+
+function ProfileGroup() {
+  return (
+    <SettingsGroup
+      title="나를 소개하기"
+      footer="Claude에게 질문을 보낼 때 맨 앞에 붙는 소개예요. 이 휴대폰에만 저장되고, 백업 파일에만 함께 들어가요."
+    >
+      <ProfileField lang="en" />
+      <ProfileField lang="ja" />
     </SettingsGroup>
   );
 }
@@ -219,7 +326,7 @@ function ResetGroup() {
   const reset = async () => {
     const first = await confirmSheet({
       title: '모든 기록을 지울까요?',
-      body: '카드, 연속 기록, XP, 오답 노트, 설정이 모두 지워지고 처음 화면으로 돌아가요. 백업 파일이 있다면 나중에 다시 불러올 수 있어요.',
+      body: '카드, 연속 기록, XP, 오답 노트, 설정이 모두 지워지고 처음 화면으로 돌아가요. 치즈냥이도 새 알부터 다시 시작해요. 백업 파일이 있다면 나중에 다시 불러올 수 있어요.',
       ok: '다음',
       tone: 'bad',
     });
@@ -274,7 +381,9 @@ export default function Settings({ route }: { route: Route }) {
         <SoundGroup />
         <SpeakingGroup />
         <ScreenGroup />
+        <PetGroup />
         <BackupSection highlight={section === 'backup'} />
+        <ProfileGroup />
         <ClaudeGroup />
         <SettingsGroup title="진단">
           <LinkRow href="#/diagnostics" icon="info" title="진단 정보" desc="소리·저장 공간·음성 인식 상태를 확인하고 복사해요." />

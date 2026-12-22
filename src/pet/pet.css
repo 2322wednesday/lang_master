@@ -1,0 +1,208 @@
+/* ---------------------------------------------------------------- pixel pet (src/pet/PixelPet.tsx)
+   Inline SVG, viewBox 0 0 32 32: lengths inside transforms are sprite pixels (user units).
+   Layers: .pp-shadow (ground, static) · .pp-body > .pp-lower (static) + .pp-upper (head, breathes)
+   · .pp-burst (hatch/evolve reveal). Motion classes sit on the <svg>. */
+.pixel-pet {
+  display: inline-block;
+  flex: none;
+  vertical-align: middle;
+  overflow: visible; /* jumps and the reveal burst may leave the 32×32 box */
+}
+.pixel-pet g,
+.pixel-pet path {
+  transform-box: view-box;
+}
+
+/* Ground shadow: translucent warm brown on light backgrounds, a deeper shade on dark ones. */
+:root[data-theme='dark'] .pixel-pet .pp-shadow {
+  fill: #000;
+  fill-opacity: 0.45;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .pixel-pet .pp-shadow {
+    fill: #000;
+    fill-opacity: 0.45;
+  }
+}
+
+/* Idle: the head dips one pixel (breathing); the egg rocks now and then. (Not during a cheer / shake: they
+   carry pp-idle too, and these more specific rules would otherwise keep the egg rocking instead of reacting.) */
+.pixel-pet.pp-idle .pp-upper {
+  animation: pp-breathe 3s steps(1, end) infinite;
+}
+.pixel-pet.pp-egg.pp-idle:not(.pp-cheer, .pp-shake) .pp-body {
+  transform-origin: 16px 30px;
+  animation: pp-egg-rock 4.8s ease-in-out infinite;
+}
+.pixel-pet.pp-egg.pp-idle:not(.pp-cheer, .pp-shake)[data-crack='2'] .pp-body {
+  animation-duration: 3.4s;
+}
+.pixel-pet.pp-egg.pp-idle:not(.pp-cheer, .pp-shake)[data-crack='3'] .pp-body {
+  animation-duration: 2.2s;
+}
+
+/* One-shot reactions (PET_MOTION_MS in PixelPet.tsx must match the durations). */
+.pixel-pet.pp-cheer .pp-body {
+  animation: pp-cheer 0.62s both;
+}
+.pixel-pet.pp-cheer .pp-shadow {
+  transform-origin: 16px 31px;
+  animation: pp-shadow-hop 0.62s both;
+}
+.pixel-pet.pp-shake .pp-body {
+  animation: pp-shake 0.48s steps(1, end) both;
+}
+
+/* Hatch: hard wobble → white flash → pop. Evolve: silhouettes flicker → flash → pop. */
+.pixel-pet.pp-hatch-wobble .pp-body {
+  transform-origin: 16px 30px;
+  animation: pp-hatch-wobble 0.36s ease-in-out infinite;
+}
+.pixel-pet.pp-flash .pp-body {
+  transform-origin: 16px 30px;
+  animation: pp-flash 0.3s ease-out both;
+}
+.pixel-pet.pp-pop .pp-body {
+  transform-origin: 16px 31px;
+  animation: pp-pop 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.35) both;
+}
+.pixel-pet.pp-flicker .pp-body {
+  transform-origin: 16px 31px;
+  transform: scale(1.03);
+}
+.pixel-pet .pp-burst {
+  transform-origin: 16px 17px;
+  animation: pp-burst 0.85s ease-out both;
+  pointer-events: none;
+}
+
+@keyframes pp-breathe {
+  0% {
+    transform: translateY(0);
+  }
+  55%,
+  100% {
+    transform: translateY(1px);
+  }
+}
+@keyframes pp-egg-rock {
+  0%,
+  76%,
+  100% {
+    transform: rotate(0deg);
+  }
+  80% {
+    transform: rotate(-5deg);
+  }
+  85% {
+    transform: rotate(4deg);
+  }
+  90% {
+    transform: rotate(-2deg);
+  }
+  95% {
+    transform: rotate(1deg);
+  }
+}
+@keyframes pp-cheer {
+  0% {
+    transform: translateY(0);
+    animation-timing-function: cubic-bezier(0.2, 0.7, 0.4, 1);
+  }
+  34% {
+    transform: translateY(-5px);
+    animation-timing-function: cubic-bezier(0.6, 0, 0.8, 0.4);
+  }
+  66% {
+    transform: translateY(0);
+    animation-timing-function: ease-out;
+  }
+  80% {
+    transform: translateY(-1px);
+    animation-timing-function: ease-in;
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+@keyframes pp-shadow-hop {
+  0%,
+  66%,
+  100% {
+    transform: scaleX(1);
+  }
+  34% {
+    transform: scaleX(0.7);
+  }
+}
+@keyframes pp-shake {
+  0% {
+    transform: translateX(0);
+  }
+  14% {
+    transform: translateX(-1px);
+  }
+  28% {
+    transform: translateX(1px);
+  }
+  42% {
+    transform: translateX(-1px);
+  }
+  56% {
+    transform: translateX(1px);
+  }
+  70%,
+  100% {
+    transform: translateX(0);
+  }
+}
+@keyframes pp-hatch-wobble {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-8deg);
+  }
+  75% {
+    transform: rotate(8deg);
+  }
+}
+@keyframes pp-flash {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.12);
+  }
+}
+@keyframes pp-pop {
+  from {
+    transform: scale(0.55);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+@keyframes pp-burst {
+  0% {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  25% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.25);
+  }
+}
+
+/* No movement for people who ask for less motion (blinks still happen, rarely: see PixelPet.tsx). */
+@media (prefers-reduced-motion: reduce) {
+  .pixel-pet,
+  .pixel-pet * {
+    animation: none !important;
+    transform: none !important;
+  }
+}

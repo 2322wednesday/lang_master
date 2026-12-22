@@ -255,9 +255,8 @@ rt {
   min-height: 52px;
   margin: calc(-1 * (var(--safe-top) + 8px)) -16px 8px;
   padding: calc(var(--safe-top) + 6px) 12px 6px;
-  background: color-mix(in srgb, var(--bg) 88%, transparent);
-  backdrop-filter: saturate(1.4) blur(14px);
-  -webkit-backdrop-filter: saturate(1.4) blur(14px);
+  /* opaque like the tab bar: scrolled text must not show through the header */
+  background: var(--bg);
   border-bottom: 1px solid var(--line);
 }
 .topbar .tb-title {
@@ -278,9 +277,8 @@ rt {
   z-index: 30;
   display: flex;
   justify-content: center;
-  background: color-mix(in srgb, var(--bg) 92%, transparent);
-  backdrop-filter: saturate(1.4) blur(16px);
-  -webkit-backdrop-filter: saturate(1.4) blur(16px);
+  /* opaque: page text scrolling underneath must never show through (both skins, light and dark) */
+  background: var(--bg);
   border-top: 1px solid var(--line);
   padding-bottom: var(--safe-bottom);
 }
@@ -393,6 +391,10 @@ rt {
   font-weight: 800;
   font-size: 16px;
   letter-spacing: 0.01em;
+  /* Korean labels wrap between words ("크리스마스 / 계속 쓰기"), never inside one */
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
   box-shadow: 0 4px 0 var(--b-ink);
   transition: transform 0.06s ease, box-shadow 0.06s ease, filter 0.1s;
   user-select: none;

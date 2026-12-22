@@ -1,8 +1,10 @@
 // New item card (SPEC §3.5 intro): big text, reading/furigana, 한글 발음 when the step allows it,
-// meaning, chips, note, first example; the item audio plays on show.
+// meaning, chips, note, first example; the item audio plays on show (not for っ / ー, which make no
+// sound alone: their card plays an example word on demand instead).
 import type { IntroStep } from '../../engine/types';
 import type { ItemKind, Register } from '../../types/content';
 import { audioText } from '../../engine/build';
+import { silentKana } from '../../engine/kana';
 import { hasRuby, plain } from '../../lib/ruby';
 import { useStore } from '../../state/store';
 import { TargetText } from '../../components/ui';
@@ -20,7 +22,8 @@ export function IntroView({ step, autoplay, onContinue }: { step: IntroStep; aut
   const isKana = item.kind === 'kana';
   const furigana = useStore((s) => s.settings.furigana);
   const speech = audioText(item.ttsText ?? item.text, lang);
-  useAutoplay([speech], lang, autoplay);
+  const silent = isKana && silentKana(item.text);
+  useAutoplay(silent ? [] : [speech], lang, autoplay);
 
   const ex = item.examples[0];
   const reading = item.reading && item.reading !== plain(item.text) && (!furigana || !hasRuby(item.text)) ? item.reading : null;
@@ -36,7 +39,7 @@ export function IntroView({ step, autoplay, onContinue }: { step: IntroStep; aut
         <article className={`card ss-intro ${lang}`}>
           <div className="ss-intro-head">
             <TargetText text={item.text} lang={lang} className={isKana ? 'ss-kana-hero' : promptSize(item.text, lang)} />
-            <AudioPair lines={[speech]} lang={lang} />
+            {!silent && <AudioPair lines={[speech]} lang={lang} />}
           </div>
           {reading && (
             <div className="ss-reading" lang="ja">
@@ -90,7 +93,7 @@ export function IntroView({ step, autoplay, onContinue }: { step: IntroStep; aut
             <div className="ss-example">
               <div className="ss-example-main">
                 <TargetText text={ex.text} lang={lang} className="ss-example-text" />
-                <SpeakButton lines={[audioText(ex.text, lang)]} lang={lang} label="예문 듣기" />
+                <SpeakButton lines={[audioText(ex.text, lang)]} lang={lang} label={isKana ? '단어 듣기' : '예문 듣기'} />
               </div>
               {step.showKoPron && ex.koPron && <div className="ss-kopron">{ex.koPron}</div>}
               <div className="ss-example-tr">{ex.translation}</div>

@@ -24,6 +24,7 @@ const HIRA = /[\u3041-\u309f]/;
 const KATA = /[\u30a1-\u30fa\u30fc]/;
 const KANJI = /[\u4e00-\u9faf\u3400-\u4dbf々]/;
 const KANA_ONLY = /^[\u3041-\u309f\u30a1-\u30fa\u30fc\u30fb、。！？!?・ー〜\s]+$/;
+const HANGUL = /[\uac00-\ud7a3]/;
 const isStr = (v) => typeof v === 'string' && v.trim().length > 0;
 const norm = (s) =>
   plain(String(s))
@@ -95,6 +96,16 @@ function checkExercise(f, ctx, ex, lang, itemIds) {
   if (!EX_TYPES.has(ex.type)) return err(f, `${ctx}: unknown exercise type "${ex.type}"`);
   for (const id of ex.itemIds ?? []) if (itemIds && !itemIds.has(id)) err(f, `${ctx}: itemIds references unknown item "${id}"`);
   const ja = lang === 'ja';
+  // optional Korean instruction line above the prompt (overrides the type's default)
+  if (ex.instruction !== undefined) {
+    if (!isStr(ex.instruction)) err(f, `${ctx}: instruction must be a non-empty string`);
+    else {
+      if (!HANGUL.test(ex.instruction)) warn(f, `${ctx}: instruction should be Korean ("${ex.instruction}")`);
+      if (/\n/.test(ex.instruction)) err(f, `${ctx}: instruction must be one line`);
+      if ((ex.instruction.match(/\*\*/g) ?? []).length % 2) err(f, `${ctx}: unbalanced ** in instruction`);
+      if (ja) checkRuby(f, `${ctx}.instruction`, ex.instruction);
+    }
+  }
   switch (ex.type) {
     case 'mcq':
       if (!isStr(ex.prompt)) err(f, `${ctx}: prompt required`);
@@ -298,6 +309,14 @@ function checkKana(f, k) {
     const ctx = `lessons[${i}](${l.id})`;
     if (ids.has(l.id)) err(f, `${ctx}: duplicate id`);
     ids.add(l.id);
+    // shown as a tip card at the start of the lesson (RichText: **bold**, ruby)
+    if (l.notes !== undefined) {
+      if (!isStr(l.notes)) err(f, `${ctx}: notes must be a non-empty string`);
+      else {
+        checkRuby(f, `${ctx}.notes`, l.notes);
+        if ((l.notes.match(/\*\*/g) ?? []).length % 2) err(f, `${ctx}: unbalanced ** in notes`);
+      }
+    }
     for (const c of l.chars ?? []) {
       if (!chars.has(c)) err(f, `${ctx}: char "${c}" missing from chars[]`);
       for (const ch of c) taught.add(ch);

@@ -99,7 +99,8 @@ export function ConfirmHost() {
         <div className="stack">
           <div className="h3">{opts.title}</div>
           {opts.body && <div className="small">{opts.body}</div>}
-          <div className="row" style={{ gap: 8 }}>
+          {/* stretch: when one label wraps to two lines, both buttons keep the same height */}
+          <div className="row" style={{ gap: 8, alignItems: 'stretch' }}>
             <button type="button" className="btn ghost" style={{ flex: 1 }} onClick={() => done(false)}>
               {opts.cancel ?? '취소'}
             </button>

@@ -8,6 +8,7 @@ import type { CardState, DayKey, PersistedState, Progress } from '../types/state
 import { isDue, retrievability } from '../lib/srs';
 import { TIERS, dayXp, liveStreak, normDay, repairOpen, repairProgress } from '../lib/gamify';
 import { dayKey, nextRollover } from '../lib/dates';
+import { kanaPartCount, kanaPartRuns, kanaPartTitle, nextKanaPart } from './kana';
 
 // ---------------------------------------------------------------- path
 
@@ -108,11 +109,23 @@ export interface KanaLessonState {
   id: string;
   script: 'hiragana' | 'katakana';
   title: string;
+  /** finished (its last part, for a lesson played in parts) */
   done: boolean;
   unlocked: boolean;
+  /** parts the lesson is played in (1 = in one go) */
+  parts: number;
+  /** the part (1-based) its next session plays */
+  part: number;
+  /** some parts are finished, the lesson is not yet */
+  started: boolean;
 }
 
-export function kanaLessons(m: CourseManifest, s: PersistedState): KanaLessonState[] {
+/**
+ * Kana lessons in order with their unlock state and part progress. The part count comes from the
+ * lesson's number of new characters: `chars` (lesson id → count, e.g. from the loaded kana content)
+ * or the manifest's kanaLessons[].chars; unknown → one part.
+ */
+export function kanaLessons(m: CourseManifest, s: PersistedState, chars?: Readonly<Record<string, number>>): KanaLessonState[] {
   const unitById = new Map(units(m, 'ja').map((u) => [u.id, u]));
   let prevDone = true;
   const out: KanaLessonState[] = [];
@@ -120,14 +133,30 @@ export function kanaLessons(m: CourseManifest, s: PersistedState): KanaLessonSta
     const gate = k.unlockAfterUnit ? unitById.get(k.unlockAfterUnit) : undefined;
     const gateOk = !k.unlockAfterUnit || (gate ? unitDone(s.progress, gate) : true);
     const done = (s.progress.kana[k.id] ?? 0) > 0;
-    out.push({ id: k.id, script: k.script, title: k.title, done, unlocked: gateOk && (prevDone || done) });
+    const parts = kanaPartCount(chars?.[k.id] ?? k.chars ?? 0);
+    const started = !done && kanaPartRuns(s.progress.kana, k.id, parts).some((n) => n > 0);
+    out.push({
+      id: k.id,
+      script: k.script,
+      title: k.title,
+      done,
+      unlocked: gateOk && (prevDone || done),
+      parts,
+      part: nextKanaPart(s.progress.kana, k.id, parts),
+      started,
+    });
     prevDone = done;
   }
   return out;
 }
 
-export function nextKanaLesson(m: CourseManifest, s: PersistedState): KanaLessonState | null {
-  return kanaLessons(m, s).find((k) => k.unlocked && !k.done) ?? null;
+export function nextKanaLesson(m: CourseManifest, s: PersistedState, chars?: Readonly<Record<string, number>>): KanaLessonState | null {
+  return kanaLessons(m, s, chars).find((k) => k.unlocked && !k.done) ?? null;
+}
+
+/** Title of a kana lesson with the part its next session plays: "요음 ① (2/4)". */
+export function kanaLessonTitle(k: Pick<KanaLessonState, 'title' | 'part' | 'parts'>): string {
+  return kanaPartTitle(k.title, k.part, k.parts);
 }
 
 export function availableCheckpoints(m: CourseManifest, s: PersistedState) {
@@ -281,7 +310,7 @@ export function todayPlan(m: CourseManifest, s: PersistedState, now = Date.now()
           key: `kana:${kana.id}`,
           lang,
           kind: 'kana',
-          title: kana.title,
+          title: kanaLessonTitle(kana),
           subtitle: kanaToday ? '오늘 가나 레슨 완료 · 더 하려면 누르세요' : kana.script === 'hiragana' ? '히라가나 익히기' : '가타카나 익히기',
           href: `#/kana/${kana.id}`,
           done: kanaToday,

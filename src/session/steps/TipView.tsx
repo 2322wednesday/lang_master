@@ -1,4 +1,4 @@
-// Grammar tip card: title, explanation (**bold**, line breaks), examples with ▶.
+// Tip card: a grammar point or a kana lesson's notes — title, explanation (**bold**, ruby, line breaks), examples with ▶.
 import type { TipStep } from '../../engine/types';
 import { audioText, detectLang } from '../../engine/build';
 import { TargetText } from '../../components/ui';
@@ -25,7 +25,7 @@ export function TipView({ step, showKoPron, onContinue }: { step: TipStep; showK
       <div className="step-body">
         <div className="ss-eyebrow">
           <span className="pill purple">
-            <Icon name="book" size={15} /> 문법 포인트
+            <Icon name={step.label ? 'sparkles' : 'book'} size={15} /> {step.label ?? '문법 포인트'}
           </span>
         </div>
         <article className="card ss-tip">

@@ -10,6 +10,7 @@ import { dayKey, diffDays, kstHour } from '../lib/dates';
 import { manifest } from '../lib/content';
 import { newlyUnlocked, type AchievementDef } from '../lib/achievements';
 import { dueCounts } from './plan';
+import { kanaProgressKey } from './kana';
 import type { Outcome, Session } from './types';
 
 export interface FinishReport {
@@ -210,7 +211,8 @@ export async function finishSession(session: Session, outcomes: Outcome[], secon
       if (session.lessonId && session.unitId) store.completeLesson(session.lessonId, session.unitId, session.lang);
       break;
     case 'kana':
-      if (session.kanaLessonId) store.completeKana(session.kanaLessonId);
+      // a part of a long lesson records "<lesson>#<part>"; the lesson itself counts as done after its last part
+      if (session.kanaLessonId) store.completeKana(kanaProgressKey(session.kanaLessonId, session.kanaPart));
       break;
     case 'unitReview':
       if (session.unitId) store.completeUnitReview(session.unitId);

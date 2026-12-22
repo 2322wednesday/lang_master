@@ -7,6 +7,7 @@ import { plain } from '../../lib/ruby';
 import { TargetText } from '../../components/ui';
 import { Icon } from '../../components/Icon';
 import { AudioPair, SpeakButton } from '../audio';
+import { RichText } from '../RichText';
 
 /** Korean text as is; target-language text through TargetText (lang attribute + furigana). */
 export function TextIn({ text, lang, className }: { text: string; lang: TextLang; className?: string }) {
@@ -22,8 +23,22 @@ export function promptSize(text: string, lang: TextLang): 'ss-t-kana' | 'ss-t-wo
   return 'ss-t-sentence';
 }
 
-export function Instruction({ text }: { text?: string }) {
-  return text ? <p className="ss-instruction">{text}</p> : null;
+/** Korean instruction line above the prompt (**bold**; Japanese runs get lang="ja" and ruby when `lang` is ja). */
+export function Instruction({ text, lang = 'en' }: { text?: string; lang?: Lang }) {
+  return text ? (
+    <p className="ss-instruction">
+      <RichText text={text} lang={lang} />
+    </p>
+  ) : null;
+}
+
+/** Korean prompt (meaning, sentence to translate, question): **bold** and Japanese with ruby render as such. */
+export function KoPrompt({ text, lang, className = 'ss-ko-prompt' }: { text: string; lang: Lang; className?: string }) {
+  return (
+    <p className={className}>
+      <RichText text={text} lang={lang} />
+    </p>
+  );
 }
 
 /** Big target-language prompt with ▶ / 🐢. */

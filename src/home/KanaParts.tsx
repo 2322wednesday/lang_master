@@ -2,7 +2,8 @@
 import { useMemo } from 'react';
 import type { KanaChar, KanaContent, KanaGroup } from '../types/content';
 import type { CardState } from '../types/state';
-import type { KanaLessonState } from '../engine/plan';
+import { kanaLessonParts } from '../engine/build';
+import { kanaLessonTitle, type KanaLessonState } from '../engine/plan';
 import { strength } from '../lib/srs';
 import { KANA_PREFIX } from '../lib/items';
 import { AudioButton, STRENGTH_LABEL, StrengthDot } from '../components/common';
@@ -195,20 +196,27 @@ export function KanaLessonList({
   gateNote: (lessonId: string) => string;
 }) {
   const nextId = lessons.find((l) => l.unlocked && !l.done)?.id;
-  const charsOf = (id: string) => content.lessons.find((l) => l.id === id)?.chars ?? [];
+  // the characters of the part an unfinished lesson plays next (all of them for a lesson played in one go)
+  const charsOf = (l: KanaLessonState): string[] => {
+    const all = content.lessons.find((x) => x.id === l.id)?.chars ?? [];
+    if (l.done || l.parts <= 1 || !all.length) return all;
+    return kanaLessonParts(content, l.id)[l.part - 1]?.map((c) => c.char) ?? all;
+  };
   return (
     <ol className="ls-list" aria-label="가나 레슨">
       {lessons.map((l, i) => {
         const open = l.done || l.unlocked;
-        const chars = charsOf(l.id);
+        const chars = charsOf(l);
         const state = l.done ? 'done' : l.id === nextId ? 'next' : l.unlocked ? 'open' : 'locked';
+        // a long lesson is played in parts: an open one shows the part its next session plays ("(2/4)")
+        const title = open && !l.done ? kanaLessonTitle(l) : l.title;
         return (
           <li key={l.id}>
             <LessonRow
               href={open ? `#/kana/${l.id}` : null}
               className={state}
               no={l.done ? <Icon name="check" size={18} /> : !open ? <Icon name="lock" size={16} /> : i + 1}
-              title={<MixedText text={l.title} />}
+              title={<MixedText text={title} />}
               sub={
                 !open ? (
                   gateNote(l.id)
@@ -222,7 +230,7 @@ export function KanaLessonList({
                 l.done ? (
                   <span className="ls-state">다시 하기</span>
                 ) : state === 'next' ? (
-                  <span className="ls-go">시작</span>
+                  <span className="ls-go">{l.started ? '이어서' : '시작'}</span>
                 ) : !open ? (
                   <span className="ls-state">잠김</span>
                 ) : (

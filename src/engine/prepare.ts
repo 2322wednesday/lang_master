@@ -20,6 +20,7 @@ import {
   buildSpeaking,
   buildUnitReview,
   isKanaWordKey,
+  kanaLessonParts,
   kanaWordStepFor,
   practiceKeyOf,
   practiceStep,
@@ -29,6 +30,7 @@ import {
   type ReviewEntry,
 } from './build';
 import { dueCounts, dueQueue, leechIds } from './plan';
+import { nextKanaPart } from './kana';
 import type { Session, Step } from './types';
 
 export type ReviewMode = 'all' | 'en' | 'ja' | 'mistakes' | 'kana' | 'listening' | 'speaking' | 'leeches';
@@ -65,8 +67,11 @@ export async function prepareUnitReview(unitId: string): Promise<Session> {
   return buildUnitReview(unit, { ...ctxFor(unit.lang, unit), pool: await previousUnitItems(unit) });
 }
 
+/** A kana lesson — a long one in parts: the next part to play comes from progress.kana (engine/kana.ts). */
 export async function prepareKana(lessonId: string): Promise<Session> {
-  return buildKanaLesson(await loadKana(), lessonId);
+  const kana = await loadKana();
+  const parts = kanaLessonParts(kana, lessonId).length;
+  return buildKanaLesson(kana, lessonId, nextKanaPart(useStore.getState().progress.kana, lessonId, parts));
 }
 
 export async function prepareCheckpoint(id: string): Promise<Session> {

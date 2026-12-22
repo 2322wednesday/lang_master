@@ -1,0 +1,578 @@
+/* 치즈냥이 UI (src/petui): the pet card on 오늘 and on the result screen (.pt-*), the small pet in the session
+   top bar (.sp), the 나 profile card (.mp-*), the naming field and sheet (.pn-*), the settings and onboarding
+   bits. Colours: the Christmas skin sets the --pet-* tokens (skin-christmas.css, with its .xm-snowcap /
+   .xm-pet-stage decorations); the default skin falls back to the --pt-* tokens below. In a session only the
+   pet's own short reaction moves (pet.css), and nothing moves at all under reduced motion.
+   PixelPet's stylesheet (pet.css) may load after this one: overrides of .pixel-pet need more specificity. */
+
+:root {
+  /* the box the cat sits in: lighter than the card in dark mode, so the dark outline still reads */
+  --pt-stage-bg: linear-gradient(180deg, #fff7e8 0%, #ffebcf 100%);
+  --pt-bubble-bg: #fffaf2;
+  --pt-bubble-line: #f0dcc0;
+  --pt-xp-ink: #8f4a00; /* 6.9:1 on white */
+  --pt-silhouette: #c3cad4;
+  --pt-now-line: #f5c57a;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --pt-stage-bg: radial-gradient(120% 100% at 50% 100%, #46506a 0%, #2f3747 78%);
+    --pt-bubble-bg: #232a36;
+    --pt-bubble-line: #3a4352;
+    --pt-xp-ink: #ffc56e;
+    --pt-silhouette: #4b5465;
+    --pt-now-line: #8a6630;
+  }
+}
+:root[data-theme='dark'] {
+  --pt-stage-bg: radial-gradient(120% 100% at 50% 100%, #46506a 0%, #2f3747 78%);
+  --pt-bubble-bg: #232a36;
+  --pt-bubble-line: #3a4352;
+  --pt-xp-ink: #ffc56e;
+  --pt-silhouette: #4b5465;
+  --pt-now-line: #8a6630;
+}
+
+/* ---------------------------------------------------------------- the pet + its stage */
+.pt-figure {
+  position: relative;
+  display: inline-block;
+  flex: none;
+  line-height: 0;
+}
+.pt-figure > .pixel-pet {
+  display: block;
+}
+/* "z z" by the head while sleepy (오늘 only: never in a lesson) */
+.pt-zz {
+  position: absolute;
+  display: flex;
+  align-items: flex-end;
+  gap: 1px;
+  line-height: 1;
+  font-weight: 850;
+  font-style: normal;
+  color: var(--pet-sub-ink, var(--ink-2));
+  pointer-events: none;
+}
+.pt-zz i {
+  font-style: normal;
+  font-size: 15px;
+  animation: pt-zz 3.2s ease-in-out infinite;
+}
+.pt-zz i + i {
+  font-size: 11px;
+  margin-bottom: 9px;
+  animation-delay: 0.6s;
+}
+@keyframes pt-zz {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: translateY(0);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-3px);
+  }
+}
+
+.pt-stage {
+  position: relative;
+  flex: none;
+  display: grid;
+  place-items: end center;
+  width: 112px;
+  height: 112px;
+  margin: 0;
+  padding: 0 0 4px;
+  border: 0;
+  border-radius: 22px;
+  background: var(--pet-stage-bg, var(--pt-stage-bg));
+  color: inherit;
+  font: inherit;
+}
+button.pt-stage {
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-user-select: none;
+  user-select: none;
+}
+button.pt-stage:focus-visible {
+  outline: 3px solid var(--en);
+  outline-offset: 2px;
+}
+
+/* ---------------------------------------------------------------- pet card (오늘 · 결과) */
+.pt-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+.pt-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+.pt-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 2px;
+}
+.pt-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 8px;
+  row-gap: 0;
+}
+/* The whole name (up to 8 characters, emoji too) is always shown: it wraps on a narrow screen, never "…".
+   A name is one word, so it may break between syllables (not keep-all) into even lines ("가나다라 / 마바사아",
+   not "가나다라마바사 / 아"). */
+.pt-name {
+  max-width: 100%;
+  word-break: normal;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+  font-size: 19px;
+  font-weight: 850;
+  line-height: 1.3;
+  color: var(--pet-name-ink, var(--ink));
+}
+.pt-meta {
+  font-size: 13.5px;
+  font-weight: 750;
+  color: var(--pet-sub-ink, var(--ink-2));
+  white-space: nowrap;
+}
+/* speech bubble: its tail points at the cat; it grows downward, so nothing else moves when the line changes */
+.pt-bubble {
+  position: relative;
+  margin: 0;
+  padding: 8px 11px;
+  border: 1px solid var(--pet-bubble-line, var(--pt-bubble-line));
+  border-radius: 14px;
+  background: var(--pet-bubble-bg, var(--pt-bubble-bg));
+  color: var(--pet-bubble-ink, var(--ink));
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+.pt-bubble::before {
+  content: '';
+  position: absolute;
+  left: -6px;
+  top: 13px;
+  width: 10px;
+  height: 10px;
+  background: inherit;
+  border-left: 1px solid var(--pet-bubble-line, var(--pt-bubble-line));
+  border-bottom: 1px solid var(--pet-bubble-line, var(--pt-bubble-line));
+  border-bottom-left-radius: 3px;
+  transform: rotate(45deg);
+}
+
+/* growth bar + its line */
+.pt-grow {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.pt-bar.progress > i {
+  background-color: var(--pet-bar-fill, var(--xp));
+  transition: width 0.9s cubic-bezier(0.3, 0.7, 0.3, 1);
+}
+.pt-grow-text {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 650;
+  color: var(--pet-sub-ink, var(--ink-2));
+  font-variant-numeric: tabular-nums;
+}
+
+/* result screen: a little space from the stats above */
+.rp-card {
+  margin-top: 4px;
+}
+
+/* ---------------------------------------------------------------- session top bar (SessionPet) */
+.sp {
+  position: relative;
+  flex: none;
+  display: inline-block;
+  /* 48 px tall but takes 40 px of the bar's height (the sprite leaves its upper part empty) */
+  margin: -4px -4px -4px -2px;
+  line-height: 0;
+}
+.sp > .pixel-pet {
+  display: block;
+}
+/* "+N XP": pops up beside the cat, then rises as it fades (a fresh element per answer). It sits over the
+   n/m counter, not over the cat (centred on the sprite it hid the happy face for the whole hop): centred on
+   the counter's line (the row centres both), opaque, and still while fully shown, so no half-covered digits
+   peek out; the counter shows again as the note fades. */
+.sp-xp {
+  position: absolute;
+  /* right edge just past the counter's box (row gap 10px, .sp margin −2px), so "12/21" is covered too */
+  right: calc(100% + 2px);
+  top: calc(50% - 10px);
+  z-index: 1;
+  padding: 2px 6px;
+  border: 1px solid color-mix(in srgb, var(--xp) 55%, var(--line));
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--pet-xp-ink, var(--pt-xp-ink));
+  font-size: 11px;
+  font-weight: 850;
+  line-height: 1.2;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  animation: sp-xp 1s ease-out both;
+}
+@keyframes sp-xp {
+  0% {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  18% {
+    opacity: 1;
+    transform: none;
+  }
+  72% {
+    opacity: 1;
+    transform: none;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+}
+
+/* ---------------------------------------------------------------- 나: pet profile */
+.mp-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.mp-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.pt-stage.mp-stage {
+  width: 136px;
+  height: 140px;
+  padding-bottom: 4px;
+  border-radius: 24px;
+}
+.mp-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+.mp-name-row {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  max-width: 100%;
+  margin: -6px -10px -4px 0;
+}
+/* The heading shows the whole name the learner chose (up to 8 characters, emoji too): it wraps onto a
+   second, balanced line ("가나다라 / 마바사아": a name may break between syllables, unlike .me-page's
+   keep-all) instead of being cut to "가나다라마…", and the type steps down a little on small phones (22 px
+   from 393 px wide; 8 Hangul fit in two lines at 375–430 px, three at 320 px). */
+.mp-name {
+  margin: 0;
+  min-width: 0;
+  word-break: normal;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+  font-size: clamp(18px, 5.6vw, 22px);
+  font-weight: 850;
+  line-height: 1.3;
+  color: var(--pet-name-ink, var(--ink));
+}
+.mp-rename {
+  flex: none;
+  color: var(--ink-3);
+}
+.mp-meta {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 750;
+  color: var(--pet-sub-ink, var(--ink-2));
+}
+.mp-desc {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+.mp-days {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 6px 0 0;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: var(--surface);
+  font-size: 13.5px;
+  font-weight: 750;
+  color: var(--ink-2);
+}
+.mp-days svg {
+  flex: none;
+}
+/* growth line 알 → 아기 → 어린이 → 청소년 */
+.mp-line {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.mp-step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  padding: 6px 2px 8px;
+  border-radius: 14px;
+  text-align: center;
+}
+.mp-step + .mp-step::before {
+  content: '';
+  position: absolute;
+  left: -6px;
+  top: 27px;
+  width: 6px;
+  height: 6px;
+  border-top: 2px solid var(--line-2);
+  border-right: 2px solid var(--line-2);
+  transform: translateX(-1px) rotate(45deg);
+}
+.mp-step.now {
+  background: var(--surface);
+  box-shadow: inset 0 0 0 2px var(--pt-now-line);
+}
+.mp-step-pic {
+  display: grid;
+  place-items: end center;
+  width: 48px;
+  height: 48px;
+  line-height: 0;
+}
+.mp-step.off .mp-step-pic {
+  color: var(--pt-silhouette);
+}
+.mp-step-name {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--ink);
+}
+.mp-step.off .mp-step-name {
+  color: var(--ink-2);
+}
+.mp-step-req {
+  font-size: 12px;
+  font-weight: 650;
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+.mp-step.now .mp-step-req {
+  color: var(--ink-2);
+}
+.pt-silhouette {
+  display: block;
+  overflow: visible;
+}
+
+/* ---------------------------------------------------------------- naming (field + sheet) */
+.pn-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+  text-align: left;
+}
+.pn-label-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+.pn-label {
+  font-size: 14px;
+  font-weight: 750;
+  color: var(--ink-2);
+}
+.pn-count {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+.pn-count.over {
+  color: var(--bad-ink);
+}
+/* 17 px: iOS Safari zooms into inputs under 16 px */
+.input.pn-input {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.input.pn-input[aria-invalid='true'] {
+  border-color: var(--bad);
+}
+.pn-error {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 650;
+  color: var(--bad-ink);
+}
+.pn-sheet {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+  word-break: keep-all;
+}
+.pn-sheet-pet {
+  display: grid;
+  place-items: end center;
+  width: 112px;
+  height: 108px;
+  padding-bottom: 4px;
+  border-radius: 22px;
+  background: var(--pet-stage-bg, var(--pt-stage-bg));
+}
+.pn-sheet-title {
+  margin: 4px 0 0;
+  font-size: 20px;
+  font-weight: 850;
+  line-height: 1.3;
+}
+.pn-sheet-title:focus {
+  outline: none;
+}
+.pn-sheet-sub {
+  margin: 0 0 4px;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+.pn-sheet .btn {
+  margin-top: 6px;
+}
+
+/* ---------------------------------------------------------------- settings */
+.pt-set {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+}
+.pt-set-pet {
+  flex: none;
+  display: grid;
+  place-items: end center;
+  width: 72px;
+  height: 72px;
+  padding-bottom: 2px;
+  border-radius: 18px;
+  background: var(--pet-stage-bg, var(--pt-stage-bg));
+  line-height: 0;
+}
+.textarea.pt-profile {
+  min-height: 92px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--ink);
+}
+.textarea.pt-profile::placeholder {
+  color: var(--ink-3);
+}
+.pt-profile-count {
+  align-self: flex-end;
+  margin-top: -6px;
+  font-size: 12.5px;
+  font-weight: 650;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------------------------------------------------------------- onboarding: the egg */
+.ob-pet {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.pt-stage.ob-pet-stage {
+  width: 160px;
+  height: 152px;
+  padding-bottom: 6px;
+  border-radius: 28px;
+}
+.ob-pet-caption {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 650;
+  color: var(--ink-2);
+}
+.ob-xmas-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: var(--surface);
+  font-size: 13.5px;
+  font-weight: 650;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+.ob-xmas-note svg {
+  flex: none;
+  margin-top: 1px;
+  color: var(--en-ink);
+}
+
+/* ---------------------------------------------------------------- reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .pt-zz i {
+    animation: none;
+    opacity: 0.8;
+  }
+  .pt-bar.progress > i {
+    transition: none;
+  }
+  /* the XP note still appears (it tells something), it just fades without moving. !important: global.css
+     turns every animation off here with !important, which left the note at opacity 0 (never seen). */
+  .sp-xp {
+    animation: sp-xp-still 1.2s ease-out both !important;
+  }
+  @keyframes sp-xp-still {
+    0%,
+    70% {
+      opacity: 1;
+      transform: none;
+    }
+    100% {
+      opacity: 0;
+      transform: none;
+    }
+  }
+}

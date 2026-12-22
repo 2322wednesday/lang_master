@@ -95,6 +95,31 @@ describe('labels and answers', () => {
     expect(answerSpeech(listen)?.auto).toBe(false);
     expect(answerSpeech(build)).toEqual({ text: '水をください。', lang: 'ja', auto: true });
   });
+
+  it('never plays っ, ッ or ー on their own (they make no sound)', () => {
+    const read = (char: string, answerAudio?: string): ChoiceStep => ({
+      ...base,
+      kind: 'choice',
+      mode: 'kana-read',
+      key: `gen:kana-read:kana-${char}`,
+      prompt: char,
+      promptLang: 'ja',
+      answerAudio,
+      choices: [
+        { text: '한 박자 쉼', lang: 'ko' },
+        { text: '츠', lang: 'ko' },
+      ],
+      answer: 0,
+    });
+    for (const c of ['っ', 'ッ', 'ー']) {
+      expect(answerSpeech(read(c))).toBeNull();
+      expect(answerSpeech(read(c, c))).toBeNull();
+    }
+    expect(answerSpeech(read('つ', 'つ'))).toEqual({ text: 'つ', lang: 'ja', auto: true });
+    expect(answerSpeech(read('つ'))).toEqual({ text: 'つ', lang: 'ja', auto: false });
+    // a word with っ still has its sound
+    expect(answerSpeech(read('きって', 'きって'))?.text).toBe('きって');
+  });
 });
 
 describe('typing helpers', () => {

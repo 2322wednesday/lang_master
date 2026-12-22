@@ -1,5 +1,8 @@
 // Tiny synthesized sound effects (no audio files): correct / wrong / complete / tap.
+// In the "크리스마스 에디션" skin (<html data-skin="christmas">, set by applySkin) correct() and complete()
+// ring small bells instead (lib/sound-christmas.ts); wrong() and tap() never change.
 import { useStore } from '../state/store';
+import { christmasSounds } from './sound-christmas';
 
 let ctx: AudioContext | null = null;
 
@@ -43,9 +46,23 @@ function enabled() {
   return useStore.getState().settings.sound;
 }
 
+/** The Christmas skin is on (data-skin is the single switch: no store read needed). */
+function festive(): boolean {
+  return typeof document !== 'undefined' && document.documentElement.dataset.skin === 'christmas';
+}
+
 export const sfx = {
-  correct() {
+  /**
+   * Right answer. Bells in the Christmas skin; `plain: true` keeps the short default chime for sounds that
+   * can follow each other quickly (deck triage checks), where ~0.5 s bells would overlap.
+   */
+  correct(opts?: { plain?: boolean }) {
     if (!enabled()) return;
+    const c = !opts?.plain && festive() ? ac() : null;
+    if (c) {
+      christmasSounds.correct(c);
+      return;
+    }
     tone(880, 0, 0.12, 'sine');
     tone(1318.5, 0.09, 0.22, 'sine');
   },
@@ -56,6 +73,11 @@ export const sfx = {
   },
   complete() {
     if (!enabled()) return;
+    const c = festive() ? ac() : null;
+    if (c) {
+      christmasSounds.complete(c);
+      return;
+    }
     [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => tone(f, i * 0.1, 0.3, 'sine', 0.16));
   },
   tap() {

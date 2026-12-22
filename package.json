@@ -6,6 +6,7 @@
   "description": "Lang Master — personal daily English + Japanese study PWA",
   "scripts": {
     "dev": "vite",
+    "prebuild": "node scripts/build-manifest.mjs",
     "build": "tsc --noEmit -p . && vite build",
     "preview": "vite preview",
     "test": "vitest run",

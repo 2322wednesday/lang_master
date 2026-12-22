@@ -20,6 +20,7 @@ import { sample, shuffle } from '../lib/id';
 import { kanaItem } from '../lib/items';
 import { stageFormat } from '../lib/srs';
 import { joinChunks } from './grade';
+import { kanaPartTitle, silentKana, soundsSame, splitKanaParts } from './kana';
 import type {
   BuildStep,
   Choice,
@@ -143,6 +144,52 @@ export function blankOut(exampleText: string, item: Item): { sentence: string; a
 
 // ---------------------------------------------------------------- distractors
 
+const sensesCache = new WeakMap<Item, string[]>();
+
+/**
+ * Korean senses of a meaning, to spot near-synonyms: "(규정을) 준수하다, (요청에) 응하다" → 준수하다 · 응하다.
+ * Senses are split at , ; / (not inside brackets or numbers like 1,000); a leading qualifier in
+ * brackets is dropped, a trailing one kept ("안녕하세요(아침 인사)"); one-letter senses are ignored.
+ */
+export function meaningSenses(meaning: string): string[] {
+  return meaning
+    .replace(/[（(][^）)]*[）)]/g, (m) => m.replace(/[,，、;；/]/g, '·'))
+    .replace(/(\d),(?=\d)/g, '$1')
+    .split(/[,，、;；/]/)
+    .map((s) =>
+      s
+        .trim()
+        .replace(/^(?:[（(][^）)]*[）)]\s*|[~〜～]\s*)+/, '')
+        .replace(/[\s~〜～.…!?'"“”‘’]/g, ''),
+    )
+    .filter((s) => [...s].length >= 2);
+}
+
+function sensesOf(item: Item): string[] {
+  let s = sensesCache.get(item);
+  if (!s) {
+    s = meaningSenses(item.meaning ?? '');
+    sensesCache.set(item, s);
+  }
+  return s;
+}
+
+/**
+ * Never each other's distractors: one could be a second right answer. Confusables either way
+ * (comply with / abide by) and near-synonyms whose Korean meanings share a sense (allocate / allot:
+ * 배분하다; move up / expedite: 앞당기다).
+ */
+export function conflicting(a: Item, b: Item): boolean {
+  if (a.confusables?.includes(b.id) || b.confusables?.includes(a.id)) return true;
+  const sb = sensesOf(b);
+  return sb.length > 0 && sensesOf(a).some((x) => sb.includes(x));
+}
+
+/** JA listening: a candidate that sounds like the item would be a second right answer. */
+function sameSoundAs(item: Item): ((c: Item) => boolean) | undefined {
+  return item.lang === 'ja' ? (c) => soundsSame(item, c) : undefined;
+}
+
 /** Same kind / part of speech / similar length first, with some randomness. */
 function ranked(target: Item, cands: Item[]): Item[] {
   const len = plain(target.text).length;
@@ -164,11 +211,21 @@ export interface Opt {
   itemId?: string;
 }
 
-/** Up to n values of `field` from other pool items (with their item ids), unique and different from the target's. */
-export function distractorItems(target: Item, pool: Item[], n: number, field: (i: Item) => string | undefined): Opt[] {
+/**
+ * Up to n values of `field` from other pool items (with their item ids), unique and different from the
+ * target's. Confusables and near-synonyms of the target are never used (conflicting), nor candidates
+ * `exclude` rejects (e.g. ones that sound the same in a listening question).
+ */
+export function distractorItems(
+  target: Item,
+  pool: Item[],
+  n: number,
+  field: (i: Item) => string | undefined,
+  exclude?: (cand: Item) => boolean,
+): Opt[] {
   const seen = new Set<string>([normKey(field(target) ?? '')]);
   const out: Opt[] = [];
-  const cands = pool.filter((p) => p.id !== target.id && p.lang === target.lang);
+  const cands = pool.filter((p) => p.id !== target.id && p.lang === target.lang && !conflicting(target, p) && !exclude?.(p));
   for (const c of ranked(target, cands)) {
     const v = field(c);
     if (!v) continue;
@@ -181,8 +238,8 @@ export function distractorItems(target: Item, pool: Item[], n: number, field: (i
   return out;
 }
 
-export function distractors(target: Item, pool: Item[], n: number, field: (i: Item) => string | undefined): string[] {
-  return distractorItems(target, pool, n, field).map((o) => o.value);
+export function distractors(target: Item, pool: Item[], n: number, field: (i: Item) => string | undefined, exclude?: (cand: Item) => boolean): string[] {
+  return distractorItems(target, pool, n, field, exclude).map((o) => o.value);
 }
 
 function choiceSet(answer: Opt | string, others: (Opt | string)[], lang: TextLang): { choices: Choice[]; answer: number } {
@@ -255,9 +312,9 @@ export function reverseStep(item: Item, pool: Item[]): ChoiceStep | null {
   };
 }
 
-/** Audio only → which word was it? */
+/** Audio only → which word was it? (never next to a word that sounds the same) */
 export function listenStep(item: Item, pool: Item[]): ChoiceStep | null {
-  const others = distractorItems(item, pool, 3, (i) => i.text);
+  const others = distractorItems(item, pool, 3, (i) => i.text, sameSoundAs(item));
   if (!others.length) return null;
   const { choices, answer } = choiceSet({ value: item.text, itemId: item.id }, others, item.lang);
   return {
@@ -444,7 +501,8 @@ export function speakStep(item: Item, ctx: BuildCtx, mode?: SpeakStep['mode']): 
 
 /** Audio only → Korean meaning (말해보카/Duolingo "듣고 뜻 고르기"); the text appears after answering. */
 export function listenMeaningStep(item: Item, pool: Item[]): ChoiceStep | null {
-  const others = distractorItems(item, pool, 3, (i) => i.meaning);
+  // a homophone's meaning would be right too
+  const others = distractorItems(item, pool, 3, (i) => i.meaning, sameSoundAs(item));
   if (!others.length) return null;
   const { choices, answer } = choiceSet({ value: item.meaning, itemId: item.id }, others, 'ko');
   return {
@@ -523,12 +581,16 @@ export function kanaSpellStep(
 export function matchStep(items: Item[], key: string): MatchStep | null {
   const seenL = new Set<string>();
   const seenR = new Set<string>();
+  const picked: Item[] = [];
   const pairs: MatchStep['pairs'] = [];
   for (const it of items) {
     const right = it.kind === 'kana' ? (it.koPron ?? it.romaji ?? '') : it.meaning;
     const l = normKey(it.text);
     const r = normKey(right);
     if (!l || !r || seenL.has(l) || seenR.has(r)) continue;
+    // near-synonyms side by side would make the pairing ambiguous
+    if (picked.some((p) => conflicting(p, it))) continue;
+    picked.push(it);
     seenL.add(l);
     seenR.add(r);
     pairs.push({ id: it.id, left: it.text, leftLang: it.lang, right, rightLang: 'ko' });
@@ -563,19 +625,24 @@ export function kanaReadStep(c: KanaChar, all: KanaChar[]): ChoiceStep | null {
     instruction: '어떻게 읽을까요?',
     prompt: c.char,
     promptLang: 'ja',
-    answerAudio: c.char,
+    // っ / ー make no sound on their own: nothing to play
+    answerAudio: silentKana(c.char) ? undefined : c.char,
     choices,
     answer,
     explanation: `${c.char} = ${c.koPron}${c.mnemonic ? ` — ${c.mnemonic}` : ''}`,
   };
 }
 
-/** Sound → kana. */
+/**
+ * Sound → kana. None for kana that make no sound on their own (っ, ッ, ー); the choices never hold a
+ * character that sounds the same as the answer (お/を, じ/ぢ, ず/づ, えい/ええ, おう/おお, ヘ/へ …) or a silent one.
+ */
 export function kanaListenStep(c: KanaChar, all: KanaChar[]): ChoiceStep | null {
+  if (silentKana(c.char)) return null;
   const item = kanaItem(c);
   const conf = all.filter((x) => c.confusables?.includes(x.char));
   const same = all.filter((x) => x.script === c.script);
-  const others = distractors(item, kanaPool([...conf, ...same]), 3, (i) => i.text);
+  const others = distractors(item, kanaPool([...conf, ...same]), 3, (i) => i.text, (x) => silentKana(x.text) || soundsSame(item, x));
   if (!others.length) return null;
   const { choices, answer } = choiceSet(c.char, others, 'ja');
   return {
@@ -630,9 +697,9 @@ export function kanaWordReadStep(w: Item, words: Item[]): ChoiceStep | null {
   };
 }
 
-/** Heard kana-lesson word → which word it was. */
+/** Heard kana-lesson word → which word it was (never next to a word that sounds the same). */
 export function kanaWordListenStep(w: Item, words: Item[]): ChoiceStep | null {
-  const others = distractors(w, words, 3, (i) => i.text);
+  const others = distractors(w, words, 3, (i) => i.text, (x) => soundsSame(w, x));
   if (!others.length) return null;
   const { choices, answer } = choiceSet(w.text, others, 'ja');
   return {
@@ -653,7 +720,7 @@ export function kanaWordListenStep(w: Item, words: Item[]): ChoiceStep | null {
 }
 
 /** A kana lesson's own characters and the same-script characters taught before it. */
-function kanaLessonChars(kana: KanaContent, lesson: KanaLesson): { chars: KanaChar[]; earlier: KanaChar[] } {
+export function kanaLessonChars(kana: KanaContent, lesson: KanaLesson): { chars: KanaChar[]; earlier: KanaChar[] } {
   const idx = kana.lessons.indexOf(lesson);
   const find = (ch: string) => kana.chars.find((k) => k.char === ch && k.script === lesson.script) ?? kana.chars.find((k) => k.char === ch);
   const chars = lesson.chars.map(find).filter((c): c is KanaChar => !!c);
@@ -695,9 +762,14 @@ function shuffled(choices: string[], answer: number): { choices: Choice[]; answe
   return { choices: order.map((i) => ({ text: choices[i], lang: detectLang(choices[i]) })), answer: order.indexOf(answer) };
 }
 
-/** Authored exercise → Step (choices shuffled). `mode` overrides the default for mcq (e.g. story questions). */
+/**
+ * Authored exercise → Step (choices shuffled). `mode` overrides the default for mcq (e.g. story
+ * questions). The instruction line is the exercise's own Korean `instruction`, else the caller's (a
+ * checkpoint section's), else a default for the type.
+ */
 export function fromExercise(ex: Exercise, lang: Lang, opts: { mode?: ChoiceMode; section?: string; passage?: string; instruction?: string } = {}): Step {
   const base = { key: `auth:${ex.id}`, lang, itemIds: ex.itemIds ?? [], section: opts.section };
+  const own = ex.instruction?.trim() || opts.instruction;
   switch (ex.type) {
     case 'mcq': {
       const { choices, answer } = shuffled(ex.choices, ex.answer);
@@ -706,7 +778,7 @@ export function fromExercise(ex: Exercise, lang: Lang, opts: { mode?: ChoiceMode
         kind: 'choice',
         ...base,
         mode: ex.promptAudio ? 'listen' : (opts.mode ?? 'test'),
-        instruction: opts.instruction ?? (ex.promptAudio ? '듣고 답하세요' : pl === 'ko' ? '' : '알맞은 답을 고르세요'),
+        instruction: own ?? (ex.promptAudio ? '듣고 답하세요' : pl === 'ko' ? '' : '알맞은 답을 고르세요'),
         prompt: ex.prompt,
         promptLang: pl,
         passage: opts.passage,
@@ -723,7 +795,7 @@ export function fromExercise(ex: Exercise, lang: Lang, opts: { mode?: ChoiceMode
         kind: 'choice',
         ...base,
         mode: 'fill',
-        instruction: opts.instruction ?? '빈칸에 알맞은 말을 고르세요',
+        instruction: own ?? '빈칸에 알맞은 말을 고르세요',
         sentence: ex.sentence,
         translation: ex.translation,
         passage: opts.passage,
@@ -739,7 +811,7 @@ export function fromExercise(ex: Exercise, lang: Lang, opts: { mode?: ChoiceMode
         kind: 'choice',
         ...base,
         mode: 'respond',
-        instruction: opts.instruction ?? '가장 알맞은 대답을 고르세요',
+        instruction: own ?? '가장 알맞은 대답을 고르세요',
         situation: ex.situation,
         prompt: ex.line,
         promptLang: lang,
@@ -755,7 +827,7 @@ export function fromExercise(ex: Exercise, lang: Lang, opts: { mode?: ChoiceMode
         kind: 'choice',
         ...base,
         mode: 'fix',
-        instruction: opts.instruction ?? '',
+        instruction: own ?? '',
         prompt: ex.prompt,
         promptLang: detectLang(ex.prompt),
         quote: ex.wrong,
@@ -772,7 +844,7 @@ export function fromExercise(ex: Exercise, lang: Lang, opts: { mode?: ChoiceMode
         kind: 'choice',
         ...base,
         mode: 'test',
-        instruction: opts.instruction ?? '★에 들어갈 것을 고르세요',
+        instruction: own ?? '★에 들어갈 것을 고르세요',
         prompt: `${ex.before} ${blanks.join(' ')} ${ex.after}`,
         promptLang: lang,
         translation: ex.translation,
@@ -788,7 +860,7 @@ export function fromExercise(ex: Exercise, lang: Lang, opts: { mode?: ChoiceMode
         kind: 'choice',
         ...base,
         mode: 'listen',
-        instruction: opts.instruction ?? '듣고 답하세요',
+        instruction: own ?? '듣고 답하세요',
         prompt: ex.question,
         promptLang: detectLang(ex.question),
         audio: ex.audio.map((a) => audioText(a, lang)),
@@ -802,7 +874,7 @@ export function fromExercise(ex: Exercise, lang: Lang, opts: { mode?: ChoiceMode
       return {
         kind: 'build',
         ...base,
-        instruction: opts.instruction ?? '문장을 완성하세요',
+        instruction: own ?? '문장을 완성하세요',
         prompt: ex.prompt,
         promptLang: detectLang(ex.prompt),
         bank: shuffle([...ex.answer, ...ex.distractors]),
@@ -1017,25 +1089,73 @@ export function buildUnitReview(unit: UnitContent, ctx: BuildCtx): Session {
 
 // ---------------------------------------------------------------- kana
 
-export function buildKanaLesson(kana: KanaContent, lessonId: string): Session {
+/** The kana lesson's new characters in the parts it is played in (one part unless it is long — engine/kana.ts). */
+export function kanaLessonParts(kana: KanaContent, lessonId: string): KanaChar[][] {
   const lesson = kana.lessons.find((l) => l.id === lessonId);
   if (!lesson) throw new Error(`kana lesson not found: ${lessonId}`);
-  const { chars, earlier } = kanaLessonChars(kana, lesson);
+  return splitKanaParts(kanaLessonChars(kana, lesson).chars);
+}
+
+/** The lesson's notes (KanaLesson.notes) as a tip card before the first character. */
+function kanaNotesTip(lesson: KanaLesson): TipStep | null {
+  const text = lesson.notes?.trim();
+  if (!text) return null;
+  return { ...tipStep({ id: `${lesson.id}-notes`, title: lesson.title, explanation: text, examples: [] }, 'ja'), label: '알아 두기' };
+}
+
+/**
+ * Intro card item of a kana character. っ / ー make no sound alone, so their card carries a practice
+ * word that uses them (played on demand) instead of the character's own audio.
+ */
+function kanaIntroItem(c: KanaChar, words: readonly Item[]): Item {
+  const item = kanaItem(c);
+  if (!silentKana(c.char)) return item;
+  const w = words.find((x) => plain(x.text).includes(c.char));
+  return w ? { ...item, examples: [{ text: w.text, translation: w.meaning, koPron: w.koPron }] } : item;
+}
+
+/** Practice words spelled only with these kana (small ゃ/ァ… count with the kana before them). */
+function wordsWithin(words: readonly Item[], known: ReadonlySet<string>): Item[] {
+  return words.filter((w) => morae(plain(w.text)).every((m) => known.has(m)));
+}
+
+/**
+ * A kana lesson, or one part of a long one (`part`, 1-based — see kanaLessonParts): the lesson's notes,
+ * then per new character an intro card and a reading question, the characters by ear (not っ/ー),
+ * a match, practice words (in an early part only the words spelled with kana taught so far) and two
+ * characters from before. The session title carries the part ("… (2/4)").
+ */
+export function buildKanaLesson(kana: KanaContent, lessonId: string, part = 1): Session {
+  const lesson = kana.lessons.find((l) => l.id === lessonId);
+  if (!lesson) throw new Error(`kana lesson not found: ${lessonId}`);
+  const { chars: lessonChars, earlier: before } = kanaLessonChars(kana, lesson);
+  const parts = splitKanaParts(lessonChars);
+  const count = parts.length;
+  const index = Math.min(count, Math.max(1, Math.floor(part) || 1));
+  const chars = parts[index - 1];
+  // earlier parts of this lesson count as taught before
+  const earlier = [...before, ...parts.slice(0, index - 1).flat()];
   const known = [...earlier, ...chars];
+  const pick = known.length >= 4 ? known : kana.chars;
+  const allWords = kanaLessonWords(lesson);
   const steps: Step[] = [];
+  const tip = kanaNotesTip(lesson);
+  if (tip) steps.push(tip);
   for (const c of chars) {
-    steps.push(introStep(kanaItem(c), true));
-    const r = kanaReadStep(c, known.length >= 4 ? known : kana.chars);
+    steps.push(introStep(kanaIntroItem(c, allWords), true));
+    const r = kanaReadStep(c, pick);
     if (r) steps.push(r);
   }
   for (const c of shuffle(chars)) {
-    const s = kanaListenStep(c, known.length >= 4 ? known : kana.chars);
+    const s = kanaListenStep(c, pick);
     if (s) steps.push(s);
   }
-  const m = matchStep(shuffle(chars.map(kanaItem)), `gen:match:${lesson.id}`);
+  const m = matchStep(shuffle(chars.map(kanaItem)), count > 1 ? `gen:match:${lesson.id}-p${index}` : `gen:match:${lesson.id}`);
   if (m) steps.push(m);
-  // practice words built only from kana taught so far
-  const words = kanaLessonWords(lesson);
+  // practice words built only from kana taught so far (the last part has them all)
+  const at = kana.lessons.indexOf(lesson);
+  const taught = new Set([...kana.lessons.slice(0, Math.max(0, at)).flatMap((l) => l.chars), ...known.map((c) => c.char)]);
+  const words = index === count ? allWords : wordsWithin(allWords, taught);
   const picked = sample(words, 5);
   const knownChars = known.map((c) => c.char);
   for (const w of picked.slice(3)) {
@@ -1043,7 +1163,8 @@ export function buildKanaLesson(kana: KanaContent, lessonId: string): Session {
     if (t) steps.push(t);
   }
   for (const w of picked.slice(0, 3)) {
-    const r = kanaWordReadStep(w, words);
+    // the choices are 한글 readings: every word of the lesson can be a distractor
+    const r = kanaWordReadStep(w, allWords);
     if (r) steps.push(r);
   }
   const listenWord = sample(words, 1)[0];
@@ -1052,10 +1173,11 @@ export function buildKanaLesson(kana: KanaContent, lessonId: string): Session {
     if (l) steps.push(l);
   }
   for (const c of sample(earlier, 2)) {
-    const s = Math.random() < 0.5 ? kanaReadStep(c, known) : kanaListenStep(c, known);
+    const s = (Math.random() < 0.5 ? kanaListenStep(c, known) : null) ?? kanaReadStep(c, known);
     if (s) steps.push(s);
   }
-  return session('kana', 'ja', lesson.title, steps, {
+  return session('kana', 'ja', kanaPartTitle(lesson.title, index, count), steps, {
+    ...(count > 1 ? { id: `kana:${lesson.id}#${index}`, kanaPart: { index, count } } : {}),
     kanaLessonId: lesson.id,
     newItemIds: chars.map((c) => kanaItem(c).id),
     xpBase: 8,
@@ -1076,7 +1198,8 @@ export function buildReview(entries: ReviewEntry[], ctx: BuildCtx, opts: { lang:
   const steps: Step[] = [];
   for (const e of entries) {
     let s: Step | null = null;
-    if (e.kana && opts.allKana) s = (e.card?.r ?? 0) % 2 === 0 ? kanaReadStep(e.kana, opts.allKana) : kanaListenStep(e.kana, opts.allKana);
+    // kana alternate reading and listening (っ / ー are always read: they make no sound alone)
+    if (e.kana && opts.allKana) s = ((e.card?.r ?? 0) % 2 === 1 ? kanaListenStep(e.kana, opts.allKana) : null) ?? kanaReadStep(e.kana, opts.allKana);
     else s = reviewStep(e.item, pool, ctx, e.card);
     if (s) steps.push(s);
   }
@@ -1085,6 +1208,13 @@ export function buildReview(entries: ReviewEntry[], ctx: BuildCtx, opts: { lang:
     reviewItemIds: entries.map((e) => e.item.id),
     xpBase: 0,
   });
+}
+
+/** Up to n Part 5 exercises of a deck set: the ones testing these items first (Exercise.itemIds), then others. */
+export function deckExercises(exercises: readonly Exercise[], itemIds: readonly string[], n: number): Exercise[] {
+  const own = new Set(itemIds);
+  const tests = (e: Exercise) => (e.itemIds ?? []).some((id) => own.has(id));
+  return [...shuffle(exercises.filter(tests)), ...shuffle(exercises.filter((e) => !tests(e)))].slice(0, Math.max(0, n));
 }
 
 /** 말해보카-style vocabulary session: new words (intro → listen-meaning → production later) + due reviews. */
@@ -1107,7 +1237,9 @@ export function buildDeck(set: DeckSet, fresh: Item[], reviews: ReviewEntry[], c
     const s = reviewStep(e.item, pool, ctx, e.card);
     if (s) later.push(s);
   }
-  const authored = sample(set.exercises ?? [], opts.exercises ?? 3).map((e) => fromExercise(e, 'en'));
+  const authored = deckExercises(set.exercises ?? [], [...fresh.map((i) => i.id), ...reviews.map((e) => e.item.id)], opts.exercises ?? 3).map((e) =>
+    fromExercise(e, 'en'),
+  );
   steps.push(...interleave(authored, later));
   return session('deck', 'en', set.title, steps, {
     deckSetId: set.id,
@@ -1189,7 +1321,7 @@ function mistakeStep(m: MistakeEntry, src: MistakeSource, pool: Item[], ctx: Bui
   const it = src.item;
   if (!it) return null;
   const kana = src.kana;
-  if (kana) return m.key.startsWith('gen:kana-listen:') ? kanaListenStep(kana.char, kana.all) : kanaReadStep(kana.char, kana.all);
+  if (kana) return (m.key.startsWith('gen:kana-listen:') ? kanaListenStep(kana.char, kana.all) : null) ?? kanaReadStep(kana.char, kana.all);
   // the same exercise type as the missed one when the item still supports it
   let s: Step | null = null;
   switch (m.key.split(':')[1]) {

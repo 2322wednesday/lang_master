@@ -56,7 +56,7 @@ export interface Item {
   situation?: string;
   /** Text to speak instead of `text` (e.g. expanded abbreviations); defaults to text/reading. */
   ttsText?: string;
-  /** Ids of items easily confused with this one (kept out of the same quiz as distractors' first choice). */
+  /** Ids of items easily confused with this one. Generated questions never offer them as each other's distractors (either could look right). */
   confusables?: string[];
   /** EN: common Korean-learner mistakes for this item: wrong sentence → natural sentence, with a Korean reason. */
   avoid?: { wrong: string; right: string; why: string }[];
@@ -78,6 +78,11 @@ interface ExerciseBase {
   id: string;
   /** Items this exercise practices (for SRS credit and mistake tracking). */
   itemIds?: string[];
+  /**
+   * Korean instruction shown above the prompt (e.g. "밑줄 친 말과 뜻이 가장 가까운 것을 고르세요").
+   * Overrides the default line of the type and a checkpoint section's instructions. **bold** and ruby allowed.
+   */
+  instruction?: string;
   /** Korean explanation shown after answering. */
   explanation?: string;
 }
@@ -258,9 +263,11 @@ export interface KanaLesson {
   id: string;
   script: 'hiragana' | 'katakana';
   title: string;
+  /** New characters in teaching order. More than 7 → the lesson is played in parts of ≈ 6, cut between rows (engine/kana.ts). */
   chars: string[];
   /** Practice words made only of kana taught so far. */
   words: { text: string; meaning: string; koPron: string }[];
+  /** Korean tip shown as a card at the start of the lesson (every part). **bold** and ruby allowed. */
   notes?: string;
   /** Unit id after which this lesson unlocks ("" or undefined = from the start). */
   unlockAfterUnit?: string;
@@ -331,7 +338,8 @@ export interface CourseManifest {
   en: { sections: SectionMeta[]; deck: { id: string; title: string; theme: string; count: number; pending?: boolean }[] };
   ja: {
     sections: SectionMeta[];
-    kanaLessons: { id: string; script: 'hiragana' | 'katakana'; title: string; unlockAfterUnit?: string }[];
+    /** `chars`: number of new characters (a long lesson is played in parts of ≈ 6 — engine/kana.ts) */
+    kanaLessons: { id: string; script: 'hiragana' | 'katakana'; title: string; unlockAfterUnit?: string; chars?: number }[];
     checkpoints: { id: string; title: string; level: JlptLevel; afterUnit: string }[];
   };
 }

@@ -1221,7 +1221,8 @@ a.me-row:active {
   height: 40px;
   border-radius: 12px;
   background: var(--card);
-  color: var(--purple);
+  /* the ink shade: the "あ" / "A" glyphs inside these icons read as text (plain --purple was 3.4:1 in dark) */
+  color: var(--purple-ink);
 }
 .ob-card {
   display: flex;

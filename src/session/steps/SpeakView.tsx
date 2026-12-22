@@ -18,7 +18,7 @@ import { Icon } from '../../components/Icon';
 import { ActionBar, BarLink } from '../ActionBar';
 import { AudioPair } from '../audio';
 import type { StepResult } from '../types';
-import { Instruction, promptSize } from './parts';
+import { Instruction, KoPrompt, promptSize } from './parts';
 
 type Rec =
   | { state: 'idle' }
@@ -298,7 +298,7 @@ export function SpeakView({
   return (
     <div className="step">
       <div className="step-body">
-        <Instruction text={step.instruction} />
+        <Instruction text={step.instruction} lang={lang} />
         <article key={flipped ? 'back' : 'front'} className={`card ss-speak ${flipped ? 'back' : 'front'} ${lang}`}>
           {!flipped ? (
             shadow ? (
@@ -309,7 +309,7 @@ export function SpeakView({
               </>
             ) : (
               <>
-                <p className="ss-ko-prompt">{step.translation}</p>
+                <KoPrompt text={step.translation} lang={lang} />
                 <p className="small muted">{LANG_NAME[lang]}로 소리 내어 말해 보세요.</p>
               </>
             )

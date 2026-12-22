@@ -1,6 +1,6 @@
 {
  "version": "0.1.0",
- "generatedAt": "2026-12-22T08:14:10.038Z",
+ "generatedAt": "2026-12-22T09:34:09.129Z",
  "en": {
   "sections": [
    {
@@ -1477,140 +1477,164 @@
    {
     "id": "kana-h01",
     "script": "hiragana",
-    "title": "히라가나 あ행: 다섯 모음"
+    "title": "히라가나 あ행: 다섯 모음",
+    "chars": 5
    },
    {
     "id": "kana-h02",
     "script": "hiragana",
-    "title": "히라가나 か행"
+    "title": "히라가나 か행",
+    "chars": 5
    },
    {
     "id": "kana-h03",
     "script": "hiragana",
-    "title": "히라가나 さ행"
+    "title": "히라가나 さ행",
+    "chars": 5
    },
    {
     "id": "kana-h04",
     "script": "hiragana",
-    "title": "히라가나 た행"
+    "title": "히라가나 た행",
+    "chars": 5
    },
    {
     "id": "kana-h05",
     "script": "hiragana",
-    "title": "히라가나 な행"
+    "title": "히라가나 な행",
+    "chars": 5
    },
    {
     "id": "kana-h06",
     "script": "hiragana",
     "title": "히라가나 は행",
+    "chars": 5,
     "unlockAfterUnit": "ja-u01"
    },
    {
     "id": "kana-h07",
     "script": "hiragana",
     "title": "히라가나 ま행",
+    "chars": 5,
     "unlockAfterUnit": "ja-u01"
    },
    {
     "id": "kana-h08",
     "script": "hiragana",
     "title": "히라가나 や행",
+    "chars": 3,
     "unlockAfterUnit": "ja-u01"
    },
    {
     "id": "kana-h09",
     "script": "hiragana",
     "title": "히라가나 ら행",
+    "chars": 5,
     "unlockAfterUnit": "ja-u01"
    },
    {
     "id": "kana-h10",
     "script": "hiragana",
     "title": "히라가나 わ·を·ん",
+    "chars": 3,
     "unlockAfterUnit": "ja-u01"
    },
    {
     "id": "kana-h11",
     "script": "hiragana",
     "title": "탁음 ① が행·ざ행",
+    "chars": 10,
     "unlockAfterUnit": "ja-u02"
    },
    {
     "id": "kana-h12",
     "script": "hiragana",
     "title": "탁음 ② だ행·ば행 + 반탁음 ぱ행",
+    "chars": 15,
     "unlockAfterUnit": "ja-u02"
    },
    {
     "id": "kana-h13",
     "script": "hiragana",
     "title": "요음 ①: きゃ·しゃ·ちゃ 등",
+    "chars": 21,
     "unlockAfterUnit": "ja-u02"
    },
    {
     "id": "kana-h14",
     "script": "hiragana",
     "title": "요음 ②: ぎゃ·じゃ·びゃ·ぴゃ",
+    "chars": 12,
     "unlockAfterUnit": "ja-u02"
    },
    {
     "id": "kana-h15",
     "script": "hiragana",
     "title": "촉음 っ (작은 つ)",
+    "chars": 1,
     "unlockAfterUnit": "ja-u02"
    },
    {
     "id": "kana-h16",
     "script": "hiragana",
     "title": "장음 (길게 늘이는 소리)",
+    "chars": 7,
     "unlockAfterUnit": "ja-u02"
    },
    {
     "id": "kana-k01",
     "script": "katakana",
     "title": "가타카나 ア·カ·サ행 + 장음 ー",
+    "chars": 16,
     "unlockAfterUnit": "ja-u03"
    },
    {
     "id": "kana-k02",
     "script": "katakana",
     "title": "가타카나 タ·ナ·ハ행",
+    "chars": 15,
     "unlockAfterUnit": "ja-u03"
    },
    {
     "id": "kana-k03",
     "script": "katakana",
     "title": "가타카나 マ·ヤ·ラ·ワ행과 ン",
+    "chars": 16,
     "unlockAfterUnit": "ja-u03"
    },
    {
     "id": "kana-k04",
     "script": "katakana",
     "title": "가타카나 탁음·반탁음",
+    "chars": 25,
     "unlockAfterUnit": "ja-u03"
    },
    {
     "id": "kana-k05",
     "script": "katakana",
     "title": "가타카나 요음",
+    "chars": 33,
     "unlockAfterUnit": "ja-u04"
    },
    {
     "id": "kana-k06",
     "script": "katakana",
     "title": "가타카나 촉음 ッ",
+    "chars": 1,
     "unlockAfterUnit": "ja-u04"
    },
    {
     "id": "kana-k07",
     "script": "katakana",
     "title": "외래어 특수 표기 (ファ·ティ·チェ 등)",
+    "chars": 12,
     "unlockAfterUnit": "ja-u04"
    },
    {
     "id": "kana-k08",
     "script": "katakana",
     "title": "가타카나 종합: 내 이름·한국 지명·일본식 줄임말",
+    "chars": 0,
     "unlockAfterUnit": "ja-u04"
    }
   ],

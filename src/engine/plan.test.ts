@@ -3,7 +3,7 @@ import type { CourseManifest, UnitMeta } from '../types/content';
 import type { CardState } from '../types/state';
 import { emptyDay } from '../lib/gamify';
 import { initialState } from '../state/store';
-import { kanaBefore, kanaLessons, todayPlan, unitStatuses } from './plan';
+import { kanaBefore, kanaLessons, kanaLessonTitle, nextKanaLesson, todayPlan, unitStatuses } from './plan';
 
 const unit = (id: string): UnitMeta => ({ id, lang: 'ja', title: id, canDo: '', lessons: [{ id: `${id}-l1`, title: 'L1' }, { id: `${id}-l2`, title: 'L2' }], itemCount: 8 });
 const m: CourseManifest = {
@@ -84,5 +84,56 @@ describe('daily review budget', () => {
     expect(ja.backlog).toBe(false);
     expect(ja.catchUp).toBe(true);
     expect(ja.newOk).toBe(false);
+  });
+});
+
+describe('kana lessons played in parts', () => {
+  // kana-h02 (21 new characters) is played in 4 parts; the others in one go
+  const parted: CourseManifest = {
+    ...m,
+    ja: { ...m.ja, kanaLessons: m.ja.kanaLessons.map((k) => (k.id === 'kana-h02' ? { ...k, chars: 21 } : { ...k, chars: 5 })) },
+  };
+  const now = Date.parse('2026-12-23T07:40:00+09:00');
+
+  it('shows the part the next session plays and keeps the lesson open until its last part', () => {
+    const s = initialState();
+    s.progress.kana = { 'kana-h01': 1 };
+    let h02 = kanaLessons(parted, s).find((k) => k.id === 'kana-h02')!;
+    expect(h02).toMatchObject({ parts: 4, part: 1, started: false, done: false, unlocked: true });
+    expect(kanaLessonTitle(h02)).toBe('か행 (1/4)');
+    s.progress.kana['kana-h02#1'] = 1;
+    s.progress.kana['kana-h02#2'] = 1;
+    h02 = kanaLessons(parted, s).find((k) => k.id === 'kana-h02')!;
+    expect(h02).toMatchObject({ part: 3, started: true, done: false });
+    // part keys never count as the lesson: the next lesson and the unit gate stay closed
+    expect(kanaLessons(parted, s).find((k) => k.id === 'kana-h06')?.unlocked).toBe(false);
+    s.progress.lessons = { 'ja-u01-l1': 1, 'ja-u01-l2': 1 };
+    expect(unitStatuses(parted, s, 'ja').get('ja-u02')).toBe('locked');
+    expect(nextKanaLesson(parted, s)?.id).toBe('kana-h02');
+    const plan = todayPlan(parted, s, now);
+    const task = plan.blocks.find((b) => b.lang === 'ja')!.tasks.find((t) => t.kind === 'kana')!;
+    expect(task.title).toBe('か행 (3/4)');
+    expect(task.href).toBe('#/kana/kana-h02');
+    s.progress.kana['kana-h02#3'] = 1;
+    s.progress.kana['kana-h02'] = 1; // the last part completes the lesson
+    expect(kanaLessons(parted, s).find((k) => k.id === 'kana-h02')).toMatchObject({ done: true, started: false });
+    expect(unitStatuses(parted, s, 'ja').get('ja-u02')).toBe('available');
+  });
+
+  it('keeps progress recorded before lessons were split valid', () => {
+    const s = initialState();
+    s.progress.kana = { 'kana-h01': 1, 'kana-h02': 2 };
+    s.progress.lessons = { 'ja-u01-l1': 1, 'ja-u01-l2': 1 };
+    const h02 = kanaLessons(parted, s).find((k) => k.id === 'kana-h02')!;
+    expect(h02).toMatchObject({ done: true, started: false, part: 1, parts: 4 });
+    expect(nextKanaLesson(parted, s)?.id).toBe('kana-h06');
+  });
+
+  it('takes the character counts from the loaded content when given, else one part', () => {
+    const s = initialState();
+    expect(kanaLessons(m, s).every((k) => k.parts === 1 && k.part === 1)).toBe(true);
+    expect(kanaLessons(m, s, { 'kana-h01': 12 }).find((k) => k.id === 'kana-h01')?.parts).toBe(2);
+    expect(kanaLessons(parted, s, { 'kana-h02': 3 }).find((k) => k.id === 'kana-h02')?.parts).toBe(1);
+    expect(todayPlan(m, s, now).blocks.find((b) => b.lang === 'ja')!.tasks.find((t) => t.kind === 'kana')!.title).toBe('あ행');
   });
 });

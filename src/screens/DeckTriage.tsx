@@ -102,7 +102,8 @@ function TriageRun({ set }: { set: DeckSet }) {
   };
   const pick = (i: number) => {
     if (picked !== null) return;
-    if (i === st.answer) sfx.correct();
+    // quick checks follow each other fast: the short chime, never the Christmas bells (they would overlap)
+    if (i === st.answer) sfx.correct({ plain: true });
     dispatch({ type: 'pick', choice: i });
   };
 

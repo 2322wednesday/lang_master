@@ -1,6 +1,7 @@
-// 시작하기 (docs/SPEC.md §3.1, fullscreen): 환영 → 설치 확인 → 하루 목표 → 학습 순서 → 소리 확인 → 마무리.
+// 시작하기 (docs/SPEC.md §3.1, fullscreen): 환영 → 설치 확인 → 하루 목표 → 학습 순서 → 소리 확인 → 치즈냥이 알 → 마무리.
 // The choices are kept locally and saved on "시작하기" (setSettings({onboarded, goalTier, langOrder})),
-// then the learner goes straight to the first hiragana lesson (or 오늘 when kana was already started).
+// the cat's name when leaving its step (namePet), then the learner goes straight to the first hiragana
+// lesson — where the egg hatches at the end — (or 오늘 when kana was already started).
 import { useEffect, useRef, useState, type ReactNode, type RefObject } from 'react';
 import type { Lang } from '../types/content';
 import type { GoalTier } from '../types/state';
@@ -17,9 +18,13 @@ import { TargetText } from '../components/ui';
 import { Icon, type IconName } from '../components/Icon';
 import { LangOrderPicker, TierPicker } from '../me/controls';
 import { isIos, isStandalone } from '../me/platform';
+import { DEFAULT_PET_NAME, validatePetName } from '../pet/pet';
+import { PixelPet } from '../pet/PixelPet';
+import { PetNameField } from '../petui/NameField';
+import { useSkin } from '../petui/hooks';
 
-type StepId = 'welcome' | 'install' | 'goal' | 'order' | 'sound' | 'finish';
-const STEPS: StepId[] = ['welcome', 'install', 'goal', 'order', 'sound', 'finish'];
+type StepId = 'welcome' | 'install' | 'goal' | 'order' | 'sound' | 'pet' | 'finish';
+const STEPS: StepId[] = ['welcome', 'install', 'goal', 'order', 'sound', 'pet', 'finish'];
 
 const SOUND_SAMPLES: Record<Lang, string> = {
   en: 'Hello! Nice to meet you.',
@@ -106,6 +111,11 @@ export default function Onboarding({ route: _route }: { route: Route }) {
   const [added, setAdded] = useState(false);
   const [sound, setSound] = useState<Record<Lang, SoundState>>({ en: 'idle', ja: 'idle' });
   const [env] = useState(() => ({ standalone: isStandalone(), ios: isIos() }));
+  const [petName, setPetName] = useState(() => useStore.getState().pet?.name ?? DEFAULT_PET_NAME);
+  const [petError, setPetError] = useState<string | null>(null);
+  const [eggTaps, setEggTaps] = useState(0);
+  const [eggHop, setEggHop] = useState(false); // one hop per tap, then the egg rocks idly again
+  const skin = useSkin();
   const headRef = useRef<HTMLHeadingElement | null>(null);
   const first = useRef(true);
   const id = STEPS[step];
@@ -149,6 +159,18 @@ export default function Onboarding({ route: _route }: { route: Route }) {
   const chime = () => {
     unlockAllAudio();
     sfx.correct();
+  };
+
+  /** The egg's step: keep the name (1-8 characters) and go on. */
+  const namePet = () => {
+    const check = validatePetName(petName);
+    if (!check.ok) {
+      setPetError(check.error);
+      return;
+    }
+    useStore.getState().namePet(check.name);
+    setPetName(check.name);
+    next();
   };
 
   const finish = () => {
@@ -344,6 +366,60 @@ export default function Onboarding({ route: _route }: { route: Route }) {
         <>
           {back}
           {nextBtn()}
+        </>
+      );
+      break;
+
+    case 'pet':
+      body = (
+        <>
+          <StepHead headRef={headRef} title="알을 하나 받았어요" sub="문제를 풀 때마다 조금씩 자라요. 첫 레슨을 마치면 알이 깨어나요." />
+          <div className="ob-pet">
+            <button
+              type="button"
+              className={`ob-pet-stage pt-stage ${skin === 'christmas' ? 'xm-pet-stage' : ''}`}
+              aria-label="알 톡톡 두드리기"
+              onClick={() => {
+                setEggTaps((n) => n + 1);
+                setEggHop(true);
+              }}
+            >
+              <PixelPet
+                stage={0}
+                skin={skin}
+                size={128}
+                title="치즈냥이 알"
+                motion={eggHop ? 'cheer' : 'idle'}
+                motionKey={eggTaps}
+                onMotionEnd={() => setEggHop(false)}
+              />
+            </button>
+            <p className="ob-pet-caption">치즈냥이(치즈색 고양이)가 들어 있어요</p>
+          </div>
+          <PetNameField
+            label="태어날 고양이의 이름"
+            value={petName}
+            error={petError}
+            onSubmit={namePet}
+            onChange={(v) => {
+              setPetName(v);
+              setPetError(null);
+            }}
+          />
+          {skin === 'christmas' && (
+            <p className="ob-xmas-note">
+              <Icon name="snow" size={18} />
+              <span>12월 1일~1월 6일에는 크리스마스 에디션이에요 · 설정에서 바꿀 수 있어요</span>
+            </p>
+          )}
+        </>
+      );
+      foot = (
+        <>
+          {back}
+          <button type="button" className="btn ok grow" onClick={namePet}>
+            다음
+          </button>
         </>
       );
       break;

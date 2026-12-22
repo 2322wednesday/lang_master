@@ -175,10 +175,8 @@ export function wordsWithKana(content: Pick<KanaContent, 'lessons'>, char: strin
   return [...done, ...rest].slice(0, max);
 }
 
-/** Characters that make no sound on their own (small っ, the long-vowel mark). */
-export function silentKana(char: string): boolean {
-  return /^[っッー]$/.test(char);
-}
+/** Characters that make no sound on their own (small っ/ッ, the long-vowel mark ー) — the session engine's rule. */
+export { silentKana } from '../engine/kana';
 
 /** Builds the chart sections of one script. Empty sections are left out. */
 export function buildKanaGrid(all: KanaChar[], script: Script): KanaGridSection[] {

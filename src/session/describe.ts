@@ -6,6 +6,7 @@ import type { StreakEvent } from '../lib/gamify';
 import type { PlanBlock, PlanTask, TodayPlan } from '../engine/plan';
 import type { IconName } from '../components/Icon';
 import { audioText, buildAnswerText, normKey } from '../engine/build';
+import { silentKana } from '../engine/kana';
 import { levenshtein, normalizeAnswer } from '../engine/grade';
 import { plain } from '../lib/ruby';
 
@@ -121,13 +122,14 @@ export interface AnswerSpeech {
   auto: boolean;
 }
 
-/** Audio of the correct answer (▶ in the feedback sheet; auto-played after a correct answer). */
+/** Audio of the correct answer (▶ in the feedback sheet; auto-played after a correct answer). None for っ / ー alone. */
 export function answerSpeech(step: GradedStep): AnswerSpeech | null {
   const prompted = new Set(((step.kind === 'choice' || step.kind === 'build' ? step.audio : undefined) ?? []).map(normKey));
   const make = (raw: string | undefined, lang: Lang, auto = true): AnswerSpeech | null => {
     if (!raw) return null;
     const text = audioText(raw, lang);
-    return text ? { text, lang, auto: auto && !prompted.has(normKey(text)) } : null;
+    if (!text || (lang === 'ja' && silentKana(text))) return null;
+    return { text, lang, auto: auto && !prompted.has(normKey(text)) };
   };
   switch (step.kind) {
     case 'choice': {

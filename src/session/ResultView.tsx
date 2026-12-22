@@ -1,7 +1,8 @@
 // Result view after finishSession (SPEC §3.5): XP (+ both-languages bonus), accuracy, learned /
-// reviewed, time, streak events, goal celebration, achievements, first-try mistakes with one Claude
-// explanation request, and "다음 학습" / "홈으로".
-import { useEffect, useMemo, useRef } from 'react';
+// reviewed, time, the 치즈냥이 (hatch / evolution / level-up celebrations, growth bar), streak events,
+// goal celebration, achievements, first-try mistakes with one Claude explanation request, and
+// "다음 학습" / "홈으로".
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Outcome, Session } from '../engine/types';
 import type { FinishReport } from '../engine/finish';
 import { todayPlan } from '../engine/plan';
@@ -16,6 +17,7 @@ import { MixedText, ProgressBar } from '../components/ui';
 import { confirmSheet } from '../components/common';
 import { AskClaudeLink } from '../components/AskClaude';
 import { Icon } from '../components/Icon';
+import { ResultPet } from '../petui/ResultPet';
 import { confirmedHref, isStoryLesson, needsQuotaConfirm } from '../home/todayModel';
 import { formatDuration, pickNextTask, resultTitle, streakEventText } from './describe';
 import { TextIn } from './steps/parts';
@@ -42,6 +44,7 @@ export function ResultView({
   hasAnswers,
   routeKey,
   onRestart,
+  growth,
 }: {
   session: Session;
   report: FinishReport;
@@ -53,11 +56,14 @@ export function ResultView({
   routeKey: string;
   /** "다음 학습" points to this same route: run it again */
   onRestart: () => void;
+  /** stats.totalXp right before / after finishSession (default: no growth, the pet as it is now) */
+  growth?: { before: number; after: number };
 }) {
   const maxUrlLen = useStore((s) => s.settings.claude.maxUrlLen);
   const wrong = useMemo(() => explainable(report.wrong), [report]);
   const pick = useMemo(nextPick, []);
   const celebrated = useRef(false);
+  const [xp] = useState(() => growth ?? { before: useStore.getState().stats.totalXp, after: useStore.getState().stats.totalXp });
 
   useEffect(() => {
     if (!report.goalReachedNow || celebrated.current) return;
@@ -144,6 +150,8 @@ export function ResultView({
             {[report.learned > 0 ? `새로 배운 ${report.learned}` : null, report.reviewed > 0 ? `복습 ${report.reviewed}` : null].filter(Boolean).join(' · ')}
           </p>
         )}
+
+        <ResultPet before={xp.before} after={xp.after} />
 
         {report.goalReachedNow ? (
           <section className="card ss-goal reached pop">

@@ -1,5 +1,7 @@
 // The session player (SPEC §3.5): prepare → pre-start card → step loop (grading, feedback,
 // re-drills, audio rules, timing) → finishSession → (checkpoint score) → result view.
+// The 치즈냥이 sits in the top bar and reacts to every graded answer (not in checkpoints: exam mode);
+// total XP is read right before and after finishSession so the result screen can play the growth.
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { Outcome, Session, Step } from '../engine/types';
 import { isGraded } from '../engine/types';
@@ -9,6 +11,12 @@ import { goBack, navigate } from '../lib/router';
 import { sfx } from '../lib/sfx';
 import { stopSpeaking } from '../lib/tts';
 import { useStore } from '../state/store';
+import { dayKey } from '../lib/dates';
+import { dayXp, TIERS } from '../lib/gamify';
+import { answersXp, answerXp, eggCrackFor, liveXp } from '../pet/pet';
+import { SessionPet, type PetReaction } from '../petui/SessionPet';
+import { sessionRest, shownStage } from '../petui/model';
+import { useSkin } from '../petui/hooks';
 import { EmptyState, LangPill, ProgressBar } from '../components/ui';
 import { confirmSheet, unlockAllAudio } from '../components/common';
 import { Icon } from '../components/Icon';
@@ -276,12 +284,18 @@ interface PlayState {
   feedback: StepResult | null;
 }
 
+/** stats.totalXp right before and right after finishSession (the result screen plays the pet's growth) */
+interface XpSpan {
+  before: number;
+  after: number;
+}
+
 type Phase =
   | { name: 'steps' }
   | { name: 'finishing' }
   | { name: 'error' }
-  | { name: 'exam'; report: FinishReport }
-  | { name: 'result'; report: FinishReport; partial: boolean };
+  | { name: 'exam'; report: FinishReport; growth: XpSpan }
+  | { name: 'result'; report: FinishReport; partial: boolean; growth: XpSpan };
 
 function SessionPlayer({
   session,
@@ -303,6 +317,15 @@ function SessionPlayer({
   const exam = session.type === 'checkpoint';
   const autoplay = useStore((s) => s.settings.autoplayAudio);
   const speechAutoScore = useStore((s) => s.settings.speechAutoScore);
+  const goalXp = useStore((s) => TIERS[s.settings.goalTier].xp);
+  const skin = useSkin();
+  // the pet as the session started (its XP arrives with finishSession at the end); a hatch / evolution not
+  // celebrated yet keeps the earlier look until the result screen (or 오늘) plays it
+  const [petStart] = useState(() => {
+    const { stats: st, pet } = useStore.getState();
+    return { totalXp: st.totalXp, dayXp: dayXp(st.days[dayKey()]), stage: shownStage(pet, st.totalXp) };
+  });
+  const [reaction, setReaction] = useState<PetReaction | null>(null);
 
   const [ps, setPs] = useState<PlayState>(() => ({ queue: steps.map((s) => queueEntry(s)), index: 0, outcomes: [...initialOutcomes], answered: false, feedback: null }));
   const psRef = useRef(ps);
@@ -383,6 +406,7 @@ function SessionPlayer({
     const st = psRef.current;
     const seconds = studySeconds();
     const target = partial ? partialSession(session, st.queue, st.index, st.outcomes) : session;
+    const xpBefore = useStore.getState().stats.totalXp;
     // finishSession writes cards, revlog, mistakes, progress and XP one after another and cannot be
     // undone: from here on the answers must never be offered for "이어서 하기" again (applying them a
     // second time after a failure or a reload mid-way would double XP, reviews and mistakes)
@@ -390,7 +414,8 @@ function SessionPlayer({
     setPhase({ name: 'finishing' });
     try {
       const report = await finishSession(target, st.outcomes, seconds);
-      setPhase(exam && !partial ? { name: 'exam', report } : { name: 'result', report, partial });
+      const growth = { before: xpBefore, after: useStore.getState().stats.totalXp };
+      setPhase(exam && !partial ? { name: 'exam', report, growth } : { name: 'result', report, partial, growth });
     } catch (e) {
       console.error('finishSession failed', e);
       setPhase({ name: 'error' });
@@ -437,6 +462,8 @@ function SessionPlayer({
     }
     save(outcomes);
     stopSpeaking();
+    // the pet reacts (never in exam mode: a hop or a shake would give the answer away)
+    if (!exam) setReaction((p) => ({ n: (p?.n ?? 0) + 1, correct: r.correct, xp: answerXp(outcome, st.outcomes, session.type) }));
     if (exam || r.skipFeedback) {
       commit({ ...st, queue, outcomes, answered: true, feedback: null });
       advanceFrom(uid);
@@ -451,9 +478,13 @@ function SessionPlayer({
     const st = psRef.current;
     const entry = st.queue[st.index];
     if (phaseRef.current.name !== 'steps' || st.answered || !entry || entry.uid !== uid || entry.step.kind !== 'match') return;
-    const outcomes = [...st.outcomes, ...matchOutcomes(entry.step, pairs, entry.redrill)];
+    const added = matchOutcomes(entry.step, pairs, entry.redrill);
+    const outcomes = [...st.outcomes, ...added];
     save(outcomes);
-    if (!exam) sfx.correct();
+    if (!exam) {
+      sfx.correct();
+      setReaction((p) => ({ n: (p?.n ?? 0) + 1, correct: true, xp: answersXp(added, st.outcomes, session.type) }));
+    }
     commit({ ...st, outcomes, answered: true, feedback: null });
     advanceFrom(uid);
   };
@@ -521,7 +552,12 @@ function SessionPlayer({
   if (phase.name === 'exam')
     return (
       <Frame lang={session.lang} onClose={home} closeLabel="홈으로">
-        <CheckpointScore session={session} outcomes={psRef.current.outcomes} report={phase.report} onNext={() => setPhase({ name: 'result', report: phase.report, partial: false })} />
+        <CheckpointScore
+          session={session}
+          outcomes={psRef.current.outcomes}
+          report={phase.report}
+          onNext={() => setPhase({ name: 'result', report: phase.report, partial: false, growth: phase.growth })}
+        />
       </Frame>
     );
 
@@ -535,6 +571,7 @@ function SessionPlayer({
           hasAnswers={psRef.current.outcomes.length > 0}
           routeKey={routeKey}
           onRestart={onRestart}
+          growth={phase.growth}
         />
       </Frame>
     );
@@ -544,6 +581,9 @@ function SessionPlayer({
   const entry = ps.queue[ps.index];
   const { done, total } = progressOf(ps.queue, ps.index, ps.answered, base);
   const section = entry && isGraded(entry.step) ? entry.step.section : undefined;
+  // the pet: its stage when the session began; an egg cracks as this session's XP comes in
+  const live = liveXp(ps.outcomes, session.type);
+  const petStage = petStart.stage;
 
   const view = (e: QueueEntry): ReactNode => {
     const s = e.step;
@@ -583,6 +623,13 @@ function SessionPlayer({
           <span className="ss-count">
             {done}/{total}
           </span>
+          <SessionPet
+            stage={petStage}
+            eggCrack={petStage === 0 ? eggCrackFor(petStart.totalXp + live) : 0}
+            skin={skin}
+            rest={sessionRest(petStart.dayXp, live, goalXp)}
+            reaction={exam ? null : reaction}
+          />
         </div>
       }
     >

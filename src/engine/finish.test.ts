@@ -1,9 +1,9 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';
-import type { UnitContent } from '../types/content';
+import type { KanaContent, UnitContent } from '../types/content';
 import { initialState, useStore } from '../state/store';
-import { buildLesson, buildReview } from './build';
+import { buildKanaLesson, buildLesson, buildReview, kanaLessonParts } from './build';
 import { finishSession, sessionXp } from './finish';
 import { dueQueue } from './plan';
 import { formatOf, isGraded, slowOf, type Outcome, type Session } from './types';
@@ -116,5 +116,31 @@ describe('finishSession', () => {
     expect(day.qualified).toBeFalsy();
     expect(day.done).toContain('practice:ja');
     expect(useStore.getState().stats.streak.current).toBe(0);
+  });
+
+  it('records each part of a long kana lesson and completes the lesson with its last part', async () => {
+    const kana = JSON.parse(fs.readFileSync(path.resolve(process.cwd(), 'src/content/ja/kana.json'), 'utf8')) as KanaContent;
+    const now = T('2026-12-23T07:40:00+09:00');
+    const parts = kanaLessonParts(kana, 'kana-h13').length;
+    expect(parts).toBe(4);
+    for (let p = 1; p <= parts; p++) {
+      const s = buildKanaLesson(kana, 'kana-h13', p);
+      const outs = answerAll(s);
+      const r = await finishSession(s, outs, 120, now + p * 600_000);
+      // every part is a normal lesson-like session: completion bonus, lesson credit for the day
+      expect(r.xp).toBe(sessionXp(s, outs, { round: false }));
+      expect(r.qualified).toBe(true);
+      const kanaProgress = useStore.getState().progress.kana;
+      if (p < parts) {
+        expect(kanaProgress[`kana-h13#${p}`]).toBe(1);
+        expect(kanaProgress['kana-h13']).toBeUndefined();
+      } else expect(kanaProgress['kana-h13']).toBe(1);
+    }
+    expect(Object.keys(useStore.getState().progress.kana).sort()).toEqual(['kana-h13', 'kana-h13#1', 'kana-h13#2', 'kana-h13#3']);
+    expect(useStore.getState().stats.days[dayKey(now)].done).toContain('kana:ja');
+    // a short lesson is recorded under its own id, as before
+    const h01 = buildKanaLesson(kana, 'kana-h01');
+    await finishSession(h01, answerAll(h01), 60, now + 9_000_000);
+    expect(useStore.getState().progress.kana['kana-h01']).toBe(1);
   });
 });

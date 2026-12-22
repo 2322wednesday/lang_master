@@ -7,7 +7,8 @@ import { Icon } from '../../components/Icon';
 import { ActionBar, BarLink } from '../ActionBar';
 import { closestAnswer, hintFor } from '../describe';
 import type { GradedViewProps } from '../types';
-import { Cloze, Instruction } from './parts';
+import { RichText } from '../RichText';
+import { Cloze, Instruction, KoPrompt } from './parts';
 
 const HANGUL = /[\u3131-\u318e\uac00-\ud7a3]/;
 
@@ -68,7 +69,7 @@ export function TypeView({ step, revealed, exam, onSubmit }: GradedViewProps<Typ
   return (
     <div className="step">
       <div className="step-body">
-        <Instruction text={step.instruction} />
+        <Instruction text={step.instruction} lang={step.lang} />
         {step.sentence ? (
           <>
             {step.translation && <p className="ss-translation lead">{step.translation}</p>}
@@ -77,13 +78,13 @@ export function TypeView({ step, revealed, exam, onSubmit }: GradedViewProps<Typ
             </Cloze>
             {step.prompt && step.prompt !== step.translation && (
               <p className="ss-meaning-chip">
-                <span className="ss-label">뜻</span> {step.prompt}
+                <span className="ss-label">뜻</span> <RichText text={step.prompt} lang={step.lang} />
               </p>
             )}
           </>
         ) : (
           <>
-            <p className="ss-ko-prompt">{step.prompt}</p>
+            <KoPrompt text={step.prompt} lang={step.lang} />
             {field}
           </>
         )}

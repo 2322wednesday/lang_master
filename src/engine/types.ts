@@ -139,6 +139,8 @@ export interface IntroStep extends StepBase {
 export interface TipStep extends StepBase {
   kind: 'tip';
   grammar: GrammarPoint;
+  /** Korean eyebrow of the card (default "문법 포인트"), e.g. "알아 두기" for a kana lesson's notes */
+  label?: string;
 }
 
 export interface StoryStep extends StepBase {
@@ -215,6 +217,8 @@ export interface Session {
   unitId?: string;
   lessonId?: string;
   kanaLessonId?: string;
+  /** a long kana lesson is played in parts: this session is part `index` of `count` (1-based) */
+  kanaPart?: { index: number; count: number };
   checkpointId?: string;
   deckSetId?: string;
   /** XP before bonuses */

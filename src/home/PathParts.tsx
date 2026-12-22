@@ -1,7 +1,7 @@
 // Building blocks of the learning path (#/learn/:lang). Styles: src/styles/learn.css (".lp-*").
 import type { Lang, UnitMeta } from '../types/content';
 import type { Progress } from '../types/state';
-import { nextLessonOf, unitProgress, type KanaLessonState, type UnitStatus } from '../engine/plan';
+import { kanaLessonTitle, nextLessonOf, unitProgress, type KanaLessonState, type UnitStatus } from '../engine/plan';
 import { Icon, type IconName } from '../components/Icon';
 import { ProgressBar, TargetText } from '../components/ui';
 import { MixedText } from './RichText';
@@ -36,7 +36,7 @@ export function KanaCard({ counts, next }: { counts: Record<Script, number>; nex
         <span className="lp-feature-sub">
           {next ? (
             <>
-              다음: <MixedText text={next.title} />
+              다음: <MixedText text={kanaLessonTitle(next)} />
             </>
           ) : all ? (
             '기본 가나를 모두 익혔어요 · 차트로 복습해요'

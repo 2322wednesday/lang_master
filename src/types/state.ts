@@ -1,5 +1,6 @@
 // Lang Master — persisted user state (device-local, IndexedDB). See docs/SPEC.md §State.
 import type { Lang } from './content';
+import type { PetState } from '../pet/pet';
 
 /** Study day "YYYY-MM-DD" (Asia/Seoul, 04:00 rollover — lib/dates.ts). */
 export type DayKey = string;
@@ -70,6 +71,10 @@ export interface Settings {
   profile?: { en?: string; ja?: string };
   /** Claude hand-off calibration ("Claude 연결 테스트"): route, URL budget, iOS version when tested, failure streak */
   claude: { route: 'universal' | 'scheme' | 'copy'; maxUrlLen: number; testedAt?: number; ios?: string; safariOk?: boolean; explained?: boolean; fails?: number };
+  /** visual skin picked by the learner; absent = automatic (크리스마스 에디션 during Dec 1 – Jan 6, else 기본) — see lib/season.ts */
+  skin?: 'default' | 'christmas';
+  /** season key ("2026-27") whose one-time "back to 기본?" question was answered */
+  skinAsked?: string;
   /** remind to back up after this many days */
   backupRemindDays: number;
   theme: 'system' | 'light' | 'dark';
@@ -216,4 +221,6 @@ export interface PersistedState {
   practice: Record<string, PracticePack[]>;
   /** item id -> the learner's own mnemonic (약점 카드 re-teach) */
   itemNotes: Record<string, string>;
+  /** the learner's 치즈냥이 (created during onboarding; growth itself is derived from stats.xp) */
+  pet?: PetState;
 }

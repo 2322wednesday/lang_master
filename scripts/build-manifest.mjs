@@ -46,8 +46,16 @@ const deck = (sections.en?.deck ?? []).map((d) => {
 });
 
 const kanaFile = path.join(C, 'ja', 'kana.json');
+// chars: number of new characters — a lesson with more than 7 is played in parts (engine/kana.ts), and
+// Today / Path show the part ("(2/4)") from this count without loading kana.json
 const kanaLessons = exists(kanaFile)
-  ? read(kanaFile).lessons.map((l) => ({ id: l.id, script: l.script, title: l.title, ...(l.unlockAfterUnit ? { unlockAfterUnit: l.unlockAfterUnit } : {}) }))
+  ? read(kanaFile).lessons.map((l) => ({
+      id: l.id,
+      script: l.script,
+      title: l.title,
+      chars: (l.chars ?? []).length,
+      ...(l.unlockAfterUnit ? { unlockAfterUnit: l.unlockAfterUnit } : {}),
+    }))
   : [];
 
 const checkpoints = (sections.ja?.checkpoints ?? []).filter((c) => exists(path.join(C, 'ja', 'checkpoints', `${c.id}.json`)));
@@ -58,7 +66,13 @@ const manifest = {
   en: { sections: sectionList('en'), deck },
   ja: { sections: sectionList('ja'), kanaLessons, checkpoints },
 };
-fs.writeFileSync(path.join(C, 'manifest.json'), JSON.stringify(manifest, null, 1) + '\n');
+// `npm run build` runs this script first (prebuild): keep the file — and its generatedAt, shown in 설정 › 정보
+// as the content date — untouched when nothing but the timestamp would change
+const out = path.join(C, 'manifest.json');
+const previous = exists(out) ? (() => { try { return read(out); } catch { return null; } })() : null;
+const sameContent = previous && JSON.stringify({ ...previous, generatedAt: '' }) === JSON.stringify({ ...manifest, generatedAt: '' });
+if (sameContent) manifest.generatedAt = previous.generatedAt;
+else fs.writeFileSync(out, JSON.stringify(manifest, null, 1) + '\n');
 const count = (l) => manifest[l].sections.flatMap((s) => s.units);
 console.log(
   `manifest: en ${count('en').filter((u) => !u.pending).length}/${count('en').length} units, deck ${deck.filter((d) => !d.pending).length}/${deck.length}; ` +

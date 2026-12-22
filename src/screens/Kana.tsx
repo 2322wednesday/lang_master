@@ -5,6 +5,7 @@ import type { Route } from '../lib/router';
 import type { KanaChar, KanaContent } from '../types/content';
 import { useStore } from '../state/store';
 import { KANA_PREFIX, loadKana, manifest, useAsync } from '../lib/content';
+import { kanaLessonChars } from '../engine/build';
 import { kanaLessons, nextKanaLesson } from '../engine/plan';
 import { isDue } from '../lib/srs';
 import { speak } from '../lib/tts';
@@ -54,7 +55,9 @@ function KanaBody({ content }: { content: KanaContent }) {
   const autoplay = useStore((s) => s.settings.autoplayAudio);
   const now = useNow();
 
-  const lessonStates = useMemo(() => kanaLessons(manifest, useStore.getState().snapshot()), [progress]);
+  // new characters per lesson from the content itself: long lessons are played in parts ("(2/4)")
+  const charCounts = useMemo(() => Object.fromEntries(content.lessons.map((l) => [l.id, kanaLessonChars(content, l).chars.length])), [content]);
+  const lessonStates = useMemo(() => kanaLessons(manifest, useStore.getState().snapshot(), charCounts), [progress, charCounts]);
   const [script, setScriptState] = useState<Script>(() => lastScript ?? nextKanaLesson(manifest, useStore.getState().snapshot())?.script ?? 'hiragana');
   const setScript = (s: Script) => {
     lastScript = s;
@@ -123,6 +126,8 @@ function KanaBody({ content }: { content: KanaContent }) {
               <span className="kn-next-text">
                 <MixedText text={next.title} />
               </span>
+              {/* the part of a long lesson stays visible when the title is cut short */}
+              {next.parts > 1 && <span style={{ flex: 'none' }}>{`(${next.part}/${next.parts})`}</span>}
             </a>
           )}
         </div>
