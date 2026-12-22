@@ -1,5 +1,5 @@
 // New item card (SPEC §3.5 intro): big text, reading/furigana, 한글 발음 when the step allows it,
-// meaning, chips, note, first example; the item audio plays on show (not for っ / ー, which make no
+// meaning, chips, note, first example (EN: tap-to-gloss); the item audio plays on show (not for っ / ー, which make no
 // sound alone: their card plays an example word on demand instead).
 import type { IntroStep } from '../../engine/types';
 import type { ItemKind, Register } from '../../types/content';
@@ -92,7 +92,7 @@ export function IntroView({ step, autoplay, onContinue }: { step: IntroStep; aut
           {ex && (
             <div className="ss-example">
               <div className="ss-example-main">
-                <TargetText text={ex.text} lang={lang} className="ss-example-text" />
+                <TargetText text={ex.text} lang={lang} className="ss-example-text" gloss />
                 <SpeakButton lines={[audioText(ex.text, lang)]} lang={lang} label={isKana ? '단어 듣기' : '예문 듣기'} />
               </div>
               {step.showKoPron && ex.koPron && <div className="ss-kopron">{ex.koPron}</div>}

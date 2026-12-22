@@ -1,5 +1,5 @@
 // Story card: dialogue lines appear one by one ("다음 대사"), each with ▶ (new lines auto-play),
-// translation toggle; "전체 듣기" once every line is shown.
+// translation toggle; "전체 듣기" once every line is shown. EN lines are tap-to-gloss.
 import { useEffect, useRef, useState } from 'react';
 import type { StoryStep } from '../../engine/types';
 import { audioText } from '../../engine/build';
@@ -67,7 +67,7 @@ export function StoryView({ step, autoplay, onContinue }: { step: StoryStep; aut
             </button>
           )}
         </div>
-        <DialogueLines dialogue={d} lang={lang} count={shown} showTranslation={translate} showKoPron={step.showKoPron} />
+        <DialogueLines dialogue={d} lang={lang} count={shown} showTranslation={translate} showKoPron={step.showKoPron} gloss />
         <div ref={endRef} className="ss-story-end" />
       </div>
       <ActionBar>

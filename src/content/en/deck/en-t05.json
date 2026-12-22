@@ -645,6 +645,12 @@
         "accurateness"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(부) 정확하게",
+        "(형) 정확한",
+        "(명) 정확성",
+        "(명) 정확함 (드물게 쓰는 형태)"
+      ],
       "itemIds": [
         "en-t05-w20"
       ],
@@ -662,6 +668,12 @@
         "produce"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(명) 생산성",
+        "(형) 생산적인",
+        "(부) 생산적으로",
+        "(동) 생산하다 · (명) 농산물"
+      ],
       "itemIds": [
         "en-t05-w12"
       ],
@@ -679,6 +691,12 @@
         "by"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(전) ~에, ~에게 (배정되는 곳)",
+        "(전) ~에서",
+        "(전) ~의",
+        "(전) ~에 의해"
+      ],
       "itemIds": [
         "en-t05-w06"
       ],
@@ -696,6 +714,12 @@
         "make"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(동) 유지하다 · 뒤의 말과 함께 ‘~을 기록·파악하다’",
+        "(동) 잡다, 쥐다",
+        "(동) 가져가다, 취하다",
+        "(동) 만들다"
+      ],
       "itemIds": [
         "en-t05-w17"
       ],
@@ -713,6 +737,12 @@
         "Enclosure"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(동·과거분사) 동봉된",
+        "(동·원형) 동봉하다",
+        "(동·현재분사/동명사) 동봉하는, 동봉하기",
+        "(명) 동봉물"
+      ],
       "itemIds": [
         "en-t05-w07"
       ],
@@ -730,6 +760,12 @@
         "station"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(명) 문구류, 편지지",
+        "(형) 정지된, 움직이지 않는",
+        "(명) 문구점, 문구 상인",
+        "(명) 역, 정거장"
+      ],
       "itemIds": [
         "en-t05-w01"
       ],
@@ -747,6 +783,12 @@
         "contact"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(동) (이메일 등을) 전달하다",
+        "(동) (사람에게) 알리다",
+        "(동) (사람에게) 통지하다",
+        "(동) (사람에게) 연락하다"
+      ],
       "itemIds": [
         "en-t05-w21"
       ],
@@ -764,10 +806,1240 @@
         "vacant"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(형) 사무(상)의",
+        "(형) 시간을 잘 지키는",
+        "(형) 널찍한",
+        "(형) 비어 있는"
+      ],
       "itemIds": [
         "en-t05-w15"
       ],
       "explanation": "a clerical error는 '사무상의 착오(입력·기재 실수)'로, 청구·주문 오류를 사과하는 글에 자주 나와요. punctual은 '시간을 잘 지키는', spacious는 '널찍한', vacant는 '비어 있는'이라 error와 어울리지 않아요."
     }
-  ]
+  ],
+  "glosses": {
+    "Please order office stationery through the online supply portal.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "order",
+        "ko": "주문하다"
+      },
+      {
+        "text": "office",
+        "ko": "사무용"
+      },
+      {
+        "text": "stationery",
+        "ko": "문구류, 사무용품"
+      },
+      {
+        "text": "through",
+        "ko": "~을 통해"
+      },
+      {
+        "text": "online",
+        "ko": "온라인"
+      },
+      {
+        "text": "supply portal",
+        "ko": "비품 포털"
+      }
+    ],
+    "The new stationery features the company's updated logo.": [
+      {
+        "text": "new",
+        "ko": "새"
+      },
+      {
+        "text": "stationery",
+        "ko": "편지지, (회사) 문구류"
+      },
+      {
+        "text": "features",
+        "ko": "(특징으로) 담고 있다",
+        "base": "feature"
+      },
+      {
+        "text": "company's",
+        "ko": "회사의",
+        "base": "company"
+      },
+      {
+        "text": "updated",
+        "ko": "새로 바뀐",
+        "base": "update"
+      },
+      {
+        "text": "logo",
+        "ko": "로고"
+      }
+    ],
+    "Confidential client records are kept in a locked filing cabinet.": [
+      {
+        "text": "Confidential",
+        "ko": "기밀의"
+      },
+      {
+        "text": "client",
+        "ko": "고객"
+      },
+      {
+        "text": "records",
+        "ko": "기록",
+        "base": "record"
+      },
+      {
+        "text": "kept",
+        "ko": "보관되다",
+        "base": "keep"
+      },
+      {
+        "text": "locked",
+        "ko": "잠긴",
+        "base": "lock"
+      },
+      {
+        "text": "filing cabinet",
+        "ko": "서류 캐비닛"
+      }
+    ],
+    "The spare keys are in the top drawer of the filing cabinet.": [
+      {
+        "text": "spare",
+        "ko": "여분의"
+      },
+      {
+        "text": "keys",
+        "ko": "열쇠",
+        "base": "key"
+      },
+      {
+        "text": "top",
+        "ko": "맨 위의"
+      },
+      {
+        "text": "drawer",
+        "ko": "서랍"
+      },
+      {
+        "text": "filing cabinet",
+        "ko": "서류 캐비닛"
+      }
+    ],
+    "The design team is struggling to meet the deadline for the new catalog.": [
+      {
+        "text": "design team",
+        "ko": "디자인팀"
+      },
+      {
+        "text": "struggling to",
+        "ko": "~하느라 애쓰다",
+        "base": "struggle to"
+      },
+      {
+        "text": "meet the deadline",
+        "ko": "마감 기한을 맞추다"
+      },
+      {
+        "text": "new",
+        "ko": "새"
+      },
+      {
+        "text": "catalog",
+        "ko": "카탈로그"
+      }
+    ],
+    "If you cannot meet the deadline, please inform your supervisor in advance.": [
+      {
+        "text": "cannot",
+        "ko": "~할 수 없다"
+      },
+      {
+        "text": "meet the deadline",
+        "ko": "마감 기한을 맞추다"
+      },
+      {
+        "text": "please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "inform",
+        "ko": "알리다"
+      },
+      {
+        "text": "supervisor",
+        "ko": "상사, 관리자"
+      },
+      {
+        "text": "in advance",
+        "ko": "미리"
+      }
+    ],
+    "Please submit your timesheet by Friday so that payroll can be processed on time.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "submit",
+        "ko": "제출하다"
+      },
+      {
+        "text": "timesheet",
+        "ko": "근무 시간 기록표"
+      },
+      {
+        "text": "Friday",
+        "ko": "금요일"
+      },
+      {
+        "text": "so that",
+        "ko": "~하도록"
+      },
+      {
+        "text": "payroll",
+        "ko": "급여 (지급)"
+      },
+      {
+        "text": "processed",
+        "ko": "처리되다",
+        "base": "process"
+      },
+      {
+        "text": "on time",
+        "ko": "제때"
+      }
+    ],
+    "Part-time staff must fill out a weekly timesheet.": [
+      {
+        "text": "Part-time",
+        "ko": "시간제의"
+      },
+      {
+        "text": "staff",
+        "ko": "직원"
+      },
+      {
+        "text": "fill out",
+        "ko": "작성하다"
+      },
+      {
+        "text": "weekly",
+        "ko": "주간의"
+      },
+      {
+        "text": "timesheet",
+        "ko": "근무 시간 기록표"
+      }
+    ],
+    "Be sure to proofread the report before submitting it to the client.": [
+      {
+        "text": "Be sure to",
+        "ko": "꼭 ~하세요"
+      },
+      {
+        "text": "proofread",
+        "ko": "교정을 보다, 검토하다"
+      },
+      {
+        "text": "report",
+        "ko": "보고서"
+      },
+      {
+        "text": "before",
+        "ko": "~하기 전에"
+      },
+      {
+        "text": "submitting",
+        "ko": "제출하다",
+        "base": "submit"
+      },
+      {
+        "text": "client",
+        "ko": "고객"
+      }
+    ],
+    "Could you proofread this press release for spelling errors?": [
+      {
+        "text": "proofread",
+        "ko": "교정을 보다, 검토하다"
+      },
+      {
+        "text": "press release",
+        "ko": "보도 자료"
+      },
+      {
+        "text": "spelling errors",
+        "ko": "철자 오류",
+        "base": "spelling error"
+      }
+    ],
+    "The project manager will assign tasks to each team member on Monday.": [
+      {
+        "text": "project manager",
+        "ko": "프로젝트 관리자"
+      },
+      {
+        "text": "assign … to",
+        "ko": "~을 …에(게) 배정하다",
+        "base": "assign ~ to ~"
+      },
+      {
+        "text": "tasks",
+        "ko": "업무",
+        "base": "task"
+      },
+      {
+        "text": "team member",
+        "ko": "팀원"
+      },
+      {
+        "text": "Monday",
+        "ko": "월요일"
+      }
+    ],
+    "Management decided to assign Ms. Reyes to the new marketing project.": [
+      {
+        "text": "Management",
+        "ko": "경영진"
+      },
+      {
+        "text": "decided",
+        "ko": "결정하다",
+        "base": "decide"
+      },
+      {
+        "text": "assign … to",
+        "ko": "~을 …에(게) 배정하다",
+        "base": "assign ~ to ~"
+      },
+      {
+        "text": "new",
+        "ko": "새"
+      },
+      {
+        "text": "marketing",
+        "ko": "마케팅"
+      },
+      {
+        "text": "project",
+        "ko": "프로젝트"
+      }
+    ],
+    "We enclose a copy of the contract for your records.": [
+      {
+        "text": "enclose",
+        "ko": "동봉하다"
+      },
+      {
+        "text": "copy",
+        "ko": "사본"
+      },
+      {
+        "text": "contract",
+        "ko": "계약서"
+      },
+      {
+        "text": "for your records",
+        "ko": "보관용으로"
+      }
+    ],
+    "Please enclose a copy of your receipt with the returned item.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "enclose",
+        "ko": "동봉하다"
+      },
+      {
+        "text": "copy",
+        "ko": "사본"
+      },
+      {
+        "text": "receipt",
+        "ko": "영수증"
+      },
+      {
+        "text": "returned",
+        "ko": "반품되는",
+        "base": "return"
+      },
+      {
+        "text": "item",
+        "ko": "상품, 물품"
+      }
+    ],
+    "Please make a duplicate of this invoice for our files.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "make",
+        "ko": "만들다"
+      },
+      {
+        "text": "duplicate",
+        "ko": "사본"
+      },
+      {
+        "text": "invoice",
+        "ko": "청구서, 송장"
+      },
+      {
+        "text": "for our files",
+        "ko": "(저희) 보관용으로"
+      }
+    ],
+    "All application forms must be submitted in duplicate.": [
+      {
+        "text": "All",
+        "ko": "모든"
+      },
+      {
+        "text": "application forms",
+        "ko": "신청서",
+        "base": "application form"
+      },
+      {
+        "text": "submitted",
+        "ko": "제출되다",
+        "base": "submit"
+      },
+      {
+        "text": "in duplicate",
+        "ko": "2부로(원본과 사본)"
+      }
+    ],
+    "Please file the documents in alphabetical order.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "file",
+        "ko": "(서류를) 철해 보관하다"
+      },
+      {
+        "text": "documents",
+        "ko": "서류",
+        "base": "document"
+      },
+      {
+        "text": "in alphabetical order",
+        "ko": "알파벳 순서로"
+      }
+    ],
+    "Customers who wish to file a complaint should contact our service center.": [
+      {
+        "text": "Customers",
+        "ko": "고객",
+        "base": "customer"
+      },
+      {
+        "text": "wish to",
+        "ko": "~하기를 원하다"
+      },
+      {
+        "text": "file",
+        "ko": "(불만을) 제기하다"
+      },
+      {
+        "text": "complaint",
+        "ko": "불만, 항의"
+      },
+      {
+        "text": "contact",
+        "ko": "연락하다"
+      },
+      {
+        "text": "service center",
+        "ko": "서비스 센터"
+      }
+    ],
+    "For technical support, please call extension 214.": [
+      {
+        "text": "technical support",
+        "ko": "기술 지원"
+      },
+      {
+        "text": "please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "call",
+        "ko": "전화하다"
+      },
+      {
+        "text": "extension",
+        "ko": "내선 (번호)"
+      }
+    ],
+    "If you need more time, you may request an extension from your manager.": [
+      {
+        "text": "need",
+        "ko": "필요하다"
+      },
+      {
+        "text": "more time",
+        "ko": "시간이 더"
+      },
+      {
+        "text": "request",
+        "ko": "요청하다"
+      },
+      {
+        "text": "extension",
+        "ko": "기한 연장"
+      },
+      {
+        "text": "manager",
+        "ko": "관리자, 상사"
+      }
+    ],
+    "Please keep your workstation tidy and free of clutter.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "keep",
+        "ko": "(~한 상태로) 유지하다"
+      },
+      {
+        "text": "workstation",
+        "ko": "(개인) 업무 공간"
+      },
+      {
+        "text": "tidy",
+        "ko": "깔끔한"
+      },
+      {
+        "text": "free of",
+        "ko": "~이 없는"
+      },
+      {
+        "text": "clutter",
+        "ko": "잡동사니, 어수선함"
+      }
+    ],
+    "Every employee will be provided with an ergonomic workstation.": [
+      {
+        "text": "employee",
+        "ko": "직원"
+      },
+      {
+        "text": "provided with",
+        "ko": "~을 제공받다",
+        "base": "be provided with"
+      },
+      {
+        "text": "ergonomic",
+        "ko": "인체 공학적인"
+      },
+      {
+        "text": "workstation",
+        "ko": "(개인) 업무 공간"
+      }
+    ],
+    "The new scheduling software is expected to increase productivity.": [
+      {
+        "text": "new",
+        "ko": "새"
+      },
+      {
+        "text": "scheduling software",
+        "ko": "일정 관리 소프트웨어"
+      },
+      {
+        "text": "expected to",
+        "ko": "~할 것으로 기대되다",
+        "base": "be expected to"
+      },
+      {
+        "text": "increase",
+        "ko": "높이다, 늘리다"
+      },
+      {
+        "text": "productivity",
+        "ko": "생산성"
+      }
+    ],
+    "Flexible hours can help boost worker productivity.": [
+      {
+        "text": "Flexible hours",
+        "ko": "유연 근무제"
+      },
+      {
+        "text": "help",
+        "ko": "(~하는 데) 도움이 되다"
+      },
+      {
+        "text": "boost",
+        "ko": "끌어올리다, 높이다"
+      },
+      {
+        "text": "worker",
+        "ko": "직원, 근로자"
+      },
+      {
+        "text": "productivity",
+        "ko": "생산성"
+      }
+    ],
+    "Please submit a hard copy of your application to the front desk.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "submit",
+        "ko": "제출하다"
+      },
+      {
+        "text": "hard copy",
+        "ko": "(종이) 출력본"
+      },
+      {
+        "text": "application",
+        "ko": "지원서"
+      },
+      {
+        "text": "front desk",
+        "ko": "안내 데스크"
+      }
+    ],
+    "A hard copy of the report will be mailed to each board member.": [
+      {
+        "text": "hard copy",
+        "ko": "(종이) 출력본"
+      },
+      {
+        "text": "report",
+        "ko": "보고서"
+      },
+      {
+        "text": "mailed",
+        "ko": "우편으로 발송되다",
+        "base": "mail"
+      },
+      {
+        "text": "board member",
+        "ko": "이사회 구성원"
+      }
+    ],
+    "New employees must complete the paperwork before their first day.": [
+      {
+        "text": "New employees",
+        "ko": "신입 직원",
+        "base": "new employee"
+      },
+      {
+        "text": "complete",
+        "ko": "마치다, 완료하다"
+      },
+      {
+        "text": "paperwork",
+        "ko": "서류 작업"
+      },
+      {
+        "text": "before",
+        "ko": "~ 전에"
+      },
+      {
+        "text": "first day",
+        "ko": "첫 출근일"
+      }
+    ],
+    "The online system will help reduce paperwork for the accounting team.": [
+      {
+        "text": "online",
+        "ko": "온라인"
+      },
+      {
+        "text": "system",
+        "ko": "시스템"
+      },
+      {
+        "text": "help",
+        "ko": "(~하는 데) 도움이 되다"
+      },
+      {
+        "text": "reduce",
+        "ko": "줄이다"
+      },
+      {
+        "text": "paperwork",
+        "ko": "서류 작업"
+      },
+      {
+        "text": "accounting team",
+        "ko": "회계팀"
+      }
+    ],
+    "The billing mistake was caused by a clerical error.": [
+      {
+        "text": "billing mistake",
+        "ko": "청구 오류"
+      },
+      {
+        "text": "caused by",
+        "ko": "~로 인해 발생하다",
+        "base": "be caused by"
+      },
+      {
+        "text": "clerical",
+        "ko": "사무상의"
+      },
+      {
+        "text": "error",
+        "ko": "착오, 오류"
+      }
+    ],
+    "The position mainly involves clerical work, such as data entry and filing.": [
+      {
+        "text": "position",
+        "ko": "직무, 자리"
+      },
+      {
+        "text": "mainly",
+        "ko": "주로"
+      },
+      {
+        "text": "involves",
+        "ko": "~을 수반하다, 포함하다",
+        "base": "involve"
+      },
+      {
+        "text": "clerical",
+        "ko": "사무(직)의"
+      },
+      {
+        "text": "work",
+        "ko": "업무"
+      },
+      {
+        "text": "such as",
+        "ko": "~ 같은"
+      },
+      {
+        "text": "data entry",
+        "ko": "데이터 입력"
+      },
+      {
+        "text": "filing",
+        "ko": "서류 정리"
+      }
+    ],
+    "We are hiring an administrative assistant for our Seoul office.": [
+      {
+        "text": "hiring",
+        "ko": "채용하다",
+        "base": "hire"
+      },
+      {
+        "text": "administrative",
+        "ko": "행정의"
+      },
+      {
+        "text": "assistant",
+        "ko": "보조원"
+      },
+      {
+        "text": "office",
+        "ko": "사무소"
+      }
+    ],
+    "Switching to digital records will lower our administrative costs.": [
+      {
+        "text": "Switching to",
+        "ko": "~로 전환하다",
+        "base": "switch to"
+      },
+      {
+        "text": "digital",
+        "ko": "디지털"
+      },
+      {
+        "text": "records",
+        "ko": "기록",
+        "base": "record"
+      },
+      {
+        "text": "lower",
+        "ko": "줄이다, 낮추다"
+      },
+      {
+        "text": "administrative",
+        "ko": "행정의"
+      },
+      {
+        "text": "costs",
+        "ko": "비용",
+        "base": "cost"
+      }
+    ],
+    "This app makes it easy to keep track of expenses during business trips.": [
+      {
+        "text": "app",
+        "ko": "앱"
+      },
+      {
+        "text": "makes it easy to",
+        "ko": "~하기 쉽게 해 주다",
+        "base": "make it easy to"
+      },
+      {
+        "text": "keep track of",
+        "ko": "~을 기록·관리하다"
+      },
+      {
+        "text": "expenses",
+        "ko": "경비",
+        "base": "expense"
+      },
+      {
+        "text": "during",
+        "ko": "~ 동안"
+      },
+      {
+        "text": "business trips",
+        "ko": "출장",
+        "base": "business trip"
+      }
+    ],
+    "Managers use the new system to keep track of working hours.": [
+      {
+        "text": "Managers",
+        "ko": "관리자",
+        "base": "manager"
+      },
+      {
+        "text": "use",
+        "ko": "사용하다"
+      },
+      {
+        "text": "new",
+        "ko": "새"
+      },
+      {
+        "text": "system",
+        "ko": "시스템"
+      },
+      {
+        "text": "keep track of",
+        "ko": "~을 기록·관리하다"
+      },
+      {
+        "text": "working hours",
+        "ko": "근무 시간"
+      }
+    ],
+    "Mr. Fischer has agreed to work the night shift this week.": [
+      {
+        "text": "agreed to",
+        "ko": "~하기로 하다",
+        "base": "agree to"
+      },
+      {
+        "text": "work",
+        "ko": "(근무를) 서다"
+      },
+      {
+        "text": "night shift",
+        "ko": "야간 (교대) 근무"
+      },
+      {
+        "text": "this week",
+        "ko": "이번 주"
+      }
+    ],
+    "The company plans to shift its focus to online sales next year.": [
+      {
+        "text": "company",
+        "ko": "회사"
+      },
+      {
+        "text": "plans to",
+        "ko": "~할 계획이다",
+        "base": "plan to"
+      },
+      {
+        "text": "shift … to",
+        "ko": "~을 …로 옮기다",
+        "base": "shift ~ to ~"
+      },
+      {
+        "text": "focus",
+        "ko": "초점"
+      },
+      {
+        "text": "online sales",
+        "ko": "온라인 판매"
+      },
+      {
+        "text": "next year",
+        "ko": "내년"
+      }
+    ],
+    "Please verify the information below before submitting your order.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "verify",
+        "ko": "확인하다"
+      },
+      {
+        "text": "information",
+        "ko": "정보"
+      },
+      {
+        "text": "below",
+        "ko": "아래의"
+      },
+      {
+        "text": "before",
+        "ko": "~하기 전에"
+      },
+      {
+        "text": "submitting",
+        "ko": "제출하다",
+        "base": "submit"
+      },
+      {
+        "text": "order",
+        "ko": "주문"
+      }
+    ],
+    "You will be asked to verify your identity when you log in from a new device.": [
+      {
+        "text": "asked to",
+        "ko": "~하라는 요청을 받다",
+        "base": "be asked to"
+      },
+      {
+        "text": "verify",
+        "ko": "확인하다"
+      },
+      {
+        "text": "identity",
+        "ko": "신원, 본인 여부"
+      },
+      {
+        "text": "log in",
+        "ko": "로그인하다"
+      },
+      {
+        "text": "new",
+        "ko": "새"
+      },
+      {
+        "text": "device",
+        "ko": "기기"
+      }
+    ],
+    "Please review all figures carefully to ensure accuracy.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "review",
+        "ko": "검토하다"
+      },
+      {
+        "text": "all",
+        "ko": "모든"
+      },
+      {
+        "text": "figures",
+        "ko": "수치",
+        "base": "figure"
+      },
+      {
+        "text": "carefully",
+        "ko": "꼼꼼히"
+      },
+      {
+        "text": "ensure",
+        "ko": "보장하다, 확실히 하다"
+      },
+      {
+        "text": "accuracy",
+        "ko": "정확성"
+      }
+    ],
+    "An editor will check the article for accuracy before it is published.": [
+      {
+        "text": "editor",
+        "ko": "편집자"
+      },
+      {
+        "text": "check … for",
+        "ko": "~이 …한지 확인하다",
+        "base": "check ~ for ~"
+      },
+      {
+        "text": "article",
+        "ko": "기사"
+      },
+      {
+        "text": "accuracy",
+        "ko": "정확성"
+      },
+      {
+        "text": "before",
+        "ko": "~하기 전에"
+      },
+      {
+        "text": "published",
+        "ko": "게재되다",
+        "base": "publish"
+      }
+    ],
+    "Could you forward the e-mail to the rest of the team?": [
+      {
+        "text": "forward … to",
+        "ko": "~을 …에게 전달하다",
+        "base": "forward ~ to ~"
+      },
+      {
+        "text": "e-mail",
+        "ko": "이메일"
+      },
+      {
+        "text": "the rest of",
+        "ko": "나머지 ~"
+      },
+      {
+        "text": "team",
+        "ko": "팀"
+      }
+    ],
+    "Please forward your résumé to Ms. Vargas in Human Resources by May 10.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "forward … to",
+        "ko": "~을 …에게 보내다",
+        "base": "forward ~ to ~"
+      },
+      {
+        "text": "résumé",
+        "ko": "이력서"
+      },
+      {
+        "text": "Human Resources",
+        "ko": "인사부"
+      },
+      {
+        "text": "May",
+        "ko": "5월"
+      }
+    ],
+    "Please make sure that all expenses are recorded ___ in the system.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "make sure",
+        "ko": "꼭 ~하도록 하다"
+      },
+      {
+        "text": "all",
+        "ko": "모든"
+      },
+      {
+        "text": "expenses",
+        "ko": "경비",
+        "base": "expense"
+      },
+      {
+        "text": "recorded",
+        "ko": "기록되다",
+        "base": "record"
+      },
+      {
+        "text": "system",
+        "ko": "시스템"
+      }
+    ],
+    "The new office layout has greatly improved employee ___.": [
+      {
+        "text": "new",
+        "ko": "새"
+      },
+      {
+        "text": "office layout",
+        "ko": "사무실 배치"
+      },
+      {
+        "text": "greatly",
+        "ko": "크게"
+      },
+      {
+        "text": "improved",
+        "ko": "향상시키다",
+        "base": "improve"
+      },
+      {
+        "text": "employee",
+        "ko": "직원"
+      }
+    ],
+    "Ms. Tran has been assigned ___ the new client account in Vancouver.": [
+      {
+        "text": "assigned",
+        "ko": "배정되다",
+        "base": "assign"
+      },
+      {
+        "text": "new",
+        "ko": "새"
+      },
+      {
+        "text": "client account",
+        "ko": "고객사(거래처)"
+      }
+    ],
+    "Please ___ track of all business expenses and submit receipts by the end of the month.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "track",
+        "ko": "(놓치지 않는) 파악, 기록"
+      },
+      {
+        "text": "all",
+        "ko": "모든"
+      },
+      {
+        "text": "business expenses",
+        "ko": "업무 경비",
+        "base": "business expense"
+      },
+      {
+        "text": "submit",
+        "ko": "제출하다"
+      },
+      {
+        "text": "receipts",
+        "ko": "영수증",
+        "base": "receipt"
+      },
+      {
+        "text": "by the end of the month",
+        "ko": "월말까지"
+      }
+    ],
+    "___ is a copy of the signed contract for your records.": [
+      {
+        "text": "copy",
+        "ko": "사본"
+      },
+      {
+        "text": "signed",
+        "ko": "서명된",
+        "base": "sign"
+      },
+      {
+        "text": "contract",
+        "ko": "계약서"
+      },
+      {
+        "text": "for your records",
+        "ko": "보관용으로"
+      }
+    ],
+    "Please use the official company ___ when writing to clients.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "use",
+        "ko": "사용하다"
+      },
+      {
+        "text": "official",
+        "ko": "공식의"
+      },
+      {
+        "text": "company",
+        "ko": "회사"
+      },
+      {
+        "text": "writing to",
+        "ko": "~에게 서신을 보내다",
+        "base": "write to"
+      },
+      {
+        "text": "clients",
+        "ko": "고객",
+        "base": "client"
+      }
+    ],
+    "Please ___ this e-mail to anyone on your team who might be interested in the workshop.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "e-mail",
+        "ko": "이메일"
+      },
+      {
+        "text": "anyone",
+        "ko": "누구든"
+      },
+      {
+        "text": "team",
+        "ko": "팀"
+      },
+      {
+        "text": "interested in",
+        "ko": "~에 관심이 있는",
+        "base": "be interested in"
+      },
+      {
+        "text": "workshop",
+        "ko": "워크숍"
+      }
+    ],
+    "We apologize for the incorrect charge, which was the result of a ___ error.": [
+      {
+        "text": "apologize for",
+        "ko": "~에 대해 사과드리다"
+      },
+      {
+        "text": "incorrect",
+        "ko": "잘못된"
+      },
+      {
+        "text": "charge",
+        "ko": "(요금) 청구"
+      },
+      {
+        "text": "result of",
+        "ko": "~의 결과"
+      },
+      {
+        "text": "error",
+        "ko": "착오, 오류"
+      }
+    ]
+  }
 }

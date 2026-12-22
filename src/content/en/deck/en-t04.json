@@ -658,6 +658,12 @@
         "deal"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(동) (문제를) 처리하다, 다루다",
+        "(동) (to와 함께) 대응하다, 응답하다",
+        "(동) (to와 함께) 답장하다, 대답하다",
+        "(동) (with와 함께) 처리하다, 다루다"
+      ],
       "itemIds": [
         "en-t04-w01"
       ],
@@ -675,6 +681,12 @@
         "loads"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(동·3인칭 단수) (상품을) 취급하다, 팔다",
+        "(동·3인칭 단수) 운송하다",
+        "(동·3인칭 단수) 전달하다; 나르다",
+        "(동·3인칭 단수) (짐을) 싣다"
+      ],
       "itemIds": [
         "en-t04-w13"
       ],
@@ -692,6 +704,12 @@
         "admire"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(동) (쿠폰·약속을) 인정해 주다, 이행하다",
+        "(동) 존중하다",
+        "(동) (상을) 수여하다",
+        "(동) 존경하다, 감탄하다"
+      ],
       "itemIds": [
         "en-t04-w16"
       ],
@@ -709,6 +727,12 @@
         "assemble"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(동) (인원을) 수용하다",
+        "(동) 참석하다",
+        "(동) (비용을) 감당하다",
+        "(동) 모으다; 조립하다"
+      ],
       "itemIds": [
         "en-t04-w08"
       ],
@@ -726,6 +750,12 @@
         "settling"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(명) 합의, 해결; 정산",
+        "(동) 해결하다; 정산하다",
+        "(동·과거형/과거분사) 해결했다, 해결된",
+        "(동·-ing형) 해결하는, 정산하는"
+      ],
       "itemIds": [
         "en-t04-w03"
       ],
@@ -743,6 +773,12 @@
         "resume"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(동) (권리를) 보유하다; 예약하다",
+        "(동) (자원을) 아끼다, 보존하다",
+        "(동) 뒤집다, 반전시키다",
+        "(동) 재개하다"
+      ],
       "itemIds": [
         "en-t04-w10"
       ],
@@ -760,6 +796,12 @@
         "stuffed"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(동·과거분사) (공석이) 충원된, 채워진",
+        "(동·과거분사) (짐이) 꾸려진; 꽉 찬",
+        "(동·과거분사) (짐이) 실린",
+        "(동·과거분사) (속이) 채워진, 쑤셔 넣어진"
+      ],
       "itemIds": [
         "en-t04-w06"
       ],
@@ -777,10 +819,1347 @@
         "trace"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(동) (사람을) 끌어모으다; 그리다",
+        "(동) 스케치하다, 대략 그리다",
+        "(동) (물감으로) 그리다, 칠하다",
+        "(동) 따라 그리다; 추적하다"
+      ],
       "itemIds": [
         "en-t04-w22"
       ],
       "explanation": "'(사람을) 끌어모으다'는 draw예요(draw visitors = attract visitors, draw a large crowd). sketch·paint·trace는 draw의 기본 뜻 '그리다'와 비슷한 말이라 사람을 모은다는 뜻이 없어요."
     }
-  ]
+  ],
+  "glosses": {
+    "Our support team will address customer complaints within 24 hours.": [
+      {
+        "text": "support team",
+        "ko": "(고객) 지원팀"
+      },
+      {
+        "text": "address",
+        "ko": "(문제를) 처리하다, 다루다"
+      },
+      {
+        "text": "customer",
+        "ko": "고객"
+      },
+      {
+        "text": "complaints",
+        "ko": "불만",
+        "base": "complaint"
+      },
+      {
+        "text": "within",
+        "ko": "~ 이내에"
+      },
+      {
+        "text": "24 hours",
+        "ko": "24시간"
+      }
+    ],
+    "The CEO will address the audience at the opening session.": [
+      {
+        "text": "CEO",
+        "ko": "최고경영자"
+      },
+      {
+        "text": "address",
+        "ko": "(청중에게) 연설하다"
+      },
+      {
+        "text": "audience",
+        "ko": "청중"
+      },
+      {
+        "text": "opening session",
+        "ko": "개회 세션"
+      }
+    ],
+    "The latest issue of the magazine features an interview with our CEO.": [
+      {
+        "text": "latest",
+        "ko": "최신의"
+      },
+      {
+        "text": "issue",
+        "ko": "(잡지의) 호"
+      },
+      {
+        "text": "magazine",
+        "ko": "잡지"
+      },
+      {
+        "text": "features",
+        "ko": "(특집으로) 싣다",
+        "base": "feature"
+      },
+      {
+        "text": "interview",
+        "ko": "인터뷰"
+      },
+      {
+        "text": "CEO",
+        "ko": "최고경영자"
+      }
+    ],
+    "We will issue a refund as soon as we receive the returned item.": [
+      {
+        "text": "issue",
+        "ko": "(환불을) 해 주다, 지급하다"
+      },
+      {
+        "text": "refund",
+        "ko": "환불(금)"
+      },
+      {
+        "text": "as soon as",
+        "ko": "~하자마자"
+      },
+      {
+        "text": "receive",
+        "ko": "받다"
+      },
+      {
+        "text": "returned",
+        "ko": "반품된"
+      },
+      {
+        "text": "item",
+        "ko": "상품"
+      }
+    ],
+    "Guests are asked to settle the bill at the front desk before checking out.": [
+      {
+        "text": "Guests",
+        "ko": "투숙객",
+        "base": "guest"
+      },
+      {
+        "text": "are asked to",
+        "ko": "~하도록 요청받다",
+        "base": "be asked to"
+      },
+      {
+        "text": "settle",
+        "ko": "(비용을) 정산하다"
+      },
+      {
+        "text": "bill",
+        "ko": "요금, 계산서"
+      },
+      {
+        "text": "front desk",
+        "ko": "프런트 데스크"
+      },
+      {
+        "text": "before",
+        "ko": "~하기 전에"
+      },
+      {
+        "text": "checking out",
+        "ko": "체크아웃하다",
+        "base": "check out"
+      }
+    ],
+    "The two companies hope to settle the dispute without going to court.": [
+      {
+        "text": "two companies",
+        "ko": "두 회사"
+      },
+      {
+        "text": "hope to",
+        "ko": "~하기를 바라다"
+      },
+      {
+        "text": "settle",
+        "ko": "(분쟁을) 해결하다"
+      },
+      {
+        "text": "dispute",
+        "ko": "분쟁"
+      },
+      {
+        "text": "without",
+        "ko": "~ 없이"
+      },
+      {
+        "text": "going to court",
+        "ko": "법정까지 가다, 소송하다",
+        "base": "go to court"
+      }
+    ],
+    "Ms. Romero will assume the role of regional manager next month.": [
+      {
+        "text": "assume",
+        "ko": "(직책을) 맡다"
+      },
+      {
+        "text": "role",
+        "ko": "역할"
+      },
+      {
+        "text": "regional manager",
+        "ko": "지역 관리자"
+      },
+      {
+        "text": "next month",
+        "ko": "다음 달"
+      }
+    ],
+    "The contractor will assume responsibility for any damage caused during the renovation.": [
+      {
+        "text": "contractor",
+        "ko": "시공업체"
+      },
+      {
+        "text": "assume",
+        "ko": "(책임을) 지다, 맡다"
+      },
+      {
+        "text": "responsibility",
+        "ko": "책임"
+      },
+      {
+        "text": "damage",
+        "ko": "손상, 피해"
+      },
+      {
+        "text": "caused",
+        "ko": "발생한, 야기된",
+        "base": "cause"
+      },
+      {
+        "text": "during",
+        "ko": "~ 동안, ~ 중에"
+      },
+      {
+        "text": "renovation",
+        "ko": "보수 공사"
+      }
+    ],
+    "Mr. Haddad will serve a two-year term as president of the association.": [
+      {
+        "text": "serve",
+        "ko": "(임기를) 지내다, 맡다"
+      },
+      {
+        "text": "two-year",
+        "ko": "2년의"
+      },
+      {
+        "text": "term",
+        "ko": "임기"
+      },
+      {
+        "text": "president",
+        "ko": "회장"
+      },
+      {
+        "text": "association",
+        "ko": "협회"
+      }
+    ],
+    "A key term of the agreement is that all orders must be delivered within five business days.": [
+      {
+        "text": "key",
+        "ko": "핵심적인"
+      },
+      {
+        "text": "term",
+        "ko": "(계약) 조건"
+      },
+      {
+        "text": "agreement",
+        "ko": "계약, 합의"
+      },
+      {
+        "text": "all",
+        "ko": "모든"
+      },
+      {
+        "text": "orders",
+        "ko": "주문(품)",
+        "base": "order"
+      },
+      {
+        "text": "delivered",
+        "ko": "배송되다",
+        "base": "deliver"
+      },
+      {
+        "text": "within",
+        "ko": "~ 이내에"
+      },
+      {
+        "text": "five business days",
+        "ko": "영업일 기준 5일"
+      }
+    ],
+    "Our warehouse can fill an order of this size within two business days.": [
+      {
+        "text": "warehouse",
+        "ko": "창고"
+      },
+      {
+        "text": "fill",
+        "ko": "(주문을) 처리하다"
+      },
+      {
+        "text": "order",
+        "ko": "주문"
+      },
+      {
+        "text": "size",
+        "ko": "규모"
+      },
+      {
+        "text": "within",
+        "ko": "~ 이내에"
+      },
+      {
+        "text": "two business days",
+        "ko": "영업일 기준 이틀"
+      }
+    ],
+    "The company hopes to fill the position before the end of the month.": [
+      {
+        "text": "company",
+        "ko": "회사"
+      },
+      {
+        "text": "hopes to",
+        "ko": "~하기를 바라다",
+        "base": "hope to"
+      },
+      {
+        "text": "fill",
+        "ko": "(공석을) 충원하다"
+      },
+      {
+        "text": "position",
+        "ko": "자리, 직책"
+      },
+      {
+        "text": "before",
+        "ko": "~ 전에"
+      },
+      {
+        "text": "end of the month",
+        "ko": "이달 말"
+      }
+    ],
+    "Ms. Cho has over ten years of experience in the field of finance.": [
+      {
+        "text": "has",
+        "ko": "갖고 있다",
+        "base": "have"
+      },
+      {
+        "text": "over",
+        "ko": "~ 넘게"
+      },
+      {
+        "text": "ten years",
+        "ko": "10년"
+      },
+      {
+        "text": "experience",
+        "ko": "경력"
+      },
+      {
+        "text": "field",
+        "ko": "분야"
+      },
+      {
+        "text": "finance",
+        "ko": "금융"
+      }
+    ],
+    "After the presentation, the spokesperson will field questions from reporters.": [
+      {
+        "text": "After",
+        "ko": "~ 후에"
+      },
+      {
+        "text": "presentation",
+        "ko": "발표"
+      },
+      {
+        "text": "spokesperson",
+        "ko": "대변인"
+      },
+      {
+        "text": "field",
+        "ko": "(질문에) 답하다, 응대하다"
+      },
+      {
+        "text": "questions",
+        "ko": "질문",
+        "base": "question"
+      },
+      {
+        "text": "reporters",
+        "ko": "기자",
+        "base": "reporter"
+      }
+    ],
+    "The banquet hall can accommodate up to 200 guests.": [
+      {
+        "text": "banquet hall",
+        "ko": "연회장"
+      },
+      {
+        "text": "accommodate",
+        "ko": "(인원을) 수용하다"
+      },
+      {
+        "text": "up to",
+        "ko": "최대 ~까지"
+      },
+      {
+        "text": "guests",
+        "ko": "손님",
+        "base": "guest"
+      }
+    ],
+    "The hotel can accommodate all 80 conference participants for three nights.": [
+      {
+        "text": "hotel",
+        "ko": "호텔"
+      },
+      {
+        "text": "accommodate",
+        "ko": "숙박을 제공하다"
+      },
+      {
+        "text": "all",
+        "ko": "모든"
+      },
+      {
+        "text": "conference",
+        "ko": "회의"
+      },
+      {
+        "text": "participants",
+        "ko": "참가자",
+        "base": "participant"
+      },
+      {
+        "text": "three nights",
+        "ko": "3박"
+      }
+    ],
+    "All visitors must observe the safety regulations while on the factory floor.": [
+      {
+        "text": "All",
+        "ko": "모든"
+      },
+      {
+        "text": "visitors",
+        "ko": "방문객",
+        "base": "visitor"
+      },
+      {
+        "text": "observe",
+        "ko": "(규칙을) 준수하다"
+      },
+      {
+        "text": "safety",
+        "ko": "안전"
+      },
+      {
+        "text": "regulations",
+        "ko": "규정",
+        "base": "regulation"
+      },
+      {
+        "text": "factory floor",
+        "ko": "공장 작업장"
+      }
+    ],
+    "Our offices will be closed on Monday to observe a national holiday.": [
+      {
+        "text": "offices",
+        "ko": "사무실",
+        "base": "office"
+      },
+      {
+        "text": "closed",
+        "ko": "문을 닫다, 휴무하다",
+        "base": "close"
+      },
+      {
+        "text": "Monday",
+        "ko": "월요일"
+      },
+      {
+        "text": "observe",
+        "ko": "(기념일을) 지키다, 기념하다"
+      },
+      {
+        "text": "national holiday",
+        "ko": "국경일"
+      }
+    ],
+    "We reserve the right to refuse service to any guest who disturbs others.": [
+      {
+        "text": "reserve the right to",
+        "ko": "~할 권리를 보유하다"
+      },
+      {
+        "text": "refuse",
+        "ko": "거절하다"
+      },
+      {
+        "text": "service",
+        "ko": "서비스"
+      },
+      {
+        "text": "guest",
+        "ko": "손님"
+      },
+      {
+        "text": "disturbs",
+        "ko": "방해하다, 불편을 주다",
+        "base": "disturb"
+      },
+      {
+        "text": "others",
+        "ko": "다른 사람들"
+      }
+    ],
+    "I'd like to reserve a table for four at 7 P.M. on Friday.": [
+      {
+        "text": "I'd like to",
+        "ko": "~하고 싶습니다",
+        "base": "would like to"
+      },
+      {
+        "text": "reserve",
+        "ko": "예약하다"
+      },
+      {
+        "text": "table for four",
+        "ko": "4인용 테이블"
+      },
+      {
+        "text": "P.M.",
+        "ko": "오후"
+      },
+      {
+        "text": "Friday",
+        "ko": "금요일"
+      }
+    ],
+    "Could you double-check this figure before we send the report to the client?": [
+      {
+        "text": "Could you",
+        "ko": "~해 주시겠어요?"
+      },
+      {
+        "text": "double-check",
+        "ko": "다시 한번 확인하다"
+      },
+      {
+        "text": "figure",
+        "ko": "수치"
+      },
+      {
+        "text": "before",
+        "ko": "~하기 전에"
+      },
+      {
+        "text": "send",
+        "ko": "보내다"
+      },
+      {
+        "text": "report",
+        "ko": "보고서"
+      },
+      {
+        "text": "client",
+        "ko": "고객"
+      }
+    ],
+    "Dr. Mensah is a leading figure in the renewable energy industry.": [
+      {
+        "text": "leading",
+        "ko": "대표적인, 주요한"
+      },
+      {
+        "text": "figure",
+        "ko": "인물"
+      },
+      {
+        "text": "renewable energy",
+        "ko": "재생 에너지"
+      },
+      {
+        "text": "industry",
+        "ko": "업계"
+      }
+    ],
+    "Either party may cancel the contract with 30 days' written notice.": [
+      {
+        "text": "Either",
+        "ko": "(둘 중) 어느 쪽이든"
+      },
+      {
+        "text": "party",
+        "ko": "(계약) 당사자"
+      },
+      {
+        "text": "cancel",
+        "ko": "해지하다"
+      },
+      {
+        "text": "contract",
+        "ko": "계약"
+      },
+      {
+        "text": "30 days'",
+        "ko": "30일 전의"
+      },
+      {
+        "text": "written notice",
+        "ko": "서면 통보"
+      }
+    ],
+    "The host seated our party of four at a table by the window.": [
+      {
+        "text": "host",
+        "ko": "(식당의) 안내 직원"
+      },
+      {
+        "text": "seated",
+        "ko": "자리로 안내하다",
+        "base": "seat"
+      },
+      {
+        "text": "party of four",
+        "ko": "4명 일행"
+      },
+      {
+        "text": "table",
+        "ko": "테이블"
+      },
+      {
+        "text": "by the window",
+        "ko": "창가에"
+      }
+    ],
+    "Our stores carry a wide range of products for home and office use.": [
+      {
+        "text": "stores",
+        "ko": "매장",
+        "base": "store"
+      },
+      {
+        "text": "carry",
+        "ko": "(상품을) 취급하다"
+      },
+      {
+        "text": "a wide range of",
+        "ko": "폭넓은, 다양한"
+      },
+      {
+        "text": "products",
+        "ko": "제품",
+        "base": "product"
+      },
+      {
+        "text": "home",
+        "ko": "가정"
+      },
+      {
+        "text": "office",
+        "ko": "사무실"
+      },
+      {
+        "text": "use",
+        "ko": "용도, 사용"
+      }
+    ],
+    "We no longer carry that model in stock, but we can order it for you.": [
+      {
+        "text": "no longer",
+        "ko": "더 이상 ~않다"
+      },
+      {
+        "text": "carry … in stock",
+        "ko": "~을 재고로 갖추다",
+        "base": "carry ~ in stock"
+      },
+      {
+        "text": "model",
+        "ko": "모델"
+      },
+      {
+        "text": "order",
+        "ko": "주문하다"
+      }
+    ],
+    "We plan to run an ad in the local paper next week.": [
+      {
+        "text": "plan to",
+        "ko": "~할 계획이다"
+      },
+      {
+        "text": "run",
+        "ko": "(광고를) 싣다"
+      },
+      {
+        "text": "ad",
+        "ko": "광고"
+      },
+      {
+        "text": "local",
+        "ko": "지역의"
+      },
+      {
+        "text": "paper",
+        "ko": "신문"
+      },
+      {
+        "text": "next week",
+        "ko": "다음 주"
+      }
+    ],
+    "The photography exhibit will run until May 3.": [
+      {
+        "text": "photography",
+        "ko": "사진"
+      },
+      {
+        "text": "exhibit",
+        "ko": "전시회"
+      },
+      {
+        "text": "run",
+        "ko": "(행사가) 계속되다, 열리다"
+      },
+      {
+        "text": "until",
+        "ko": "~까지"
+      },
+      {
+        "text": "May",
+        "ko": "5월"
+      }
+    ],
+    "The company will cover travel costs for all workshop participants.": [
+      {
+        "text": "company",
+        "ko": "회사"
+      },
+      {
+        "text": "cover",
+        "ko": "(비용을) 부담하다"
+      },
+      {
+        "text": "travel costs",
+        "ko": "출장비",
+        "base": "travel cost"
+      },
+      {
+        "text": "all",
+        "ko": "모든"
+      },
+      {
+        "text": "workshop",
+        "ko": "워크숍"
+      },
+      {
+        "text": "participants",
+        "ko": "참가자",
+        "base": "participant"
+      }
+    ],
+    "Could you cover my shift on Saturday morning?": [
+      {
+        "text": "Could you",
+        "ko": "~해 주시겠어요?"
+      },
+      {
+        "text": "cover",
+        "ko": "(근무를) 대신하다"
+      },
+      {
+        "text": "shift",
+        "ko": "근무 (시간)"
+      },
+      {
+        "text": "Saturday morning",
+        "ko": "토요일 오전"
+      }
+    ],
+    "The manufacturer has agreed to honor the warranty and replace the damaged parts.": [
+      {
+        "text": "manufacturer",
+        "ko": "제조사"
+      },
+      {
+        "text": "agreed to",
+        "ko": "~하기로 하다",
+        "base": "agree to"
+      },
+      {
+        "text": "honor",
+        "ko": "(보증·약속을) 이행하다"
+      },
+      {
+        "text": "warranty",
+        "ko": "품질 보증"
+      },
+      {
+        "text": "replace",
+        "ko": "교체하다"
+      },
+      {
+        "text": "damaged",
+        "ko": "손상된"
+      },
+      {
+        "text": "parts",
+        "ko": "부품",
+        "base": "part"
+      }
+    ],
+    "All of our locations will honor this discount coupon until June 30.": [
+      {
+        "text": "All",
+        "ko": "모두"
+      },
+      {
+        "text": "locations",
+        "ko": "지점, 매장",
+        "base": "location"
+      },
+      {
+        "text": "honor",
+        "ko": "(쿠폰을) 인정해 주다, 받아 주다"
+      },
+      {
+        "text": "discount coupon",
+        "ko": "할인 쿠폰"
+      },
+      {
+        "text": "until",
+        "ko": "~까지"
+      },
+      {
+        "text": "June",
+        "ko": "6월"
+      }
+    ],
+    "Ms. Grant refused to take credit for the success of the campaign.": [
+      {
+        "text": "refused to",
+        "ko": "~하기를 거절하다",
+        "base": "refuse to"
+      },
+      {
+        "text": "take credit for",
+        "ko": "~의 공을 차지하다"
+      },
+      {
+        "text": "success",
+        "ko": "성공"
+      },
+      {
+        "text": "campaign",
+        "ko": "캠페인"
+      }
+    ],
+    "We will credit the refund to your account within five business days.": [
+      {
+        "text": "credit … to",
+        "ko": "(돈을) ~에 입금하다",
+        "base": "credit ~ to"
+      },
+      {
+        "text": "refund",
+        "ko": "환불(금)"
+      },
+      {
+        "text": "account",
+        "ko": "계좌"
+      },
+      {
+        "text": "within",
+        "ko": "~ 이내에"
+      },
+      {
+        "text": "five business days",
+        "ko": "영업일 기준 5일"
+      }
+    ],
+    "Please post a notice on the board about the elevator repairs.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "post",
+        "ko": "게시하다"
+      },
+      {
+        "text": "notice",
+        "ko": "공지"
+      },
+      {
+        "text": "board",
+        "ko": "게시판"
+      },
+      {
+        "text": "about",
+        "ko": "~에 관한"
+      },
+      {
+        "text": "elevator",
+        "ko": "엘리베이터"
+      },
+      {
+        "text": "repairs",
+        "ko": "수리",
+        "base": "repair"
+      }
+    ],
+    "Mr. Dubois left the company to accept a managerial post in Singapore.": [
+      {
+        "text": "left",
+        "ko": "떠나다",
+        "base": "leave"
+      },
+      {
+        "text": "company",
+        "ko": "회사"
+      },
+      {
+        "text": "accept",
+        "ko": "수락하다"
+      },
+      {
+        "text": "managerial",
+        "ko": "관리직의"
+      },
+      {
+        "text": "post",
+        "ko": "직책, 자리"
+      }
+    ],
+    "Your monthly bank statement is now available online.": [
+      {
+        "text": "monthly",
+        "ko": "월별의"
+      },
+      {
+        "text": "bank statement",
+        "ko": "은행 거래 내역서"
+      },
+      {
+        "text": "now",
+        "ko": "이제"
+      },
+      {
+        "text": "available",
+        "ko": "이용 가능한"
+      },
+      {
+        "text": "online",
+        "ko": "온라인으로"
+      }
+    ],
+    "The company will issue a statement about the merger later today.": [
+      {
+        "text": "company",
+        "ko": "회사"
+      },
+      {
+        "text": "issue",
+        "ko": "(성명을) 발표하다"
+      },
+      {
+        "text": "statement",
+        "ko": "성명"
+      },
+      {
+        "text": "about",
+        "ko": "~에 관한"
+      },
+      {
+        "text": "merger",
+        "ko": "합병"
+      },
+      {
+        "text": "later today",
+        "ko": "오늘 중으로"
+      }
+    ],
+    "Please direct all inquiries about the event to Ms. Yamada.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "direct … to",
+        "ko": "(문의를) ~에게 보내다",
+        "base": "direct ~ to"
+      },
+      {
+        "text": "all",
+        "ko": "모든"
+      },
+      {
+        "text": "inquiries",
+        "ko": "문의",
+        "base": "inquiry"
+      },
+      {
+        "text": "about",
+        "ko": "~에 관한"
+      },
+      {
+        "text": "event",
+        "ko": "행사"
+      }
+    ],
+    "Dr. Novak will direct the project from our Boston office.": [
+      {
+        "text": "direct",
+        "ko": "지휘하다, 총괄하다"
+      },
+      {
+        "text": "project",
+        "ko": "프로젝트"
+      },
+      {
+        "text": "office",
+        "ko": "사무소"
+      }
+    ],
+    "The company holds a dinner every year to raise funds for charity.": [
+      {
+        "text": "company",
+        "ko": "회사"
+      },
+      {
+        "text": "holds",
+        "ko": "(행사를) 열다",
+        "base": "hold"
+      },
+      {
+        "text": "dinner",
+        "ko": "만찬"
+      },
+      {
+        "text": "every year",
+        "ko": "매년"
+      },
+      {
+        "text": "raise",
+        "ko": "(자금을) 모으다"
+      },
+      {
+        "text": "funds",
+        "ko": "기금",
+        "base": "fund"
+      },
+      {
+        "text": "charity",
+        "ko": "자선 (단체)"
+      }
+    ],
+    "Feel free to raise any concerns at Thursday's staff meeting.": [
+      {
+        "text": "Feel free to",
+        "ko": "편하게 ~하세요"
+      },
+      {
+        "text": "raise",
+        "ko": "(문제를) 제기하다"
+      },
+      {
+        "text": "concerns",
+        "ko": "우려 사항",
+        "base": "concern"
+      },
+      {
+        "text": "Thursday's",
+        "ko": "목요일의",
+        "base": "Thursday"
+      },
+      {
+        "text": "staff meeting",
+        "ko": "직원회의"
+      }
+    ],
+    "The outdoor concert is expected to draw a large crowd.": [
+      {
+        "text": "outdoor",
+        "ko": "야외의"
+      },
+      {
+        "text": "concert",
+        "ko": "콘서트"
+      },
+      {
+        "text": "is expected to",
+        "ko": "~할 것으로 예상되다",
+        "base": "be expected to"
+      },
+      {
+        "text": "draw",
+        "ko": "(사람을) 끌어모으다"
+      },
+      {
+        "text": "large",
+        "ko": "많은, 큰"
+      },
+      {
+        "text": "crowd",
+        "ko": "군중, 관객"
+      }
+    ],
+    "Our lawyer will draw up a contract for both parties to sign.": [
+      {
+        "text": "lawyer",
+        "ko": "변호사"
+      },
+      {
+        "text": "draw up",
+        "ko": "(계약서를) 작성하다"
+      },
+      {
+        "text": "contract",
+        "ko": "계약서"
+      },
+      {
+        "text": "both parties",
+        "ko": "양측, 쌍방"
+      },
+      {
+        "text": "sign",
+        "ko": "서명하다"
+      }
+    ],
+    "The new customer service manager is expected to ___ the complaints about late deliveries.": [
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "customer service manager",
+        "ko": "고객 서비스 관리자"
+      },
+      {
+        "text": "is expected to",
+        "ko": "~할 것으로 기대되다",
+        "base": "be expected to"
+      },
+      {
+        "text": "complaints",
+        "ko": "불만",
+        "base": "complaint"
+      },
+      {
+        "text": "about",
+        "ko": "~에 관한"
+      },
+      {
+        "text": "late",
+        "ko": "늦은"
+      },
+      {
+        "text": "deliveries",
+        "ko": "배송",
+        "base": "delivery"
+      }
+    ],
+    "Wilton Hardware ___ a wide selection of garden tools at reasonable prices.": [
+      {
+        "text": "a wide selection of",
+        "ko": "다양한 (종류의)"
+      },
+      {
+        "text": "garden tools",
+        "ko": "원예 도구",
+        "base": "garden tool"
+      },
+      {
+        "text": "reasonable",
+        "ko": "합리적인"
+      },
+      {
+        "text": "prices",
+        "ko": "가격",
+        "base": "price"
+      }
+    ],
+    "We regret that we cannot ___ coupons that have passed their expiration date.": [
+      {
+        "text": "regret that",
+        "ko": "~해서 유감이다"
+      },
+      {
+        "text": "cannot",
+        "ko": "~할 수 없다"
+      },
+      {
+        "text": "coupons",
+        "ko": "쿠폰",
+        "base": "coupon"
+      },
+      {
+        "text": "passed",
+        "ko": "지나다",
+        "base": "pass"
+      },
+      {
+        "text": "expiration date",
+        "ko": "유효 기간, 만료일"
+      }
+    ],
+    "The newly renovated ballroom can ___ up to 300 guests for banquets and receptions.": [
+      {
+        "text": "newly",
+        "ko": "새로"
+      },
+      {
+        "text": "renovated",
+        "ko": "단장한, 개조된"
+      },
+      {
+        "text": "ballroom",
+        "ko": "연회장"
+      },
+      {
+        "text": "up to",
+        "ko": "최대 ~까지"
+      },
+      {
+        "text": "guests",
+        "ko": "손님",
+        "base": "guest"
+      },
+      {
+        "text": "banquets",
+        "ko": "연회, 만찬",
+        "base": "banquet"
+      },
+      {
+        "text": "receptions",
+        "ko": "리셉션, 환영회",
+        "base": "reception"
+      }
+    ],
+    "The two firms reached a ___ after months of negotiations.": [
+      {
+        "text": "two firms",
+        "ko": "두 회사"
+      },
+      {
+        "text": "reached",
+        "ko": "(합의에) 이르다",
+        "base": "reach"
+      },
+      {
+        "text": "after",
+        "ko": "~ 끝에, ~ 후에"
+      },
+      {
+        "text": "months",
+        "ko": "몇 달",
+        "base": "month"
+      },
+      {
+        "text": "negotiations",
+        "ko": "협상",
+        "base": "negotiation"
+      }
+    ],
+    "The organizers ___ the right to change the program without prior notice.": [
+      {
+        "text": "organizers",
+        "ko": "주최 측",
+        "base": "organizer"
+      },
+      {
+        "text": "right",
+        "ko": "권리"
+      },
+      {
+        "text": "change",
+        "ko": "변경하다"
+      },
+      {
+        "text": "program",
+        "ko": "프로그램"
+      },
+      {
+        "text": "without",
+        "ko": "~ 없이"
+      },
+      {
+        "text": "prior notice",
+        "ko": "사전 통보"
+      }
+    ],
+    "The vacant sales position must be ___ before the busy holiday season.": [
+      {
+        "text": "vacant",
+        "ko": "비어 있는, 공석인"
+      },
+      {
+        "text": "sales position",
+        "ko": "영업직"
+      },
+      {
+        "text": "before",
+        "ko": "~ 전에"
+      },
+      {
+        "text": "busy",
+        "ko": "바쁜"
+      },
+      {
+        "text": "holiday season",
+        "ko": "연휴 시즌"
+      }
+    ],
+    "The annual food festival is expected to ___ more than 50,000 visitors to the city.": [
+      {
+        "text": "annual",
+        "ko": "연례의"
+      },
+      {
+        "text": "food",
+        "ko": "음식"
+      },
+      {
+        "text": "festival",
+        "ko": "축제"
+      },
+      {
+        "text": "is expected to",
+        "ko": "~할 것으로 예상되다",
+        "base": "be expected to"
+      },
+      {
+        "text": "more than",
+        "ko": "~이 넘는"
+      },
+      {
+        "text": "visitors",
+        "ko": "방문객",
+        "base": "visitor"
+      },
+      {
+        "text": "city",
+        "ko": "도시"
+      }
+    ]
+  }
 }

@@ -380,6 +380,45 @@ describe('SessionRunner', () => {
     expect(host.textContent).toContain('점검 완료!');
   });
 
+  it('starts every step at the top of the page, and brings the answered choices up above the sheet', async () => {
+    const scrollTo = vi.spyOn(window, 'scrollTo');
+    const scrollByWas = window.scrollBy;
+    const scrollBy = vi.fn();
+    window.scrollBy = scrollBy as unknown as typeof window.scrollBy;
+    try {
+      await render(runner(() => Promise.resolve(lesson())));
+      await click(find('button', '시작하기'));
+      expect(scrollTo).toHaveBeenLastCalledWith(0, 0);
+      scrollTo.mockClear();
+      await click(find('button', '알겠어요'));
+      expect(scrollTo).toHaveBeenCalledTimes(1);
+      expect(scrollTo).toHaveBeenLastCalledWith(0, 0);
+
+      // the picked choice sits under the sheet (jsdom has no layout: fixed boxes)
+      const box = (top: number, bottom: number) => () => ({ left: 0, right: 390, top, bottom, width: 390, height: bottom - top, x: 0, y: top, toJSON: () => ({}) }) as DOMRect;
+      find('button.ss-choice', '불').getBoundingClientRect = box(600, 680);
+      find('button.ss-choice', '물').getBoundingClientRect = box(500, 580);
+      const sheetBox = vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockImplementation(function (this: HTMLElement) {
+        return this.classList.contains('ss-feedback') ? box(560, 844)() : box(0, 56)();
+      });
+      try {
+        await click(find('button.ss-choice', '불'));
+        await click(find('button', '확인', true));
+        expect(scrollTo).toHaveBeenCalledTimes(1); // still the same step
+        await flush(450); // the sheet has slid up (no animation in jsdom: the 400 ms fallback)
+        expect(scrollBy).toHaveBeenCalledTimes(1);
+        expect(scrollBy.mock.calls[0][0]).toMatchObject({ top: 680 - (560 - 12) });
+      } finally {
+        sheetBox.mockRestore();
+      }
+      await click(find('button', '계속'));
+      expect(scrollTo).toHaveBeenCalledTimes(2);
+    } finally {
+      scrollTo.mockRestore();
+      window.scrollBy = scrollByWas;
+    }
+  });
+
   it('discards a lesson on close and saves a partial review', async () => {
     await render(runner(() => Promise.resolve(lesson())));
     await click(find('button', '시작하기'));

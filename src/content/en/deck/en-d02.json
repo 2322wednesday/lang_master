@@ -602,6 +602,12 @@
         "on"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(전) ~을 (준수 대상을 나타냄)",
+        "(전) ~의",
+        "(전) ~을 위해",
+        "(전) ~ 위에, ~에 관해"
+      ],
       "itemIds": [
         "en-d02-w12"
       ],
@@ -619,6 +625,12 @@
         "streamline"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(동) (예산·자원을) 배분하다, 배정하다",
+        "(동) 외주를 주다",
+        "(동) 통합하다",
+        "(동) (절차를) 간소화하다"
+      ],
       "itemIds": [
         "en-d02-w02"
       ],
@@ -652,6 +664,12 @@
         "in on"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(서명해) ~을 최종 승인하다",
+        "(서명해) ~에 등록·가입하다",
+        "(계정에서) 로그아웃하다",
+        "(~에서) 로그인하다"
+      ],
       "itemIds": [
         "en-d02-w20"
       ],
@@ -667,6 +685,11 @@
         "It stayed the same."
       ],
       "answer": 0,
+      "choicesKo": [
+        "줄어들었다.",
+        "늘어났다.",
+        "그대로였다."
+      ],
       "itemIds": [
         "en-d02-w07",
         "en-d02-w06"
@@ -683,10 +706,1141 @@
         "Our solution is very cost-effectively."
       ],
       "answer": 0,
+      "choicesKo": [
+        "저희 솔루션은 비용 대비 효과가 매우 좋습니다.",
+        "저희 솔루션 엄청 싸요. (싸구려 느낌의 구어체)",
+        "저희 솔루션은 매우 비용 효율적으로입니다. (부사를 보어로 쓴 오류)"
+      ],
       "itemIds": [
         "en-d02-w19"
       ],
       "explanation": "제안서에는 cost-effective(비용 대비 효과가 좋은)가 알맞아요. cheap은 '싸구려'처럼 품질이 낮다는 느낌을 줄 수 있고 super는 구어체예요. cost-effectively는 부사라 be동사 뒤 보어 자리에 쓸 수 없어요."
     }
-  ]
+  ],
+  "glosses": {
+    "We need to streamline the approval process for small purchases.": [
+      {
+        "text": "need to",
+        "ko": "~해야 하다"
+      },
+      {
+        "text": "streamline",
+        "ko": "간소화하다, 효율화하다"
+      },
+      {
+        "text": "approval process",
+        "ko": "승인 절차"
+      },
+      {
+        "text": "small purchases",
+        "ko": "소액 구매",
+        "base": "small purchase"
+      }
+    ],
+    "A shared template would streamline the way we report experiment results.": [
+      {
+        "text": "shared",
+        "ko": "공용의"
+      },
+      {
+        "text": "template",
+        "ko": "템플릿, 양식"
+      },
+      {
+        "text": "streamline",
+        "ko": "간소화하다, 효율화하다"
+      },
+      {
+        "text": "the way",
+        "ko": "~하는 방식"
+      },
+      {
+        "text": "report",
+        "ko": "보고하다"
+      },
+      {
+        "text": "experiment results",
+        "ko": "실험 결과",
+        "base": "experiment result"
+      }
+    ],
+    "We plan to allocate more GPU hours to the speech team next month.": [
+      {
+        "text": "plan to",
+        "ko": "~할 계획이다"
+      },
+      {
+        "text": "allocate … to",
+        "ko": "~을 …에 배정하다",
+        "base": "allocate ~ to"
+      },
+      {
+        "text": "more",
+        "ko": "더 많은"
+      },
+      {
+        "text": "hours",
+        "ko": "(사용) 시간",
+        "base": "hour"
+      },
+      {
+        "text": "speech team",
+        "ko": "음성팀"
+      },
+      {
+        "text": "next month",
+        "ko": "다음 달"
+      }
+    ],
+    "How should we allocate the remaining budget between equipment and travel?": [
+      {
+        "text": "allocate … between",
+        "ko": "~을 … 사이에 나누어 배정하다",
+        "base": "allocate ~ between"
+      },
+      {
+        "text": "remaining",
+        "ko": "남은"
+      },
+      {
+        "text": "budget",
+        "ko": "예산"
+      },
+      {
+        "text": "equipment",
+        "ko": "장비"
+      },
+      {
+        "text": "travel",
+        "ko": "출장(비)"
+      }
+    ],
+    "Last year's sales figures will serve as a benchmark for the new team.": [
+      {
+        "text": "Last year's",
+        "ko": "작년의",
+        "base": "last year"
+      },
+      {
+        "text": "sales figures",
+        "ko": "매출 수치",
+        "base": "sales figure"
+      },
+      {
+        "text": "serve as",
+        "ko": "~ 역할을 하다, ~이 되다"
+      },
+      {
+        "text": "benchmark",
+        "ko": "기준, 비교 지표"
+      },
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "team",
+        "ko": "팀"
+      }
+    ],
+    "Their two-hour response time has become the benchmark for customer service in our industry.": [
+      {
+        "text": "two-hour",
+        "ko": "두 시간의"
+      },
+      {
+        "text": "response time",
+        "ko": "응답 시간, 응대 속도"
+      },
+      {
+        "text": "become",
+        "ko": "~이 되다"
+      },
+      {
+        "text": "benchmark",
+        "ko": "기준, 비교 지표"
+      },
+      {
+        "text": "customer service",
+        "ko": "고객 서비스"
+      },
+      {
+        "text": "industry",
+        "ko": "업계"
+      }
+    ],
+    "We revised our sales forecast after a weak second quarter.": [
+      {
+        "text": "revised",
+        "ko": "수정하다",
+        "base": "revise"
+      },
+      {
+        "text": "sales",
+        "ko": "매출"
+      },
+      {
+        "text": "forecast",
+        "ko": "예측, 전망"
+      },
+      {
+        "text": "after",
+        "ko": "~ 이후에"
+      },
+      {
+        "text": "weak",
+        "ko": "부진한"
+      },
+      {
+        "text": "second quarter",
+        "ko": "2분기"
+      }
+    ],
+    "The latest forecast suggests that demand for memory chips will recover next year.": [
+      {
+        "text": "latest",
+        "ko": "최신의"
+      },
+      {
+        "text": "forecast",
+        "ko": "예측, 전망"
+      },
+      {
+        "text": "suggests",
+        "ko": "시사하다",
+        "base": "suggest"
+      },
+      {
+        "text": "demand for",
+        "ko": "~에 대한 수요"
+      },
+      {
+        "text": "memory chips",
+        "ko": "메모리 칩",
+        "base": "memory chip"
+      },
+      {
+        "text": "recover",
+        "ko": "회복되다"
+      },
+      {
+        "text": "next year",
+        "ko": "내년"
+      }
+    ],
+    "There is little incentive for teams to share their data.": [
+      {
+        "text": "little",
+        "ko": "거의 없는"
+      },
+      {
+        "text": "incentive",
+        "ko": "유인, 동기"
+      },
+      {
+        "text": "teams",
+        "ko": "팀",
+        "base": "team"
+      },
+      {
+        "text": "share",
+        "ko": "공유하다"
+      },
+      {
+        "text": "data",
+        "ko": "데이터"
+      }
+    ],
+    "The new bonus scheme gives staff a real incentive to cut costs.": [
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "bonus scheme",
+        "ko": "보너스 제도"
+      },
+      {
+        "text": "gives",
+        "ko": "주다",
+        "base": "give"
+      },
+      {
+        "text": "staff",
+        "ko": "직원"
+      },
+      {
+        "text": "real",
+        "ko": "실질적인"
+      },
+      {
+        "text": "incentive",
+        "ko": "유인, 동기"
+      },
+      {
+        "text": "cut costs",
+        "ko": "비용을 줄이다"
+      }
+    ],
+    "Revenue from our cloud business grew by 18 percent last year.": [
+      {
+        "text": "Revenue",
+        "ko": "매출, 수입"
+      },
+      {
+        "text": "cloud business",
+        "ko": "클라우드 사업"
+      },
+      {
+        "text": "grew by",
+        "ko": "~만큼 늘다",
+        "base": "grow by"
+      },
+      {
+        "text": "18 percent",
+        "ko": "18퍼센트"
+      },
+      {
+        "text": "last year",
+        "ko": "작년"
+      }
+    ],
+    "Higher revenue doesn't always mean higher profit.": [
+      {
+        "text": "Higher",
+        "ko": "더 높은",
+        "base": "high"
+      },
+      {
+        "text": "revenue",
+        "ko": "매출, 수입"
+      },
+      {
+        "text": "doesn't always",
+        "ko": "항상 ~인 것은 아니다",
+        "base": "not always"
+      },
+      {
+        "text": "mean",
+        "ko": "의미하다"
+      },
+      {
+        "text": "higher",
+        "ko": "더 높은",
+        "base": "high"
+      },
+      {
+        "text": "profit",
+        "ko": "이익"
+      }
+    ],
+    "The margin on our entry-level model is less than five percent.": [
+      {
+        "text": "margin",
+        "ko": "이익률, 마진"
+      },
+      {
+        "text": "entry-level",
+        "ko": "보급형의"
+      },
+      {
+        "text": "model",
+        "ko": "모델, 제품"
+      },
+      {
+        "text": "less than",
+        "ko": "~ 미만의"
+      },
+      {
+        "text": "five percent",
+        "ko": "5퍼센트"
+      }
+    ],
+    "We're operating on a razor-thin margin, so we can't offer a bigger discount.": [
+      {
+        "text": "operating on",
+        "ko": "~으로 운영하다",
+        "base": "operate on"
+      },
+      {
+        "text": "razor-thin",
+        "ko": "극히 적은, 아주 박한"
+      },
+      {
+        "text": "margin",
+        "ko": "이익률, 마진"
+      },
+      {
+        "text": "offer",
+        "ko": "제시하다, 제공하다"
+      },
+      {
+        "text": "bigger",
+        "ko": "더 큰",
+        "base": "big"
+      },
+      {
+        "text": "discount",
+        "ko": "할인"
+      }
+    ],
+    "We can't add headcount until the next fiscal year.": [
+      {
+        "text": "add",
+        "ko": "늘리다, 추가하다"
+      },
+      {
+        "text": "headcount",
+        "ko": "인원, 직원 수"
+      },
+      {
+        "text": "until",
+        "ko": "~ 전까지는"
+      },
+      {
+        "text": "next",
+        "ko": "다음의"
+      },
+      {
+        "text": "fiscal year",
+        "ko": "회계 연도"
+      }
+    ],
+    "Let's do a quick headcount before we order lunch.": [
+      {
+        "text": "do",
+        "ko": "하다"
+      },
+      {
+        "text": "quick",
+        "ko": "빠른"
+      },
+      {
+        "text": "headcount",
+        "ko": "인원수 세기"
+      },
+      {
+        "text": "before",
+        "ko": "~하기 전에"
+      },
+      {
+        "text": "order",
+        "ko": "주문하다"
+      },
+      {
+        "text": "lunch",
+        "ko": "점심"
+      }
+    ],
+    "We're evaluating a new vendor for our cloud storage.": [
+      {
+        "text": "evaluating",
+        "ko": "평가하다, 검토하다",
+        "base": "evaluate"
+      },
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "vendor",
+        "ko": "공급업체"
+      },
+      {
+        "text": "cloud storage",
+        "ko": "클라우드 스토리지"
+      }
+    ],
+    "Relying on a single vendor makes us vulnerable to sudden price increases.": [
+      {
+        "text": "Relying on",
+        "ko": "~에 의존하다",
+        "base": "rely on"
+      },
+      {
+        "text": "single",
+        "ko": "단 하나의"
+      },
+      {
+        "text": "vendor",
+        "ko": "공급업체"
+      },
+      {
+        "text": "makes",
+        "ko": "(~을 …하게) 만들다",
+        "base": "make"
+      },
+      {
+        "text": "vulnerable to",
+        "ko": "~에 취약한"
+      },
+      {
+        "text": "sudden",
+        "ko": "갑작스러운"
+      },
+      {
+        "text": "price increases",
+        "ko": "가격 인상",
+        "base": "price increase"
+      }
+    ],
+    "The lead time for custom chips is now about sixteen weeks.": [
+      {
+        "text": "lead time",
+        "ko": "(주문부터 납품까지의) 소요 시간"
+      },
+      {
+        "text": "custom",
+        "ko": "맞춤형의"
+      },
+      {
+        "text": "chips",
+        "ko": "칩",
+        "base": "chip"
+      },
+      {
+        "text": "now",
+        "ko": "지금, 현재"
+      },
+      {
+        "text": "about",
+        "ko": "약, ~ 정도"
+      },
+      {
+        "text": "sixteen weeks",
+        "ko": "16주"
+      }
+    ],
+    "Please give us at least two weeks' lead time for large orders.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "give",
+        "ko": "주다"
+      },
+      {
+        "text": "at least",
+        "ko": "최소한, 적어도"
+      },
+      {
+        "text": "two weeks'",
+        "ko": "2주의"
+      },
+      {
+        "text": "lead time",
+        "ko": "(준비에 필요한) 여유 기간"
+      },
+      {
+        "text": "large orders",
+        "ko": "대량 주문",
+        "base": "large order"
+      }
+    ],
+    "The procurement process for new lab equipment can take three months.": [
+      {
+        "text": "procurement",
+        "ko": "조달, 구매"
+      },
+      {
+        "text": "process",
+        "ko": "절차"
+      },
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "lab equipment",
+        "ko": "실험 장비"
+      },
+      {
+        "text": "take",
+        "ko": "(시간이) 걸리다"
+      },
+      {
+        "text": "three months",
+        "ko": "석 달"
+      }
+    ],
+    "Anything over ten thousand dollars has to go through procurement.": [
+      {
+        "text": "Anything",
+        "ko": "무엇이든"
+      },
+      {
+        "text": "over",
+        "ko": "~이 넘는"
+      },
+      {
+        "text": "ten thousand dollars",
+        "ko": "1만 달러"
+      },
+      {
+        "text": "has to",
+        "ko": "~해야 하다",
+        "base": "have to"
+      },
+      {
+        "text": "go through",
+        "ko": "~을 거치다"
+      },
+      {
+        "text": "procurement",
+        "ko": "구매 부서, 조달 부서"
+      }
+    ],
+    "All new products must be in full compliance with EU safety standards.": [
+      {
+        "text": "All",
+        "ko": "모든"
+      },
+      {
+        "text": "new products",
+        "ko": "신제품",
+        "base": "new product"
+      },
+      {
+        "text": "in full compliance with",
+        "ko": "~을 완전히 준수하는"
+      },
+      {
+        "text": "safety standards",
+        "ko": "안전 기준",
+        "base": "safety standard"
+      }
+    ],
+    "The ethics board checks compliance with data protection rules.": [
+      {
+        "text": "ethics board",
+        "ko": "윤리위원회"
+      },
+      {
+        "text": "checks",
+        "ko": "점검하다",
+        "base": "check"
+      },
+      {
+        "text": "compliance with",
+        "ko": "~ 준수"
+      },
+      {
+        "text": "data protection",
+        "ko": "개인정보 보호, 데이터 보호"
+      },
+      {
+        "text": "rules",
+        "ko": "규정",
+        "base": "rule"
+      }
+    ],
+    "The supplier has accepted liability for the damaged shipment.": [
+      {
+        "text": "supplier",
+        "ko": "공급업체"
+      },
+      {
+        "text": "accepted",
+        "ko": "(책임을) 인정하다",
+        "base": "accept"
+      },
+      {
+        "text": "liability",
+        "ko": "법적 책임"
+      },
+      {
+        "text": "damaged",
+        "ko": "파손된"
+      },
+      {
+        "text": "shipment",
+        "ko": "화물, 배송품"
+      }
+    ],
+    "That old server is becoming more of a liability than an asset.": [
+      {
+        "text": "old",
+        "ko": "낡은"
+      },
+      {
+        "text": "server",
+        "ko": "서버"
+      },
+      {
+        "text": "becoming",
+        "ko": "~이 되어 가다",
+        "base": "become"
+      },
+      {
+        "text": "more of a",
+        "ko": "오히려 ~에 더 가까운"
+      },
+      {
+        "text": "liability",
+        "ko": "골칫거리, 짐"
+      },
+      {
+        "text": "than",
+        "ko": "~라기보다는"
+      },
+      {
+        "text": "asset",
+        "ko": "자산"
+      }
+    ],
+    "We plan to consolidate our three data centers into one.": [
+      {
+        "text": "plan to",
+        "ko": "~할 계획이다"
+      },
+      {
+        "text": "consolidate … into",
+        "ko": "~을 …로 통합하다",
+        "base": "consolidate ~ into"
+      },
+      {
+        "text": "three",
+        "ko": "세 (개의), 3"
+      },
+      {
+        "text": "data centers",
+        "ko": "데이터 센터",
+        "base": "data center"
+      }
+    ],
+    "The acquisition will help the company consolidate its position in the memory market.": [
+      {
+        "text": "acquisition",
+        "ko": "인수"
+      },
+      {
+        "text": "help",
+        "ko": "~하는 데 도움이 되다"
+      },
+      {
+        "text": "company",
+        "ko": "회사"
+      },
+      {
+        "text": "consolidate",
+        "ko": "(입지를) 굳히다"
+      },
+      {
+        "text": "position",
+        "ko": "입지"
+      },
+      {
+        "text": "memory market",
+        "ko": "메모리 시장"
+      }
+    ],
+    "The quarterly report is due at the end of next week.": [
+      {
+        "text": "quarterly",
+        "ko": "분기별의"
+      },
+      {
+        "text": "report",
+        "ko": "보고서"
+      },
+      {
+        "text": "due",
+        "ko": "(제출) 기한인"
+      },
+      {
+        "text": "at the end of",
+        "ko": "~ 말에"
+      },
+      {
+        "text": "next week",
+        "ko": "다음 주"
+      }
+    ],
+    "The company posted record quarterly earnings despite the chip shortage.": [
+      {
+        "text": "company",
+        "ko": "회사"
+      },
+      {
+        "text": "posted",
+        "ko": "(실적을) 기록하다, 발표하다",
+        "base": "post"
+      },
+      {
+        "text": "record",
+        "ko": "사상 최대의, 기록적인"
+      },
+      {
+        "text": "quarterly",
+        "ko": "분기별의"
+      },
+      {
+        "text": "earnings",
+        "ko": "실적, 수익"
+      },
+      {
+        "text": "despite",
+        "ko": "~에도 불구하고"
+      },
+      {
+        "text": "chip shortage",
+        "ko": "반도체 공급 부족"
+      }
+    ],
+    "Our fiscal year starts in April, not January.": [
+      {
+        "text": "fiscal year",
+        "ko": "회계 연도"
+      },
+      {
+        "text": "starts",
+        "ko": "시작하다",
+        "base": "start"
+      }
+    ],
+    "We have to spend the remaining budget before the fiscal year ends.": [
+      {
+        "text": "have to",
+        "ko": "~해야 하다"
+      },
+      {
+        "text": "spend",
+        "ko": "(돈을) 쓰다"
+      },
+      {
+        "text": "remaining",
+        "ko": "남은"
+      },
+      {
+        "text": "budget",
+        "ko": "예산"
+      },
+      {
+        "text": "before",
+        "ko": "~하기 전에"
+      },
+      {
+        "text": "fiscal year",
+        "ko": "회계 연도"
+      },
+      {
+        "text": "ends",
+        "ko": "끝나다",
+        "base": "end"
+      }
+    ],
+    "Staff turnover has dropped since we introduced flexible hours.": [
+      {
+        "text": "Staff",
+        "ko": "직원"
+      },
+      {
+        "text": "turnover",
+        "ko": "이직률"
+      },
+      {
+        "text": "dropped",
+        "ko": "떨어지다",
+        "base": "drop"
+      },
+      {
+        "text": "since",
+        "ko": "~ 이후로"
+      },
+      {
+        "text": "introduced",
+        "ko": "도입하다",
+        "base": "introduce"
+      },
+      {
+        "text": "flexible hours",
+        "ko": "유연 근무제"
+      }
+    ],
+    "The firm has an annual turnover of about £50 million.": [
+      {
+        "text": "firm",
+        "ko": "회사"
+      },
+      {
+        "text": "has",
+        "ko": "(매출 등이) ~이다, 있다",
+        "base": "have"
+      },
+      {
+        "text": "annual",
+        "ko": "연간의"
+      },
+      {
+        "text": "turnover",
+        "ko": "(영국) 매출액"
+      },
+      {
+        "text": "about",
+        "ko": "약, ~ 정도"
+      },
+      {
+        "text": "50 million",
+        "ko": "5천만"
+      }
+    ],
+    "Many startups outsource payroll to a specialist firm.": [
+      {
+        "text": "Many",
+        "ko": "많은"
+      },
+      {
+        "text": "startups",
+        "ko": "스타트업",
+        "base": "startup"
+      },
+      {
+        "text": "outsource … to",
+        "ko": "~을 …에 외주로 맡기다",
+        "base": "outsource ~ to"
+      },
+      {
+        "text": "payroll",
+        "ko": "급여 업무"
+      },
+      {
+        "text": "specialist firm",
+        "ko": "전문 업체"
+      }
+    ],
+    "We decided not to outsource the chip design because it's our core strength.": [
+      {
+        "text": "decided not to",
+        "ko": "~하지 않기로 하다",
+        "base": "decide not to"
+      },
+      {
+        "text": "outsource",
+        "ko": "외주를 주다"
+      },
+      {
+        "text": "chip design",
+        "ko": "칩 설계"
+      },
+      {
+        "text": "core strength",
+        "ko": "핵심 역량"
+      }
+    ],
+    "Renting GPUs in the cloud is more cost-effective for short projects.": [
+      {
+        "text": "Renting",
+        "ko": "빌려 쓰다, 임차하다",
+        "base": "rent"
+      },
+      {
+        "text": "in the cloud",
+        "ko": "클라우드에서"
+      },
+      {
+        "text": "more",
+        "ko": "더"
+      },
+      {
+        "text": "cost-effective",
+        "ko": "비용 대비 효과가 좋은"
+      },
+      {
+        "text": "short",
+        "ko": "단기의, 짧은"
+      },
+      {
+        "text": "projects",
+        "ko": "프로젝트",
+        "base": "project"
+      }
+    ],
+    "We propose a cost-effective way to test chips at scale.": [
+      {
+        "text": "propose",
+        "ko": "제안하다"
+      },
+      {
+        "text": "cost-effective",
+        "ko": "비용 대비 효과가 좋은"
+      },
+      {
+        "text": "way",
+        "ko": "방법"
+      },
+      {
+        "text": "test",
+        "ko": "시험하다"
+      },
+      {
+        "text": "chips",
+        "ko": "칩",
+        "base": "chip"
+      },
+      {
+        "text": "at scale",
+        "ko": "대규모로"
+      }
+    ],
+    "The director has to sign off on the budget before we can order anything.": [
+      {
+        "text": "director",
+        "ko": "이사, 책임자"
+      },
+      {
+        "text": "has to",
+        "ko": "~해야 하다",
+        "base": "have to"
+      },
+      {
+        "text": "sign off on",
+        "ko": "~을 최종 승인하다"
+      },
+      {
+        "text": "budget",
+        "ko": "예산"
+      },
+      {
+        "text": "before",
+        "ko": "~하기 전에"
+      },
+      {
+        "text": "order",
+        "ko": "주문하다"
+      },
+      {
+        "text": "anything",
+        "ko": "무엇이든"
+      }
+    ],
+    "My advisor needs to sign off on the final draft before I submit it.": [
+      {
+        "text": "advisor",
+        "ko": "지도교수"
+      },
+      {
+        "text": "needs to",
+        "ko": "~해야 하다",
+        "base": "need to"
+      },
+      {
+        "text": "sign off on",
+        "ko": "~을 최종 승인하다"
+      },
+      {
+        "text": "final draft",
+        "ko": "최종 원고"
+      },
+      {
+        "text": "before",
+        "ko": "~하기 전에"
+      },
+      {
+        "text": "submit",
+        "ko": "제출하다"
+      }
+    ],
+    "All suppliers must operate in full compliance ___ local labor laws.": [
+      {
+        "text": "All",
+        "ko": "모든"
+      },
+      {
+        "text": "suppliers",
+        "ko": "공급업체",
+        "base": "supplier"
+      },
+      {
+        "text": "operate",
+        "ko": "운영하다, 영업하다"
+      },
+      {
+        "text": "in full compliance",
+        "ko": "(규정을) 완전히 준수하여"
+      },
+      {
+        "text": "local",
+        "ko": "현지의"
+      },
+      {
+        "text": "labor laws",
+        "ko": "노동법",
+        "base": "labor law"
+      }
+    ],
+    "We have decided to ___ an extra $20,000 to the testing team.": [
+      {
+        "text": "decided to",
+        "ko": "~하기로 결정하다",
+        "base": "decide to"
+      },
+      {
+        "text": "extra",
+        "ko": "추가의"
+      },
+      {
+        "text": "testing team",
+        "ko": "테스트팀"
+      }
+    ],
+    "We can't place the order until the director signs ___ the budget.": [
+      {
+        "text": "place the order",
+        "ko": "주문을 넣다",
+        "base": "place an order"
+      },
+      {
+        "text": "until",
+        "ko": "~하기 전까지는"
+      },
+      {
+        "text": "director",
+        "ko": "이사, 책임자"
+      },
+      {
+        "text": "signs",
+        "ko": "서명하다",
+        "base": "sign"
+      },
+      {
+        "text": "budget",
+        "ko": "예산"
+      }
+    ],
+    "Revenue grew by 20%, but costs grew even faster. What happened to the profit margin?": [
+      {
+        "text": "Revenue",
+        "ko": "매출, 수입"
+      },
+      {
+        "text": "grew by",
+        "ko": "~만큼 늘다",
+        "base": "grow by"
+      },
+      {
+        "text": "costs",
+        "ko": "비용",
+        "base": "cost"
+      },
+      {
+        "text": "grew",
+        "ko": "늘다",
+        "base": "grow"
+      },
+      {
+        "text": "even faster",
+        "ko": "훨씬 더 빨리"
+      },
+      {
+        "text": "happened to",
+        "ko": "(~이) 어떻게 되다",
+        "base": "happen to"
+      },
+      {
+        "text": "profit margin",
+        "ko": "이익률"
+      }
+    ]
+  }
 }

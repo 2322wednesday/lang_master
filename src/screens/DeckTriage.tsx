@@ -1,6 +1,7 @@
 // 아는 단어 고르기 (#/deck/:setId/triage, fullscreen, SPEC §3.10): 말해보카-style quick check of a
 // set's unseen words — [알아요] [몰라요]; "알아요" is verified with a 4-choice meaning check (the right
-// meaning + 3 meanings of other words in the set). The summary offers "아는 단어는 복습에서 빼기"
+// meaning + 3 meanings of other words in the set); once picked, every meaning shows its word (the word being
+// checked is never glossed or explained before that). The summary offers "아는 단어는 복습에서 빼기"
 // (default off), then applyTriage() and back to the set with a toast.
 import { useEffect, useMemo, useReducer, useRef, useState, type ReactNode } from 'react';
 import type { DeckSet, Item } from '../types/content';
@@ -62,6 +63,12 @@ function TriageRun({ set }: { set: DeckSet }) {
   const audioReady = useRef(false);
   const finishing = useRef(false);
   const byId = useMemo(() => new Map(set.items.map((i) => [i.id, i])), [set]);
+  // the word of each meaning option (options are meanings of the set's words), shown once picked
+  const wordOf = useMemo(() => {
+    const m = new Map<string, string>();
+    for (const i of set.items) if (!m.has(i.meaning)) m.set(i.meaning, i.text);
+    return m;
+  }, [set]);
   const setHref = link('/deck', set.id);
 
   const finished = triageDone(st);
@@ -237,10 +244,18 @@ function TriageRun({ set }: { set: DeckSet }) {
           <div className="stack pr-tri-choices" role="group" aria-label="뜻 고르기">
             {st.options.map((o, i) => {
               const state = picked === null ? '' : i === st.answer ? 'ok' : i === picked ? 'bad' : '';
+              const owner = picked === null ? undefined : i === st.answer ? word.text : wordOf.get(o);
               return (
                 <button key={i} type="button" className={`choice ${state}`} disabled={picked !== null} onClick={() => pick(i)}>
                   <span className="key">{i + 1}</span>
-                  <span className="grow">{o}</span>
+                  <span className="grow">
+                    {o}
+                    {owner && (
+                      <span className="choice-note" lang="en">
+                        {owner}
+                      </span>
+                    )}
+                  </span>
                   {state === 'ok' && <Icon name="check" size={20} title="정답" />}
                   {state === 'bad' && <Icon name="x" size={20} title="오답" />}
                 </button>

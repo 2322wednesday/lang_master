@@ -923,6 +923,12 @@
             "I see. I see."
           ],
           "answer": 0,
+          "choicesKo": [
+            "오, 좋다! 봄방학 때 쓸 거야?",
+            "아, 진짜 짜증 나겠다. 그거 쓸 거야? (좋은 소식에 안됐다는 반응)",
+            "누가 아니래. (같은 불평에 공감할 때 쓰는 말)",
+            "그렇군요. 그렇군요. (무관심하게 들림)"
+          ],
           "itemIds": [
             "en-c01-e01"
           ],
@@ -944,6 +950,12 @@
         "No way. You can't go."
       ],
       "answer": 0,
+      "choicesKo": [
+        "오, 좋다! 거기 처음 가 보는 거야?",
+        "아, 진짜 짜증 나겠다. 거기 처음이야? (좋은 소식에 안됐다는 반응)",
+        "그렇군요. 그렇군요. (사무적이고 관심 없게 들림)",
+        "절대 안 돼. 넌 못 가. (가지 말라는 거절)"
+      ],
       "itemIds": [
         "en-c01-e01"
       ],
@@ -961,6 +973,12 @@
         "Okay. Good luck."
       ],
       "answer": 0,
+      "choicesKo": [
+        "아, 진짜 짜증 나겠다. 뭐라도 복구했어?",
+        "오, 좋다! 뭐라도 복구했어? (나쁜 일을 반기는 듯해 놀리는 말로 들림)",
+        "말도 안 돼! 축하해! (나쁜 소식에 축하라니 안 맞음)",
+        "그래. 행운을 빌어. (차갑고 무관심하게 들림)"
+      ],
       "itemIds": [
         "en-c01-e03"
       ],
@@ -977,6 +995,11 @@
         "I see. I see."
       ],
       "answer": 0,
+      "choicesKo": [
+        "말도 안 돼! / 설마!",
+        "아, 진짜 짜증 나겠다 (안 좋은 일에 쓰는 말)",
+        "그렇군요, 그렇군요 (무관심하게 들림)"
+      ],
       "itemIds": [
         "en-c01-e02"
       ],
@@ -993,6 +1016,11 @@
         "Really? Really? On the floor?"
       ],
       "answer": 0,
+      "choicesKo": [
+        "잠깐, 진짜로? 바닥에서?",
+        "그거 진짜 물건이야? 바닥에서? (어색한 직역)",
+        "진짜? 진짜? 바닥에서? (건성으로 듣는 듯함)"
+      ],
       "itemIds": [
         "en-c01-e04"
       ],
@@ -1053,6 +1081,11 @@
         "Nice job, Professor!"
       ],
       "answer": 0,
+      "choicesKo": [
+        "정말 좋은 소식이네요. 축하드려요!",
+        "잘됐네! (윗사람에겐 내려다보며 칭찬하는 듯함)",
+        "잘하셨어요, 교수님! (윗사람을 평가하는 듯함)"
+      ],
       "itemIds": [
         "en-c01-e06"
       ],
@@ -1070,6 +1103,12 @@
         "I understood. Thanks."
       ],
       "answer": 0,
+      "choicesKo": [
+        "그렇구나. 알려 줘서 고마워.",
+        "오, 좋다! 알려 줘서 고마워. (나쁜 소식을 반기는 듯함)",
+        "잘됐네! (축하하는 말이라 안 맞음)",
+        "이해했습니다. 고마워요. (어색한 직역)"
+      ],
       "itemIds": [
         "en-c01-e07"
       ],
@@ -1086,6 +1125,11 @@
         "Good for you!"
       ],
       "answer": 0,
+      "choicesKo": [
+        "일리 있네, 그래 인정",
+        "말도 안 돼! / 절대 안 돼!",
+        "잘됐다! / 잘했네! (축하하는 말)"
+      ],
       "itemIds": [
         "en-c01-e08"
       ],
@@ -1101,6 +1145,11 @@
         "I understood."
       ],
       "answer": 0,
+      "choicesKo": [
+        "응, 어어 (듣고 있다는 맞장구)",
+        "네, 네, 네 (빨리 끝내라는 듯함)",
+        "이해했습니다 (설명을 끊는 어색한 직역)"
+      ],
       "itemIds": [
         "en-c01-w05"
       ],
@@ -1118,6 +1167,12 @@
         "Gotcha."
       ],
       "answer": 0,
+      "choicesKo": [
+        "누가 아니래. 어제 내 포스터 초안을 먹어 버렸어.",
+        "그거 더 자세히 말해 줘. (공감이 아니라 더 들려 달라는 요청)",
+        "잘됐네! (축하하는 말이라 안 맞음)",
+        "아, 알겠어. (정보만 확인하는 말이라 공감이 없음)"
+      ],
       "itemIds": [
         "en-c01-e11"
       ],
@@ -1135,6 +1190,12 @@
         "Right?"
       ],
       "answer": 0,
+      "choicesKo": [
+        "그랬겠다! 아직도 쑤셔?",
+        "누가 아니래. (나도 같은 일을 겪었을 때 쓰는 말)",
+        "일리 있네. (이유나 논리를 수긍하는 말)",
+        "그치? (상대가 내 생각과 같은 말을 했을 때 쓰는 말)"
+      ],
       "itemIds": [
         "en-c01-e10"
       ],
@@ -1151,6 +1212,11 @@
         "pick up after"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(말투·분위기를) 알아차리다",
+        "괴롭히다, 트집 잡다",
+        "(남이 어지른 것을) 치우다"
+      ],
       "itemIds": [
         "en-c01-w08",
         "en-c01-w07"
@@ -1202,6 +1268,1962 @@
       "좋은 소식엔 Oh, nice!나 Good for you!, 안 좋은 소식엔 Ugh, that sucks.로 시작해요.",
       "황당한 소식엔 No way!나 That's wild., 불평엔 Tell me about it., 정보엔 Gotcha.처럼 반응을 골라 써요.",
       "리액션 뒤에 What happened?, Are you okay? 같은 짧은 질문을 붙여요."
+    ]
+  },
+  "glosses": {
+    "Oh, nice! Is this your first time in Lisbon?": [
+      {
+        "text": "Oh, nice",
+        "ko": "오, 좋다!"
+      },
+      {
+        "text": "first time",
+        "ko": "처음"
+      }
+    ],
+    "You got a window seat? Oh, nice!": [
+      {
+        "text": "got",
+        "ko": "잡다, 구하다",
+        "base": "get"
+      },
+      {
+        "text": "window seat",
+        "ko": "창가 자리"
+      },
+      {
+        "text": "Oh, nice",
+        "ko": "오, 좋겠다!"
+      }
+    ],
+    "We got the extra GPU budget? Oh, nice! That'll speed things up a lot.": [
+      {
+        "text": "got",
+        "ko": "받다, 따내다",
+        "base": "get"
+      },
+      {
+        "text": "extra",
+        "ko": "추가의"
+      },
+      {
+        "text": "budget",
+        "ko": "예산"
+      },
+      {
+        "text": "Oh, nice",
+        "ko": "오, 좋다!"
+      },
+      {
+        "text": "That'll",
+        "ko": "그러면 ~할 것이다",
+        "base": "that will"
+      },
+      {
+        "text": "speed … up",
+        "ko": "~을 빨라지게 하다",
+        "base": "speed ~ up"
+      },
+      {
+        "text": "things",
+        "ko": "일, 상황",
+        "base": "thing"
+      },
+      {
+        "text": "a lot",
+        "ko": "훨씬, 많이"
+      }
+    ],
+    "No way! You actually met her?": [
+      {
+        "text": "No way",
+        "ko": "말도 안 돼!"
+      },
+      {
+        "text": "actually",
+        "ko": "진짜로, 정말로"
+      },
+      {
+        "text": "met",
+        "ko": "만나다",
+        "base": "meet"
+      }
+    ],
+    "No way! Our paper got in on the first try?": [
+      {
+        "text": "No way",
+        "ko": "설마!"
+      },
+      {
+        "text": "paper",
+        "ko": "논문"
+      },
+      {
+        "text": "got in",
+        "ko": "(학회·저널에) 붙다",
+        "base": "get in"
+      },
+      {
+        "text": "on the first try",
+        "ko": "한 번에, 첫 시도에"
+      }
+    ],
+    "No way! They're giving everyone Friday off?": [
+      {
+        "text": "No way",
+        "ko": "말도 안 돼!"
+      },
+      {
+        "text": "giving",
+        "ko": "주다",
+        "base": "give"
+      },
+      {
+        "text": "everyone",
+        "ko": "모두, 전원"
+      },
+      {
+        "text": "Friday off",
+        "ko": "금요일 휴무"
+      }
+    ],
+    "Ugh, that sucks. Did you lose all your data?": [
+      {
+        "text": "Ugh, that sucks",
+        "ko": "아, 진짜 짜증 나겠다"
+      },
+      {
+        "text": "lose",
+        "ko": "잃다, 날리다"
+      },
+      {
+        "text": "all",
+        "ko": "모든, 전부"
+      },
+      {
+        "text": "data",
+        "ko": "데이터"
+      }
+    ],
+    "Your flight got canceled again? Ugh, that sucks.": [
+      {
+        "text": "flight",
+        "ko": "항공편"
+      },
+      {
+        "text": "got canceled",
+        "ko": "취소되다, 결항되다",
+        "base": "get canceled"
+      },
+      {
+        "text": "again",
+        "ko": "또, 다시"
+      },
+      {
+        "text": "Ugh, that sucks",
+        "ko": "아, 진짜 짜증 나겠다"
+      }
+    ],
+    "Ugh, that sucks. At least you found the bug before the demo.": [
+      {
+        "text": "Ugh, that sucks",
+        "ko": "아, 안됐다"
+      },
+      {
+        "text": "At least",
+        "ko": "그래도, 적어도"
+      },
+      {
+        "text": "found",
+        "ko": "찾다, 발견하다",
+        "base": "find"
+      },
+      {
+        "text": "bug",
+        "ko": "버그, 오류"
+      },
+      {
+        "text": "before",
+        "ko": "~ 전에"
+      },
+      {
+        "text": "demo",
+        "ko": "시연, 데모"
+      }
+    ],
+    "She gave me an incredulous look when I said I'd never seen snow.": [
+      {
+        "text": "gave",
+        "ko": "(~한 표정을) 지어 보이다",
+        "base": "give"
+      },
+      {
+        "text": "incredulous",
+        "ko": "믿지 못하겠다는 듯한"
+      },
+      {
+        "text": "look",
+        "ko": "표정, 눈빛"
+      },
+      {
+        "text": "said",
+        "ko": "말하다",
+        "base": "say"
+      },
+      {
+        "text": "never",
+        "ko": "한 번도 ~ 않다"
+      },
+      {
+        "text": "seen",
+        "ko": "보다",
+        "base": "see"
+      },
+      {
+        "text": "snow",
+        "ko": "눈"
+      }
+    ],
+    "She sounded incredulous on the phone.": [
+      {
+        "text": "sounded",
+        "ko": "~하게 들리다",
+        "base": "sound"
+      },
+      {
+        "text": "incredulous",
+        "ko": "믿지 못하겠다는 듯한"
+      },
+      {
+        "text": "on the phone",
+        "ko": "전화로, 통화 중에"
+      }
+    ],
+    "The audience was incredulous when the tiny chip beat the GPU baseline.": [
+      {
+        "text": "audience",
+        "ko": "청중"
+      },
+      {
+        "text": "incredulous",
+        "ko": "믿지 못하겠다는 듯한"
+      },
+      {
+        "text": "tiny",
+        "ko": "아주 작은"
+      },
+      {
+        "text": "chip",
+        "ko": "칩"
+      },
+      {
+        "text": "beat",
+        "ko": "이기다, 앞지르다"
+      },
+      {
+        "text": "baseline",
+        "ko": "비교 기준 (모델)"
+      }
+    ],
+    "Good reactions help you build rapport quickly.": [
+      {
+        "text": "Good",
+        "ko": "좋은, 적절한"
+      },
+      {
+        "text": "reactions",
+        "ko": "반응, 리액션",
+        "base": "reaction"
+      },
+      {
+        "text": "help",
+        "ko": "~하는 데 도움이 되다"
+      },
+      {
+        "text": "build",
+        "ko": "쌓다, 형성하다"
+      },
+      {
+        "text": "rapport",
+        "ko": "친밀감, 서로 통하는 관계"
+      },
+      {
+        "text": "quickly",
+        "ko": "빨리"
+      }
+    ],
+    "She has great rapport with her students.": [
+      {
+        "text": "has",
+        "ko": "(관계가) 있다",
+        "base": "have"
+      },
+      {
+        "text": "great",
+        "ko": "아주 좋은"
+      },
+      {
+        "text": "rapport",
+        "ko": "친밀감, 서로 통하는 관계"
+      },
+      {
+        "text": "students",
+        "ko": "학생",
+        "base": "student"
+      }
+    ],
+    "A little small talk helped us build rapport with the new client.": [
+      {
+        "text": "A little",
+        "ko": "약간의, 조금의"
+      },
+      {
+        "text": "small talk",
+        "ko": "가벼운 대화, 잡담"
+      },
+      {
+        "text": "helped",
+        "ko": "~하는 데 도움이 되다",
+        "base": "help"
+      },
+      {
+        "text": "build",
+        "ko": "쌓다, 형성하다"
+      },
+      {
+        "text": "rapport",
+        "ko": "친밀감, 서로 통하는 관계"
+      },
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "client",
+        "ko": "고객, 고객사"
+      }
+    ],
+    "Wait, seriously? The demo is today?": [
+      {
+        "text": "Wait, seriously",
+        "ko": "잠깐, 진짜로?"
+      },
+      {
+        "text": "demo",
+        "ko": "시연, 데모"
+      },
+      {
+        "text": "today",
+        "ko": "오늘"
+      }
+    ],
+    "Wait, seriously? You've never had Korean fried chicken?": [
+      {
+        "text": "Wait, seriously",
+        "ko": "잠깐, 진짜로?"
+      },
+      {
+        "text": "never",
+        "ko": "한 번도 ~ 않다"
+      },
+      {
+        "text": "had",
+        "ko": "먹다",
+        "base": "have"
+      },
+      {
+        "text": "Korean fried chicken",
+        "ko": "한국식 치킨"
+      }
+    ],
+    "Wait, seriously? The reviewers want a whole new set of experiments?": [
+      {
+        "text": "Wait, seriously",
+        "ko": "잠깐, 진짜로?"
+      },
+      {
+        "text": "reviewers",
+        "ko": "리뷰어, 심사위원",
+        "base": "reviewer"
+      },
+      {
+        "text": "want",
+        "ko": "원하다, 요구하다"
+      },
+      {
+        "text": "whole new",
+        "ko": "완전히 새로운"
+      },
+      {
+        "text": "set",
+        "ko": "한 묶음, 일련"
+      },
+      {
+        "text": "experiments",
+        "ko": "실험",
+        "base": "experiment"
+      }
+    ],
+    "That's wild. How did that even happen?": [
+      {
+        "text": "That's wild",
+        "ko": "와, 대박이다"
+      },
+      {
+        "text": "even",
+        "ko": "대체, 도대체"
+      },
+      {
+        "text": "happen",
+        "ko": "일어나다, 생기다"
+      }
+    ],
+    "He ate forty dumplings in ten minutes? That's wild.": [
+      {
+        "text": "ate",
+        "ko": "먹다",
+        "base": "eat"
+      },
+      {
+        "text": "forty",
+        "ko": "마흔, 40"
+      },
+      {
+        "text": "dumplings",
+        "ko": "만두",
+        "base": "dumpling"
+      },
+      {
+        "text": "in ten minutes",
+        "ko": "10분 만에"
+      },
+      {
+        "text": "That's wild",
+        "ko": "와, 대박이다"
+      }
+    ],
+    "That's wild. The same bug showed up on three different chips?": [
+      {
+        "text": "That's wild",
+        "ko": "와, 완전 황당하네"
+      },
+      {
+        "text": "same",
+        "ko": "같은"
+      },
+      {
+        "text": "bug",
+        "ko": "버그, 오류"
+      },
+      {
+        "text": "showed up",
+        "ko": "나타나다",
+        "base": "show up"
+      },
+      {
+        "text": "three",
+        "ko": "셋, 3"
+      },
+      {
+        "text": "different",
+        "ko": "서로 다른"
+      },
+      {
+        "text": "chips",
+        "ko": "칩",
+        "base": "chip"
+      }
+    ],
+    "You finally ran a half marathon? Good for you!": [
+      {
+        "text": "finally",
+        "ko": "드디어, 마침내"
+      },
+      {
+        "text": "ran",
+        "ko": "뛰다, 완주하다",
+        "base": "run"
+      },
+      {
+        "text": "half marathon",
+        "ko": "하프 마라톤"
+      },
+      {
+        "text": "Good for you",
+        "ko": "잘했네!"
+      }
+    ],
+    "Good for you! You've been working toward this for years.": [
+      {
+        "text": "Good for you",
+        "ko": "잘됐다!"
+      },
+      {
+        "text": "working toward",
+        "ko": "~을 목표로 노력하다",
+        "base": "work toward"
+      },
+      {
+        "text": "for years",
+        "ko": "몇 년 동안"
+      }
+    ],
+    "You turned down the extra project? Good for you! You're already stretched thin.": [
+      {
+        "text": "turned down",
+        "ko": "거절하다",
+        "base": "turn down"
+      },
+      {
+        "text": "extra",
+        "ko": "추가의"
+      },
+      {
+        "text": "project",
+        "ko": "프로젝트, 과제"
+      },
+      {
+        "text": "Good for you",
+        "ko": "잘했네!"
+      },
+      {
+        "text": "already",
+        "ko": "이미, 안 그래도"
+      },
+      {
+        "text": "stretched thin",
+        "ko": "일이 너무 많아 여력이 없는"
+      }
+    ],
+    "Your intonation can turn a compliment into an insult.": [
+      {
+        "text": "intonation",
+        "ko": "억양"
+      },
+      {
+        "text": "turn … into",
+        "ko": "~을 …로 바꾸다",
+        "base": "turn ~ into"
+      },
+      {
+        "text": "compliment",
+        "ko": "칭찬"
+      },
+      {
+        "text": "insult",
+        "ko": "모욕"
+      }
+    ],
+    "In English, rising intonation often signals a question.": [
+      {
+        "text": "rising",
+        "ko": "올라가는"
+      },
+      {
+        "text": "intonation",
+        "ko": "억양"
+      },
+      {
+        "text": "often",
+        "ko": "흔히, 자주"
+      },
+      {
+        "text": "signals",
+        "ko": "~라는 신호이다",
+        "base": "signal"
+      },
+      {
+        "text": "question",
+        "ko": "질문"
+      }
+    ],
+    "Practice the intonation, not just the words.": [
+      {
+        "text": "Practice",
+        "ko": "연습하다"
+      },
+      {
+        "text": "intonation",
+        "ko": "억양"
+      },
+      {
+        "text": "not just",
+        "ko": "~만이 아니라"
+      },
+      {
+        "text": "words",
+        "ko": "단어",
+        "base": "word"
+      }
+    ],
+    "Was that sarcastic, or did you mean it?": [
+      {
+        "text": "sarcastic",
+        "ko": "비꼬는, 빈정대는"
+      },
+      {
+        "text": "mean it",
+        "ko": "진심으로 하는 말이다"
+      }
+    ],
+    "Text messages can sound sarcastic even when you don't mean them to.": [
+      {
+        "text": "Text messages",
+        "ko": "문자 메시지",
+        "base": "text message"
+      },
+      {
+        "text": "sound",
+        "ko": "~하게 들리다"
+      },
+      {
+        "text": "sarcastic",
+        "ko": "비꼬는, 빈정대는"
+      },
+      {
+        "text": "even when",
+        "ko": "~할 때조차"
+      },
+      {
+        "text": "mean … to",
+        "ko": "~가 …하도록 의도하다",
+        "base": "mean ~ to"
+      }
+    ],
+    "I honestly couldn't tell if the reviewer was being sarcastic.": [
+      {
+        "text": "honestly",
+        "ko": "정말, 솔직히"
+      },
+      {
+        "text": "couldn't tell if",
+        "ko": "~인지 알 수 없다",
+        "base": "can't tell if"
+      },
+      {
+        "text": "reviewer",
+        "ko": "리뷰어, 심사위원"
+      },
+      {
+        "text": "sarcastic",
+        "ko": "비꼬는, 빈정대는"
+      }
+    ],
+    "Makes sense. Let's wait until Friday, then.": [
+      {
+        "text": "Makes sense",
+        "ko": "말 되네",
+        "base": "make sense"
+      },
+      {
+        "text": "wait",
+        "ko": "기다리다"
+      },
+      {
+        "text": "until",
+        "ko": "~까지"
+      },
+      {
+        "text": "then",
+        "ko": "그럼, 그렇다면"
+      }
+    ],
+    "Makes sense. I was wondering why the numbers looked so low.": [
+      {
+        "text": "Makes sense",
+        "ko": "아, 그래서 그렇구나",
+        "base": "make sense"
+      },
+      {
+        "text": "wondering",
+        "ko": "궁금해하다",
+        "base": "wonder"
+      },
+      {
+        "text": "numbers",
+        "ko": "수치",
+        "base": "number"
+      },
+      {
+        "text": "looked",
+        "ko": "~해 보이다",
+        "base": "look"
+      },
+      {
+        "text": "low",
+        "ko": "낮은"
+      }
+    ],
+    "The client wants a Korean version too? Makes sense. Their board meets in Seoul.": [
+      {
+        "text": "client",
+        "ko": "고객, 고객사"
+      },
+      {
+        "text": "wants",
+        "ko": "원하다",
+        "base": "want"
+      },
+      {
+        "text": "Korean version",
+        "ko": "한국어판"
+      },
+      {
+        "text": "too",
+        "ko": "~도, 또한"
+      },
+      {
+        "text": "Makes sense",
+        "ko": "말 되네",
+        "base": "make sense"
+      },
+      {
+        "text": "board",
+        "ko": "이사회"
+      },
+      {
+        "text": "meets",
+        "ko": "(회의가) 열리다",
+        "base": "meet"
+      }
+    ],
+    "Fair enough. Let's move it to Monday.": [
+      {
+        "text": "Fair enough",
+        "ko": "일리 있네"
+      },
+      {
+        "text": "move",
+        "ko": "(일정을) 옮기다"
+      }
+    ],
+    "You'd rather wait for the new data? Fair enough.": [
+      {
+        "text": "You'd rather",
+        "ko": "(차라리) ~하는 게 낫다",
+        "base": "would rather"
+      },
+      {
+        "text": "wait for",
+        "ko": "~을 기다리다"
+      },
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "data",
+        "ko": "데이터"
+      },
+      {
+        "text": "Fair enough",
+        "ko": "그래, 인정"
+      }
+    ],
+    "Fair enough. If the budget is fixed, we'll drop the extra tests.": [
+      {
+        "text": "Fair enough",
+        "ko": "일리 있네"
+      },
+      {
+        "text": "budget",
+        "ko": "예산"
+      },
+      {
+        "text": "fixed",
+        "ko": "정해진, 고정된"
+      },
+      {
+        "text": "drop",
+        "ko": "빼다, 없애다"
+      },
+      {
+        "text": "extra",
+        "ko": "추가의"
+      },
+      {
+        "text": "tests",
+        "ko": "테스트",
+        "base": "test"
+      }
+    ],
+    "Gotcha. Room 320, not 302.": [
+      {
+        "text": "Gotcha",
+        "ko": "아, 알겠어"
+      },
+      {
+        "text": "Room 320",
+        "ko": "320호"
+      }
+    ],
+    "Gotcha. So I just need to sign the last page?": [
+      {
+        "text": "Gotcha",
+        "ko": "아, 알겠어"
+      },
+      {
+        "text": "So",
+        "ko": "그럼, 그러니까"
+      },
+      {
+        "text": "just",
+        "ko": "그냥, ~만"
+      },
+      {
+        "text": "need to",
+        "ko": "~해야 하다"
+      },
+      {
+        "text": "sign",
+        "ko": "서명하다"
+      },
+      {
+        "text": "last",
+        "ko": "마지막의"
+      },
+      {
+        "text": "page",
+        "ko": "페이지, 쪽"
+      }
+    ],
+    "Gotcha. I'll send you the slides tonight.": [
+      {
+        "text": "Gotcha",
+        "ko": "아, 알겠어"
+      },
+      {
+        "text": "send",
+        "ko": "보내다"
+      },
+      {
+        "text": "slides",
+        "ko": "슬라이드",
+        "base": "slide"
+      },
+      {
+        "text": "tonight",
+        "ko": "오늘 밤"
+      }
+    ],
+    "A quick backchannel like uh-huh shows you're still listening.": [
+      {
+        "text": "quick",
+        "ko": "짧은, 잠깐의"
+      },
+      {
+        "text": "backchannel",
+        "ko": "맞장구 (듣는 사람의 짧은 반응)"
+      },
+      {
+        "text": "like",
+        "ko": "~ 같은"
+      },
+      {
+        "text": "uh-huh",
+        "ko": "응, 어어 (맞장구)"
+      },
+      {
+        "text": "shows",
+        "ko": "보여 주다",
+        "base": "show"
+      },
+      {
+        "text": "still",
+        "ko": "여전히, 계속"
+      },
+      {
+        "text": "listening",
+        "ko": "듣다",
+        "base": "listen"
+      }
+    ],
+    "The rules for backchannel responses vary a lot across cultures.": [
+      {
+        "text": "rules",
+        "ko": "규칙",
+        "base": "rule"
+      },
+      {
+        "text": "backchannel",
+        "ko": "맞장구 (듣는 사람의 짧은 반응)"
+      },
+      {
+        "text": "responses",
+        "ko": "반응",
+        "base": "response"
+      },
+      {
+        "text": "vary",
+        "ko": "다르다, 달라지다"
+      },
+      {
+        "text": "a lot",
+        "ko": "크게, 많이"
+      },
+      {
+        "text": "across",
+        "ko": "~마다, ~에 걸쳐"
+      },
+      {
+        "text": "cultures",
+        "ko": "문화",
+        "base": "culture"
+      }
+    ],
+    "We heard about the merger through a backchannel before the official announcement.": [
+      {
+        "text": "heard about",
+        "ko": "~에 대해 듣다",
+        "base": "hear about"
+      },
+      {
+        "text": "merger",
+        "ko": "합병"
+      },
+      {
+        "text": "through",
+        "ko": "~을 통해"
+      },
+      {
+        "text": "backchannel",
+        "ko": "비공식 경로"
+      },
+      {
+        "text": "before",
+        "ko": "~ 전에"
+      },
+      {
+        "text": "official",
+        "ko": "공식적인"
+      },
+      {
+        "text": "announcement",
+        "ko": "발표"
+      }
+    ],
+    "Asking follow-up questions shows you're an attentive listener.": [
+      {
+        "text": "Asking",
+        "ko": "(질문을) 하다, 묻다",
+        "base": "ask"
+      },
+      {
+        "text": "follow-up questions",
+        "ko": "후속 질문",
+        "base": "follow-up question"
+      },
+      {
+        "text": "shows",
+        "ko": "보여 주다",
+        "base": "show"
+      },
+      {
+        "text": "attentive",
+        "ko": "주의 깊게 듣는"
+      },
+      {
+        "text": "listener",
+        "ko": "듣는 사람"
+      }
+    ],
+    "The hotel staff were incredibly attentive.": [
+      {
+        "text": "hotel staff",
+        "ko": "호텔 직원"
+      },
+      {
+        "text": "incredibly",
+        "ko": "정말, 엄청나게"
+      },
+      {
+        "text": "attentive",
+        "ko": "세심한"
+      }
+    ],
+    "Good reviewers are attentive to small details in the figures.": [
+      {
+        "text": "Good",
+        "ko": "좋은, 유능한"
+      },
+      {
+        "text": "reviewers",
+        "ko": "리뷰어, 심사위원",
+        "base": "reviewer"
+      },
+      {
+        "text": "attentive to",
+        "ko": "~에 세심한",
+        "base": "be attentive to"
+      },
+      {
+        "text": "small",
+        "ko": "작은"
+      },
+      {
+        "text": "details",
+        "ko": "세부 사항, 디테일",
+        "base": "detail"
+      },
+      {
+        "text": "figures",
+        "ko": "(논문의) 그림, 도표",
+        "base": "figure"
+      }
+    ],
+    "I bet. Twelve hours in economy is brutal.": [
+      {
+        "text": "I bet",
+        "ko": "그랬겠다"
+      },
+      {
+        "text": "Twelve hours",
+        "ko": "12시간"
+      },
+      {
+        "text": "economy",
+        "ko": "이코노미석"
+      },
+      {
+        "text": "brutal",
+        "ko": "혹독한, 엄청 힘든"
+      }
+    ],
+    "The kids loved the snow? Oh, I bet. They'd been waiting for it all winter.": [
+      {
+        "text": "kids",
+        "ko": "아이들",
+        "base": "kid"
+      },
+      {
+        "text": "loved",
+        "ko": "아주 좋아하다",
+        "base": "love"
+      },
+      {
+        "text": "snow",
+        "ko": "눈"
+      },
+      {
+        "text": "I bet",
+        "ko": "그렇겠지"
+      },
+      {
+        "text": "waiting for",
+        "ko": "~을 기다리다",
+        "base": "wait for"
+      },
+      {
+        "text": "all winter",
+        "ko": "겨울 내내"
+      }
+    ],
+    "I bet. Debugging timing issues at 2 a.m. is the worst.": [
+      {
+        "text": "I bet",
+        "ko": "그랬겠다"
+      },
+      {
+        "text": "Debugging",
+        "ko": "디버깅하다, 오류를 잡다",
+        "base": "debug"
+      },
+      {
+        "text": "timing issues",
+        "ko": "타이밍 문제",
+        "base": "timing issue"
+      },
+      {
+        "text": "2 a.m.",
+        "ko": "새벽 2시"
+      },
+      {
+        "text": "the worst",
+        "ko": "최악"
+      }
+    ],
+    "Tell me about it. Mine broke twice this week.": [
+      {
+        "text": "Tell me about it",
+        "ko": "누가 아니래"
+      },
+      {
+        "text": "broke",
+        "ko": "고장 나다",
+        "base": "break"
+      },
+      {
+        "text": "twice",
+        "ko": "두 번"
+      },
+      {
+        "text": "this week",
+        "ko": "이번 주"
+      }
+    ],
+    "Tell me about it. I spent all morning on hold with IT.": [
+      {
+        "text": "Tell me about it",
+        "ko": "말도 마"
+      },
+      {
+        "text": "spent",
+        "ko": "(시간을) 보내다",
+        "base": "spend"
+      },
+      {
+        "text": "all morning",
+        "ko": "아침 내내"
+      },
+      {
+        "text": "on hold",
+        "ko": "(전화) 대기 중인"
+      },
+      {
+        "text": "IT",
+        "ko": "전산팀, 정보기술 부서"
+      }
+    ],
+    "Reviewers asking for more baselines? Tell me about it.": [
+      {
+        "text": "Reviewers",
+        "ko": "리뷰어, 심사위원",
+        "base": "reviewer"
+      },
+      {
+        "text": "asking for",
+        "ko": "~을 요구하다",
+        "base": "ask for"
+      },
+      {
+        "text": "more",
+        "ko": "더 많은"
+      },
+      {
+        "text": "baselines",
+        "ko": "비교 기준 (모델)",
+        "base": "baseline"
+      },
+      {
+        "text": "Tell me about it",
+        "ko": "누가 아니래"
+      }
+    ],
+    "Right? I'm already planning to go back.": [
+      {
+        "text": "Right",
+        "ko": "그치? / 내 말이!"
+      },
+      {
+        "text": "already",
+        "ko": "벌써, 이미"
+      },
+      {
+        "text": "planning to",
+        "ko": "~할 계획이다",
+        "base": "plan to"
+      },
+      {
+        "text": "go back",
+        "ko": "다시 가다"
+      }
+    ],
+    "Right? That keynote could've been half as long.": [
+      {
+        "text": "Right",
+        "ko": "그치? / 내 말이!"
+      },
+      {
+        "text": "keynote",
+        "ko": "기조연설"
+      },
+      {
+        "text": "could've been",
+        "ko": "~였어도 됐다",
+        "base": "could have been"
+      },
+      {
+        "text": "half as long",
+        "ko": "절반 길이인"
+      }
+    ],
+    "Right? The new build is so much faster.": [
+      {
+        "text": "Right",
+        "ko": "그치? / 내 말이!"
+      },
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "build",
+        "ko": "빌드 (소프트웨어 버전)"
+      },
+      {
+        "text": "so much",
+        "ko": "훨씬"
+      },
+      {
+        "text": "faster",
+        "ko": "더 빠른",
+        "base": "fast"
+      }
+    ],
+    "Her deadpan humor took me a while to get used to.": [
+      {
+        "text": "deadpan",
+        "ko": "정색하고 농담하는"
+      },
+      {
+        "text": "humor",
+        "ko": "유머"
+      },
+      {
+        "text": "took … a while",
+        "ko": "(~가) …하는 데 시간이 좀 걸리다",
+        "base": "take ~ a while"
+      },
+      {
+        "text": "get used to",
+        "ko": "~에 익숙해지다"
+      }
+    ],
+    "He delivered the joke with a completely deadpan expression.": [
+      {
+        "text": "delivered",
+        "ko": "(농담을) 하다, 전하다",
+        "base": "deliver"
+      },
+      {
+        "text": "joke",
+        "ko": "농담"
+      },
+      {
+        "text": "completely",
+        "ko": "완전히"
+      },
+      {
+        "text": "deadpan",
+        "ko": "무표정한"
+      },
+      {
+        "text": "expression",
+        "ko": "표정"
+      }
+    ],
+    "British comedy is famous for its deadpan delivery.": [
+      {
+        "text": "British",
+        "ko": "영국의"
+      },
+      {
+        "text": "comedy",
+        "ko": "코미디"
+      },
+      {
+        "text": "famous for",
+        "ko": "~로 유명한",
+        "base": "be famous for"
+      },
+      {
+        "text": "deadpan",
+        "ko": "정색하고 웃기는"
+      },
+      {
+        "text": "delivery",
+        "ko": "말투, 전달 방식"
+      }
+    ],
+    "Did you pick up on her sarcasm?": [
+      {
+        "text": "pick up on",
+        "ko": "(말투·분위기를) 알아차리다"
+      },
+      {
+        "text": "sarcasm",
+        "ko": "비꼼, 빈정거림"
+      }
+    ],
+    "It took me months to pick up on my team's unspoken rules.": [
+      {
+        "text": "took",
+        "ko": "(시간이) 걸리다",
+        "base": "take"
+      },
+      {
+        "text": "months",
+        "ko": "몇 달",
+        "base": "month"
+      },
+      {
+        "text": "pick up on",
+        "ko": "(말투·분위기를) 알아차리다"
+      },
+      {
+        "text": "team's",
+        "ko": "팀의",
+        "base": "team"
+      },
+      {
+        "text": "unspoken",
+        "ko": "암묵적인"
+      },
+      {
+        "text": "rules",
+        "ko": "규칙",
+        "base": "rule"
+      }
+    ],
+    "Good interviewers pick up on small hesitations.": [
+      {
+        "text": "Good",
+        "ko": "좋은, 유능한"
+      },
+      {
+        "text": "interviewers",
+        "ko": "면접관",
+        "base": "interviewer"
+      },
+      {
+        "text": "pick up on",
+        "ko": "(말투·분위기를) 알아차리다"
+      },
+      {
+        "text": "small",
+        "ko": "작은"
+      },
+      {
+        "text": "hesitations",
+        "ko": "망설임",
+        "base": "hesitation"
+      }
+    ],
+    "Oh, nice! Where are you going?": [
+      {
+        "text": "Oh, nice",
+        "ko": "오, 좋다!"
+      },
+      {
+        "text": "going",
+        "ko": "가다",
+        "base": "go"
+      }
+    ],
+    "No way! What happened next?": [
+      {
+        "text": "No way",
+        "ko": "말도 안 돼!"
+      },
+      {
+        "text": "happened",
+        "ko": "일어나다, 되다",
+        "base": "happen"
+      },
+      {
+        "text": "next",
+        "ko": "그다음에"
+      }
+    ],
+    "Ugh, that sucks. Are you okay?": [
+      {
+        "text": "Ugh, that sucks",
+        "ko": "아, 진짜 짜증 나겠다"
+      },
+      {
+        "text": "okay",
+        "ko": "괜찮은"
+      }
+    ],
+    "Wait, seriously? You're moving to Boston?": [
+      {
+        "text": "Wait, seriously",
+        "ko": "잠깐, 진짜로?"
+      },
+      {
+        "text": "moving to",
+        "ko": "~로 이사 가다",
+        "base": "move to"
+      }
+    ],
+    "You got the job? Good for you!": [
+      {
+        "text": "got the job",
+        "ko": "채용되다, 취업하다",
+        "base": "get the job"
+      },
+      {
+        "text": "Good for you",
+        "ko": "잘됐다!"
+      }
+    ],
+    "Oh, great. Another meeting at 5 p.m.": [
+      {
+        "text": "Oh, great",
+        "ko": "(비꼬며) 아, 좋네"
+      },
+      {
+        "text": "Another",
+        "ko": "또 하나의, 또"
+      },
+      {
+        "text": "meeting",
+        "ko": "회의"
+      },
+      {
+        "text": "5 p.m.",
+        "ko": "오후 5시"
+      }
+    ],
+    "Okay, so you know I flew to Denver for my cousin's wedding, right?": [
+      {
+        "text": "Okay, so",
+        "ko": "있잖아, 그러니까"
+      },
+      {
+        "text": "know",
+        "ko": "알다"
+      },
+      {
+        "text": "flew",
+        "ko": "(비행기로) 가다",
+        "base": "fly"
+      },
+      {
+        "text": "cousin's",
+        "ko": "사촌의",
+        "base": "cousin"
+      },
+      {
+        "text": "wedding",
+        "ko": "결혼식"
+      },
+      {
+        "text": "right",
+        "ko": "그치? / 맞지?"
+      }
+    ],
+    "Yeah! How was it?": [
+      {
+        "text": "Yeah",
+        "ko": "응, 그래"
+      },
+      {
+        "text": "How was it",
+        "ko": "어땠어?"
+      }
+    ],
+    "The wedding was great. Getting home, not so much. They canceled my flight at, like, eleven p.m.": [
+      {
+        "text": "wedding",
+        "ko": "결혼식"
+      },
+      {
+        "text": "great",
+        "ko": "아주 좋은"
+      },
+      {
+        "text": "Getting home",
+        "ko": "집에 돌아가기",
+        "base": "get home"
+      },
+      {
+        "text": "not so much",
+        "ko": "그건 별로 (아니었다)"
+      },
+      {
+        "text": "canceled",
+        "ko": "취소하다",
+        "base": "cancel"
+      },
+      {
+        "text": "flight",
+        "ko": "항공편"
+      },
+      {
+        "text": "like",
+        "ko": "한, ~쯤 (말 사이 군말)"
+      },
+      {
+        "text": "eleven p.m.",
+        "ko": "밤 11시"
+      }
+    ],
+    "Wait, seriously? That late?": [
+      {
+        "text": "Wait, seriously",
+        "ko": "잠깐, 진짜로?"
+      },
+      {
+        "text": "That late",
+        "ko": "그렇게 늦게"
+      }
+    ],
+    "Yep. And every hotel near the airport was booked, so I slept on the floor by the gate.": [
+      {
+        "text": "Yep",
+        "ko": "응, 그래"
+      },
+      {
+        "text": "every",
+        "ko": "모든"
+      },
+      {
+        "text": "hotel",
+        "ko": "호텔"
+      },
+      {
+        "text": "near",
+        "ko": "~ 근처의"
+      },
+      {
+        "text": "airport",
+        "ko": "공항"
+      },
+      {
+        "text": "booked",
+        "ko": "예약이 꽉 찬"
+      },
+      {
+        "text": "slept",
+        "ko": "자다",
+        "base": "sleep"
+      },
+      {
+        "text": "floor",
+        "ko": "바닥"
+      },
+      {
+        "text": "by",
+        "ko": "~ 옆에"
+      },
+      {
+        "text": "gate",
+        "ko": "게이트, 탑승구"
+      }
+    ],
+    "No way! Like, on the actual floor?": [
+      {
+        "text": "No way",
+        "ko": "말도 안 돼!"
+      },
+      {
+        "text": "Like",
+        "ko": "그러니까 (말 사이 군말)"
+      },
+      {
+        "text": "actual",
+        "ko": "진짜의, 실제의"
+      },
+      {
+        "text": "floor",
+        "ko": "바닥"
+      }
+    ],
+    "On the actual floor. My backpack was my pillow.": [
+      {
+        "text": "actual",
+        "ko": "진짜의, 실제의"
+      },
+      {
+        "text": "floor",
+        "ko": "바닥"
+      },
+      {
+        "text": "backpack",
+        "ko": "배낭"
+      },
+      {
+        "text": "pillow",
+        "ko": "베개"
+      }
+    ],
+    "Ugh, that sucks. Did you get any sleep at all?": [
+      {
+        "text": "Ugh, that sucks",
+        "ko": "아, 진짜 짜증 났겠다"
+      },
+      {
+        "text": "get",
+        "ko": "(잠을) 자다, 취하다"
+      },
+      {
+        "text": "sleep",
+        "ko": "잠"
+      },
+      {
+        "text": "at all",
+        "ko": "조금이라도"
+      }
+    ],
+    "Maybe two hours? A cleaning crew kept vacuuming right next to me.": [
+      {
+        "text": "Maybe",
+        "ko": "아마, ~쯤"
+      },
+      {
+        "text": "two hours",
+        "ko": "두 시간"
+      },
+      {
+        "text": "cleaning crew",
+        "ko": "청소 인력"
+      },
+      {
+        "text": "kept",
+        "ko": "계속 ~하다",
+        "base": "keep"
+      },
+      {
+        "text": "vacuuming",
+        "ko": "청소기를 돌리다",
+        "base": "vacuum"
+      },
+      {
+        "text": "right next to",
+        "ko": "바로 ~ 옆에"
+      }
+    ],
+    "That's wild. I bet you were exhausted on Sunday.": [
+      {
+        "text": "That's wild",
+        "ko": "와, 완전 황당하네"
+      },
+      {
+        "text": "I bet",
+        "ko": "분명 ~했겠다"
+      },
+      {
+        "text": "exhausted",
+        "ko": "녹초가 된, 기진맥진한"
+      }
+    ],
+    "Totally. But the airline gave me a 300-dollar voucher, so it wasn't all bad.": [
+      {
+        "text": "Totally",
+        "ko": "완전, 정말 그래"
+      },
+      {
+        "text": "airline",
+        "ko": "항공사"
+      },
+      {
+        "text": "gave",
+        "ko": "주다",
+        "base": "give"
+      },
+      {
+        "text": "300-dollar",
+        "ko": "300달러짜리"
+      },
+      {
+        "text": "voucher",
+        "ko": "바우처, 상품권"
+      },
+      {
+        "text": "wasn't all bad",
+        "ko": "나쁘기만 한 건 아니었다",
+        "base": "not all bad"
+      }
+    ],
+    "Oh, nice! Are you going to use it for spring break?": [
+      {
+        "text": "Oh, nice",
+        "ko": "오, 좋다!"
+      },
+      {
+        "text": "going to",
+        "ko": "~할 것이다, ~할 예정이다",
+        "base": "be going to"
+      },
+      {
+        "text": "use",
+        "ko": "쓰다, 사용하다"
+      },
+      {
+        "text": "spring break",
+        "ko": "봄방학"
+      }
+    ],
+    "But the airline gave me a 300-dollar voucher, so it wasn't all bad.": [
+      {
+        "text": "airline",
+        "ko": "항공사"
+      },
+      {
+        "text": "gave",
+        "ko": "주다",
+        "base": "give"
+      },
+      {
+        "text": "300-dollar",
+        "ko": "300달러짜리"
+      },
+      {
+        "text": "voucher",
+        "ko": "바우처, 상품권"
+      },
+      {
+        "text": "wasn't all bad",
+        "ko": "나쁘기만 한 건 아니었다",
+        "base": "not all bad"
+      }
+    ],
+    "I finally booked my trip to Kyoto for April!": [
+      {
+        "text": "finally",
+        "ko": "드디어, 마침내"
+      },
+      {
+        "text": "booked",
+        "ko": "예약하다",
+        "base": "book"
+      },
+      {
+        "text": "trip",
+        "ko": "여행"
+      }
+    ],
+    "My laptop died last night, and I hadn't backed up my thesis draft.": [
+      {
+        "text": "laptop",
+        "ko": "노트북"
+      },
+      {
+        "text": "died",
+        "ko": "(기기가) 죽다, 꺼지다",
+        "base": "die"
+      },
+      {
+        "text": "last night",
+        "ko": "어젯밤"
+      },
+      {
+        "text": "backed up",
+        "ko": "백업하다",
+        "base": "back up"
+      },
+      {
+        "text": "thesis",
+        "ko": "학위논문"
+      },
+      {
+        "text": "draft",
+        "ko": "초안"
+      }
+    ],
+    "You sat next to your favorite actor on the plane? ___ Did you say hi?": [
+      {
+        "text": "sat",
+        "ko": "앉다",
+        "base": "sit"
+      },
+      {
+        "text": "next to",
+        "ko": "~ 옆에"
+      },
+      {
+        "text": "favorite",
+        "ko": "가장 좋아하는"
+      },
+      {
+        "text": "actor",
+        "ko": "배우"
+      },
+      {
+        "text": "plane",
+        "ko": "비행기"
+      },
+      {
+        "text": "say hi",
+        "ko": "인사하다"
+      }
+    ],
+    "Really? Really? Really?": [
+      {
+        "text": "Really",
+        "ko": "정말? / 진짜?"
+      },
+      {
+        "text": "Really",
+        "ko": "정말? / 진짜?"
+      },
+      {
+        "text": "Really",
+        "ko": "정말? / 진짜?"
+      }
+    ],
+    "Good for you!": [
+      {
+        "text": "Good for you",
+        "ko": "잘됐다! / 잘했네!"
+      }
+    ],
+    "The GPU cluster is down for maintenance until Thursday, so we pushed the runs to Friday.": [
+      {
+        "text": "cluster",
+        "ko": "(컴퓨터) 클러스터"
+      },
+      {
+        "text": "down",
+        "ko": "작동이 멈춘, 다운된"
+      },
+      {
+        "text": "maintenance",
+        "ko": "점검, 유지 보수"
+      },
+      {
+        "text": "until",
+        "ko": "~까지"
+      },
+      {
+        "text": "pushed … to",
+        "ko": "~을 …로 미루다",
+        "base": "push ~ to"
+      },
+      {
+        "text": "runs",
+        "ko": "(실험) 실행",
+        "base": "run"
+      }
+    ],
+    "You'd rather present on Monday because of the jet lag? ___ I'll update the schedule.": [
+      {
+        "text": "You'd rather",
+        "ko": "(차라리) ~하는 게 낫다",
+        "base": "would rather"
+      },
+      {
+        "text": "present",
+        "ko": "발표하다"
+      },
+      {
+        "text": "because of",
+        "ko": "~ 때문에"
+      },
+      {
+        "text": "jet lag",
+        "ko": "시차증, 시차 피로"
+      },
+      {
+        "text": "update",
+        "ko": "수정하다, 업데이트하다"
+      },
+      {
+        "text": "schedule",
+        "ko": "일정"
+      }
+    ],
+    "The printer jammed again. That's the third time this week!": [
+      {
+        "text": "printer",
+        "ko": "프린터"
+      },
+      {
+        "text": "jammed",
+        "ko": "(종이가) 걸리다",
+        "base": "jam"
+      },
+      {
+        "text": "again",
+        "ko": "또, 다시"
+      },
+      {
+        "text": "third time",
+        "ko": "세 번째"
+      },
+      {
+        "text": "this week",
+        "ko": "이번 주"
+      }
+    ],
+    "I finished my first marathon yesterday. I could barely walk afterward.": [
+      {
+        "text": "finished",
+        "ko": "완주하다, 마치다",
+        "base": "finish"
+      },
+      {
+        "text": "first",
+        "ko": "첫, 처음의"
+      },
+      {
+        "text": "marathon",
+        "ko": "마라톤"
+      },
+      {
+        "text": "yesterday",
+        "ko": "어제"
+      },
+      {
+        "text": "barely",
+        "ko": "겨우, 간신히"
+      },
+      {
+        "text": "walk",
+        "ko": "걷다"
+      },
+      {
+        "text": "afterward",
+        "ko": "그 후에"
+      }
+    ],
+    "It took me a while to ___ her deadpan humor. For weeks, I thought she was being serious.": [
+      {
+        "text": "took … a while",
+        "ko": "(~가) …하는 데 시간이 좀 걸리다",
+        "base": "take ~ a while"
+      },
+      {
+        "text": "deadpan",
+        "ko": "정색하고 농담하는"
+      },
+      {
+        "text": "humor",
+        "ko": "유머"
+      },
+      {
+        "text": "For weeks",
+        "ko": "몇 주 동안"
+      },
+      {
+        "text": "thought",
+        "ko": "생각하다",
+        "base": "think"
+      },
+      {
+        "text": "serious",
+        "ko": "진지한"
+      }
+    ],
+    "That talk was way too long.": [
+      {
+        "text": "talk",
+        "ko": "강연, 발표"
+      },
+      {
+        "text": "way too",
+        "ko": "너무, 지나치게"
+      },
+      {
+        "text": "long",
+        "ko": "긴"
+      }
+    ],
+    "Right? I almost fell asleep.": [
+      {
+        "text": "Right",
+        "ko": "그치? / 내 말이!"
+      },
+      {
+        "text": "almost",
+        "ko": "거의, 하마터면"
+      },
+      {
+        "text": "fell asleep",
+        "ko": "잠들다",
+        "base": "fall asleep"
+      }
     ]
   }
 }

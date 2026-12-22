@@ -651,6 +651,12 @@
         "for"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(전) ~에 (앞의 말과 함께 ‘~에 초점을 맞추다’)",
+        "(전) ~에서, ~을 향해",
+        "(전) ~로, ~까지",
+        "(전) ~을 위해, ~을 찾아"
+      ],
       "itemIds": [
         "en-d03-w11"
       ],
@@ -668,6 +674,12 @@
         "pull it"
       ],
       "answer": 0,
+      "choicesKo": [
+        "그것을 해내다",
+        "그것을 해내다 (대명사 위치가 틀린 어순)",
+        "해내다 (목적어가 빠져 불완전함)",
+        "그것을 당기다 (‘해내다’라는 뜻이 사라짐)"
+      ],
       "itemIds": [
         "en-d03-w08"
       ],
@@ -685,6 +697,12 @@
         "scale up"
       ],
       "answer": 0,
+      "choicesKo": [
+        "~을 미루다, 보류하다",
+        "단계적으로 없애다",
+        "강화하다; (나서서) 맡다",
+        "규모를 키우다, 확대하다"
+      ],
       "itemIds": [
         "en-d03-w12"
       ],
@@ -718,6 +736,12 @@
         "get across"
       ],
       "answer": 0,
+      "choicesKo": [
+        "결국 ~로 귀결되다",
+        "질질 끌다, 늘어지다",
+        "(계획이) 무산되다",
+        "(생각을) 전달하다, 이해시키다"
+      ],
       "itemIds": [
         "en-d03-w10"
       ],
@@ -734,10 +758,1117 @@
         "temporarily suspend"
       ],
       "answer": 0,
+      "choicesKo": [
+        "점차 중단하다",
+        "갑자기 끝내다",
+        "점차 도입하다",
+        "일시 중단하다"
+      ],
       "itemIds": [
         "en-d03-w14"
       ],
       "explanation": "phase out은 '단계적으로 없애다'라서 gradually discontinue(점차 중단하다)와 뜻이 같아요. abruptly terminate는 '갑자기 끝내다', temporarily suspend는 '일시 중단하다'이고, gradually introduce는 반대말 phase in(단계적으로 도입하다)의 뜻이에요."
     }
-  ]
+  ],
+  "glosses": {
+    "We still need to iron out a few details before we sign the contract.": [
+      {
+        "text": "still",
+        "ko": "아직"
+      },
+      {
+        "text": "need to",
+        "ko": "~해야 하다"
+      },
+      {
+        "text": "iron out",
+        "ko": "(자잘한 문제를) 매끄럽게 정리하다"
+      },
+      {
+        "text": "a few",
+        "ko": "몇 가지"
+      },
+      {
+        "text": "details",
+        "ko": "세부 사항",
+        "base": "detail"
+      },
+      {
+        "text": "before",
+        "ko": "~하기 전에"
+      },
+      {
+        "text": "sign",
+        "ko": "서명하다"
+      },
+      {
+        "text": "contract",
+        "ko": "계약(서)"
+      }
+    ],
+    "Let's iron out the remaining bugs before the demo on Friday.": [
+      {
+        "text": "iron out",
+        "ko": "(자잘한 문제를) 매끄럽게 정리하다"
+      },
+      {
+        "text": "remaining",
+        "ko": "남은"
+      },
+      {
+        "text": "bugs",
+        "ko": "버그, 오류",
+        "base": "bug"
+      },
+      {
+        "text": "before",
+        "ko": "~ 전에"
+      },
+      {
+        "text": "demo",
+        "ko": "시연, 데모"
+      },
+      {
+        "text": "Friday",
+        "ko": "금요일"
+      }
+    ],
+    "He has lots of great ideas, but he doesn't always follow through on them.": [
+      {
+        "text": "has",
+        "ko": "(~이) 있다",
+        "base": "have"
+      },
+      {
+        "text": "lots of",
+        "ko": "많은"
+      },
+      {
+        "text": "great",
+        "ko": "좋은, 훌륭한"
+      },
+      {
+        "text": "ideas",
+        "ko": "아이디어",
+        "base": "idea"
+      },
+      {
+        "text": "doesn't always",
+        "ko": "늘 ~하는 건 아니다"
+      },
+      {
+        "text": "follow through on",
+        "ko": "~을 끝까지 실행하다"
+      }
+    ],
+    "If we promise the client a fix by Friday, we have to follow through.": [
+      {
+        "text": "promise",
+        "ko": "약속하다"
+      },
+      {
+        "text": "client",
+        "ko": "고객"
+      },
+      {
+        "text": "fix",
+        "ko": "수정, 해결"
+      },
+      {
+        "text": "Friday",
+        "ko": "금요일"
+      },
+      {
+        "text": "have to",
+        "ko": "~해야 하다"
+      },
+      {
+        "text": "follow through",
+        "ko": "(약속을) 끝까지 지키다"
+      }
+    ],
+    "Could you weigh in on the pricing question before we decide?": [
+      {
+        "text": "weigh in on",
+        "ko": "~에 대해 의견을 보태다"
+      },
+      {
+        "text": "pricing",
+        "ko": "가격 책정"
+      },
+      {
+        "text": "question",
+        "ko": "문제, 사안"
+      },
+      {
+        "text": "before",
+        "ko": "~하기 전에"
+      },
+      {
+        "text": "decide",
+        "ko": "결정하다"
+      }
+    ],
+    "I'd like Professor Lee to weigh in on the experimental design.": [
+      {
+        "text": "I'd like … to",
+        "ko": "~가 …해 주었으면 하다",
+        "base": "would like ~ to"
+      },
+      {
+        "text": "Professor",
+        "ko": "교수(님)"
+      },
+      {
+        "text": "weigh in on",
+        "ko": "~에 대해 의견을 보태다"
+      },
+      {
+        "text": "experimental design",
+        "ko": "실험 설계"
+      }
+    ],
+    "We can't rule out a hardware fault at this stage.": [
+      {
+        "text": "rule out",
+        "ko": "(가능성을) 배제하다"
+      },
+      {
+        "text": "hardware fault",
+        "ko": "하드웨어 결함"
+      },
+      {
+        "text": "at this stage",
+        "ko": "현 단계에서"
+      }
+    ],
+    "Did the doctor rule out anything serious?": [
+      {
+        "text": "doctor",
+        "ko": "의사"
+      },
+      {
+        "text": "rule out",
+        "ko": "(가능성을) 배제하다"
+      },
+      {
+        "text": "anything serious",
+        "ko": "심각한 것(병)"
+      }
+    ],
+    "We need to narrow down the list to three candidates by Friday.": [
+      {
+        "text": "need to",
+        "ko": "~해야 하다"
+      },
+      {
+        "text": "narrow down … to",
+        "ko": "~을 …로 좁히다",
+        "base": "narrow down ~ to ~"
+      },
+      {
+        "text": "list",
+        "ko": "명단, 목록"
+      },
+      {
+        "text": "three",
+        "ko": "세, 셋(3)"
+      },
+      {
+        "text": "candidates",
+        "ko": "후보(자)",
+        "base": "candidate"
+      },
+      {
+        "text": "Friday",
+        "ko": "금요일"
+      }
+    ],
+    "These tests helped us narrow down the search to two modules.": [
+      {
+        "text": "tests",
+        "ko": "테스트, 시험",
+        "base": "test"
+      },
+      {
+        "text": "helped",
+        "ko": "(~하는 데) 도움이 되다",
+        "base": "help"
+      },
+      {
+        "text": "narrow down … to",
+        "ko": "~을 …로 좁히다",
+        "base": "narrow down ~ to ~"
+      },
+      {
+        "text": "search",
+        "ko": "(찾는) 범위, 탐색"
+      },
+      {
+        "text": "two",
+        "ko": "두(2)"
+      },
+      {
+        "text": "modules",
+        "ko": "모듈",
+        "base": "module"
+      }
+    ],
+    "It took us two days to pin down the cause of the crash.": [
+      {
+        "text": "took … to",
+        "ko": "~하는 데 (시간이) 걸리다",
+        "base": "take ~ to"
+      },
+      {
+        "text": "two days",
+        "ko": "이틀"
+      },
+      {
+        "text": "pin down",
+        "ko": "(원인을) 정확히 짚어 내다"
+      },
+      {
+        "text": "cause",
+        "ko": "원인"
+      },
+      {
+        "text": "crash",
+        "ko": "(프로그램) 충돌, 다운"
+      }
+    ],
+    "Can we pin down a date for the design review?": [
+      {
+        "text": "pin down",
+        "ko": "(날짜를) 확정하다"
+      },
+      {
+        "text": "date",
+        "ko": "날짜"
+      },
+      {
+        "text": "design review",
+        "ko": "디자인 리뷰"
+      }
+    ],
+    "I'll sort out the booking problem this afternoon.": [
+      {
+        "text": "sort out",
+        "ko": "(문제를) 처리하다, 해결하다"
+      },
+      {
+        "text": "booking",
+        "ko": "예약"
+      },
+      {
+        "text": "problem",
+        "ko": "문제"
+      },
+      {
+        "text": "this afternoon",
+        "ko": "오늘 오후"
+      }
+    ],
+    "Give me a minute to sort out my notes before we start.": [
+      {
+        "text": "Give me a minute",
+        "ko": "잠깐 시간을 주세요"
+      },
+      {
+        "text": "sort out",
+        "ko": "(메모를) 정리하다"
+      },
+      {
+        "text": "notes",
+        "ko": "메모",
+        "base": "note"
+      },
+      {
+        "text": "before",
+        "ko": "~하기 전에"
+      },
+      {
+        "text": "start",
+        "ko": "시작하다"
+      }
+    ],
+    "Nobody thought we could pull off the launch in just six weeks.": [
+      {
+        "text": "Nobody",
+        "ko": "아무도 ~않다"
+      },
+      {
+        "text": "thought",
+        "ko": "생각하다",
+        "base": "think"
+      },
+      {
+        "text": "pull off",
+        "ko": "(어려운 일을) 해내다"
+      },
+      {
+        "text": "launch",
+        "ko": "출시"
+      },
+      {
+        "text": "just",
+        "ko": "단, 겨우"
+      },
+      {
+        "text": "six weeks",
+        "ko": "6주"
+      }
+    ],
+    "Not many people could pull off a talk like that without slides.": [
+      {
+        "text": "Not many",
+        "ko": "~이 많지 않다"
+      },
+      {
+        "text": "people",
+        "ko": "사람들"
+      },
+      {
+        "text": "pull off",
+        "ko": "(어려운 일을) 해내다"
+      },
+      {
+        "text": "talk",
+        "ko": "발표, 강연"
+      },
+      {
+        "text": "like that",
+        "ko": "그런"
+      },
+      {
+        "text": "without",
+        "ko": "~ 없이"
+      },
+      {
+        "text": "slides",
+        "ko": "슬라이드",
+        "base": "slide"
+      }
+    ],
+    "Could you flesh out the related work section before our next meeting?": [
+      {
+        "text": "flesh out",
+        "ko": "구체화하다, 살을 붙이다"
+      },
+      {
+        "text": "related work",
+        "ko": "관련 연구"
+      },
+      {
+        "text": "section",
+        "ko": "(논문의) 절, 섹션"
+      },
+      {
+        "text": "before",
+        "ko": "~ 전까지"
+      },
+      {
+        "text": "next meeting",
+        "ko": "다음 미팅"
+      }
+    ],
+    "We need to flesh out the proposal with realistic cost estimates.": [
+      {
+        "text": "need to",
+        "ko": "~해야 하다"
+      },
+      {
+        "text": "flesh out",
+        "ko": "구체화하다, 살을 붙이다"
+      },
+      {
+        "text": "proposal",
+        "ko": "제안서"
+      },
+      {
+        "text": "realistic",
+        "ko": "현실적인"
+      },
+      {
+        "text": "cost estimates",
+        "ko": "비용 추정치",
+        "base": "cost estimate"
+      }
+    ],
+    "In the end, most of our delays boil down to poor communication.": [
+      {
+        "text": "In the end",
+        "ko": "결국"
+      },
+      {
+        "text": "most of",
+        "ko": "대부분의"
+      },
+      {
+        "text": "delays",
+        "ko": "(일정) 지연",
+        "base": "delay"
+      },
+      {
+        "text": "boil down to",
+        "ko": "결국 ~로 귀결되다"
+      },
+      {
+        "text": "poor",
+        "ko": "부족한, 서툰"
+      },
+      {
+        "text": "communication",
+        "ko": "소통"
+      }
+    ],
+    "Whether we hit the deadline will boil down to how fast the vendor ships the parts.": [
+      {
+        "text": "hit",
+        "ko": "(기한을) 맞추다"
+      },
+      {
+        "text": "deadline",
+        "ko": "마감"
+      },
+      {
+        "text": "boil down to",
+        "ko": "결국 ~로 귀결되다"
+      },
+      {
+        "text": "how fast",
+        "ko": "얼마나 빨리"
+      },
+      {
+        "text": "vendor",
+        "ko": "(납품) 업체"
+      },
+      {
+        "text": "ships",
+        "ko": "보내다, 출하하다",
+        "base": "ship"
+      },
+      {
+        "text": "parts",
+        "ko": "부품",
+        "base": "part"
+      }
+    ],
+    "Let's zero in on the second failure case, since it's the easiest to reproduce.": [
+      {
+        "text": "zero in on",
+        "ko": "~에 초점을 맞추다, 집중하다"
+      },
+      {
+        "text": "second",
+        "ko": "두 번째"
+      },
+      {
+        "text": "failure case",
+        "ko": "실패 사례"
+      },
+      {
+        "text": "since",
+        "ko": "~이니까"
+      },
+      {
+        "text": "easiest",
+        "ko": "가장 쉬운",
+        "base": "easy"
+      },
+      {
+        "text": "reproduce",
+        "ko": "재현하다"
+      }
+    ],
+    "The new campaign will zero in on small business owners.": [
+      {
+        "text": "new",
+        "ko": "새"
+      },
+      {
+        "text": "campaign",
+        "ko": "캠페인"
+      },
+      {
+        "text": "zero in on",
+        "ko": "~을 집중 공략하다"
+      },
+      {
+        "text": "small business owners",
+        "ko": "소상공인",
+        "base": "small business owner"
+      }
+    ],
+    "Let's hold off on hiring until the budget is approved.": [
+      {
+        "text": "hold off on",
+        "ko": "~을 미루다, 보류하다"
+      },
+      {
+        "text": "hiring",
+        "ko": "채용"
+      },
+      {
+        "text": "until",
+        "ko": "~할 때까지"
+      },
+      {
+        "text": "budget",
+        "ko": "예산"
+      },
+      {
+        "text": "approved",
+        "ko": "승인된",
+        "base": "approve"
+      }
+    ],
+    "I'd hold off on buying a new laptop until the new models come out.": [
+      {
+        "text": "I'd",
+        "ko": "(나라면) ~하겠다",
+        "base": "I would"
+      },
+      {
+        "text": "hold off on",
+        "ko": "~을 미루다, 보류하다"
+      },
+      {
+        "text": "buying",
+        "ko": "사다",
+        "base": "buy"
+      },
+      {
+        "text": "new",
+        "ko": "새"
+      },
+      {
+        "text": "laptop",
+        "ko": "노트북"
+      },
+      {
+        "text": "until",
+        "ko": "~할 때까지"
+      },
+      {
+        "text": "new",
+        "ko": "새"
+      },
+      {
+        "text": "models",
+        "ko": "모델",
+        "base": "model"
+      },
+      {
+        "text": "come out",
+        "ko": "나오다, 출시되다"
+      }
+    ],
+    "We plan to scale up production once the yield improves.": [
+      {
+        "text": "plan to",
+        "ko": "~할 계획이다"
+      },
+      {
+        "text": "scale up",
+        "ko": "(규모를) 늘리다"
+      },
+      {
+        "text": "production",
+        "ko": "생산"
+      },
+      {
+        "text": "once",
+        "ko": "~하면, ~하는 대로"
+      },
+      {
+        "text": "yield",
+        "ko": "수율"
+      },
+      {
+        "text": "improves",
+        "ko": "개선되다",
+        "base": "improve"
+      }
+    ],
+    "It's not clear whether this method will scale up to much larger models.": [
+      {
+        "text": "clear",
+        "ko": "분명한"
+      },
+      {
+        "text": "method",
+        "ko": "방법"
+      },
+      {
+        "text": "scale up to",
+        "ko": "~로 규모를 키워도 통하다"
+      },
+      {
+        "text": "much",
+        "ko": "훨씬"
+      },
+      {
+        "text": "larger",
+        "ko": "더 큰",
+        "base": "large"
+      },
+      {
+        "text": "models",
+        "ko": "모델",
+        "base": "model"
+      }
+    ],
+    "The company will phase out its older servers by the end of next year.": [
+      {
+        "text": "company",
+        "ko": "회사"
+      },
+      {
+        "text": "phase out",
+        "ko": "단계적으로 없애다"
+      },
+      {
+        "text": "older",
+        "ko": "구형의, 더 오래된",
+        "base": "old"
+      },
+      {
+        "text": "servers",
+        "ko": "서버",
+        "base": "server"
+      },
+      {
+        "text": "by the end of",
+        "ko": "~ 말까지"
+      },
+      {
+        "text": "next year",
+        "ko": "내년"
+      }
+    ],
+    "Many countries plan to phase out coal power over the next decade.": [
+      {
+        "text": "Many",
+        "ko": "많은"
+      },
+      {
+        "text": "countries",
+        "ko": "나라",
+        "base": "country"
+      },
+      {
+        "text": "plan to",
+        "ko": "~할 계획이다"
+      },
+      {
+        "text": "phase out",
+        "ko": "단계적으로 없애다"
+      },
+      {
+        "text": "coal power",
+        "ko": "석탄 발전"
+      },
+      {
+        "text": "over",
+        "ko": "~에 걸쳐"
+      },
+      {
+        "text": "next decade",
+        "ko": "앞으로의 10년"
+      }
+    ],
+    "I'll briefly touch on the limitations at the end of the talk.": [
+      {
+        "text": "briefly",
+        "ko": "간단히"
+      },
+      {
+        "text": "touch on",
+        "ko": "(간단히) 언급하다, 짚고 넘어가다"
+      },
+      {
+        "text": "limitations",
+        "ko": "한계(점)",
+        "base": "limitation"
+      },
+      {
+        "text": "at the end of",
+        "ko": "~ 끝에"
+      },
+      {
+        "text": "talk",
+        "ko": "발표, 강연"
+      }
+    ],
+    "The report doesn't even touch on maintenance costs.": [
+      {
+        "text": "report",
+        "ko": "보고서"
+      },
+      {
+        "text": "even",
+        "ko": "~조차"
+      },
+      {
+        "text": "touch on",
+        "ko": "(간단히) 언급하다, 짚고 넘어가다"
+      },
+      {
+        "text": "maintenance costs",
+        "ko": "유지 보수 비용",
+        "base": "maintenance cost"
+      }
+    ],
+    "It's hard to get across how much work went into this project.": [
+      {
+        "text": "hard",
+        "ko": "어려운"
+      },
+      {
+        "text": "get across",
+        "ko": "전달하다, 이해시키다"
+      },
+      {
+        "text": "how much",
+        "ko": "얼마나 많은"
+      },
+      {
+        "text": "work",
+        "ko": "노력, 일"
+      },
+      {
+        "text": "went into",
+        "ko": "(노력이) ~에 들어가다",
+        "base": "go into"
+      },
+      {
+        "text": "project",
+        "ko": "프로젝트"
+      }
+    ],
+    "Did my point get across, or should I explain it differently?": [
+      {
+        "text": "point",
+        "ko": "요점"
+      },
+      {
+        "text": "get across",
+        "ko": "(생각이) 전달되다"
+      },
+      {
+        "text": "explain",
+        "ko": "설명하다"
+      },
+      {
+        "text": "differently",
+        "ko": "다르게"
+      }
+    ],
+    "I need a few days to mull over the job offer.": [
+      {
+        "text": "need",
+        "ko": "필요하다"
+      },
+      {
+        "text": "a few days",
+        "ko": "며칠"
+      },
+      {
+        "text": "mull over",
+        "ko": "곰곰이 생각하다"
+      },
+      {
+        "text": "job offer",
+        "ko": "일자리 제안, 입사 제의"
+      }
+    ],
+    "Take some time to mull over the reviewers' comments before you reply.": [
+      {
+        "text": "Take some time",
+        "ko": "시간을 (좀) 들이다"
+      },
+      {
+        "text": "mull over",
+        "ko": "곰곰이 생각하다"
+      },
+      {
+        "text": "reviewers'",
+        "ko": "리뷰어(심사자)의",
+        "base": "reviewer"
+      },
+      {
+        "text": "comments",
+        "ko": "의견, 코멘트",
+        "base": "comment"
+      },
+      {
+        "text": "before",
+        "ko": "~하기 전에"
+      },
+      {
+        "text": "reply",
+        "ko": "답하다, 답장하다"
+      }
+    ],
+    "Someone will need to step up while Jisoo is on parental leave.": [
+      {
+        "text": "Someone",
+        "ko": "누군가"
+      },
+      {
+        "text": "need to",
+        "ko": "~해야 하다"
+      },
+      {
+        "text": "step up",
+        "ko": "(책임지고) 나서다"
+      },
+      {
+        "text": "on parental leave",
+        "ko": "육아휴직 중인"
+      }
+    ],
+    "We need to step up testing before the release.": [
+      {
+        "text": "need to",
+        "ko": "~해야 하다"
+      },
+      {
+        "text": "step up",
+        "ko": "강화하다"
+      },
+      {
+        "text": "testing",
+        "ko": "테스트"
+      },
+      {
+        "text": "before",
+        "ko": "~ 전에"
+      },
+      {
+        "text": "release",
+        "ko": "출시"
+      }
+    ],
+    "Deals like this can fall through at the last minute, so don't celebrate yet.": [
+      {
+        "text": "Deals",
+        "ko": "거래",
+        "base": "deal"
+      },
+      {
+        "text": "like this",
+        "ko": "이런"
+      },
+      {
+        "text": "fall through",
+        "ko": "무산되다"
+      },
+      {
+        "text": "at the last minute",
+        "ko": "막판에"
+      },
+      {
+        "text": "celebrate",
+        "ko": "축하하다"
+      },
+      {
+        "text": "yet",
+        "ko": "아직"
+      }
+    ],
+    "Our trip might fall through if my passport isn't renewed in time.": [
+      {
+        "text": "trip",
+        "ko": "여행"
+      },
+      {
+        "text": "fall through",
+        "ko": "무산되다"
+      },
+      {
+        "text": "passport",
+        "ko": "여권"
+      },
+      {
+        "text": "renewed",
+        "ko": "갱신된",
+        "base": "renew"
+      },
+      {
+        "text": "in time",
+        "ko": "제때"
+      }
+    ],
+    "These weekly meetings tend to drag on for over an hour.": [
+      {
+        "text": "weekly",
+        "ko": "주간의, 매주 하는"
+      },
+      {
+        "text": "meetings",
+        "ko": "회의",
+        "base": "meeting"
+      },
+      {
+        "text": "tend to",
+        "ko": "~하는 경향이 있다"
+      },
+      {
+        "text": "drag on",
+        "ko": "질질 끌다"
+      },
+      {
+        "text": "over",
+        "ko": "~ 넘게"
+      },
+      {
+        "text": "an hour",
+        "ko": "한 시간"
+      }
+    ],
+    "Let's not let this discussion drag on; we can decide by email.": [
+      {
+        "text": "let",
+        "ko": "(~하게) 두다"
+      },
+      {
+        "text": "discussion",
+        "ko": "논의"
+      },
+      {
+        "text": "drag on",
+        "ko": "질질 끌다"
+      },
+      {
+        "text": "decide",
+        "ko": "결정하다"
+      },
+      {
+        "text": "by email",
+        "ko": "이메일로"
+      }
+    ],
+    "After a week of testing, the team decided to zero in ___ the two most common failure modes.": [
+      {
+        "text": "After",
+        "ko": "~ 후에"
+      },
+      {
+        "text": "a week",
+        "ko": "일주일"
+      },
+      {
+        "text": "testing",
+        "ko": "테스트"
+      },
+      {
+        "text": "team",
+        "ko": "팀"
+      },
+      {
+        "text": "decided",
+        "ko": "결정하다",
+        "base": "decide"
+      },
+      {
+        "text": "zero in",
+        "ko": "초점을 좁혀 맞추다"
+      },
+      {
+        "text": "two",
+        "ko": "두(2)"
+      },
+      {
+        "text": "most common",
+        "ko": "가장 흔한"
+      },
+      {
+        "text": "failure modes",
+        "ko": "실패 유형",
+        "base": "failure mode"
+      }
+    ],
+    "The deadline was tight, but the team managed to ___.": [
+      {
+        "text": "deadline",
+        "ko": "마감"
+      },
+      {
+        "text": "tight",
+        "ko": "빠듯한"
+      },
+      {
+        "text": "team",
+        "ko": "팀"
+      },
+      {
+        "text": "managed to",
+        "ko": "결국 ~해내다",
+        "base": "manage to"
+      }
+    ],
+    "Let's ___ ordering new GPUs until we know next year's budget.": [
+      {
+        "text": "ordering",
+        "ko": "주문하다",
+        "base": "order"
+      },
+      {
+        "text": "new",
+        "ko": "새"
+      },
+      {
+        "text": "GPUs",
+        "ko": "그래픽 처리 장치",
+        "base": "GPU"
+      },
+      {
+        "text": "until",
+        "ko": "~할 때까지"
+      },
+      {
+        "text": "know",
+        "ko": "알다"
+      },
+      {
+        "text": "next year's",
+        "ko": "내년(의)",
+        "base": "next year"
+      },
+      {
+        "text": "budget",
+        "ko": "예산"
+      }
+    ],
+    "In the end, the whole debate seems to ___ one question: who pays for it?": [
+      {
+        "text": "In the end",
+        "ko": "결국"
+      },
+      {
+        "text": "whole",
+        "ko": "전체의"
+      },
+      {
+        "text": "debate",
+        "ko": "논쟁"
+      },
+      {
+        "text": "seems to",
+        "ko": "~인 것 같다",
+        "base": "seem to"
+      },
+      {
+        "text": "question",
+        "ko": "질문, 문제"
+      },
+      {
+        "text": "pays for",
+        "ko": "~의 비용을 내다",
+        "base": "pay for"
+      }
+    ]
+  }
 }

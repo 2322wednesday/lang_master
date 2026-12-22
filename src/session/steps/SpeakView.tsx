@@ -288,9 +288,10 @@ export function SpeakView({
   const grade = (g: 1 | 2 | 3) =>
     onSubmit({ correct: g > 1, selfGrade: g, given: heard.state === 'done' ? heard.text : '', expected: plain(step.text), skipFeedback: true });
 
+  // tap-to-gloss: shadowing shows the sentence from the start; recall only on the answer side
   const sentence = (
     <div className="ss-target-prompt">
-      <TargetText text={step.text} lang={lang} className={promptSize(step.text, lang)} />
+      <TargetText text={step.text} lang={lang} className={promptSize(step.text, lang)} gloss={shadow || flipped} />
       <AudioPair lines={[speech]} lang={lang} disabled={micOpen} />
     </div>
   );

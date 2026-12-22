@@ -1,5 +1,6 @@
 // Word-bank sentence building (and kana spelling, dictation): tap a tile to move it up / back down.
-// JA tiles join without spaces, EN with spaces; graded with gradeBuild.
+// JA tiles join without spaces, EN with spaces; graded with gradeBuild. A dictation's sentence appears
+// once answered, tap-to-gloss (EN).
 import { useState } from 'react';
 import type { BuildStep } from '../../engine/types';
 import { buildAnswerText } from '../../engine/build';
@@ -49,7 +50,13 @@ export function BuildView({ step, revealed, exam, autoplay, onPlay, onAutoplay, 
         {hidden ? (
           <ListenPrompt lines={audio} lang={lang} onPlay={onPlay} caption="들리는 대로 배열하세요" />
         ) : step.listenOnly || step.promptLang !== 'ko' ? (
-          <TargetPrompt text={step.prompt} lang={step.promptLang === 'ko' ? lang : step.promptLang} audio={audio} onPlay={onPlay} />
+          <TargetPrompt
+            text={step.prompt}
+            lang={step.promptLang === 'ko' ? lang : step.promptLang}
+            audio={audio}
+            onPlay={onPlay}
+            gloss={revealed && !exam}
+          />
         ) : (
           <div className="ss-ko-row">
             <KoPrompt text={step.prompt} lang={lang} />

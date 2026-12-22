@@ -1,18 +1,31 @@
 // Multiple choice, every ChoiceStep mode: meaning / reverse / listen / fill / respond / fix /
 // kana-read / kana-listen / kanji-read / story / test (+ situation, passage, quote, ___ sentence, translation).
+// Once answered (never in exam mode) every choice shows its note (Choice.note: the meaning of a word, the
+// word of a meaning …) and the English sentence parts become tap-to-gloss; before that nothing is tappable.
 import { useState, type ReactNode } from 'react';
 import type { Dialogue } from '../../types/content';
-import type { ChoiceStep, TextLang } from '../../engine/types';
+import type { Choice, ChoiceStep, TextLang } from '../../engine/types';
 import { detectLang } from '../../engine/build';
 import { gradeChoice } from '../../engine/grade';
 import { plain } from '../../lib/ruby';
-import { TargetText } from '../../components/ui';
+import { MixedText, TargetText } from '../../components/ui';
 import { Icon } from '../../components/Icon';
 import { ActionBar } from '../ActionBar';
 import { AudioPair, useAutoplay } from '../audio';
 import type { GradedViewProps } from '../types';
 import { RichText } from '../RichText';
 import { Cloze, DialogueRecall, Instruction, KoPrompt, ListenPrompt, TargetPrompt, TextIn, Transcript } from './parts';
+
+/** The second line of a choice after answering: smaller and muted (JA keeps lang="ja" and furigana). */
+function ChoiceNote({ c }: { c: Choice }) {
+  const lang = c.noteLang ?? 'ko';
+  const text = c.note ?? '';
+  return (
+    <span className="choice-note ss-choice-note">
+      {lang === 'ko' ? text : lang === 'ja' ? <MixedText text={text} lang="ja" /> : <TargetText text={text} lang="en" />}
+    </span>
+  );
+}
 
 export function ChoiceView({
   step,
@@ -36,6 +49,9 @@ export function ChoiceView({
   const correct = step.choices[step.answer];
   const grid = step.choices.length >= 3 && step.choices.every((c) => [...plain(c.text)].length <= 4);
   const bigGlyphs = grid && step.choices.every((c) => c.lang === 'ja' && [...plain(c.text)].length <= 2);
+  // after answering only (no reveal per question in exam mode): notes under the choices, tap-to-gloss on the sentence parts
+  const after = revealed && !exam;
+  const notes = after && step.choices.some((c) => !!c.note?.trim());
 
   const submit = () => {
     if (picked == null || revealed) return;
@@ -57,12 +73,12 @@ export function ChoiceView({
       prompt = (
         <div className="ss-bubble-row">
           <div className="ss-bubble">
-            <TargetText text={step.prompt} lang={promptLang} />
+            <TargetText text={step.prompt} lang={promptLang} gloss={after} />
           </div>
           {audio.length > 0 && <AudioPair lines={audio} lang={lang} onPlay={onPlay} />}
         </div>
       );
-    else prompt = <TargetPrompt text={step.prompt} lang={promptLang} audio={material ? undefined : audio} onPlay={onPlay} />;
+    else prompt = <TargetPrompt text={step.prompt} lang={promptLang} audio={material ? undefined : audio} onPlay={onPlay} gloss={after} />;
   }
 
   // preview of the picked option inside the blank; the correct one once answered
@@ -84,26 +100,26 @@ export function ChoiceView({
         )}
         {step.passage && (
           <div className="ss-passage">
-            <TargetText text={step.passage} lang={lang} />
+            <TargetText text={step.passage} lang={lang} gloss={after} />
           </div>
         )}
-        {dialogue && step.mode === 'story' && <DialogueRecall dialogue={dialogue} lang={lang} />}
+        {dialogue && step.mode === 'story' && <DialogueRecall dialogue={dialogue} lang={lang} gloss={after} />}
         {material && <ListenPrompt lines={audio} lang={lang} onPlay={onPlay} />}
         {prompt}
         {step.quote && (
           <blockquote className="ss-quote">
-            <TargetText text={step.quote} lang={lang} />
+            <TargetText text={step.quote} lang={lang} gloss={after} />
           </blockquote>
         )}
         {step.sentence && (
-          <Cloze sentence={step.sentence} lang={lang}>
+          <Cloze sentence={step.sentence} lang={lang} gloss={after && (step.glossKey ?? true)}>
             {blank}
           </Cloze>
         )}
         {step.translation && !hidden && <p className="ss-translation">{step.translation}</p>}
-        {revealed && material && step.transcript?.length ? <Transcript lines={step.transcript} lang={lang} /> : null}
+        {revealed && material && step.transcript?.length ? <Transcript lines={step.transcript} lang={lang} gloss={after} /> : null}
 
-        <div className={`ss-choices ${grid ? 'grid' : ''} ${bigGlyphs ? 'glyphs' : ''}`} role="group" aria-label="선택지">
+        <div className={`ss-choices ${grid ? 'grid' : ''} ${bigGlyphs ? 'glyphs' : ''} ${notes ? 'noted' : ''}`} role="group" aria-label="선택지">
           {step.choices.map((c, i) => {
             const isAnswer = i === step.answer;
             const state = revealed ? (isAnswer ? 'ok' : i === picked ? 'bad' : 'dim') : picked === i ? 'sel' : '';
@@ -117,7 +133,10 @@ export function ChoiceView({
                 onClick={() => setPicked(i)}
               >
                 {!grid && <span className="key">{i + 1}</span>}
-                <TextIn text={c.text} lang={c.lang} className="ss-choice-text" />
+                <span className="ss-choice-main">
+                  <TextIn text={c.text} lang={c.lang} className="ss-choice-text" />
+                  {notes && c.note?.trim() ? <ChoiceNote c={c} /> : null}
+                </span>
                 {revealed && isAnswer && <Icon name="checkCircle" size={22} title="정답" />}
                 {revealed && !isAnswer && i === picked && <Icon name="xCircle" size={22} title="내가 고른 답" />}
               </button>

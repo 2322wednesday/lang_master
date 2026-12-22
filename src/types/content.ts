@@ -25,6 +25,23 @@ export interface Example {
   chunks?: string[];
 }
 
+/**
+ * EN tap-to-gloss: the meaning of a word or phrase as used in one sentence (lib/glossMatch.ts places it).
+ * A file's `glosses` maps each English sentence (exact text) to its entries, listed in sentence order.
+ */
+export interface GlossEntry {
+  /**
+   * The word(s) exactly as they appear in the sentence: one word ("exceeded"), a phrase ("sales team",
+   * "on the fly"), or a phrase interrupted by other words, with " … " between its parts ("take … into account").
+   * Entries never share a word.
+   */
+  text: string;
+  /** Korean meaning in this sentence, in dictionary form and short: "넘어서다", "~을 고려하다", "영업팀". */
+  ko: string;
+  /** English dictionary form when it differs from `text`: "exceed", "expectation", "take A into account". */
+  base?: string;
+}
+
 /** A learnable thing that enters spaced repetition. */
 export interface Item {
   /** Globally unique id, e.g. "ja-u01-w03", "en-c01-e05", "en-d01-w12", "kana-あ". */
@@ -58,8 +75,13 @@ export interface Item {
   ttsText?: string;
   /** Ids of items easily confused with this one. Generated questions never offer them as each other's distractors (either could look right). */
   confusables?: string[];
-  /** EN: common Korean-learner mistakes for this item: wrong sentence → natural sentence, with a Korean reason. */
-  avoid?: { wrong: string; right: string; why: string }[];
+  /**
+   * EN: common Korean-learner mistakes for this item: wrong sentence → natural sentence, with a Korean reason.
+   * `rightKo` / `wrongKo` (optional, short Korean): the lines under the two sentences of the generated ✗/✓
+   * question once answered — what the natural sentence says, and what the wrong one says or why it sounds off
+   * (like a fix exercise's `choicesKo`: "늦게 답장해서 미안합니다 (어순이 어색한 틀린 문장)").
+   */
+  avoid?: { wrong: string; right: string; why: string; rightKo?: string; wrongKo?: string }[];
   tags?: string[];
 }
 
@@ -94,6 +116,12 @@ export interface McqExercise extends ExerciseBase {
   promptAudio?: string;
   choices: string[];
   answer: number;
+  /**
+   * EN: Korean meaning of each choice (same order as choices), shown under every choice after answering:
+   * a word or phrase → its meaning (with a short POS tag for word-form choices: "(부) 약, 대략"); a sentence →
+   * what it actually says or how it comes across. "" for a choice that is already Korean.
+   */
+  choicesKo?: string[];
 }
 
 /** Sentence with one blank (written as "___"). */
@@ -103,6 +131,12 @@ export interface FillExercise extends ExerciseBase {
   translation?: string;
   choices: string[];
   answer: number;
+  /**
+   * EN: Korean meaning of each choice (same order as choices), shown under every choice after answering:
+   * a word or phrase → its meaning (with a short POS tag for word-form choices: "(부) 약, 대략"); a sentence →
+   * what it actually says or how it comes across. "" for a choice that is already Korean.
+   */
+  choicesKo?: string[];
 }
 
 /** Choose the best response to what the other person says. */
@@ -114,6 +148,12 @@ export interface RespondExercise extends ExerciseBase {
   line: string;
   choices: string[];
   answer: number;
+  /**
+   * EN: Korean meaning of each choice (same order as choices), shown under every choice after answering:
+   * a word or phrase → its meaning (with a short POS tag for word-form choices: "(부) 약, 대략"); a sentence →
+   * what it actually says or how it comes across. "" for a choice that is already Korean.
+   */
+  choicesKo?: string[];
 }
 
 /** Build the target sentence from a word bank (Korean prompt). */
@@ -138,6 +178,12 @@ export interface FixExercise extends ExerciseBase {
   wrong?: string;
   choices: string[];
   answer: number;
+  /**
+   * EN: Korean meaning of each choice (same order as choices), shown under every choice after answering:
+   * a word or phrase → its meaning (with a short POS tag for word-form choices: "(부) 약, 대략"); a sentence →
+   * what it actually says or how it comes across. "" for a choice that is already Korean.
+   */
+  choicesKo?: string[];
 }
 
 /** JLPT ★ ordering: four pieces fill the blanks between before/after; ask which piece lands on ★. */
@@ -160,6 +206,12 @@ export interface ListenExercise extends ExerciseBase {
   question: string;
   choices: string[];
   answer: number;
+  /**
+   * EN: Korean meaning of each choice (same order as choices), shown under every choice after answering:
+   * a word or phrase → its meaning (with a short POS tag for word-form choices: "(부) 약, 대략"); a sentence →
+   * what it actually says or how it comes across. "" for a choice that is already Korean.
+   */
+  choicesKo?: string[];
 }
 
 export type Exercise =
@@ -238,6 +290,8 @@ export interface UnitContent {
   exercises: Exercise[];
   roleplay?: Roleplay;
   writing?: { title: string; task: string; tips?: string[] };
+  /** EN: tap-to-gloss entries for every English sentence in this file (examples, dialogue lines, exercise sentences), keyed by the exact sentence text. */
+  glosses?: Record<string, GlossEntry[]>;
 }
 
 // ---------------------------------------------------------------- kana, deck, checkpoints
@@ -287,6 +341,8 @@ export interface DeckSet {
   items: Item[];
   /** Authored practice for the set, e.g. TOEIC Part 5-style blanks (word form, collocation, confusables). */
   exercises?: Exercise[];
+  /** EN: tap-to-gloss entries for every English sentence in this file (examples, dialogue lines, exercise sentences), keyed by the exact sentence text. */
+  glosses?: Record<string, GlossEntry[]>;
 }
 
 export interface CheckpointSection {

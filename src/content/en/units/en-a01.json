@@ -878,6 +878,12 @@
             "Gotcha, thx!"
           ],
           "answer": 0,
+          "choicesKo": [
+            "정말 감사합니다! 지도교수님도 통화에 함께하고 싶어 하셔서 이 메일 참조에 넣었어요.",
+            "네. 내일 9시에 전화 주세요. (일방적으로 시간을 정함)",
+            "필요 없어요. 데이터나 보내 주세요. (무례한 요구)",
+            "알았어, 땡큐! (너무 캐주얼함)"
+          ],
           "itemIds": [
             "en-a01-e12"
           ],
@@ -898,6 +904,11 @@
         "Dear Professor Kim Minsu,"
       ],
       "answer": 0,
+      "choicesKo": [
+        "김 교수님께,",
+        "민수 교수님께, (호칭 뒤에 이름만 써서 어색함)",
+        "김민수 교수님께, (호칭 뒤에 풀네임을 써서 어색함)"
+      ],
       "itemIds": [
         "en-a01-e01"
       ],
@@ -934,6 +945,11 @@
         "came up with"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(우연히) 접했다, 발견했다",
+        "들렀다, 건너왔다",
+        "(아이디어를) 생각해 냈다"
+      ],
       "itemIds": [
         "en-a01-e03"
       ],
@@ -950,6 +966,11 @@
         "You should share the code with me."
       ],
       "answer": 0,
+      "choicesKo": [
+        "코드를 공유해 주실 수 있을까요?",
+        "코드를 빨리 보내 주세요. (재촉하는 명령조)",
+        "저한테 코드를 공유하셔야 해요. (의무를 지우는 말)"
+      ],
       "itemIds": [
         "en-a01-e05"
       ],
@@ -966,6 +987,11 @@
         "gave"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(동명사) (발표를) 하는 것",
+        "(동·원형) (발표를) 하다",
+        "(동·과거형) (발표를) 했다"
+      ],
       "itemIds": [
         "en-a01-e04"
       ],
@@ -998,6 +1024,12 @@
         "OK."
       ],
       "answer": 0,
+      "choicesKo": [
+        "충분히 이해합니다. 알려 주셔서 감사합니다.",
+        "왜 안 되죠? 연구용인데요. (따지는 말로 들림)",
+        "그럼 시뮬레이터도 보내 주실 수 있나요? (무리한 요구)",
+        "알겠어요. (퉁명스럽게 들림)"
+      ],
       "itemIds": [
         "en-a01-e06",
         "en-a01-w03"
@@ -1015,6 +1047,11 @@
         "indicators"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(명·복수) 조언, 참고할 점",
+        "(명·복수) 요점, 점수",
+        "(명·복수) 지표"
+      ],
       "itemIds": [
         "en-a01-e07"
       ],
@@ -1031,6 +1068,12 @@
         "Thank you for your consider."
       ],
       "answer": 0,
+      "choicesKo": [
+        "시간 내어 검토해 주셔서 감사합니다.",
+        "완전 고마워! (친구 사이 말투)",
+        "빨리 답해 주세요!! (재촉하는 느낌)",
+        "검토해 주셔서 감사합니다 (명사 자리에 동사를 써서 틀린 문장)"
+      ],
       "itemIds": [
         "en-a01-e09"
       ],
@@ -1067,6 +1110,12 @@
         "Gotcha."
       ],
       "answer": 0,
+      "choicesKo": [
+        "짧게 통화하는 편이 편하시면 말씀해 주세요. 일정은 맞춰 드릴게요.",
+        "그럼 메일을 더 길게 써 주실래요? (상대에게 부담을 줌)",
+        "지금 당장 전화 주세요. (무례한 요구)",
+        "알았어. (처음 연락하는 사이엔 너무 캐주얼함)"
+      ],
       "itemIds": [
         "en-a01-e08"
       ],
@@ -1083,6 +1132,12 @@
         "I'm sending the same email again."
       ],
       "answer": 0,
+      "choicesKo": [
+        "학습 코드 관련해 지난번 메일로 다시 연락드립니다.",
+        "왜 아직 제 메일에 답을 안 하셨어요? (따지는 느낌)",
+        "제 메일 읽으셨어요? 확인해 주세요. (재촉하는 느낌)",
+        "같은 메일을 다시 보냅니다. (무엇을 원하는지 불분명함)"
+      ],
       "itemIds": [
         "en-a01-e10"
       ],
@@ -1099,6 +1154,11 @@
         "Apologize for late reply."
       ],
       "answer": 0,
+      "choicesKo": [
+        "답장이 늦어 죄송합니다.",
+        "늦게 답장해서 미안합니다 (어순이 어색한 틀린 문장)",
+        "늦은 답장을 사과하세요 (주어 없는 명령문처럼 들림)"
+      ],
       "itemIds": [
         "en-a01-e11"
       ],
@@ -1148,6 +1208,1859 @@
       "첫머리에서 I came across your recent paper on ~으로 계기를, I'm reaching out to ask whether ~로 목적을 밝혀요.",
       "부탁은 Would you be willing to share ~?로 하고, 바로 뒤에 I completely understand if this isn't possible.을 붙여요.",
       "팔로업은 I wanted to follow up on my previous email regarding ~로 시작하고, 원래 메일을 아래에 남겨 둬요."
+    ]
+  },
+  "glosses": {
+    "Dear Dr. Chen, I hope this email finds you well.": [
+      {
+        "text": "Dear",
+        "ko": "~께 (편지 첫머리)"
+      },
+      {
+        "text": "Dr.",
+        "ko": "박사님 (호칭)"
+      },
+      {
+        "text": "I hope this email finds you well",
+        "ko": "잘 지내고 계시길 바랍니다"
+      }
+    ],
+    "I hope this email finds you well. My name is Jiwoo Park, and I'm a PhD student at Seoul National University.": [
+      {
+        "text": "I hope this email finds you well",
+        "ko": "잘 지내고 계시길 바랍니다"
+      },
+      {
+        "text": "name",
+        "ko": "이름"
+      },
+      {
+        "text": "PhD student",
+        "ko": "박사과정 학생"
+      }
+    ],
+    "I hope this email finds you well. I'm writing on behalf of the organizing committee of the KCS Workshop.": [
+      {
+        "text": "I hope this email finds you well",
+        "ko": "잘 지내고 계시길 바랍니다"
+      },
+      {
+        "text": "writing",
+        "ko": "(메일로) 연락하다",
+        "base": "write"
+      },
+      {
+        "text": "on behalf of",
+        "ko": "~을 대표하여"
+      },
+      {
+        "text": "organizing committee",
+        "ko": "조직위원회"
+      },
+      {
+        "text": "Workshop",
+        "ko": "워크숍"
+      }
+    ],
+    "I'm reaching out to ask whether the code is available.": [
+      {
+        "text": "I'm reaching out to ask whether",
+        "ko": "~인지 여쭤보려고 연락드립니다"
+      },
+      {
+        "text": "code",
+        "ko": "코드"
+      },
+      {
+        "text": "available",
+        "ko": "받아 볼 수 있는, 이용 가능한"
+      }
+    ],
+    "I'm reaching out to ask whether you'd consider giving a talk at our seminar.": [
+      {
+        "text": "I'm reaching out to ask whether",
+        "ko": "~인지 여쭤보려고 연락드립니다"
+      },
+      {
+        "text": "consider",
+        "ko": "(~할지) 고려하다, 생각해 보다"
+      },
+      {
+        "text": "giving a talk",
+        "ko": "발표하다, 강연하다",
+        "base": "give a talk"
+      },
+      {
+        "text": "seminar",
+        "ko": "세미나"
+      }
+    ],
+    "I'm reaching out to ask whether your team would be interested in a joint evaluation.": [
+      {
+        "text": "I'm reaching out to ask whether",
+        "ko": "~인지 여쭤보려고 연락드립니다"
+      },
+      {
+        "text": "team",
+        "ko": "팀"
+      },
+      {
+        "text": "be interested in",
+        "ko": "~에 관심이 있다"
+      },
+      {
+        "text": "joint",
+        "ko": "공동의"
+      },
+      {
+        "text": "evaluation",
+        "ko": "평가"
+      }
+    ],
+    "I came across your recent paper on in-memory computing.": [
+      {
+        "text": "I came across your recent paper on",
+        "ko": "최근 ~에 관한 논문을 읽게 되었습니다"
+      },
+      {
+        "text": "in-memory computing",
+        "ko": "인메모리 컴퓨팅"
+      }
+    ],
+    "I came across your recent paper on low-bit quantization, and the error analysis was especially helpful.": [
+      {
+        "text": "I came across your recent paper on",
+        "ko": "최근 ~에 관한 논문을 읽게 되었습니다"
+      },
+      {
+        "text": "low-bit",
+        "ko": "저비트의"
+      },
+      {
+        "text": "quantization",
+        "ko": "양자화"
+      },
+      {
+        "text": "error analysis",
+        "ko": "오차 분석"
+      },
+      {
+        "text": "especially",
+        "ko": "특히"
+      },
+      {
+        "text": "helpful",
+        "ko": "도움이 되는"
+      }
+    ],
+    "I came across your recent paper on chiplet interconnects while preparing our related work section.": [
+      {
+        "text": "I came across your recent paper on",
+        "ko": "최근 ~에 관한 논문을 읽게 되었습니다"
+      },
+      {
+        "text": "chiplet",
+        "ko": "칩렛 (모듈형 소형 칩)"
+      },
+      {
+        "text": "interconnects",
+        "ko": "인터커넥트, 상호 연결",
+        "base": "interconnect"
+      },
+      {
+        "text": "preparing",
+        "ko": "준비하다",
+        "base": "prepare"
+      },
+      {
+        "text": "related work",
+        "ko": "관련 연구"
+      },
+      {
+        "text": "section",
+        "ko": "섹션, 절"
+      }
+    ],
+    "Writing a good cold email is a skill in itself.": [
+      {
+        "text": "Writing",
+        "ko": "쓰기, 쓰는 것",
+        "base": "write"
+      },
+      {
+        "text": "good",
+        "ko": "좋은, 잘 쓴"
+      },
+      {
+        "text": "cold email",
+        "ko": "콜드 메일 (첫 연락 메일)"
+      },
+      {
+        "text": "skill",
+        "ko": "기술, 능력"
+      },
+      {
+        "text": "in itself",
+        "ko": "그 자체로"
+      }
+    ],
+    "Keep your cold email short: who you are, why you're writing, and one clear ask.": [
+      {
+        "text": "Keep",
+        "ko": "(~을 …하게) 유지하다"
+      },
+      {
+        "text": "cold email",
+        "ko": "콜드 메일 (첫 연락 메일)"
+      },
+      {
+        "text": "short",
+        "ko": "짧은, 간결한"
+      },
+      {
+        "text": "writing",
+        "ko": "(메일로) 연락하다",
+        "base": "write"
+      },
+      {
+        "text": "clear",
+        "ko": "분명한, 명확한"
+      },
+      {
+        "text": "ask",
+        "ko": "부탁, 요청"
+      }
+    ],
+    "My cold email to the first author turned into a summer internship.": [
+      {
+        "text": "cold email",
+        "ko": "콜드 메일 (첫 연락 메일)"
+      },
+      {
+        "text": "first author",
+        "ko": "제1저자"
+      },
+      {
+        "text": "turned into",
+        "ko": "~으로 이어지다, ~이 되다",
+        "base": "turn into"
+      },
+      {
+        "text": "summer",
+        "ko": "여름(의)"
+      },
+      {
+        "text": "internship",
+        "ko": "인턴십"
+      }
+    ],
+    "Please include your name and affiliation in your signature.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요 (정중한 부탁)"
+      },
+      {
+        "text": "include",
+        "ko": "넣다, 포함하다"
+      },
+      {
+        "text": "name",
+        "ko": "이름"
+      },
+      {
+        "text": "affiliation",
+        "ko": "소속 (기관)"
+      },
+      {
+        "text": "signature",
+        "ko": "(메일) 서명"
+      }
+    ],
+    "Her affiliation changed when she moved to an industry lab.": [
+      {
+        "text": "affiliation",
+        "ko": "소속 (기관)"
+      },
+      {
+        "text": "changed",
+        "ko": "바뀌다",
+        "base": "change"
+      },
+      {
+        "text": "moved",
+        "ko": "(직장을) 옮기다",
+        "base": "move"
+      },
+      {
+        "text": "industry lab",
+        "ko": "기업 연구소"
+      }
+    ],
+    "List every author's affiliation on the first page.": [
+      {
+        "text": "List",
+        "ko": "적다, 나열하다"
+      },
+      {
+        "text": "author's",
+        "ko": "저자의",
+        "base": "author"
+      },
+      {
+        "text": "affiliation",
+        "ko": "소속 (기관)"
+      },
+      {
+        "text": "first",
+        "ko": "첫 (번째)"
+      },
+      {
+        "text": "page",
+        "ko": "페이지, 쪽"
+      }
+    ],
+    "I was wondering if you would be open to a short call.": [
+      {
+        "text": "I was wondering if you would be open to",
+        "ko": "혹시 ~해 주실 의향이 있으신지요"
+      },
+      {
+        "text": "short",
+        "ko": "짧은"
+      },
+      {
+        "text": "call",
+        "ko": "통화"
+      }
+    ],
+    "I was wondering if you would be open to sharing your evaluation scripts.": [
+      {
+        "text": "I was wondering if you would be open to",
+        "ko": "혹시 ~해 주실 의향이 있으신지요"
+      },
+      {
+        "text": "sharing",
+        "ko": "공유하다",
+        "base": "share"
+      },
+      {
+        "text": "evaluation",
+        "ko": "평가"
+      },
+      {
+        "text": "scripts",
+        "ko": "스크립트 (실행 코드 파일)",
+        "base": "script"
+      }
+    ],
+    "I was wondering if you would be open to co-supervising my summer project.": [
+      {
+        "text": "I was wondering if you would be open to",
+        "ko": "혹시 ~해 주실 의향이 있으신지요"
+      },
+      {
+        "text": "co-supervising",
+        "ko": "공동으로 지도하다",
+        "base": "co-supervise"
+      },
+      {
+        "text": "summer",
+        "ko": "여름(의)"
+      },
+      {
+        "text": "project",
+        "ko": "프로젝트, 과제"
+      }
+    ],
+    "Would you be willing to share the training code?": [
+      {
+        "text": "Would you be willing to share",
+        "ko": "~을 공유해 주실 수 있을까요?"
+      },
+      {
+        "text": "training code",
+        "ko": "학습 코드"
+      }
+    ],
+    "Would you be willing to share the hyperparameters you used for the 7B model?": [
+      {
+        "text": "Would you be willing to share",
+        "ko": "~을 공유해 주실 수 있을까요?"
+      },
+      {
+        "text": "hyperparameters",
+        "ko": "하이퍼파라미터",
+        "base": "hyperparameter"
+      },
+      {
+        "text": "used",
+        "ko": "쓰다, 사용하다",
+        "base": "use"
+      },
+      {
+        "text": "model",
+        "ko": "모델"
+      }
+    ],
+    "Would you be willing to share a few sample files so we can test the format?": [
+      {
+        "text": "Would you be willing to share",
+        "ko": "~을 공유해 주실 수 있을까요?"
+      },
+      {
+        "text": "a few",
+        "ko": "몇몇의, 몇 개의"
+      },
+      {
+        "text": "sample",
+        "ko": "샘플(의), 견본"
+      },
+      {
+        "text": "files",
+        "ko": "파일",
+        "base": "file"
+      },
+      {
+        "text": "so",
+        "ko": "~하도록 (목적)"
+      },
+      {
+        "text": "test",
+        "ko": "테스트하다, 시험해 보다"
+      },
+      {
+        "text": "format",
+        "ko": "형식, 포맷"
+      }
+    ],
+    "I completely understand if this isn't possible. Even a partial release would be very helpful.": [
+      {
+        "text": "I completely understand if this isn't possible",
+        "ko": "어려우시다면 충분히 이해합니다"
+      },
+      {
+        "text": "Even",
+        "ko": "~라도, ~조차"
+      },
+      {
+        "text": "partial",
+        "ko": "부분적인, 일부의"
+      },
+      {
+        "text": "release",
+        "ko": "공개, 배포"
+      },
+      {
+        "text": "helpful",
+        "ko": "도움이 되는"
+      }
+    ],
+    "Of course, I completely understand if this isn't possible.": [
+      {
+        "text": "Of course",
+        "ko": "물론"
+      },
+      {
+        "text": "I completely understand if this isn't possible",
+        "ko": "어려우시다면 충분히 이해합니다"
+      }
+    ],
+    "I realize the data may be covered by an NDA, so I completely understand if this isn't possible.": [
+      {
+        "text": "realize",
+        "ko": "(사정을) 알고 있다, 인지하다"
+      },
+      {
+        "text": "data",
+        "ko": "데이터"
+      },
+      {
+        "text": "be covered by",
+        "ko": "~의 적용을 받다, ~에 묶이다"
+      },
+      {
+        "text": "NDA",
+        "ko": "비밀유지계약"
+      },
+      {
+        "text": "I completely understand if this isn't possible",
+        "ko": "어려우시다면 충분히 이해합니다"
+      }
+    ],
+    "Unfortunately, the dataset is proprietary.": [
+      {
+        "text": "Unfortunately",
+        "ko": "안타깝게도"
+      },
+      {
+        "text": "dataset",
+        "ko": "데이터셋"
+      },
+      {
+        "text": "proprietary",
+        "ko": "독점 소유의, 비공개의"
+      }
+    ],
+    "We can share the model weights, but the training data is proprietary.": [
+      {
+        "text": "share",
+        "ko": "공유하다"
+      },
+      {
+        "text": "model",
+        "ko": "모델"
+      },
+      {
+        "text": "weights",
+        "ko": "(모델의) 가중치",
+        "base": "weight"
+      },
+      {
+        "text": "training data",
+        "ko": "학습 데이터"
+      },
+      {
+        "text": "proprietary",
+        "ko": "독점 소유의, 비공개의"
+      }
+    ],
+    "The chip uses a proprietary interconnect, so third-party tools don't support it.": [
+      {
+        "text": "chip",
+        "ko": "칩"
+      },
+      {
+        "text": "uses",
+        "ko": "쓰다, 사용하다",
+        "base": "use"
+      },
+      {
+        "text": "proprietary",
+        "ko": "독자 규격의, 독점 기술의"
+      },
+      {
+        "text": "interconnect",
+        "ko": "인터커넥트, 상호 연결"
+      },
+      {
+        "text": "third-party",
+        "ko": "외부 업체의, 제3자의"
+      },
+      {
+        "text": "tools",
+        "ko": "도구, 툴",
+        "base": "tool"
+      },
+      {
+        "text": "support",
+        "ko": "지원하다"
+      }
+    ],
+    "We solicit feedback from every lab member before submission.": [
+      {
+        "text": "solicit",
+        "ko": "(의견을) 구하다"
+      },
+      {
+        "text": "feedback",
+        "ko": "피드백, 의견"
+      },
+      {
+        "text": "lab",
+        "ko": "연구실, 랩"
+      },
+      {
+        "text": "member",
+        "ko": "구성원"
+      },
+      {
+        "text": "before",
+        "ko": "~ 전에"
+      },
+      {
+        "text": "submission",
+        "ko": "(논문) 제출"
+      }
+    ],
+    "The workshop will solicit short papers on hardware for AI.": [
+      {
+        "text": "workshop",
+        "ko": "워크숍"
+      },
+      {
+        "text": "solicit",
+        "ko": "(논문 등을) 모집하다"
+      },
+      {
+        "text": "short papers",
+        "ko": "짧은 논문 (숏 페이퍼)",
+        "base": "short paper"
+      },
+      {
+        "text": "hardware",
+        "ko": "하드웨어"
+      },
+      {
+        "text": "AI",
+        "ko": "인공지능"
+      }
+    ],
+    "It's common to solicit input from collaborators before finalizing the design.": [
+      {
+        "text": "common",
+        "ko": "흔한, 일반적인"
+      },
+      {
+        "text": "solicit",
+        "ko": "(의견을) 구하다"
+      },
+      {
+        "text": "input",
+        "ko": "의견, 조언"
+      },
+      {
+        "text": "collaborators",
+        "ko": "공동연구자",
+        "base": "collaborator"
+      },
+      {
+        "text": "before",
+        "ko": "~ 전에"
+      },
+      {
+        "text": "finalizing",
+        "ko": "확정하다, 마무리하다",
+        "base": "finalize"
+      },
+      {
+        "text": "design",
+        "ko": "설계"
+      }
+    ],
+    "I'm new to FPGA design, so I'd be grateful for any pointers.": [
+      {
+        "text": "new to",
+        "ko": "~이 처음인, ~에 익숙지 않은"
+      },
+      {
+        "text": "design",
+        "ko": "설계"
+      },
+      {
+        "text": "I'd be grateful for any pointers",
+        "ko": "방향만이라도 조언해 주시면 감사하겠습니다"
+      }
+    ],
+    "I'd be grateful for any pointers on tuning the learning rate.": [
+      {
+        "text": "I'd be grateful for any pointers",
+        "ko": "방향만이라도 조언해 주시면 감사하겠습니다"
+      },
+      {
+        "text": "tuning",
+        "ko": "조정하다, 튜닝하다",
+        "base": "tune"
+      },
+      {
+        "text": "learning rate",
+        "ko": "학습률"
+      }
+    ],
+    "If you have a moment, I'd be grateful for any pointers.": [
+      {
+        "text": "have a moment",
+        "ko": "잠깐 시간이 있다"
+      },
+      {
+        "text": "I'd be grateful for any pointers",
+        "ko": "방향만이라도 조언해 주시면 감사하겠습니다"
+      }
+    ],
+    "Please let me know if a short call would be easier. I'm happy to work around your schedule.": [
+      {
+        "text": "Please let me know if a short call would be easier",
+        "ko": "짧게 통화하는 편이 편하시면 말씀해 주세요"
+      },
+      {
+        "text": "happy to",
+        "ko": "기꺼이 ~하다",
+        "base": "be happy to"
+      },
+      {
+        "text": "work around",
+        "ko": "~에 맞추다, 맞춰 조정하다"
+      },
+      {
+        "text": "schedule",
+        "ko": "일정"
+      }
+    ],
+    "I'm happy to explain this further by email, but please let me know if a short call would be easier.": [
+      {
+        "text": "happy to",
+        "ko": "기꺼이 ~하다",
+        "base": "be happy to"
+      },
+      {
+        "text": "explain",
+        "ko": "설명하다"
+      },
+      {
+        "text": "further",
+        "ko": "더 자세히, 더"
+      },
+      {
+        "text": "by email",
+        "ko": "이메일로"
+      },
+      {
+        "text": "please let me know if a short call would be easier",
+        "ko": "짧게 통화하는 편이 편하시면 말씀해 주세요"
+      }
+    ],
+    "The setup is a bit complicated. Please let me know if a short call would be easier.": [
+      {
+        "text": "setup",
+        "ko": "설정, 구성"
+      },
+      {
+        "text": "a bit",
+        "ko": "조금, 약간"
+      },
+      {
+        "text": "complicated",
+        "ko": "복잡한"
+      },
+      {
+        "text": "Please let me know if a short call would be easier",
+        "ko": "짧게 통화하는 편이 편하시면 말씀해 주세요"
+      }
+    ],
+    "Thank you for your time and consideration. I look forward to hearing from you.": [
+      {
+        "text": "Thank you for your time and consideration",
+        "ko": "시간 내어 검토해 주셔서 감사합니다"
+      },
+      {
+        "text": "I look forward to hearing from you",
+        "ko": "답장 기다리겠습니다"
+      }
+    ],
+    "I've attached my CV and transcript. Thank you for your time and consideration.": [
+      {
+        "text": "attached",
+        "ko": "첨부하다",
+        "base": "attach"
+      },
+      {
+        "text": "CV",
+        "ko": "이력서"
+      },
+      {
+        "text": "transcript",
+        "ko": "성적증명서"
+      },
+      {
+        "text": "Thank you for your time and consideration",
+        "ko": "시간 내어 검토해 주셔서 감사합니다"
+      }
+    ],
+    "Thank you for your time and consideration. I know this is a busy time of year.": [
+      {
+        "text": "Thank you for your time and consideration",
+        "ko": "시간 내어 검토해 주셔서 감사합니다"
+      },
+      {
+        "text": "know",
+        "ko": "알다"
+      },
+      {
+        "text": "busy",
+        "ko": "바쁜"
+      },
+      {
+        "text": "time of year",
+        "ko": "(한 해 중의) 시기, 철"
+      }
+    ],
+    "As a courtesy, let the authors know before you post their code.": [
+      {
+        "text": "As a courtesy",
+        "ko": "예의상"
+      },
+      {
+        "text": "let … know",
+        "ko": "~에게 알리다",
+        "base": "let ~ know"
+      },
+      {
+        "text": "authors",
+        "ko": "저자",
+        "base": "author"
+      },
+      {
+        "text": "before",
+        "ko": "~ 전에"
+      },
+      {
+        "text": "post",
+        "ko": "(온라인에) 올리다, 게시하다"
+      },
+      {
+        "text": "code",
+        "ko": "코드"
+      }
+    ],
+    "It's common courtesy to reply within a few days.": [
+      {
+        "text": "common courtesy",
+        "ko": "기본 예의"
+      },
+      {
+        "text": "reply",
+        "ko": "답장하다"
+      },
+      {
+        "text": "within",
+        "ko": "~ 이내에"
+      },
+      {
+        "text": "a few days",
+        "ko": "며칠"
+      }
+    ],
+    "They sent us an early draft as a courtesy.": [
+      {
+        "text": "sent",
+        "ko": "보내다",
+        "base": "send"
+      },
+      {
+        "text": "early",
+        "ko": "초기의"
+      },
+      {
+        "text": "draft",
+        "ko": "초안"
+      },
+      {
+        "text": "as a courtesy",
+        "ko": "호의로"
+      }
+    ],
+    "The department hosts a visit day for prospective students in March.": [
+      {
+        "text": "department",
+        "ko": "학과"
+      },
+      {
+        "text": "hosts",
+        "ko": "열다, 주최하다",
+        "base": "host"
+      },
+      {
+        "text": "visit day",
+        "ko": "방문의 날"
+      },
+      {
+        "text": "prospective",
+        "ko": "지원 예정인, 예비의"
+      },
+      {
+        "text": "students",
+        "ko": "학생",
+        "base": "student"
+      },
+      {
+        "text": "March",
+        "ko": "3월"
+      }
+    ],
+    "Many prospective students email professors before they apply.": [
+      {
+        "text": "Many",
+        "ko": "많은"
+      },
+      {
+        "text": "prospective",
+        "ko": "지원 예정인, 예비의"
+      },
+      {
+        "text": "students",
+        "ko": "학생",
+        "base": "student"
+      },
+      {
+        "text": "email",
+        "ko": "이메일을 보내다"
+      },
+      {
+        "text": "professors",
+        "ko": "교수",
+        "base": "professor"
+      },
+      {
+        "text": "before",
+        "ko": "~ 전에"
+      },
+      {
+        "text": "apply",
+        "ko": "지원하다"
+      }
+    ],
+    "We're meeting a prospective client from Singapore next week.": [
+      {
+        "text": "meeting",
+        "ko": "만나다, 미팅하다",
+        "base": "meet"
+      },
+      {
+        "text": "prospective",
+        "ko": "잠재적인, 예비의"
+      },
+      {
+        "text": "client",
+        "ko": "고객(사)"
+      },
+      {
+        "text": "next week",
+        "ko": "다음 주"
+      }
+    ],
+    "I wanted to follow up on my previous email regarding the training code.": [
+      {
+        "text": "I wanted to follow up on my previous email",
+        "ko": "지난번 보내 드린 메일로 다시 연락드립니다"
+      },
+      {
+        "text": "regarding",
+        "ko": "~에 관해"
+      },
+      {
+        "text": "training code",
+        "ko": "학습 코드"
+      }
+    ],
+    "I wanted to follow up on my previous email regarding a possible visit in May. I've included it below for reference.": [
+      {
+        "text": "I wanted to follow up on my previous email",
+        "ko": "지난번 보내 드린 메일로 다시 연락드립니다"
+      },
+      {
+        "text": "regarding",
+        "ko": "~에 관해"
+      },
+      {
+        "text": "possible",
+        "ko": "가능한, 있을 수 있는"
+      },
+      {
+        "text": "visit",
+        "ko": "방문"
+      },
+      {
+        "text": "May",
+        "ko": "5월"
+      },
+      {
+        "text": "included",
+        "ko": "넣다, 포함하다",
+        "base": "include"
+      },
+      {
+        "text": "below",
+        "ko": "아래에"
+      },
+      {
+        "text": "for reference",
+        "ko": "참고용으로"
+      }
+    ],
+    "Hi Dr. Chen, I wanted to follow up on my previous email.": [
+      {
+        "text": "Hi",
+        "ko": "안녕하세요"
+      },
+      {
+        "text": "Dr.",
+        "ko": "박사님 (호칭)"
+      },
+      {
+        "text": "I wanted to follow up on my previous email",
+        "ko": "지난번 보내 드린 메일로 다시 연락드립니다"
+      }
+    ],
+    "Apologies for the delayed reply. I was traveling last week.": [
+      {
+        "text": "Apologies for the delayed reply",
+        "ko": "답장이 늦어 죄송합니다"
+      },
+      {
+        "text": "traveling",
+        "ko": "출장·여행 중이다",
+        "base": "travel"
+      },
+      {
+        "text": "last week",
+        "ko": "지난주"
+      }
+    ],
+    "Apologies for the delayed reply. Your suggestion worked perfectly, by the way.": [
+      {
+        "text": "Apologies for the delayed reply",
+        "ko": "답장이 늦어 죄송합니다"
+      },
+      {
+        "text": "suggestion",
+        "ko": "제안"
+      },
+      {
+        "text": "worked",
+        "ko": "효과가 있다, 통하다",
+        "base": "work"
+      },
+      {
+        "text": "perfectly",
+        "ko": "완벽하게"
+      },
+      {
+        "text": "by the way",
+        "ko": "그건 그렇고, 참고로"
+      }
+    ],
+    "Apologies for the delayed reply. We needed approval from our legal team before sharing the files.": [
+      {
+        "text": "Apologies for the delayed reply",
+        "ko": "답장이 늦어 죄송합니다"
+      },
+      {
+        "text": "needed",
+        "ko": "필요하다",
+        "base": "need"
+      },
+      {
+        "text": "approval",
+        "ko": "승인"
+      },
+      {
+        "text": "legal team",
+        "ko": "법무팀"
+      },
+      {
+        "text": "before",
+        "ko": "~ 전에"
+      },
+      {
+        "text": "sharing",
+        "ko": "공유하다",
+        "base": "share"
+      },
+      {
+        "text": "files",
+        "ko": "파일",
+        "base": "file"
+      }
+    ],
+    "I've cc'd my advisor on this email. She'd love to join the call.": [
+      {
+        "text": "I've cc'd my advisor on this email",
+        "ko": "지도교수님을 이 메일 참조에 넣었습니다"
+      },
+      {
+        "text": "love to",
+        "ko": "정말 ~하고 싶다",
+        "base": "would love to"
+      },
+      {
+        "text": "join",
+        "ko": "함께하다, 참여하다"
+      },
+      {
+        "text": "call",
+        "ko": "통화"
+      }
+    ],
+    "I've cc'd my advisor on this email. He's the PI on the project.": [
+      {
+        "text": "I've cc'd my advisor on this email",
+        "ko": "지도교수님을 이 메일 참조에 넣었습니다"
+      },
+      {
+        "text": "PI",
+        "ko": "책임연구자"
+      },
+      {
+        "text": "project",
+        "ko": "프로젝트, 과제"
+      }
+    ],
+    "Also, I've cc'd my advisor on this email.": [
+      {
+        "text": "Also",
+        "ko": "그리고, 또한"
+      },
+      {
+        "text": "I've cc'd my advisor on this email",
+        "ko": "지도교수님을 이 메일 참조에 넣었습니다"
+      }
+    ],
+    "I've attached our previous correspondence for reference.": [
+      {
+        "text": "attached",
+        "ko": "첨부하다",
+        "base": "attach"
+      },
+      {
+        "text": "previous",
+        "ko": "이전의"
+      },
+      {
+        "text": "correspondence",
+        "ko": "주고받은 메일, 서신"
+      },
+      {
+        "text": "for reference",
+        "ko": "참고용으로"
+      }
+    ],
+    "Please keep all correspondence with the reviewers in one thread.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요 (정중한 부탁)"
+      },
+      {
+        "text": "keep",
+        "ko": "(한곳에) 두다, 유지하다"
+      },
+      {
+        "text": "all",
+        "ko": "모든"
+      },
+      {
+        "text": "correspondence",
+        "ko": "주고받은 메일, 서신"
+      },
+      {
+        "text": "reviewers",
+        "ko": "리뷰어, 심사위원",
+        "base": "reviewer"
+      },
+      {
+        "text": "thread",
+        "ko": "(메일) 스레드"
+      }
+    ],
+    "Please address all correspondence to the first author.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요 (정중한 부탁)"
+      },
+      {
+        "text": "address … to",
+        "ko": "(서신을) ~ 앞으로 보내다",
+        "base": "address ~ to"
+      },
+      {
+        "text": "all",
+        "ko": "모든"
+      },
+      {
+        "text": "correspondence",
+        "ko": "주고받은 메일, 서신"
+      },
+      {
+        "text": "first author",
+        "ko": "제1저자"
+      }
+    ],
+    "Thank you for your inquiry about our summer program.": [
+      {
+        "text": "Thank you for",
+        "ko": "~해 주셔서 감사합니다"
+      },
+      {
+        "text": "inquiry",
+        "ko": "문의"
+      },
+      {
+        "text": "about",
+        "ko": "~에 관한"
+      },
+      {
+        "text": "summer",
+        "ko": "여름(의)"
+      },
+      {
+        "text": "program",
+        "ko": "프로그램"
+      }
+    ],
+    "I received an inquiry from a student in Germany about our dataset.": [
+      {
+        "text": "received",
+        "ko": "받다",
+        "base": "receive"
+      },
+      {
+        "text": "inquiry",
+        "ko": "문의"
+      },
+      {
+        "text": "student",
+        "ko": "학생"
+      },
+      {
+        "text": "about",
+        "ko": "~에 관한"
+      },
+      {
+        "text": "dataset",
+        "ko": "데이터셋"
+      }
+    ],
+    "We usually respond to every inquiry within two business days.": [
+      {
+        "text": "usually",
+        "ko": "보통, 대개"
+      },
+      {
+        "text": "respond to",
+        "ko": "~에 답하다, 응답하다"
+      },
+      {
+        "text": "inquiry",
+        "ko": "문의"
+      },
+      {
+        "text": "within",
+        "ko": "~ 이내에"
+      },
+      {
+        "text": "two",
+        "ko": "둘(의), 2"
+      },
+      {
+        "text": "business days",
+        "ko": "영업일",
+        "base": "business day"
+      }
+    ],
+    "Dear Professor Lee,": [
+      {
+        "text": "Dear",
+        "ko": "~께 (편지 첫머리)"
+      },
+      {
+        "text": "Professor",
+        "ko": "교수님 (호칭)"
+      }
+    ],
+    "I'm a second-year PhD student at KAIST, working on hardware accelerators for LLMs.": [
+      {
+        "text": "second-year",
+        "ko": "2년 차의"
+      },
+      {
+        "text": "PhD student",
+        "ko": "박사과정 학생"
+      },
+      {
+        "text": "working on",
+        "ko": "~을 연구하다",
+        "base": "work on"
+      },
+      {
+        "text": "hardware",
+        "ko": "하드웨어"
+      },
+      {
+        "text": "accelerators",
+        "ko": "가속기",
+        "base": "accelerator"
+      },
+      {
+        "text": "LLMs",
+        "ko": "대규모 언어 모델",
+        "base": "LLM"
+      }
+    ],
+    "I'm reaching out to ask whether you have any openings for summer interns.": [
+      {
+        "text": "I'm reaching out to ask whether",
+        "ko": "~인지 여쭤보려고 연락드립니다"
+      },
+      {
+        "text": "have",
+        "ko": "(자리가) 있다"
+      },
+      {
+        "text": "openings",
+        "ko": "(빈) 자리, 공석",
+        "base": "opening"
+      },
+      {
+        "text": "summer",
+        "ko": "여름(의)"
+      },
+      {
+        "text": "interns",
+        "ko": "인턴",
+        "base": "intern"
+      }
+    ],
+    "Could you send me the config file?": [
+      {
+        "text": "Could you",
+        "ko": "~해 주실 수 있나요?"
+      },
+      {
+        "text": "send",
+        "ko": "보내다"
+      },
+      {
+        "text": "config file",
+        "ko": "설정 파일"
+      }
+    ],
+    "Would you be willing to share your preprocessing scripts?": [
+      {
+        "text": "Would you be willing to share",
+        "ko": "~을 공유해 주실 수 있을까요?"
+      },
+      {
+        "text": "preprocessing",
+        "ko": "전처리"
+      },
+      {
+        "text": "scripts",
+        "ko": "스크립트 (실행 코드 파일)",
+        "base": "script"
+      }
+    ],
+    "I was wondering if you would be open to a quick chat next week.": [
+      {
+        "text": "I was wondering if you would be open to",
+        "ko": "혹시 ~해 주실 의향이 있으신지요"
+      },
+      {
+        "text": "quick",
+        "ko": "잠깐의, 짧은"
+      },
+      {
+        "text": "chat",
+        "ko": "이야기, 대화"
+      },
+      {
+        "text": "next week",
+        "ko": "다음 주"
+      }
+    ],
+    "Dear Dr. Chen, I hope this email finds you well. I'm a PhD student at Seoul National University working on efficient LLM inference.": [
+      {
+        "text": "Dear",
+        "ko": "~께 (편지 첫머리)"
+      },
+      {
+        "text": "Dr.",
+        "ko": "박사님 (호칭)"
+      },
+      {
+        "text": "I hope this email finds you well",
+        "ko": "잘 지내고 계시길 바랍니다"
+      },
+      {
+        "text": "PhD student",
+        "ko": "박사과정 학생"
+      },
+      {
+        "text": "working on",
+        "ko": "~을 연구하다",
+        "base": "work on"
+      },
+      {
+        "text": "efficient",
+        "ko": "효율적인"
+      },
+      {
+        "text": "LLM",
+        "ko": "대규모 언어 모델"
+      },
+      {
+        "text": "inference",
+        "ko": "(모델) 추론"
+      }
+    ],
+    "I came across your recent paper on low-bit KV-cache compression, and I'm trying to reproduce your results on our hardware.": [
+      {
+        "text": "I came across your recent paper on",
+        "ko": "최근 ~에 관한 논문을 읽게 되었습니다"
+      },
+      {
+        "text": "low-bit",
+        "ko": "저비트의"
+      },
+      {
+        "text": "KV-cache",
+        "ko": "키·값 캐시"
+      },
+      {
+        "text": "compression",
+        "ko": "압축"
+      },
+      {
+        "text": "trying to",
+        "ko": "~하려고 하다",
+        "base": "try to"
+      },
+      {
+        "text": "reproduce",
+        "ko": "재현하다"
+      },
+      {
+        "text": "results",
+        "ko": "결과",
+        "base": "result"
+      },
+      {
+        "text": "hardware",
+        "ko": "하드웨어"
+      }
+    ],
+    "Would you be willing to share the training code and the hyperparameters for the 7B model? I completely understand if this isn't possible.": [
+      {
+        "text": "Would you be willing to share",
+        "ko": "~을 공유해 주실 수 있을까요?"
+      },
+      {
+        "text": "training code",
+        "ko": "학습 코드"
+      },
+      {
+        "text": "hyperparameters",
+        "ko": "하이퍼파라미터",
+        "base": "hyperparameter"
+      },
+      {
+        "text": "model",
+        "ko": "모델"
+      },
+      {
+        "text": "I completely understand if this isn't possible",
+        "ko": "어려우시다면 충분히 이해합니다"
+      }
+    ],
+    "Thank you for your time and consideration. Best regards, Jiwoo Park": [
+      {
+        "text": "Thank you for your time and consideration",
+        "ko": "시간 내어 검토해 주셔서 감사합니다"
+      },
+      {
+        "text": "Best regards",
+        "ko": "~ 드림 (메일 맺음말)"
+      }
+    ],
+    "Hi Dr. Chen, I wanted to follow up on my previous email regarding the training code. I've included it below for reference.": [
+      {
+        "text": "Hi",
+        "ko": "안녕하세요"
+      },
+      {
+        "text": "Dr.",
+        "ko": "박사님 (호칭)"
+      },
+      {
+        "text": "I wanted to follow up on my previous email",
+        "ko": "지난번 보내 드린 메일로 다시 연락드립니다"
+      },
+      {
+        "text": "regarding",
+        "ko": "~에 관해"
+      },
+      {
+        "text": "training code",
+        "ko": "학습 코드"
+      },
+      {
+        "text": "included",
+        "ko": "넣다, 포함하다",
+        "base": "include"
+      },
+      {
+        "text": "below",
+        "ko": "아래에"
+      },
+      {
+        "text": "for reference",
+        "ko": "참고용으로"
+      }
+    ],
+    "Hi Jiwoo, apologies for the delayed reply. I was at a conference all last week.": [
+      {
+        "text": "Hi",
+        "ko": "안녕하세요"
+      },
+      {
+        "text": "apologies for the delayed reply",
+        "ko": "답장이 늦어 죄송합니다"
+      },
+      {
+        "text": "conference",
+        "ko": "학회"
+      },
+      {
+        "text": "all last week",
+        "ko": "지난주 내내"
+      }
+    ],
+    "I can share the training scripts and configs, but the calibration data is proprietary. It comes from an industry partner.": [
+      {
+        "text": "share",
+        "ko": "공유하다"
+      },
+      {
+        "text": "training scripts",
+        "ko": "학습 스크립트",
+        "base": "training script"
+      },
+      {
+        "text": "configs",
+        "ko": "설정 파일",
+        "base": "config"
+      },
+      {
+        "text": "calibration data",
+        "ko": "보정 데이터"
+      },
+      {
+        "text": "proprietary",
+        "ko": "독점 소유의, 비공개의"
+      },
+      {
+        "text": "comes from",
+        "ko": "~에서 나오다, ~에게서 오다",
+        "base": "come from"
+      },
+      {
+        "text": "industry partner",
+        "ko": "산업체 파트너"
+      }
+    ],
+    "Please let me know if a short call would be easier. I'm happy to go over the setup with you.": [
+      {
+        "text": "Please let me know if a short call would be easier",
+        "ko": "짧게 통화하는 편이 편하시면 말씀해 주세요"
+      },
+      {
+        "text": "happy to",
+        "ko": "기꺼이 ~하다",
+        "base": "be happy to"
+      },
+      {
+        "text": "go over",
+        "ko": "~을 살펴보다, 검토하다"
+      },
+      {
+        "text": "setup",
+        "ko": "설정, 구성"
+      }
+    ],
+    "Thank you so much, that would be wonderful! I've CC'd my advisor, Professor Kim, on this email, since she'd like to join the call.": [
+      {
+        "text": "Thank you so much",
+        "ko": "정말 감사합니다"
+      },
+      {
+        "text": "that would be wonderful",
+        "ko": "그러면 정말 좋겠어요"
+      },
+      {
+        "text": "I've CC'd my advisor … on this email",
+        "ko": "지도교수님을 이 메일 참조에 넣었습니다",
+        "base": "I've cc'd my advisor on this email"
+      },
+      {
+        "text": "Professor",
+        "ko": "교수님 (호칭)"
+      },
+      {
+        "text": "since",
+        "ko": "~이므로, ~라서"
+      },
+      {
+        "text": "like to",
+        "ko": "~하고 싶다",
+        "base": "would like to"
+      },
+      {
+        "text": "join",
+        "ko": "함께하다, 참여하다"
+      },
+      {
+        "text": "call",
+        "ko": "통화"
+      }
+    ],
+    "Any time on Thursday or Friday works for us, so please pick whatever suits you best.": [
+      {
+        "text": "Any time",
+        "ko": "언제든, 아무 때나"
+      },
+      {
+        "text": "Thursday",
+        "ko": "목요일"
+      },
+      {
+        "text": "Friday",
+        "ko": "금요일"
+      },
+      {
+        "text": "works for",
+        "ko": "~에게 괜찮다, 맞다",
+        "base": "work for"
+      },
+      {
+        "text": "please",
+        "ko": "~해 주세요 (정중한 부탁)"
+      },
+      {
+        "text": "pick",
+        "ko": "고르다, 정하다"
+      },
+      {
+        "text": "whatever",
+        "ko": "~한 것은 무엇이든"
+      },
+      {
+        "text": "suits",
+        "ko": "(~에게) 맞다, 편하다",
+        "base": "suit"
+      },
+      {
+        "text": "best",
+        "ko": "가장, 제일",
+        "base": "well"
+      }
+    ],
+    "Dear Professor Kim Minsu,": [
+      {
+        "text": "Dear",
+        "ko": "~께 (편지 첫머리)"
+      },
+      {
+        "text": "Professor",
+        "ko": "교수님 (호칭)"
+      }
+    ],
+    "I ___ your recent paper on analog in-memory computing during our lab's reading group.": [
+      {
+        "text": "recent",
+        "ko": "최근의"
+      },
+      {
+        "text": "paper",
+        "ko": "논문"
+      },
+      {
+        "text": "analog",
+        "ko": "아날로그(의)"
+      },
+      {
+        "text": "in-memory computing",
+        "ko": "인메모리 컴퓨팅"
+      },
+      {
+        "text": "during",
+        "ko": "~ 동안, ~ 중에"
+      },
+      {
+        "text": "lab's",
+        "ko": "연구실의",
+        "base": "lab"
+      },
+      {
+        "text": "reading group",
+        "ko": "논문 읽기 모임"
+      }
+    ],
+    "Please send me the code.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요 (정중한 부탁)"
+      },
+      {
+        "text": "send",
+        "ko": "보내다"
+      },
+      {
+        "text": "code",
+        "ko": "코드"
+      }
+    ],
+    "I was wondering if you would be open to ___ a short talk at our group seminar.": [
+      {
+        "text": "I was wondering if you would be open to",
+        "ko": "혹시 ~해 주실 의향이 있으신지요"
+      },
+      {
+        "text": "short",
+        "ko": "짧은"
+      },
+      {
+        "text": "talk",
+        "ko": "발표, 강연"
+      },
+      {
+        "text": "group",
+        "ko": "(연구) 그룹"
+      },
+      {
+        "text": "seminar",
+        "ko": "세미나"
+      }
+    ],
+    "Unfortunately, the code depends on a proprietary simulator, so I can't release it.": [
+      {
+        "text": "Unfortunately",
+        "ko": "안타깝게도"
+      },
+      {
+        "text": "code",
+        "ko": "코드"
+      },
+      {
+        "text": "depends on",
+        "ko": "~에 의존하다, ~이 있어야 하다",
+        "base": "depend on"
+      },
+      {
+        "text": "proprietary",
+        "ko": "독점 소유의, 비공개의"
+      },
+      {
+        "text": "simulator",
+        "ko": "시뮬레이터"
+      },
+      {
+        "text": "release",
+        "ko": "공개하다, 배포하다"
+      }
+    ],
+    "We still can't match your reported accuracy, so I'd be grateful for any ___ on the learning-rate schedule.": [
+      {
+        "text": "still",
+        "ko": "아직도, 여전히"
+      },
+      {
+        "text": "match",
+        "ko": "(같은 수치를) 내다, 따라잡다"
+      },
+      {
+        "text": "reported",
+        "ko": "보고된",
+        "base": "report"
+      },
+      {
+        "text": "accuracy",
+        "ko": "정확도"
+      },
+      {
+        "text": "I'd be grateful for",
+        "ko": "~해 주시면 감사하겠습니다"
+      },
+      {
+        "text": "learning-rate schedule",
+        "ko": "학습률 스케줄"
+      }
+    ],
+    "There are quite a few moving parts in the setup, and it's hard to explain everything over email.": [
+      {
+        "text": "quite a few",
+        "ko": "꽤 많은"
+      },
+      {
+        "text": "moving parts",
+        "ko": "얽혀 있는 여러 요소",
+        "base": "moving part"
+      },
+      {
+        "text": "setup",
+        "ko": "설정, 구성"
+      },
+      {
+        "text": "hard",
+        "ko": "어려운"
+      },
+      {
+        "text": "explain",
+        "ko": "설명하다"
+      },
+      {
+        "text": "everything",
+        "ko": "모든 것"
+      },
+      {
+        "text": "over email",
+        "ko": "메일로"
+      }
+    ],
+    "Sorry for late reply.": [
+      {
+        "text": "Sorry for",
+        "ko": "~해서 미안합니다"
+      },
+      {
+        "text": "late",
+        "ko": "늦은"
+      },
+      {
+        "text": "reply",
+        "ko": "답장"
+      }
+    ],
+    "Hi Dr. Chen, thank you so much for the quick reply.": [
+      {
+        "text": "Hi",
+        "ko": "안녕하세요"
+      },
+      {
+        "text": "Dr.",
+        "ko": "박사님 (호칭)"
+      },
+      {
+        "text": "thank you so much",
+        "ko": "정말 감사합니다"
+      },
+      {
+        "text": "quick",
+        "ko": "빠른"
+      },
+      {
+        "text": "reply",
+        "ko": "답장"
+      }
+    ],
+    "I've CC'd my advisor on this email, since she'd like to join our call.": [
+      {
+        "text": "I've CC'd my advisor on this email",
+        "ko": "지도교수님을 이 메일 참조에 넣었습니다"
+      },
+      {
+        "text": "since",
+        "ko": "~이므로, ~라서"
+      },
+      {
+        "text": "like to",
+        "ko": "~하고 싶다",
+        "base": "would like to"
+      },
+      {
+        "text": "join",
+        "ko": "함께하다, 참여하다"
+      },
+      {
+        "text": "call",
+        "ko": "통화"
+      }
     ]
   }
 }

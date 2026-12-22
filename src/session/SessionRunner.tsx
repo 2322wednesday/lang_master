@@ -2,7 +2,7 @@
 // re-drills, audio rules, timing) → finishSession → (checkpoint score) → result view.
 // The 치즈냥이 sits in the top bar and reacts to every graded answer (not in checkpoints: exam mode);
 // total XP is read right before and after finishSession so the result screen can play the growth.
-import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { Outcome, Session, Step } from '../engine/types';
 import { isGraded } from '../engine/types';
 import { retryOf } from '../engine/build';
@@ -23,6 +23,7 @@ import { Icon } from '../components/Icon';
 import { CheckpointScore } from './CheckpointScore';
 import { DISCARD_ON_CLOSE, emptyCopy, SESSION_LABEL, sessionNoun } from './describe';
 import { FeedbackSheet } from './FeedbackSheet';
+import { revealChoices } from './reveal';
 import { clearInflight, readInflight, saveInflight, type InflightRecord } from './inflight';
 import { matchOutcomes, stepOutcome } from './outcome';
 import { answeredSteps, isEmptySession, MAX_REDRILLS, partialSession, progressOf, queueEntry, remainingSteps, withRedrill, type QueueEntry } from './queue';
@@ -358,6 +359,13 @@ function SessionPlayer({
   const lapMs = () => Math.min(lapTimer.current.elapsed(), LAP_CAP_MS);
   const studySeconds = () => Math.round((studyMs.current + lapMs()) / 1000);
 
+  // every step starts at the top: a long card scrolled down must not leave the next one half hidden
+  const stage = useRef<HTMLDivElement>(null);
+  const stepUid = ps.queue[ps.index]?.uid;
+  useLayoutEffect(() => {
+    if (stepUid) window.scrollTo(0, 0);
+  }, [stepUid]);
+
   // page hidden: stop speech, pause both clocks
   useEffect(() => {
     const onVis = () => {
@@ -649,12 +657,21 @@ function SessionPlayer({
         </div>
       )}
       {entry && (
-        <div className="ss-stage" key={entry.uid}>
+        <div className="ss-stage" key={entry.uid} ref={stage}>
           {view(entry)}
         </div>
       )}
       {entry && ps.feedback && isGraded(entry.step) && (
-        <FeedbackSheet key={`fb-${entry.uid}`} session={session} step={entry.step} result={ps.feedback} autoplay={autoplay} onContinue={() => advanceFrom(entry.uid)} />
+        <FeedbackSheet
+          key={`fb-${entry.uid}`}
+          session={session}
+          step={entry.step}
+          result={ps.feedback}
+          autoplay={autoplay}
+          onContinue={() => advanceFrom(entry.uid)}
+          // the right choice and the picked one, with their meanings, come up above the sheet
+          onShown={(sheet) => revealChoices(stage.current, sheet)}
+        />
       )}
     </Frame>
   );

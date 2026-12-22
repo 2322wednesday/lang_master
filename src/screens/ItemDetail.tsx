@@ -1,6 +1,7 @@
 // Item page (#/item/:itemId, SPEC §3.14): the word/expression/kanji/kana with reading, 한글 발음
 // (by settings + the unit's showKoPron; kana always), meaning, notes, examples ▶, avoid list, memory
 // panel (strength, next review, recall chance, lapses), bookmark, my note, "Claude에게 묻기".
+// EN examples are tap-to-gloss.
 import { useMemo, useState } from 'react';
 import type { Item } from '../types/content';
 import { link, type Route } from '../lib/router';
@@ -206,7 +207,7 @@ function ItemView({ item, unitShowsKoPron }: Detail) {
               {item.examples.map((ex, i) => (
                 <li key={i} className="pr-ex">
                   <div className="grow">
-                    <TargetText text={ex.text} lang={item.lang} className="pr-ex-text" />
+                    <TargetText text={ex.text} lang={item.lang} className="pr-ex-text" gloss />
                     {ex.koPron && showPron && <div className="pr-kopron small">{ex.koPron}</div>}
                     <div className="small muted">{ex.translation}</div>
                   </div>

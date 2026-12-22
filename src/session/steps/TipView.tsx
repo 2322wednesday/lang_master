@@ -1,4 +1,5 @@
-// Tip card: a grammar point or a kana lesson's notes — title, explanation (**bold**, ruby, line breaks), examples with ▶.
+// Tip card: a grammar point or a kana lesson's notes — title, explanation (**bold**, ruby, line breaks), examples with ▶
+// (EN examples: tap-to-gloss).
 import type { TipStep } from '../../engine/types';
 import { audioText, detectLang } from '../../engine/build';
 import { TargetText } from '../../components/ui';
@@ -47,7 +48,7 @@ export function TipView({ step, showKoPron, onContinue }: { step: TipStep; showK
               {g.examples.map((ex, i) => (
                 <div key={i} className="ss-example">
                   <div className="ss-example-main">
-                    <TargetText text={ex.text} lang={lang} className="ss-example-text" />
+                    <TargetText text={ex.text} lang={lang} className="ss-example-text" gloss />
                     <SpeakButton lines={[audioText(ex.text, lang)]} lang={lang} label="예문 듣기" />
                   </div>
                   {showKoPron && ex.koPron && <div className="ss-kopron">{ex.koPron}</div>}

@@ -744,6 +744,33 @@
 .ss-choice svg {
   flex: none;
 }
+/* the choice text and, once answered, its note (Choice.note, .choice-note in global.css) under it */
+.ss-choice-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.ss-choice-main > .ss-choice-text {
+  flex: none;
+}
+.ss-choices.grid .ss-choice-main {
+  align-items: center;
+}
+.ss-choices.grid .ss-choice-note {
+  font-size: 13.5px;
+}
+.ss-choices.glyphs .ss-choice-note {
+  margin-top: 0;
+  font-size: 14px;
+}
+/* answered with notes: the other choices stay readable (their meanings are the point), muted rather than faded */
+.ss-choices.noted .ss-choice.dim {
+  opacity: 1;
+  color: var(--ink-2);
+  border-color: var(--line);
+  box-shadow: 0 3px 0 var(--line);
+}
 @keyframes ss-shake {
   20%,
   60% {
@@ -994,6 +1021,8 @@
 }
 
 /* ---------------------------------------------------------------- feedback sheet */
+/* At most about half the screen (never less than 300px): on a small phone a long answer and explanation
+   scroll inside .ss-fb-body, and the question, its choices and their meanings stay reachable above it. */
 .ss-feedback {
   position: sticky;
   bottom: 0;
@@ -1001,11 +1030,25 @@
   display: flex;
   flex-direction: column;
   gap: 10px;
+  max-height: max(55vh, 300px);
+  max-height: max(55dvh, 300px);
   margin: 0 -16px;
   padding: 16px 16px calc(var(--safe-bottom) + 14px);
   border-radius: 22px 22px 0 0;
   box-shadow: 0 -8px 28px rgba(16, 24, 40, 0.1);
   animation: ss-sheet-up 0.24s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+.ss-fb-head,
+.ss-fb-actions {
+  flex: none;
+}
+.ss-fb-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
 }
 @keyframes ss-sheet-up {
   from {
@@ -1082,8 +1125,6 @@
   text-underline-offset: 3px;
 }
 .ss-fb-expl {
-  max-height: 30vh;
-  overflow-y: auto;
   color: var(--ink);
   font-size: 15px;
   line-height: 1.6;

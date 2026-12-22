@@ -6,6 +6,8 @@
 // Exit code 1 when any ERROR is found. WARNs never fail.
 import fs from 'node:fs';
 import path from 'node:path';
+// Node strips the types of this shared module (no runtime imports in it), so app and validator place glosses alike.
+import { placeGlosses, tokenize } from '../src/lib/glossMatch.ts';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 // CONTENT_DIR lets generators validate a staging tree (e.g. .staging/content) without clashing with src/content ids.
@@ -89,6 +91,147 @@ function checkChoices(f, ctx, ex) {
   if (new Set(n).size !== n.length) err(f, `${ctx}: duplicate choices`);
 }
 
+// ---------------------------------------------------------------- EN choice meanings + tap-to-gloss
+const LATIN = /[A-Za-z]/;
+/** English text: Latin letters and no Hangul. */
+const isEnText = (t) => typeof t === 'string' && LATIN.test(t) && !HANGUL.test(t);
+/** "말도 안 돼!, 설마!": alternatives in a Korean meaning are separated with " / " (as in item meanings) */
+const BANG_COMMA = /[!?],\s/;
+const koSeparator = (f, ctx, k) => {
+  if (typeof k === 'string' && BANG_COMMA.test(k)) warn(f, `${ctx} "${k}": separate alternatives with " / ", not "!," or "?,"`);
+};
+
+/** EN: every English choice needs its Korean meaning (choicesKo, same order), shown after answering. */
+function checkChoicesKo(f, ctx, ex) {
+  if (!Array.isArray(ex.choices)) return;
+  const needs = ex.choices.map(isEnText);
+  if (ex.choicesKo === undefined) {
+    if (needs.some(Boolean)) err(f, `${ctx}: English choices need choicesKo (Korean meaning of each choice)`);
+    return;
+  }
+  if (!Array.isArray(ex.choicesKo) || ex.choicesKo.length !== ex.choices.length)
+    return err(f, `${ctx}: choicesKo must have one entry per choice (${ex.choices.length})`);
+  ex.choicesKo.forEach((k, i) => {
+    if (typeof k !== 'string') return err(f, `${ctx}: choicesKo[${i}] must be a string`);
+    if (needs[i] && (!isStr(k) || !HANGUL.test(k))) err(f, `${ctx}: choicesKo[${i}] must be Korean (meaning of "${ex.choices[i]}")`);
+    if (needs[i] && isStr(k) && norm(k) === norm(ex.choices[i])) err(f, `${ctx}: choicesKo[${i}] repeats the choice`);
+    if (k.length > 60) warn(f, `${ctx}: choicesKo[${i}] is long (${k.length} chars) — keep it to a short line`);
+    koSeparator(f, `${ctx}: choicesKo[${i}]`, k);
+  });
+  if (!needs.some(Boolean)) warn(f, `${ctx}: choicesKo given but every choice is already Korean`);
+}
+
+/** English sentences of an EN unit or deck set that must carry tap-to-gloss entries: text → where it is used. */
+function enSentences(c) {
+  const out = new Map();
+  const add = (t, where) => {
+    if (isStr(t) && !out.has(t)) out.set(t, where);
+  };
+  const fromExercise = (x, where) => {
+    if (!x || typeof x !== 'object') return;
+    if (x.type === 'fill') add(x.sentence, `${where} sentence`);
+    if (x.type === 'respond') add(x.line, `${where} line`);
+    if (x.type === 'fix' && isEnText(x.wrong)) add(x.wrong, `${where} wrong`);
+    if (x.type === 'listen') (x.audio ?? []).forEach((a) => add(a, `${where} audio`));
+    if (x.type === 'mcq' && isStr(x.promptAudio)) add(x.promptAudio, `${where} promptAudio`);
+    // an English prompt or question is shown as target text, glossed once answered (Korean ones are not)
+    if ((x.type === 'mcq' || x.type === 'fix') && isEnText(x.prompt)) add(x.prompt, `${where} prompt`);
+    if (x.type === 'listen' && isEnText(x.question)) add(x.question, `${where} question`);
+  };
+  for (const it of c.items ?? []) for (const ex of it?.examples ?? []) add(ex?.text, `${it.id} example`);
+  for (const g of c.grammar ?? []) for (const ex of g?.examples ?? []) add(ex?.text, `${g.id} example`);
+  for (const d of c.dialogues ?? []) {
+    for (const l of d?.lines ?? []) add(l?.text, `${d.id} line`);
+    for (const q of d?.questions ?? []) fromExercise(q, q?.id);
+  }
+  // a malformed (null) exercise is reported by checkExercise; it must not stop the run here
+  for (const x of c.exercises ?? []) fromExercise(x, x?.id);
+  return out;
+}
+
+// Words a gloss may leave out (the coverage warning skips them): articles, pronouns, auxiliaries,
+// basic prepositions and conjunctions. Names (capitalized inside a sentence) and numbers are skipped too.
+const GLOSS_STOP = new Set(
+  `a an the this that these those some any each every no another other such
+  i me my mine myself you your yours yourself yourselves he him his himself she her hers herself it its itself
+  we us our ours ourselves they them their theirs themselves one ones who whom whose which what
+  be am is are was were been being do does did done doing have has had having
+  will would shall should can could may might must
+  i'm you're he's she's it's we're they're i've you've we've they've i'd you'd he'd she'd we'd they'd
+  i'll you'll he'll she'll we'll they'll it'll that's there's here's what's who's let's
+  don't doesn't didn't isn't aren't wasn't weren't haven't hasn't hadn't won't wouldn't can't couldn't shouldn't
+  to of in on at for with by from as into onto via per and or but so if because than then when while where
+  though although whether nor not too very there here how why oh ok okay yes yeah uh um ah s`.split(/\s+/),
+);
+
+const TITLES = new Set(['mr', 'mrs', 'ms', 'dr', 'prof', 'st', 'jr', 'sr']);
+function uncoveredWords(sentence, words) {
+  const out = [];
+  let start = true; // at the start of a sentence (capitalized words there are not names)
+  let prev = '';
+  let wi = 0;
+  for (const t of tokenize(sentence)) {
+    if (!t.word) {
+      // "Ms. Alvarez": the period of a title does not start a new sentence
+      if (/[.!?:"“]/.test(t.text) && !(TITLES.has(prev) && /^\.\s*$/.test(t.text))) start = true;
+      continue;
+    }
+    const w = words[wi++];
+    const lower = t.text.replace(/’/g, "'").toLowerCase();
+    prev = lower;
+    const name = !start && /^\p{Lu}/u.test(t.text);
+    start = false;
+    if (w.entry !== -1 || name || /^\d/.test(t.text) || GLOSS_STOP.has(lower) || TITLES.has(lower)) continue;
+    out.push(t.text);
+  }
+  return out;
+}
+
+const short = (t) => (t.length > 60 ? `${t.slice(0, 57)}…` : t);
+
+/** EN unit/deck: `glosses` covers every English sentence, and every entry fits its sentence. */
+function checkGlosses(f, ctx, c) {
+  const sentences = enSentences(c);
+  const g = c.glosses;
+  if (g !== undefined && (typeof g !== 'object' || g === null || Array.isArray(g))) return err(f, `${ctx}: glosses must be an object`);
+  const map = g ?? {};
+  let missingCount = 0;
+  for (const [text, where] of sentences) {
+    if (!Object.prototype.hasOwnProperty.call(map, text)) {
+      missingCount++;
+      if (missingCount <= 5) err(f, `${ctx}: no glosses for ${where}: "${short(text)}"`);
+    }
+  }
+  if (missingCount > 5) err(f, `${ctx}: …and ${missingCount - 5} more sentences without glosses (${missingCount}/${sentences.size} missing)`);
+  for (const [text, entries] of Object.entries(map)) {
+    const kctx = `${ctx}.glosses["${short(text)}"]`;
+    if (!sentences.has(text)) err(f, `${kctx}: not a sentence of this file (examples, dialogue lines, exercise sentences) — remove it or fix the key`);
+    if (!Array.isArray(entries)) {
+      err(f, `${kctx}: must be an array of {text, ko, base?}`);
+      continue;
+    }
+    if (!entries.length) warn(f, `${kctx}: no entries`);
+    entries.forEach((e, i) => {
+      if (!e || typeof e !== 'object') return err(f, `${kctx}[${i}]: must be an object {text, ko, base?}`);
+      for (const k of Object.keys(e)) if (!['text', 'ko', 'base'].includes(k)) err(f, `${kctx}[${i}]: unknown field "${k}"`);
+      if (!isStr(e.text)) err(f, `${kctx}[${i}]: text required`);
+      if (!isStr(e.ko) || !HANGUL.test(e.ko)) err(f, `${kctx}[${i}] "${e.text}": ko must be Korean`);
+      else if (e.ko.length > 30) warn(f, `${kctx}[${i}] "${e.text}": ko is long (${e.ko.length} chars)`);
+      koSeparator(f, `${kctx}[${i}] "${e.text}": ko`, e.ko);
+      if (e.base !== undefined) {
+        if (!isStr(e.base) || HANGUL.test(e.base) || !LATIN.test(e.base)) err(f, `${kctx}[${i}] "${e.text}": base must be English`);
+        else if (e.base.trim().toLowerCase() === String(e.text).trim().toLowerCase()) warn(f, `${kctx}[${i}] "${e.text}": base equals text — leave it out`);
+      }
+    });
+    const p = placeGlosses(text, entries);
+    for (const i of p.missing)
+      err(f, `${kctx}[${i}] "${entries[i]?.text}": does not fit the sentence (words must appear in it, entries in sentence order, no word in two entries)`);
+    for (const i of p.needlessGap) warn(f, `${kctx}[${i}] "${entries[i]?.text}": its parts are adjacent — drop the " … "`);
+    const left = uncoveredWords(text, p.words);
+    if (left.length) warn(f, `${kctx}: words without a gloss: ${left.join(', ')}`);
+  }
+}
+
 const EX_TYPES = new Set(['mcq', 'fill', 'respond', 'build', 'fix', 'order', 'listen']);
 function checkExercise(f, ctx, ex, lang, itemIds) {
   if (!ex || typeof ex !== 'object') return err(f, `${ctx}: exercise must be an object`);
@@ -149,6 +292,9 @@ function checkExercise(f, ctx, ex, lang, itemIds) {
       if (!Number.isInteger(ex.star) || ex.star < 0 || ex.star > 3) err(f, `${ctx}: star must be 0-3`);
       break;
   }
+  if (ex.choicesKo !== undefined && !['mcq', 'fill', 'respond', 'fix', 'listen'].includes(ex.type)) err(f, `${ctx}: choicesKo only goes with choice exercises`);
+  if (lang === 'en') checkChoicesKo(f, ctx, ex);
+  else if (ex.choicesKo !== undefined) warn(f, `${ctx}: choicesKo is only used for English exercises`);
 }
 
 const allIds = new Map(); // id -> file
@@ -192,8 +338,21 @@ function checkItem(f, ctx, it, lang, unit, prefix) {
     if (KANJI.test(it.text) || HIRA.test(it.text)) err(f, `${ctx}: EN item contains CJK text`);
     if (it.register && !['casual', 'neutral', 'formal'].includes(it.register)) err(f, `${ctx}: bad register`);
     for (const a of it.avoid ?? []) {
+      if (!a || typeof a !== 'object') {
+        err(f, `${ctx}: avoid entries need wrong + right + why`);
+        continue;
+      }
       if (!isStr(a.wrong) || !isStr(a.right) || !isStr(a.why)) err(f, `${ctx}: avoid entries need wrong + right + why`);
       else if (a.wrong.trim() === a.right.trim()) err(f, `${ctx}: avoid entry wrong === right`);
+      // optional Korean lines under the two sentences of the generated ✗/✓ question (shown after answering)
+      for (const k of ['rightKo', 'wrongKo']) {
+        if (a[k] === undefined) continue;
+        if (!isStr(a[k]) || !HANGUL.test(a[k])) err(f, `${ctx}: avoid ${k} must be Korean`);
+        else {
+          if (a[k].length > 60) warn(f, `${ctx}: avoid ${k} is long (${a[k].length} chars) — keep it to a short line`);
+          koSeparator(f, `${ctx}: avoid ${k}`, a[k]);
+        }
+      }
     }
     if (it.situation !== undefined && !isStr(it.situation)) err(f, `${ctx}: situation must be a non-empty string`);
   }
@@ -215,7 +374,7 @@ function checkDialogue(f, ctx, d, lang, itemIds, unit) {
   }
   if (!Array.isArray(d.questions) || d.questions.length < 2) warn(f, `${ctx}: fewer than 2 comprehension questions`);
   for (const [i, q] of (d.questions ?? []).entries()) {
-    claimId(f, q.id, `${ctx}.questions[${i}]`);
+    claimId(f, q?.id, `${ctx}.questions[${i}]`);
     checkExercise(f, `${ctx}.questions[${i}]`, q, lang, itemIds);
   }
 }
@@ -274,6 +433,8 @@ function checkUnit(f, u) {
   for (const id of itemIds) if (!introduced.has(id)) err(f, `${ctx}: item "${id}" is never introduced in a lesson`);
   for (const id of exIds) if (!usedEx.has(id)) warn(f, `${ctx}: exercise "${id}" is not used by any lesson`);
   if ((u.lessons ?? []).length < 3) warn(f, `${ctx}: only ${(u.lessons ?? []).length} lessons`);
+  if (lang === 'en') checkGlosses(f, ctx, u);
+  else if (u.glosses !== undefined) warn(f, `${ctx}: glosses are only used in English files`);
   if (!u.roleplay) warn(f, `${ctx}: no roleplay`);
   else if (!isStr(u.roleplay.title) || !isStr(u.roleplay.scenario) || !Array.isArray(u.roleplay.goals))
     err(f, `${ctx}: roleplay needs title, scenario, goals`);
@@ -292,6 +453,7 @@ function checkDeck(f, d) {
     if (isStr(ex?.id) && !ex.id.startsWith(`${d.id}-`)) err(f, `${ctx}.exercises[${i}]: id must start with "${d.id}-"`);
     checkExercise(f, `${ctx}.exercises[${i}]`, ex, 'en', itemIds);
   }
+  checkGlosses(f, ctx, d);
 }
 
 function checkKana(f, k) {

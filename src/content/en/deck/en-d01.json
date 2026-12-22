@@ -650,6 +650,12 @@
         "composes"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(동·3인칭 단수) (전체가) ~로 이루어지다",
+        "(동·3인칭 단수) (~로) 이루어져 있다 (전치사가 필요함)",
+        "(동·3인칭 단수) (부분이) ~을 구성하다",
+        "(동·3인칭 단수) (부분이) 구성하다, 작곡하다"
+      ],
       "itemIds": [
         "en-d01-w09",
         "en-d01-w08"
@@ -668,6 +674,12 @@
         "weigh over"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(동) ~보다 크다, ~을 능가하다",
+        "~보다 크다 (비교 뜻이 겹쳐 틀린 형태)",
+        "(동·수동태) ~에 밀리다, ~보다 작다",
+        "(영어에 없는 조합) 무게가 넘다"
+      ],
       "itemIds": [
         "en-d01-w10"
       ],
@@ -701,6 +713,12 @@
         "elucidate"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(동) (나쁜 상황을) 악화시키다",
+        "(동) 완화하다, 덜다",
+        "(동) (신뢰·효과를) 약화시키다",
+        "(동) 명료하게 설명하다, 밝히다"
+      ],
       "itemIds": [
         "en-d01-w15",
         "en-d01-w16"
@@ -717,6 +735,11 @@
         "These results are kind of in line with earlier studies."
       ],
       "answer": 0,
+      "choicesKo": [
+        "이 결과는 기존 연구들의 결과를 확증한다.",
+        "이 결과는 예전 연구들이 찾은 걸 완전 뒷받침해요. (구어체)",
+        "이 결과는 예전 연구들이랑 좀 일치하는 편이에요. (구어체)"
+      ],
       "itemIds": [
         "en-d01-w17"
       ],
@@ -734,10 +757,1243 @@
         "for"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(전) ~로부터 (~하지 못하게)",
+        "(전) ~에게, ~로",
+        "(전) ~의",
+        "(전) ~을 위해"
+      ],
       "itemIds": [
         "en-d01-w13"
       ],
       "explanation": "preclude A from -ing(A가 ~하지 못하게 하다)로 써요. prevent/prohibit A from -ing와 같은 틀이에요."
     }
-  ]
+  ],
+  "glosses": {
+    "A shared codebase would facilitate collaboration between the two labs.": [
+      {
+        "text": "shared",
+        "ko": "공유된, 함께 쓰는",
+        "base": "share"
+      },
+      {
+        "text": "codebase",
+        "ko": "코드베이스"
+      },
+      {
+        "text": "facilitate",
+        "ko": "수월하게 하다, 촉진하다"
+      },
+      {
+        "text": "collaboration",
+        "ko": "협업"
+      },
+      {
+        "text": "between",
+        "ko": "~ 사이의, ~ 간의"
+      },
+      {
+        "text": "two",
+        "ko": "2, 둘(의)"
+      },
+      {
+        "text": "labs",
+        "ko": "연구실",
+        "base": "lab"
+      }
+    ],
+    "Mina will facilitate the workshop, so please send your questions to her.": [
+      {
+        "text": "facilitate",
+        "ko": "(회의 등을) 진행하다"
+      },
+      {
+        "text": "workshop",
+        "ko": "워크숍"
+      },
+      {
+        "text": "please",
+        "ko": "~해 주세요 (정중한 부탁)"
+      },
+      {
+        "text": "send",
+        "ko": "보내다"
+      },
+      {
+        "text": "questions",
+        "ko": "질문",
+        "base": "question"
+      }
+    ],
+    "Both methods yield similar results on the test set.": [
+      {
+        "text": "Both",
+        "ko": "둘 다의, 양쪽의"
+      },
+      {
+        "text": "methods",
+        "ko": "방법",
+        "base": "method"
+      },
+      {
+        "text": "yield",
+        "ko": "(결과를) 내다, 산출하다"
+      },
+      {
+        "text": "similar",
+        "ko": "비슷한"
+      },
+      {
+        "text": "results",
+        "ko": "결과",
+        "base": "result"
+      },
+      {
+        "text": "test set",
+        "ko": "테스트 세트"
+      }
+    ],
+    "I doubt another round of tuning will yield any real improvement.": [
+      {
+        "text": "doubt",
+        "ko": "~일 것 같지 않다, 의심하다"
+      },
+      {
+        "text": "round",
+        "ko": "(한) 차례, 회"
+      },
+      {
+        "text": "tuning",
+        "ko": "튜닝, 조정"
+      },
+      {
+        "text": "yield",
+        "ko": "(결과를) 내다, 산출하다"
+      },
+      {
+        "text": "real",
+        "ko": "실질적인"
+      },
+      {
+        "text": "improvement",
+        "ko": "개선"
+      }
+    ],
+    "From these two assumptions, we derive a simple upper bound on latency.": [
+      {
+        "text": "two",
+        "ko": "2, 둘(의)"
+      },
+      {
+        "text": "assumptions",
+        "ko": "가정",
+        "base": "assumption"
+      },
+      {
+        "text": "derive",
+        "ko": "도출하다"
+      },
+      {
+        "text": "simple",
+        "ko": "간단한"
+      },
+      {
+        "text": "upper bound",
+        "ko": "상한(값)"
+      },
+      {
+        "text": "latency",
+        "ko": "지연 시간"
+      }
+    ],
+    "Many engineers derive real satisfaction from fixing hard bugs.": [
+      {
+        "text": "Many",
+        "ko": "많은"
+      },
+      {
+        "text": "engineers",
+        "ko": "엔지니어",
+        "base": "engineer"
+      },
+      {
+        "text": "derive … from",
+        "ko": "~에서 (만족 등을) 얻다",
+        "base": "derive ~ from"
+      },
+      {
+        "text": "real",
+        "ko": "진정한"
+      },
+      {
+        "text": "satisfaction",
+        "ko": "만족(감)"
+      },
+      {
+        "text": "fixing",
+        "ko": "고치다",
+        "base": "fix"
+      },
+      {
+        "text": "hard",
+        "ko": "까다로운, 어려운"
+      },
+      {
+        "text": "bugs",
+        "ko": "버그",
+        "base": "bug"
+      }
+    ],
+    "Moving the model onto the chip would entail a major redesign of the memory system.": [
+      {
+        "text": "Moving",
+        "ko": "옮기다, 올리다",
+        "base": "move"
+      },
+      {
+        "text": "model",
+        "ko": "모델"
+      },
+      {
+        "text": "chip",
+        "ko": "칩"
+      },
+      {
+        "text": "entail",
+        "ko": "(필연적으로) 수반하다"
+      },
+      {
+        "text": "major",
+        "ko": "대대적인, 주요한"
+      },
+      {
+        "text": "redesign",
+        "ko": "재설계"
+      },
+      {
+        "text": "memory system",
+        "ko": "메모리 시스템"
+      }
+    ],
+    "Could you tell me what the role would entail day to day?": [
+      {
+        "text": "Could you",
+        "ko": "~해 주실 수 있을까요?"
+      },
+      {
+        "text": "tell",
+        "ko": "말하다, 알려 주다"
+      },
+      {
+        "text": "role",
+        "ko": "직무, 역할"
+      },
+      {
+        "text": "entail",
+        "ko": "(일로서) 포함하다, 수반하다"
+      },
+      {
+        "text": "day to day",
+        "ko": "매일, 일상적으로"
+      }
+    ],
+    "Two key assumptions underpin our entire analysis.": [
+      {
+        "text": "Two",
+        "ko": "2, 둘(의)"
+      },
+      {
+        "text": "key",
+        "ko": "핵심적인"
+      },
+      {
+        "text": "assumptions",
+        "ko": "가정",
+        "base": "assumption"
+      },
+      {
+        "text": "underpin",
+        "ko": "떠받치다, ~의 토대가 되다"
+      },
+      {
+        "text": "entire",
+        "ko": "전체의"
+      },
+      {
+        "text": "analysis",
+        "ko": "분석"
+      }
+    ],
+    "Strong cash flow will underpin our expansion plans next year.": [
+      {
+        "text": "Strong",
+        "ko": "탄탄한, 튼튼한"
+      },
+      {
+        "text": "cash flow",
+        "ko": "현금 흐름"
+      },
+      {
+        "text": "underpin",
+        "ko": "떠받치다, ~의 토대가 되다"
+      },
+      {
+        "text": "expansion",
+        "ko": "(사업) 확장"
+      },
+      {
+        "text": "plans",
+        "ko": "계획",
+        "base": "plan"
+      },
+      {
+        "text": "next year",
+        "ko": "내년"
+      }
+    ],
+    "From the error logs, we can infer that the cache was never cleared.": [
+      {
+        "text": "error logs",
+        "ko": "에러 로그",
+        "base": "error log"
+      },
+      {
+        "text": "infer",
+        "ko": "추론하다"
+      },
+      {
+        "text": "cache",
+        "ko": "캐시"
+      },
+      {
+        "text": "never",
+        "ko": "한 번도 ~않다"
+      },
+      {
+        "text": "cleared",
+        "ko": "비워지다, 지워지다",
+        "base": "clear"
+      }
+    ],
+    "I didn't want my manager to infer that I was unhappy with the team.": [
+      {
+        "text": "want … to",
+        "ko": "~가 …하길 원하다",
+        "base": "want ~ to"
+      },
+      {
+        "text": "manager",
+        "ko": "매니저, 관리자"
+      },
+      {
+        "text": "infer",
+        "ko": "(단서로) 짐작하다"
+      },
+      {
+        "text": "unhappy with",
+        "ko": "~에 불만이 있는"
+      },
+      {
+        "text": "team",
+        "ko": "팀"
+      }
+    ],
+    "Models trained on small datasets often exhibit a strong tendency to overfit.": [
+      {
+        "text": "Models",
+        "ko": "모델",
+        "base": "model"
+      },
+      {
+        "text": "trained on",
+        "ko": "~으로 학습된",
+        "base": "train on"
+      },
+      {
+        "text": "small",
+        "ko": "작은"
+      },
+      {
+        "text": "datasets",
+        "ko": "데이터셋",
+        "base": "dataset"
+      },
+      {
+        "text": "often",
+        "ko": "흔히, 자주"
+      },
+      {
+        "text": "exhibit",
+        "ko": "(경향·문제를) 보이다, 나타내다"
+      },
+      {
+        "text": "strong",
+        "ko": "강한"
+      },
+      {
+        "text": "tendency",
+        "ko": "경향"
+      },
+      {
+        "text": "overfit",
+        "ko": "과적합되다"
+      }
+    ],
+    "Several of the returned units exhibit the same overheating problem.": [
+      {
+        "text": "Several",
+        "ko": "몇몇, 여럿"
+      },
+      {
+        "text": "returned",
+        "ko": "반품된",
+        "base": "return"
+      },
+      {
+        "text": "units",
+        "ko": "(제품) 대, 기기",
+        "base": "unit"
+      },
+      {
+        "text": "exhibit",
+        "ko": "(경향·문제를) 보이다, 나타내다"
+      },
+      {
+        "text": "same",
+        "ko": "같은, 똑같은"
+      },
+      {
+        "text": "overheating",
+        "ko": "과열"
+      },
+      {
+        "text": "problem",
+        "ko": "문제"
+      }
+    ],
+    "These three modules constitute the core of our framework.": [
+      {
+        "text": "three",
+        "ko": "3, 셋(의)"
+      },
+      {
+        "text": "modules",
+        "ko": "모듈",
+        "base": "module"
+      },
+      {
+        "text": "constitute",
+        "ko": "구성하다, 이루다"
+      },
+      {
+        "text": "core",
+        "ko": "핵심"
+      },
+      {
+        "text": "framework",
+        "ko": "프레임워크"
+      }
+    ],
+    "Sharing the test data with a competitor would constitute a serious breach of contract.": [
+      {
+        "text": "Sharing … with",
+        "ko": "~을 …와 공유하다",
+        "base": "share ~ with"
+      },
+      {
+        "text": "test data",
+        "ko": "테스트 데이터"
+      },
+      {
+        "text": "competitor",
+        "ko": "경쟁사"
+      },
+      {
+        "text": "constitute",
+        "ko": "~에 해당하다"
+      },
+      {
+        "text": "serious",
+        "ko": "심각한"
+      },
+      {
+        "text": "breach of contract",
+        "ko": "계약 위반"
+      }
+    ],
+    "The final dataset will comprise about 10,000 labeled images.": [
+      {
+        "text": "final",
+        "ko": "최종의"
+      },
+      {
+        "text": "dataset",
+        "ko": "데이터셋"
+      },
+      {
+        "text": "comprise",
+        "ko": "(전체가) ~로 이루어지다"
+      },
+      {
+        "text": "about",
+        "ko": "약, 대략"
+      },
+      {
+        "text": "labeled",
+        "ko": "라벨이 달린",
+        "base": "label"
+      },
+      {
+        "text": "images",
+        "ko": "이미지",
+        "base": "image"
+      }
+    ],
+    "The review panel will comprise three external experts and our CTO.": [
+      {
+        "text": "review panel",
+        "ko": "심사단, 심사 위원회"
+      },
+      {
+        "text": "comprise",
+        "ko": "(전체가) ~로 이루어지다"
+      },
+      {
+        "text": "three",
+        "ko": "3, 셋(의)"
+      },
+      {
+        "text": "external",
+        "ko": "외부의"
+      },
+      {
+        "text": "experts",
+        "ko": "전문가",
+        "base": "expert"
+      },
+      {
+        "text": "CTO",
+        "ko": "최고기술책임자"
+      }
+    ],
+    "In our view, the benefits of releasing the code far outweigh the risks.": [
+      {
+        "text": "In our view",
+        "ko": "우리가 보기에는",
+        "base": "in one's view"
+      },
+      {
+        "text": "benefits",
+        "ko": "이점, 혜택",
+        "base": "benefit"
+      },
+      {
+        "text": "releasing",
+        "ko": "공개하다",
+        "base": "release"
+      },
+      {
+        "text": "code",
+        "ko": "코드"
+      },
+      {
+        "text": "far",
+        "ko": "훨씬"
+      },
+      {
+        "text": "outweigh",
+        "ko": "~보다 크다"
+      },
+      {
+        "text": "risks",
+        "ko": "위험",
+        "base": "risk"
+      }
+    ],
+    "For me, a shorter commute would outweigh a small pay cut.": [
+      {
+        "text": "shorter",
+        "ko": "더 짧은",
+        "base": "short"
+      },
+      {
+        "text": "commute",
+        "ko": "출퇴근 (거리·시간)"
+      },
+      {
+        "text": "outweigh",
+        "ko": "~보다 더 중요하다, ~보다 크다"
+      },
+      {
+        "text": "small",
+        "ko": "작은, 약간의"
+      },
+      {
+        "text": "pay cut",
+        "ko": "임금 삭감"
+      }
+    ],
+    "Even a small amount of test-set leakage can undermine the validity of the results.": [
+      {
+        "text": "Even",
+        "ko": "~라도, ~조차"
+      },
+      {
+        "text": "small",
+        "ko": "적은, 작은"
+      },
+      {
+        "text": "amount",
+        "ko": "양"
+      },
+      {
+        "text": "test-set",
+        "ko": "테스트 세트"
+      },
+      {
+        "text": "leakage",
+        "ko": "누출, 유출"
+      },
+      {
+        "text": "undermine",
+        "ko": "약화시키다, 훼손하다"
+      },
+      {
+        "text": "validity",
+        "ko": "타당성"
+      },
+      {
+        "text": "results",
+        "ko": "결과",
+        "base": "result"
+      }
+    ],
+    "Changing the deadline again would undermine the team's trust in management.": [
+      {
+        "text": "Changing",
+        "ko": "바꾸다",
+        "base": "change"
+      },
+      {
+        "text": "deadline",
+        "ko": "마감(일)"
+      },
+      {
+        "text": "again",
+        "ko": "다시, 또"
+      },
+      {
+        "text": "undermine",
+        "ko": "약화시키다, 훼손하다"
+      },
+      {
+        "text": "team's",
+        "ko": "팀의",
+        "base": "team"
+      },
+      {
+        "text": "trust in",
+        "ko": "~에 대한 신뢰"
+      },
+      {
+        "text": "management",
+        "ko": "경영진"
+      }
+    ],
+    "These early results warrant a larger follow-up study.": [
+      {
+        "text": "early",
+        "ko": "초기의"
+      },
+      {
+        "text": "results",
+        "ko": "결과",
+        "base": "result"
+      },
+      {
+        "text": "warrant",
+        "ko": "~할 만한 이유가 되다, 정당화하다"
+      },
+      {
+        "text": "larger",
+        "ko": "더 큰",
+        "base": "large"
+      },
+      {
+        "text": "follow-up study",
+        "ko": "후속 연구"
+      }
+    ],
+    "A minor bug like this doesn't warrant an emergency meeting.": [
+      {
+        "text": "minor",
+        "ko": "사소한"
+      },
+      {
+        "text": "bug",
+        "ko": "버그"
+      },
+      {
+        "text": "like this",
+        "ko": "이런, 이 정도의"
+      },
+      {
+        "text": "warrant",
+        "ko": "~할 만한 이유가 되다, 정당화하다"
+      },
+      {
+        "text": "emergency meeting",
+        "ko": "긴급회의"
+      }
+    ],
+    "The small sample size may preclude any firm conclusions.": [
+      {
+        "text": "small",
+        "ko": "작은"
+      },
+      {
+        "text": "sample size",
+        "ko": "표본 크기"
+      },
+      {
+        "text": "preclude",
+        "ko": "(가능성을) 미리 차단하다"
+      },
+      {
+        "text": "firm",
+        "ko": "확실한, 확고한"
+      },
+      {
+        "text": "conclusions",
+        "ko": "결론",
+        "base": "conclusion"
+      }
+    ],
+    "The confidentiality agreement does not preclude us from publishing the method.": [
+      {
+        "text": "confidentiality agreement",
+        "ko": "비밀 유지 계약"
+      },
+      {
+        "text": "preclude … from",
+        "ko": "~이 …하지 못하게 막다",
+        "base": "preclude ~ from"
+      },
+      {
+        "text": "publishing",
+        "ko": "(논문으로) 발표하다",
+        "base": "publish"
+      },
+      {
+        "text": "method",
+        "ko": "방법"
+      }
+    ],
+    "Any change to the interface would necessitate a full round of regression testing.": [
+      {
+        "text": "change",
+        "ko": "변경"
+      },
+      {
+        "text": "interface",
+        "ko": "인터페이스"
+      },
+      {
+        "text": "necessitate",
+        "ko": "~을 필요하게 만들다"
+      },
+      {
+        "text": "full",
+        "ko": "전체의, 완전한"
+      },
+      {
+        "text": "round",
+        "ko": "(한) 차례, 회"
+      },
+      {
+        "text": "regression testing",
+        "ko": "회귀 테스트"
+      }
+    ],
+    "Rising demand may necessitate a second production line.": [
+      {
+        "text": "Rising",
+        "ko": "증가하는, 늘어나는",
+        "base": "rise"
+      },
+      {
+        "text": "demand",
+        "ko": "수요"
+      },
+      {
+        "text": "necessitate",
+        "ko": "~을 필요하게 만들다"
+      },
+      {
+        "text": "second",
+        "ko": "두 번째의"
+      },
+      {
+        "text": "production line",
+        "ko": "생산 라인"
+      }
+    ],
+    "Increasing the batch size would only exacerbate the memory bottleneck.": [
+      {
+        "text": "Increasing",
+        "ko": "늘리다",
+        "base": "increase"
+      },
+      {
+        "text": "batch size",
+        "ko": "배치 크기"
+      },
+      {
+        "text": "only",
+        "ko": "오히려 ~만 할 뿐"
+      },
+      {
+        "text": "exacerbate",
+        "ko": "(나쁜 상황을) 악화시키다"
+      },
+      {
+        "text": "memory",
+        "ko": "메모리"
+      },
+      {
+        "text": "bottleneck",
+        "ko": "병목"
+      }
+    ],
+    "New export restrictions could exacerbate the current chip shortage.": [
+      {
+        "text": "New",
+        "ko": "새로운"
+      },
+      {
+        "text": "export restrictions",
+        "ko": "수출 규제",
+        "base": "export restriction"
+      },
+      {
+        "text": "exacerbate",
+        "ko": "(나쁜 상황을) 악화시키다"
+      },
+      {
+        "text": "current",
+        "ko": "현재의, 지금의"
+      },
+      {
+        "text": "chip shortage",
+        "ko": "반도체 공급 부족"
+      }
+    ],
+    "A larger on-chip cache would alleviate some of the pressure on memory bandwidth.": [
+      {
+        "text": "larger",
+        "ko": "더 큰",
+        "base": "large"
+      },
+      {
+        "text": "on-chip",
+        "ko": "칩에 내장된, 온칩의"
+      },
+      {
+        "text": "cache",
+        "ko": "캐시"
+      },
+      {
+        "text": "alleviate",
+        "ko": "완화하다, 덜다"
+      },
+      {
+        "text": "pressure",
+        "ko": "부담, 압박"
+      },
+      {
+        "text": "memory bandwidth",
+        "ko": "메모리 대역폭"
+      }
+    ],
+    "Hiring two contractors should alleviate the staffing shortage for now.": [
+      {
+        "text": "Hiring",
+        "ko": "고용하다, 뽑다",
+        "base": "hire"
+      },
+      {
+        "text": "two",
+        "ko": "2, 둘(의)"
+      },
+      {
+        "text": "contractors",
+        "ko": "계약직 (인력)",
+        "base": "contractor"
+      },
+      {
+        "text": "alleviate",
+        "ko": "완화하다, 덜다"
+      },
+      {
+        "text": "staffing shortage",
+        "ko": "인력난, 인력 부족"
+      },
+      {
+        "text": "for now",
+        "ko": "당분간, 우선은"
+      }
+    ],
+    "Measurements from a second lab corroborate our simulation results.": [
+      {
+        "text": "Measurements",
+        "ko": "측정값",
+        "base": "measurement"
+      },
+      {
+        "text": "second",
+        "ko": "또 다른, 두 번째의"
+      },
+      {
+        "text": "lab",
+        "ko": "연구실"
+      },
+      {
+        "text": "corroborate",
+        "ko": "확증하다, 뒷받침하다"
+      },
+      {
+        "text": "simulation",
+        "ko": "시뮬레이션"
+      },
+      {
+        "text": "results",
+        "ko": "결과",
+        "base": "result"
+      }
+    ],
+    "Can anyone else corroborate what the customer told us?": [
+      {
+        "text": "anyone else",
+        "ko": "다른 누군가"
+      },
+      {
+        "text": "corroborate",
+        "ko": "사실임을 확인해 주다"
+      },
+      {
+        "text": "customer",
+        "ko": "고객"
+      },
+      {
+        "text": "told",
+        "ko": "말하다",
+        "base": "tell"
+      }
+    ],
+    "It is hard to reconcile these results with earlier findings.": [
+      {
+        "text": "hard",
+        "ko": "어려운"
+      },
+      {
+        "text": "reconcile … with",
+        "ko": "~을 …와 조화시키다",
+        "base": "reconcile ~ with"
+      },
+      {
+        "text": "results",
+        "ko": "결과",
+        "base": "result"
+      },
+      {
+        "text": "earlier",
+        "ko": "이전의, 기존의",
+        "base": "early"
+      },
+      {
+        "text": "findings",
+        "ko": "(연구) 결과, 발견",
+        "base": "finding"
+      }
+    ],
+    "Many researchers struggle to reconcile long lab hours with family life.": [
+      {
+        "text": "Many",
+        "ko": "많은"
+      },
+      {
+        "text": "researchers",
+        "ko": "연구자",
+        "base": "researcher"
+      },
+      {
+        "text": "struggle to",
+        "ko": "~하느라 애를 먹다"
+      },
+      {
+        "text": "reconcile … with",
+        "ko": "~을 …와 양립시키다",
+        "base": "reconcile ~ with"
+      },
+      {
+        "text": "long",
+        "ko": "긴"
+      },
+      {
+        "text": "lab",
+        "ko": "연구실"
+      },
+      {
+        "text": "hours",
+        "ko": "(근무) 시간",
+        "base": "hour"
+      },
+      {
+        "text": "family life",
+        "ko": "가정생활"
+      }
+    ],
+    "We circumvent this limitation by splitting the model across two GPUs.": [
+      {
+        "text": "circumvent",
+        "ko": "우회하다, 피해 가다"
+      },
+      {
+        "text": "limitation",
+        "ko": "한계"
+      },
+      {
+        "text": "by",
+        "ko": "~함으로써 (방법)"
+      },
+      {
+        "text": "splitting … across",
+        "ko": "~을 여러 …에 나누다",
+        "base": "split ~ across"
+      },
+      {
+        "text": "model",
+        "ko": "모델"
+      },
+      {
+        "text": "two",
+        "ko": "2, 둘(의)"
+      },
+      {
+        "text": "GPUs",
+        "ko": "그래픽 처리 장치",
+        "base": "GPU"
+      }
+    ],
+    "Some suppliers tried to circumvent the export rules by shipping through third countries.": [
+      {
+        "text": "suppliers",
+        "ko": "공급업체",
+        "base": "supplier"
+      },
+      {
+        "text": "tried to",
+        "ko": "~하려고 하다",
+        "base": "try to"
+      },
+      {
+        "text": "circumvent",
+        "ko": "(규제를) 피해 가다, 우회하다"
+      },
+      {
+        "text": "export rules",
+        "ko": "수출 규정",
+        "base": "export rule"
+      },
+      {
+        "text": "by",
+        "ko": "~함으로써 (방법)"
+      },
+      {
+        "text": "shipping",
+        "ko": "배송하다, 운송하다",
+        "base": "ship"
+      },
+      {
+        "text": "through",
+        "ko": "~을 거쳐"
+      },
+      {
+        "text": "third countries",
+        "ko": "제3국",
+        "base": "third country"
+      }
+    ],
+    "Further experiments are needed to elucidate the underlying mechanism.": [
+      {
+        "text": "Further",
+        "ko": "추가의, 더 많은"
+      },
+      {
+        "text": "experiments",
+        "ko": "실험",
+        "base": "experiment"
+      },
+      {
+        "text": "needed",
+        "ko": "필요한",
+        "base": "need"
+      },
+      {
+        "text": "elucidate",
+        "ko": "명료하게 설명하다, 밝히다"
+      },
+      {
+        "text": "underlying",
+        "ko": "근본적인, 기저의"
+      },
+      {
+        "text": "mechanism",
+        "ko": "메커니즘, 작동 원리"
+      }
+    ],
+    "Could the authors elucidate how the threshold was chosen?": [
+      {
+        "text": "authors",
+        "ko": "저자",
+        "base": "author"
+      },
+      {
+        "text": "elucidate",
+        "ko": "명료하게 설명하다, 밝히다"
+      },
+      {
+        "text": "threshold",
+        "ko": "임곗값, 문턱값"
+      },
+      {
+        "text": "chosen",
+        "ko": "정해지다, 선택되다",
+        "base": "choose"
+      }
+    ],
+    "Our test suite ___ more than 2,000 cases from real deployments.": [
+      {
+        "text": "test suite",
+        "ko": "테스트 스위트 (테스트 모음)"
+      },
+      {
+        "text": "more than",
+        "ko": "~ 넘는, ~ 이상"
+      },
+      {
+        "text": "cases",
+        "ko": "(테스트) 케이스",
+        "base": "case"
+      },
+      {
+        "text": "real",
+        "ko": "실제의"
+      },
+      {
+        "text": "deployments",
+        "ko": "배포 (환경)",
+        "base": "deployment"
+      }
+    ],
+    "For most users, the benefits of the update clearly ___ the risks.": [
+      {
+        "text": "most",
+        "ko": "대부분의"
+      },
+      {
+        "text": "users",
+        "ko": "사용자",
+        "base": "user"
+      },
+      {
+        "text": "benefits",
+        "ko": "이점, 혜택",
+        "base": "benefit"
+      },
+      {
+        "text": "update",
+        "ko": "업데이트"
+      },
+      {
+        "text": "clearly",
+        "ko": "분명히"
+      },
+      {
+        "text": "risks",
+        "ko": "위험",
+        "base": "risk"
+      }
+    ],
+    "Unfortunately, adding more threads will ___ the lock contention rather than reduce it.": [
+      {
+        "text": "Unfortunately",
+        "ko": "안타깝게도"
+      },
+      {
+        "text": "adding",
+        "ko": "추가하다, 늘리다",
+        "base": "add"
+      },
+      {
+        "text": "more",
+        "ko": "더 많은"
+      },
+      {
+        "text": "threads",
+        "ko": "스레드",
+        "base": "thread"
+      },
+      {
+        "text": "lock contention",
+        "ko": "락 경합"
+      },
+      {
+        "text": "rather than",
+        "ko": "~하기는커녕, ~ 대신"
+      },
+      {
+        "text": "reduce",
+        "ko": "줄이다"
+      }
+    ],
+    "Strict data rules may preclude researchers ___ sharing raw patient records.": [
+      {
+        "text": "Strict",
+        "ko": "엄격한"
+      },
+      {
+        "text": "data",
+        "ko": "데이터"
+      },
+      {
+        "text": "rules",
+        "ko": "규정",
+        "base": "rule"
+      },
+      {
+        "text": "preclude",
+        "ko": "(~가 …하지) 못하게 막다"
+      },
+      {
+        "text": "researchers",
+        "ko": "연구자",
+        "base": "researcher"
+      },
+      {
+        "text": "sharing",
+        "ko": "공유하다",
+        "base": "share"
+      },
+      {
+        "text": "raw",
+        "ko": "원본의, 가공하지 않은"
+      },
+      {
+        "text": "patient records",
+        "ko": "환자 기록",
+        "base": "patient record"
+      }
+    ]
+  }
 }

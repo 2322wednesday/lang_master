@@ -733,6 +733,12 @@
         "approximated"
       ],
       "answer": 2,
+      "choicesKo": [
+        "(형) 대략의 · (동) 근사치를 내다",
+        "(명) 근사치, 추정",
+        "(부) 약, 대략",
+        "(동·과거형/과거분사) 근사치를 냈다"
+      ],
       "itemIds": [
         "en-t01-w02"
       ],
@@ -750,6 +756,12 @@
         "consist"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(부) 일관되게, 꾸준히",
+        "(형) 일관된, 한결같은",
+        "(명) 일관성",
+        "(동) (of와 함께) ~으로 구성되다"
+      ],
       "itemIds": [
         "en-t01-w01"
       ],
@@ -767,6 +779,12 @@
         "considerably"
       ],
       "answer": 3,
+      "choicesKo": [
+        "(형) 상당한",
+        "(형) 사려 깊은, 배려하는",
+        "(명) 고려, 숙고; 배려",
+        "(부) 상당히"
+      ],
       "itemIds": [
         "en-t01-w20"
       ],
@@ -784,6 +802,12 @@
         "Regardless of"
       ],
       "answer": 1,
+      "choicesKo": [
+        "(전) ~ 전에, ~에 앞서",
+        "(접) (이제) ~이니까",
+        "(전) ~ 때문에, ~로 인해",
+        "(전) ~에 상관없이"
+      ],
       "itemIds": [
         "en-t01-w13"
       ],
@@ -801,6 +825,12 @@
         "Owing to"
       ],
       "answer": 3,
+      "choicesKo": [
+        "(접) (이제) ~이니까",
+        "(접) ~하기만 하면, ~하는 한",
+        "(접) ~라는 점을 고려하면",
+        "(전) ~ 때문에, ~로 인해"
+      ],
       "itemIds": [
         "en-t01-w17"
       ],
@@ -818,6 +848,12 @@
         "improvement"
       ],
       "answer": 1,
+      "choicesKo": [
+        "(동·-ing형) 개선하는 것, 개선하는",
+        "(동) 개선하다, 향상시키다",
+        "(동·과거형/과거분사) 개선했다, 개선된",
+        "(명) 개선, 향상"
+      ],
       "itemIds": [
         "en-t01-w05"
       ],
@@ -835,6 +871,12 @@
         "Meanwhile"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(부) 그럼에도 불구하고",
+        "(부) 따라서, 그에 따라",
+        "(부) 그렇지 않으면",
+        "(부) 그동안; 한편"
+      ],
       "itemIds": [
         "en-t01-w10"
       ],
@@ -852,10 +894,1685 @@
         "exclusively"
       ],
       "answer": 2,
+      "choicesKo": [
+        "(부) 결과적으로, 그 결과",
+        "(부) 이전에, 앞서",
+        "(부) 그 후에, 이어서",
+        "(부) 오로지, 독점적으로"
+      ],
       "itemIds": [
         "en-t01-w19"
       ],
       "explanation": "'처음엔 안 팔렸지만 그 후에 인기 상품이 됐다'는 시간의 흐름을 나타내므로 subsequently(그 후에)가 정답이에요. consequently(결과적으로)는 앞 내용이 원인일 때 쓰는데, 판매 부진이 인기 상품이 된 원인은 아니에요. previously(이전에)는 시간 순서가 맞지 않고, exclusively(오로지)는 뜻이 통하지 않아요."
     }
-  ]
+  ],
+  "glosses": {
+    "Ms. Alvarez has consistently exceeded expectations since joining the sales team.": [
+      {
+        "text": "consistently",
+        "ko": "꾸준히"
+      },
+      {
+        "text": "exceeded",
+        "ko": "넘어서다",
+        "base": "exceed"
+      },
+      {
+        "text": "expectations",
+        "ko": "기대",
+        "base": "expectation"
+      },
+      {
+        "text": "since",
+        "ko": "~ 이후로"
+      },
+      {
+        "text": "joining",
+        "ko": "합류하다",
+        "base": "join"
+      },
+      {
+        "text": "sales team",
+        "ko": "영업팀"
+      }
+    ],
+    "Riverside Bakery is known for its consistently high quality and friendly service.": [
+      {
+        "text": "is known for",
+        "ko": "~으로 알려져 있다",
+        "base": "be known for"
+      },
+      {
+        "text": "consistently",
+        "ko": "일관되게"
+      },
+      {
+        "text": "high",
+        "ko": "높은"
+      },
+      {
+        "text": "quality",
+        "ko": "품질"
+      },
+      {
+        "text": "friendly",
+        "ko": "친절한"
+      },
+      {
+        "text": "service",
+        "ko": "서비스"
+      }
+    ],
+    "The annual sales conference is expected to draw approximately 200 attendees.": [
+      {
+        "text": "annual",
+        "ko": "연례의"
+      },
+      {
+        "text": "sales conference",
+        "ko": "영업 회의"
+      },
+      {
+        "text": "is expected to",
+        "ko": "~할 것으로 예상되다",
+        "base": "be expected to"
+      },
+      {
+        "text": "draw",
+        "ko": "(사람을) 끌어모으다"
+      },
+      {
+        "text": "approximately",
+        "ko": "약, 대략"
+      },
+      {
+        "text": "attendees",
+        "ko": "참석자",
+        "base": "attendee"
+      }
+    ],
+    "The factory tour will take approximately two hours, including a short break.": [
+      {
+        "text": "factory",
+        "ko": "공장"
+      },
+      {
+        "text": "tour",
+        "ko": "견학"
+      },
+      {
+        "text": "take",
+        "ko": "(시간이) 걸리다"
+      },
+      {
+        "text": "approximately",
+        "ko": "약, 대략"
+      },
+      {
+        "text": "two hours",
+        "ko": "두 시간"
+      },
+      {
+        "text": "including",
+        "ko": "~을 포함하여",
+        "base": "include"
+      },
+      {
+        "text": "short",
+        "ko": "짧은"
+      },
+      {
+        "text": "break",
+        "ko": "휴식"
+      }
+    ],
+    "Unless otherwise noted, all prices in this catalog include tax.": [
+      {
+        "text": "Unless otherwise noted",
+        "ko": "별도 표기가 없으면"
+      },
+      {
+        "text": "all",
+        "ko": "모든"
+      },
+      {
+        "text": "prices",
+        "ko": "가격",
+        "base": "price"
+      },
+      {
+        "text": "catalog",
+        "ko": "카탈로그"
+      },
+      {
+        "text": "include",
+        "ko": "포함하다"
+      },
+      {
+        "text": "tax",
+        "ko": "세금"
+      }
+    ],
+    "Please pay the balance by March 31. Otherwise, a late fee will be added to your account.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "pay",
+        "ko": "납부하다"
+      },
+      {
+        "text": "balance",
+        "ko": "잔액"
+      },
+      {
+        "text": "by",
+        "ko": "~까지"
+      },
+      {
+        "text": "March",
+        "ko": "3월"
+      },
+      {
+        "text": "Otherwise",
+        "ko": "그렇지 않으면"
+      },
+      {
+        "text": "late fee",
+        "ko": "연체료"
+      },
+      {
+        "text": "added",
+        "ko": "추가되다",
+        "base": "add"
+      },
+      {
+        "text": "account",
+        "ko": "(고객) 계정"
+      }
+    ],
+    "Please review the attached agenda prior to the meeting on Thursday.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "review",
+        "ko": "검토하다"
+      },
+      {
+        "text": "attached",
+        "ko": "첨부된"
+      },
+      {
+        "text": "agenda",
+        "ko": "안건"
+      },
+      {
+        "text": "prior to",
+        "ko": "~ 전에, ~에 앞서"
+      },
+      {
+        "text": "meeting",
+        "ko": "회의"
+      },
+      {
+        "text": "Thursday",
+        "ko": "목요일"
+      }
+    ],
+    "International passengers should check in at least three hours prior to departure.": [
+      {
+        "text": "International",
+        "ko": "국제선의"
+      },
+      {
+        "text": "passengers",
+        "ko": "승객",
+        "base": "passenger"
+      },
+      {
+        "text": "check in",
+        "ko": "탑승 수속을 하다"
+      },
+      {
+        "text": "at least",
+        "ko": "최소, 적어도"
+      },
+      {
+        "text": "three hours",
+        "ko": "세 시간"
+      },
+      {
+        "text": "prior to",
+        "ko": "~ 전에, ~에 앞서"
+      },
+      {
+        "text": "departure",
+        "ko": "출발"
+      }
+    ],
+    "In an effort to reduce costs, the company will switch to paperless billing next month.": [
+      {
+        "text": "In an effort to",
+        "ko": "~하기 위해"
+      },
+      {
+        "text": "reduce",
+        "ko": "줄이다"
+      },
+      {
+        "text": "costs",
+        "ko": "비용",
+        "base": "cost"
+      },
+      {
+        "text": "company",
+        "ko": "회사"
+      },
+      {
+        "text": "switch to",
+        "ko": "~으로 전환하다"
+      },
+      {
+        "text": "paperless billing",
+        "ko": "전자 청구"
+      },
+      {
+        "text": "next month",
+        "ko": "다음 달"
+      }
+    ],
+    "The café extended its evening hours in an effort to attract younger customers.": [
+      {
+        "text": "café",
+        "ko": "카페"
+      },
+      {
+        "text": "extended",
+        "ko": "연장하다",
+        "base": "extend"
+      },
+      {
+        "text": "evening hours",
+        "ko": "저녁 영업시간"
+      },
+      {
+        "text": "in an effort to",
+        "ko": "~하기 위해"
+      },
+      {
+        "text": "attract",
+        "ko": "끌어들이다"
+      },
+      {
+        "text": "younger",
+        "ko": "더 젊은",
+        "base": "young"
+      },
+      {
+        "text": "customers",
+        "ko": "고객",
+        "base": "customer"
+      }
+    ],
+    "The flight has been delayed by two hours, so we will adjust the schedule accordingly.": [
+      {
+        "text": "flight",
+        "ko": "항공편"
+      },
+      {
+        "text": "delayed",
+        "ko": "지연되다",
+        "base": "delay"
+      },
+      {
+        "text": "by",
+        "ko": "~만큼"
+      },
+      {
+        "text": "two hours",
+        "ko": "두 시간"
+      },
+      {
+        "text": "adjust",
+        "ko": "조정하다"
+      },
+      {
+        "text": "schedule",
+        "ko": "일정"
+      },
+      {
+        "text": "accordingly",
+        "ko": "그에 맞춰"
+      }
+    ],
+    "Heavy traffic is expected near the stadium this weekend, so please plan accordingly.": [
+      {
+        "text": "Heavy traffic",
+        "ko": "교통 혼잡"
+      },
+      {
+        "text": "expected",
+        "ko": "예상되다",
+        "base": "expect"
+      },
+      {
+        "text": "near",
+        "ko": "~ 근처에"
+      },
+      {
+        "text": "stadium",
+        "ko": "경기장"
+      },
+      {
+        "text": "this weekend",
+        "ko": "이번 주말"
+      },
+      {
+        "text": "please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "plan",
+        "ko": "계획을 세우다"
+      },
+      {
+        "text": "accordingly",
+        "ko": "그에 맞춰"
+      }
+    ],
+    "Our support team responds promptly to all customer inquiries.": [
+      {
+        "text": "support team",
+        "ko": "지원팀"
+      },
+      {
+        "text": "responds",
+        "ko": "답변하다",
+        "base": "respond"
+      },
+      {
+        "text": "promptly",
+        "ko": "지체 없이"
+      },
+      {
+        "text": "all",
+        "ko": "모든"
+      },
+      {
+        "text": "customer",
+        "ko": "고객"
+      },
+      {
+        "text": "inquiries",
+        "ko": "문의",
+        "base": "inquiry"
+      }
+    ],
+    "The workshop will begin promptly at 9 A.M., so please arrive a few minutes early.": [
+      {
+        "text": "workshop",
+        "ko": "워크숍"
+      },
+      {
+        "text": "begin",
+        "ko": "시작하다"
+      },
+      {
+        "text": "promptly",
+        "ko": "정각에"
+      },
+      {
+        "text": "A.M.",
+        "ko": "오전"
+      },
+      {
+        "text": "please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "arrive",
+        "ko": "도착하다"
+      },
+      {
+        "text": "a few",
+        "ko": "몇, 약간의"
+      },
+      {
+        "text": "minutes",
+        "ko": "분",
+        "base": "minute"
+      },
+      {
+        "text": "early",
+        "ko": "일찍"
+      }
+    ],
+    "The limited-edition sneakers are available exclusively online.": [
+      {
+        "text": "limited-edition",
+        "ko": "한정판의"
+      },
+      {
+        "text": "sneakers",
+        "ko": "운동화",
+        "base": "sneaker"
+      },
+      {
+        "text": "available",
+        "ko": "구할 수 있는"
+      },
+      {
+        "text": "exclusively",
+        "ko": "오로지"
+      },
+      {
+        "text": "online",
+        "ko": "온라인으로"
+      }
+    ],
+    "The rooftop lounge is reserved exclusively for members and their guests.": [
+      {
+        "text": "rooftop",
+        "ko": "옥상의"
+      },
+      {
+        "text": "lounge",
+        "ko": "라운지"
+      },
+      {
+        "text": "is reserved … for",
+        "ko": "~ 전용이다",
+        "base": "be reserved for"
+      },
+      {
+        "text": "exclusively",
+        "ko": "오로지"
+      },
+      {
+        "text": "members",
+        "ko": "회원",
+        "base": "member"
+      },
+      {
+        "text": "guests",
+        "ko": "(동반) 손님",
+        "base": "guest"
+      }
+    ],
+    "Items may be returned within 30 days as long as the original receipt is included.": [
+      {
+        "text": "Items",
+        "ko": "상품",
+        "base": "item"
+      },
+      {
+        "text": "returned",
+        "ko": "반품되다",
+        "base": "return"
+      },
+      {
+        "text": "within",
+        "ko": "~ 이내에"
+      },
+      {
+        "text": "30 days",
+        "ko": "30일"
+      },
+      {
+        "text": "as long as",
+        "ko": "~하기만 하면"
+      },
+      {
+        "text": "original",
+        "ko": "원본의"
+      },
+      {
+        "text": "receipt",
+        "ko": "영수증"
+      },
+      {
+        "text": "included",
+        "ko": "포함되다",
+        "base": "include"
+      }
+    ],
+    "Employees may work from home on Fridays as long as their manager approves it in advance.": [
+      {
+        "text": "Employees",
+        "ko": "직원",
+        "base": "employee"
+      },
+      {
+        "text": "work from home",
+        "ko": "재택근무하다"
+      },
+      {
+        "text": "Fridays",
+        "ko": "금요일마다",
+        "base": "Friday"
+      },
+      {
+        "text": "as long as",
+        "ko": "~하기만 하면"
+      },
+      {
+        "text": "manager",
+        "ko": "관리자"
+      },
+      {
+        "text": "approves",
+        "ko": "승인하다",
+        "base": "approve"
+      },
+      {
+        "text": "in advance",
+        "ko": "미리"
+      }
+    ],
+    "The budget was cut by 20 percent. Nevertheless, the project was completed on time.": [
+      {
+        "text": "budget",
+        "ko": "예산"
+      },
+      {
+        "text": "cut",
+        "ko": "삭감되다"
+      },
+      {
+        "text": "by",
+        "ko": "~만큼"
+      },
+      {
+        "text": "percent",
+        "ko": "퍼센트"
+      },
+      {
+        "text": "Nevertheless",
+        "ko": "그럼에도 불구하고"
+      },
+      {
+        "text": "project",
+        "ko": "프로젝트"
+      },
+      {
+        "text": "completed",
+        "ko": "완료되다",
+        "base": "complete"
+      },
+      {
+        "text": "on time",
+        "ko": "제때"
+      }
+    ],
+    "Ticket sales were lower than expected. Nevertheless, the organizers plan to hold the festival again next year.": [
+      {
+        "text": "Ticket sales",
+        "ko": "티켓 판매량"
+      },
+      {
+        "text": "lower",
+        "ko": "더 낮은",
+        "base": "low"
+      },
+      {
+        "text": "than expected",
+        "ko": "예상보다"
+      },
+      {
+        "text": "Nevertheless",
+        "ko": "그럼에도 불구하고"
+      },
+      {
+        "text": "organizers",
+        "ko": "주최 측",
+        "base": "organizer"
+      },
+      {
+        "text": "plan to",
+        "ko": "~할 계획이다"
+      },
+      {
+        "text": "hold",
+        "ko": "(행사를) 열다"
+      },
+      {
+        "text": "festival",
+        "ko": "축제"
+      },
+      {
+        "text": "again",
+        "ko": "다시"
+      },
+      {
+        "text": "next year",
+        "ko": "내년"
+      }
+    ],
+    "The main lobby will be closed for repairs until Friday. Meanwhile, staff should use the rear entrance.": [
+      {
+        "text": "main",
+        "ko": "중앙의"
+      },
+      {
+        "text": "lobby",
+        "ko": "로비"
+      },
+      {
+        "text": "closed",
+        "ko": "폐쇄되다",
+        "base": "close"
+      },
+      {
+        "text": "repairs",
+        "ko": "보수 공사",
+        "base": "repair"
+      },
+      {
+        "text": "until",
+        "ko": "~까지"
+      },
+      {
+        "text": "Friday",
+        "ko": "금요일"
+      },
+      {
+        "text": "Meanwhile",
+        "ko": "그동안"
+      },
+      {
+        "text": "staff",
+        "ko": "직원"
+      },
+      {
+        "text": "use",
+        "ko": "이용하다"
+      },
+      {
+        "text": "rear entrance",
+        "ko": "후문"
+      }
+    ],
+    "Sales of our desktop computers fell slightly. Meanwhile, demand for our laptops continued to grow.": [
+      {
+        "text": "Sales",
+        "ko": "판매량"
+      },
+      {
+        "text": "desktop computers",
+        "ko": "데스크톱 컴퓨터",
+        "base": "desktop computer"
+      },
+      {
+        "text": "fell",
+        "ko": "감소하다",
+        "base": "fall"
+      },
+      {
+        "text": "slightly",
+        "ko": "약간, 소폭"
+      },
+      {
+        "text": "Meanwhile",
+        "ko": "한편"
+      },
+      {
+        "text": "demand",
+        "ko": "수요"
+      },
+      {
+        "text": "laptops",
+        "ko": "노트북",
+        "base": "laptop"
+      },
+      {
+        "text": "continued to",
+        "ko": "계속 ~하다",
+        "base": "continue to"
+      },
+      {
+        "text": "grow",
+        "ko": "늘다, 증가하다"
+      }
+    ],
+    "Following the meeting, lunch will be served in the main conference room.": [
+      {
+        "text": "Following",
+        "ko": "~ 후에, ~에 이어"
+      },
+      {
+        "text": "meeting",
+        "ko": "회의"
+      },
+      {
+        "text": "lunch",
+        "ko": "점심"
+      },
+      {
+        "text": "served",
+        "ko": "(음식이) 제공되다",
+        "base": "serve"
+      },
+      {
+        "text": "main conference room",
+        "ko": "대회의실"
+      }
+    ],
+    "Following a brief introduction by the CEO, the new tablet will be demonstrated on stage.": [
+      {
+        "text": "Following",
+        "ko": "~ 후에, ~에 이어"
+      },
+      {
+        "text": "brief",
+        "ko": "간단한"
+      },
+      {
+        "text": "introduction",
+        "ko": "소개"
+      },
+      {
+        "text": "CEO",
+        "ko": "최고경영자"
+      },
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "tablet",
+        "ko": "태블릿"
+      },
+      {
+        "text": "demonstrated",
+        "ko": "시연되다",
+        "base": "demonstrate"
+      },
+      {
+        "text": "on stage",
+        "ko": "무대에서"
+      }
+    ],
+    "Now that the renovation is complete, the library will return to its regular hours.": [
+      {
+        "text": "Now that",
+        "ko": "(이제) ~이니까"
+      },
+      {
+        "text": "renovation",
+        "ko": "보수 공사"
+      },
+      {
+        "text": "complete",
+        "ko": "완료된"
+      },
+      {
+        "text": "library",
+        "ko": "도서관"
+      },
+      {
+        "text": "return to",
+        "ko": "~으로 돌아가다"
+      },
+      {
+        "text": "regular hours",
+        "ko": "정상 운영 시간"
+      }
+    ],
+    "Now that the merger has been approved, the two companies can begin combining their operations.": [
+      {
+        "text": "Now that",
+        "ko": "(이제) ~이니까"
+      },
+      {
+        "text": "merger",
+        "ko": "합병"
+      },
+      {
+        "text": "approved",
+        "ko": "승인되다",
+        "base": "approve"
+      },
+      {
+        "text": "two companies",
+        "ko": "두 회사"
+      },
+      {
+        "text": "begin",
+        "ko": "시작하다"
+      },
+      {
+        "text": "combining",
+        "ko": "통합하다",
+        "base": "combine"
+      },
+      {
+        "text": "operations",
+        "ko": "업무, 운영",
+        "base": "operation"
+      }
+    ],
+    "Given that demand is rising, the factory will add a night shift next month.": [
+      {
+        "text": "Given that",
+        "ko": "~라는 점을 고려하면"
+      },
+      {
+        "text": "demand",
+        "ko": "수요"
+      },
+      {
+        "text": "rising",
+        "ko": "늘다, 증가하다",
+        "base": "rise"
+      },
+      {
+        "text": "factory",
+        "ko": "공장"
+      },
+      {
+        "text": "add",
+        "ko": "추가하다"
+      },
+      {
+        "text": "night shift",
+        "ko": "야간 근무조"
+      },
+      {
+        "text": "next month",
+        "ko": "다음 달"
+      }
+    ],
+    "Given that the venue holds only 80 people, early registration is strongly recommended.": [
+      {
+        "text": "Given that",
+        "ko": "~라는 점을 고려하면"
+      },
+      {
+        "text": "venue",
+        "ko": "행사장"
+      },
+      {
+        "text": "holds",
+        "ko": "수용하다",
+        "base": "hold"
+      },
+      {
+        "text": "only",
+        "ko": "겨우, ~뿐"
+      },
+      {
+        "text": "80 people",
+        "ko": "80명"
+      },
+      {
+        "text": "early",
+        "ko": "조기의"
+      },
+      {
+        "text": "registration",
+        "ko": "등록"
+      },
+      {
+        "text": "strongly",
+        "ko": "강력히"
+      },
+      {
+        "text": "recommended",
+        "ko": "권장되다",
+        "base": "recommend"
+      }
+    ],
+    "In the event of a power outage, the backup generator will start automatically.": [
+      {
+        "text": "In the event of",
+        "ko": "(만일) ~할 경우에"
+      },
+      {
+        "text": "power outage",
+        "ko": "정전"
+      },
+      {
+        "text": "backup generator",
+        "ko": "비상 발전기"
+      },
+      {
+        "text": "start",
+        "ko": "가동되다"
+      },
+      {
+        "text": "automatically",
+        "ko": "자동으로"
+      }
+    ],
+    "In the event of rain, the company picnic will be held in the cafeteria.": [
+      {
+        "text": "In the event of",
+        "ko": "(만일) ~할 경우에"
+      },
+      {
+        "text": "rain",
+        "ko": "비"
+      },
+      {
+        "text": "company",
+        "ko": "회사"
+      },
+      {
+        "text": "picnic",
+        "ko": "야유회"
+      },
+      {
+        "text": "held",
+        "ko": "열리다",
+        "base": "hold"
+      },
+      {
+        "text": "cafeteria",
+        "ko": "구내식당"
+      }
+    ],
+    "All new hires must complete the safety course, regardless of experience.": [
+      {
+        "text": "All",
+        "ko": "모든"
+      },
+      {
+        "text": "new hires",
+        "ko": "신입 사원",
+        "base": "new hire"
+      },
+      {
+        "text": "complete",
+        "ko": "이수하다"
+      },
+      {
+        "text": "safety",
+        "ko": "안전"
+      },
+      {
+        "text": "course",
+        "ko": "(교육) 과정"
+      },
+      {
+        "text": "regardless of",
+        "ko": "~에 상관없이"
+      },
+      {
+        "text": "experience",
+        "ko": "경력"
+      }
+    ],
+    "The outdoor market is open every Saturday regardless of the weather.": [
+      {
+        "text": "outdoor",
+        "ko": "야외의"
+      },
+      {
+        "text": "market",
+        "ko": "장터, 시장"
+      },
+      {
+        "text": "open",
+        "ko": "문을 연, 영업 중인"
+      },
+      {
+        "text": "every Saturday",
+        "ko": "매주 토요일"
+      },
+      {
+        "text": "regardless of",
+        "ko": "~에 상관없이"
+      },
+      {
+        "text": "weather",
+        "ko": "날씨"
+      }
+    ],
+    "Owing to a scheduling conflict, Ms. Brooks will be unable to attend Friday's workshop.": [
+      {
+        "text": "Owing to",
+        "ko": "~ 때문에, ~로 인해"
+      },
+      {
+        "text": "scheduling conflict",
+        "ko": "일정 충돌"
+      },
+      {
+        "text": "be unable to",
+        "ko": "~할 수 없다"
+      },
+      {
+        "text": "attend",
+        "ko": "참석하다"
+      },
+      {
+        "text": "Friday's",
+        "ko": "금요일의",
+        "base": "Friday"
+      },
+      {
+        "text": "workshop",
+        "ko": "워크숍"
+      }
+    ],
+    "Owing to high demand, delivery of the new model may take up to three weeks.": [
+      {
+        "text": "Owing to",
+        "ko": "~ 때문에, ~로 인해"
+      },
+      {
+        "text": "high",
+        "ko": "많은, 높은"
+      },
+      {
+        "text": "demand",
+        "ko": "수요"
+      },
+      {
+        "text": "delivery",
+        "ko": "배송"
+      },
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "model",
+        "ko": "모델"
+      },
+      {
+        "text": "take",
+        "ko": "(시간이) 걸리다"
+      },
+      {
+        "text": "up to",
+        "ko": "최대 ~까지"
+      },
+      {
+        "text": "three weeks",
+        "ko": "3주"
+      }
+    ],
+    "As previously mentioned, the office will be closed on Monday for the national holiday.": [
+      {
+        "text": "As previously mentioned",
+        "ko": "앞서 말씀드린 대로"
+      },
+      {
+        "text": "office",
+        "ko": "사무실"
+      },
+      {
+        "text": "closed",
+        "ko": "문을 닫다, 휴무하다",
+        "base": "close"
+      },
+      {
+        "text": "Monday",
+        "ko": "월요일"
+      },
+      {
+        "text": "national holiday",
+        "ko": "국경일"
+      }
+    ],
+    "Mr. Chen cannot attend the workshop because of a previously scheduled meeting.": [
+      {
+        "text": "cannot",
+        "ko": "~할 수 없다"
+      },
+      {
+        "text": "attend",
+        "ko": "참석하다"
+      },
+      {
+        "text": "workshop",
+        "ko": "워크숍"
+      },
+      {
+        "text": "because of",
+        "ko": "~ 때문에"
+      },
+      {
+        "text": "previously",
+        "ko": "이전에"
+      },
+      {
+        "text": "scheduled",
+        "ko": "(일정이) 잡힌"
+      },
+      {
+        "text": "meeting",
+        "ko": "회의"
+      }
+    ],
+    "The proposal was reviewed by the finance team and was subsequently approved by the board.": [
+      {
+        "text": "proposal",
+        "ko": "제안서"
+      },
+      {
+        "text": "reviewed",
+        "ko": "검토되다",
+        "base": "review"
+      },
+      {
+        "text": "finance team",
+        "ko": "재무팀"
+      },
+      {
+        "text": "subsequently",
+        "ko": "그 후에"
+      },
+      {
+        "text": "approved",
+        "ko": "승인되다",
+        "base": "approve"
+      },
+      {
+        "text": "board",
+        "ko": "이사회"
+      }
+    ],
+    "Mr. Hughes joined the company as a sales associate and was subsequently promoted to manager.": [
+      {
+        "text": "joined",
+        "ko": "입사하다",
+        "base": "join"
+      },
+      {
+        "text": "company",
+        "ko": "회사"
+      },
+      {
+        "text": "sales associate",
+        "ko": "영업 사원"
+      },
+      {
+        "text": "subsequently",
+        "ko": "그 후에"
+      },
+      {
+        "text": "promoted to",
+        "ko": "~으로 승진하다",
+        "base": "be promoted to"
+      },
+      {
+        "text": "manager",
+        "ko": "관리자"
+      }
+    ],
+    "The cost of the project increased considerably when the client changed the design.": [
+      {
+        "text": "cost",
+        "ko": "비용"
+      },
+      {
+        "text": "project",
+        "ko": "프로젝트"
+      },
+      {
+        "text": "increased",
+        "ko": "늘다, 증가하다",
+        "base": "increase"
+      },
+      {
+        "text": "considerably",
+        "ko": "상당히"
+      },
+      {
+        "text": "client",
+        "ko": "고객, 의뢰인"
+      },
+      {
+        "text": "changed",
+        "ko": "변경하다",
+        "base": "change"
+      },
+      {
+        "text": "design",
+        "ko": "설계"
+      }
+    ],
+    "The second supplier quoted a considerably lower price for the same equipment.": [
+      {
+        "text": "second",
+        "ko": "두 번째의"
+      },
+      {
+        "text": "supplier",
+        "ko": "공급업체"
+      },
+      {
+        "text": "quoted",
+        "ko": "(가격을) 제시하다",
+        "base": "quote"
+      },
+      {
+        "text": "considerably",
+        "ko": "상당히"
+      },
+      {
+        "text": "lower",
+        "ko": "더 낮은",
+        "base": "low"
+      },
+      {
+        "text": "price",
+        "ko": "가격"
+      },
+      {
+        "text": "same",
+        "ko": "같은"
+      },
+      {
+        "text": "equipment",
+        "ko": "장비"
+      }
+    ],
+    "The results of the survey will be announced shortly after the meeting.": [
+      {
+        "text": "results",
+        "ko": "결과",
+        "base": "result"
+      },
+      {
+        "text": "survey",
+        "ko": "설문 조사"
+      },
+      {
+        "text": "announced",
+        "ko": "발표되다",
+        "base": "announce"
+      },
+      {
+        "text": "shortly after",
+        "ko": "~ 직후에"
+      },
+      {
+        "text": "meeting",
+        "ko": "회의"
+      }
+    ],
+    "A technician will arrive shortly to repair the copier.": [
+      {
+        "text": "technician",
+        "ko": "기술자"
+      },
+      {
+        "text": "arrive",
+        "ko": "도착하다"
+      },
+      {
+        "text": "shortly",
+        "ko": "곧"
+      },
+      {
+        "text": "repair",
+        "ko": "수리하다"
+      },
+      {
+        "text": "copier",
+        "ko": "복사기"
+      }
+    ],
+    "Replacement parts for this model are readily available at most hardware stores.": [
+      {
+        "text": "Replacement parts",
+        "ko": "교체 부품",
+        "base": "replacement part"
+      },
+      {
+        "text": "model",
+        "ko": "모델"
+      },
+      {
+        "text": "readily",
+        "ko": "손쉽게"
+      },
+      {
+        "text": "available",
+        "ko": "구할 수 있는"
+      },
+      {
+        "text": "most",
+        "ko": "대부분의"
+      },
+      {
+        "text": "hardware stores",
+        "ko": "철물점",
+        "base": "hardware store"
+      }
+    ],
+    "The supplier readily agreed to extend the payment deadline.": [
+      {
+        "text": "supplier",
+        "ko": "공급업체"
+      },
+      {
+        "text": "readily",
+        "ko": "선뜻"
+      },
+      {
+        "text": "agreed to",
+        "ko": "~하는 데 동의하다",
+        "base": "agree to"
+      },
+      {
+        "text": "extend",
+        "ko": "연장하다"
+      },
+      {
+        "text": "payment",
+        "ko": "결제"
+      },
+      {
+        "text": "deadline",
+        "ko": "기한"
+      }
+    ],
+    "The renovation of the west wing will cost ___ $2 million and take eight months to complete.": [
+      {
+        "text": "renovation",
+        "ko": "보수 공사"
+      },
+      {
+        "text": "west wing",
+        "ko": "서관"
+      },
+      {
+        "text": "cost",
+        "ko": "(비용이) 들다"
+      },
+      {
+        "text": "2 million",
+        "ko": "200만"
+      },
+      {
+        "text": "take",
+        "ko": "(시간이) 걸리다"
+      },
+      {
+        "text": "eight months",
+        "ko": "8개월"
+      },
+      {
+        "text": "complete",
+        "ko": "완공하다"
+      }
+    ],
+    "Customer reviews ___ praise the hotel's friendly staff and spotless rooms.": [
+      {
+        "text": "Customer",
+        "ko": "고객"
+      },
+      {
+        "text": "reviews",
+        "ko": "후기",
+        "base": "review"
+      },
+      {
+        "text": "praise",
+        "ko": "칭찬하다"
+      },
+      {
+        "text": "hotel's",
+        "ko": "호텔의",
+        "base": "hotel"
+      },
+      {
+        "text": "friendly",
+        "ko": "친절한"
+      },
+      {
+        "text": "staff",
+        "ko": "직원"
+      },
+      {
+        "text": "spotless",
+        "ko": "티끌 하나 없는"
+      },
+      {
+        "text": "rooms",
+        "ko": "객실",
+        "base": "room"
+      }
+    ],
+    "The new model is ___ lighter than its predecessor, weighing just 1.2 kilograms.": [
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "model",
+        "ko": "모델"
+      },
+      {
+        "text": "lighter",
+        "ko": "더 가벼운",
+        "base": "light"
+      },
+      {
+        "text": "predecessor",
+        "ko": "이전 모델, 전작"
+      },
+      {
+        "text": "weighing",
+        "ko": "무게가 ~이다",
+        "base": "weigh"
+      },
+      {
+        "text": "just",
+        "ko": "겨우, ~밖에"
+      },
+      {
+        "text": "kilograms",
+        "ko": "킬로그램",
+        "base": "kilogram"
+      }
+    ],
+    "___ the new accounting software has been installed, all invoices can be processed online.": [
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "accounting software",
+        "ko": "회계 소프트웨어"
+      },
+      {
+        "text": "installed",
+        "ko": "설치되다",
+        "base": "install"
+      },
+      {
+        "text": "all",
+        "ko": "모든"
+      },
+      {
+        "text": "invoices",
+        "ko": "청구서",
+        "base": "invoice"
+      },
+      {
+        "text": "processed",
+        "ko": "처리되다",
+        "base": "process"
+      },
+      {
+        "text": "online",
+        "ko": "온라인으로"
+      }
+    ],
+    "___ heavy snow, all flights departing from Denver were delayed this morning.": [
+      {
+        "text": "heavy snow",
+        "ko": "폭설"
+      },
+      {
+        "text": "all",
+        "ko": "모든"
+      },
+      {
+        "text": "flights",
+        "ko": "항공편",
+        "base": "flight"
+      },
+      {
+        "text": "departing",
+        "ko": "출발하다",
+        "base": "depart"
+      },
+      {
+        "text": "delayed",
+        "ko": "지연되다",
+        "base": "delay"
+      },
+      {
+        "text": "this morning",
+        "ko": "오늘 아침"
+      }
+    ],
+    "In an effort to ___ customer satisfaction, the airline has expanded its in-flight menu.": [
+      {
+        "text": "In an effort to",
+        "ko": "~하기 위해"
+      },
+      {
+        "text": "customer satisfaction",
+        "ko": "고객 만족도"
+      },
+      {
+        "text": "airline",
+        "ko": "항공사"
+      },
+      {
+        "text": "expanded",
+        "ko": "늘리다, 확대하다",
+        "base": "expand"
+      },
+      {
+        "text": "in-flight",
+        "ko": "기내의"
+      },
+      {
+        "text": "menu",
+        "ko": "메뉴"
+      }
+    ],
+    "The new printers arrived two days later than scheduled. ___, the technicians managed to install all of them before the office reopened on Monday.": [
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "printers",
+        "ko": "프린터",
+        "base": "printer"
+      },
+      {
+        "text": "arrived",
+        "ko": "도착하다",
+        "base": "arrive"
+      },
+      {
+        "text": "two days",
+        "ko": "이틀"
+      },
+      {
+        "text": "later",
+        "ko": "더 늦게",
+        "base": "late"
+      },
+      {
+        "text": "than scheduled",
+        "ko": "예정보다"
+      },
+      {
+        "text": "technicians",
+        "ko": "기술자",
+        "base": "technician"
+      },
+      {
+        "text": "managed to",
+        "ko": "용케 ~해내다",
+        "base": "manage to"
+      },
+      {
+        "text": "install",
+        "ko": "설치하다"
+      },
+      {
+        "text": "all",
+        "ko": "모두"
+      },
+      {
+        "text": "before",
+        "ko": "~하기 전에"
+      },
+      {
+        "text": "office",
+        "ko": "사무실"
+      },
+      {
+        "text": "reopened",
+        "ko": "다시 문을 열다",
+        "base": "reopen"
+      },
+      {
+        "text": "Monday",
+        "ko": "월요일"
+      }
+    ],
+    "The product sold poorly when it was first launched in 2019 but ___ became one of the company's best-selling items.": [
+      {
+        "text": "product",
+        "ko": "제품"
+      },
+      {
+        "text": "sold",
+        "ko": "팔리다",
+        "base": "sell"
+      },
+      {
+        "text": "poorly",
+        "ko": "저조하게"
+      },
+      {
+        "text": "first",
+        "ko": "처음"
+      },
+      {
+        "text": "launched",
+        "ko": "출시되다",
+        "base": "launch"
+      },
+      {
+        "text": "became",
+        "ko": "~이 되다",
+        "base": "become"
+      },
+      {
+        "text": "one of",
+        "ko": "~ 중 하나"
+      },
+      {
+        "text": "company's",
+        "ko": "회사의",
+        "base": "company"
+      },
+      {
+        "text": "best-selling",
+        "ko": "가장 잘 팔리는"
+      },
+      {
+        "text": "items",
+        "ko": "상품",
+        "base": "item"
+      }
+    ]
+  }
 }

@@ -832,6 +832,12 @@
             "Okay, the 15th. Bye!"
           ],
           "answer": 0,
+          "choicesKo": [
+            "죄송해요, 마이크, 잠깐 소리가 끊겼어요. 마지막 부분 다시 말씀해 주시겠어요?",
+            "네? 당신 영어를 못 알아듣겠어요. (상대를 탓하는 무례한 말)",
+            "제 목소리가 듣고 있나요? (틀린 직역)",
+            "네, 15일이요. 안녕히 계세요! (못 들은 내용을 확인하지 않음)"
+          ],
           "itemIds": [
             "en-b02-e08"
           ],
@@ -852,6 +858,11 @@
         "Do you possible tomorrow?"
       ],
       "answer": 0,
+      "choicesKo": [
+        "내일 괜찮으세요?",
+        "내일 가능하세요? (형용사를 동사처럼 써서 틀린 문장)",
+        "내일 가능하세요? (사람을 주어로 써서 틀린 문장)"
+      ],
       "itemIds": [
         "en-b02-e01"
       ],
@@ -894,6 +905,12 @@
         "Next week? Maybe. I'm not sure."
       ],
       "answer": 0,
+      "choicesKo": [
+        "시간은 맞춰 드릴 수 있으니, 그쪽 팀에 가장 편한 시간을 알려 주세요.",
+        "저는 언제든 가능해요. (사람을 주어로 써서 틀린 표현)",
+        "아무 때나 괜찮아요. 당신이 정하세요. (명령처럼 들림)",
+        "다음 주요? 아마도요. 잘 모르겠어요. (너무 모호함)"
+      ],
       "itemIds": [
         "en-b02-e02",
         "en-b02-w01"
@@ -911,6 +928,11 @@
         "tentatively"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(형) 잠정적인, 임시로 정한",
+        "(형) 일시적인, 임시의",
+        "(부) 잠정적으로"
+      ],
       "itemIds": [
         "en-b02-w02"
       ],
@@ -928,6 +950,12 @@
         "Are you possible on Thursday?"
       ],
       "answer": 0,
+      "choicesKo": [
+        "전혀요, 괜찮아요. 대신 목요일 괜찮으세요?",
+        "네, 꺼려져요(안 돼요). 대신 목요일 괜찮으세요? (앞뒤가 모순됨)",
+        "왜요? 저는 내일이 더 좋은데요. (비협조적으로 들림)",
+        "목요일에 가능하세요? (사람을 주어로 써서 틀린 표현)"
+      ],
       "itemIds": [
         "en-b02-e03"
       ],
@@ -944,6 +972,11 @@
         "Let's touch base at Monday next week."
       ],
       "answer": 0,
+      "choicesKo": [
+        "다음 주 월요일에 다시 이야기 나눠요.",
+        "다음 주 월요일에 다시 이야기 나눠요. (어순이 어색함)",
+        "다음 주 월요일에 다시 이야기 나눠요. (요일 앞 전치사가 틀림)"
+      ],
       "itemIds": [
         "en-b02-e05"
       ],
@@ -980,6 +1013,11 @@
         "Can you listen to me?"
       ],
       "answer": 0,
+      "choicesKo": [
+        "제 말 잘 들리세요?",
+        "제 목소리를 잘 듣고 계세요? (어색한 직역)",
+        "제 말 좀 들어 주실래요? (전혀 다른 뜻)"
+      ],
       "itemIds": [
         "en-b02-e07"
       ],
@@ -997,6 +1035,12 @@
         "Tom, please speak louder."
       ],
       "answer": 0,
+      "choicesKo": [
+        "혼자만 그런 거 아니에요. 톰, 음소거 되어 있는 것 같아요.",
+        "톰, 당신은 말을 못 하는군요. (실례되는 말)",
+        "톰의 목소리가 듣고 있지 않아요. (틀린 직역)",
+        "톰, 좀 더 크게 말해 주세요. (음소거라 소용없음)"
+      ],
       "itemIds": [
         "en-b02-e06"
       ],
@@ -1013,6 +1057,11 @@
         "broke"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(동·과거형) + out: (소리가) 끊겼다",
+        "(동·과거형) + out: 빠뜨렸다, 소외시켰다",
+        "(동·과거형) + out: (전쟁·화재가) 일어났다"
+      ],
       "itemIds": [
         "en-b02-e08"
       ],
@@ -1029,6 +1078,12 @@
         "Please wait a couple minutes more for others joining."
       ],
       "answer": 0,
+      "choicesKo": [
+        "다른 분들 들어오실 때까지 2~3분만 더 기다리죠.",
+        "다들 늦었네요. 기다리겠습니다. (탓하는 말처럼 들림)",
+        "왜 아직 아무도 안 왔죠? (짜증 섞인 말처럼 들림)",
+        "다른 분들 들어오는 걸 위해 2~3분 더 기다려 주세요. (어순·형태가 어색함)"
+      ],
       "itemIds": [
         "en-b02-e11"
       ],
@@ -1046,6 +1101,12 @@
         "Why did you interrupt me?"
       ],
       "answer": 0,
+      "choicesKo": [
+        "아, 먼저 말씀하세요.",
+        "잠깐만요, 지금 제가 말하고 있잖아요. (무례하게 들림)",
+        "네. 말하세요. (명령처럼 퉁명스러움)",
+        "왜 제 말을 끊으셨어요? (무례하게 들림)"
+      ],
       "itemIds": [
         "en-b02-e09"
       ],
@@ -1113,6 +1174,1383 @@
       "후보 시간은 'Does Tuesday at 9 a.m. KST (Monday 4 p.m. PST) work for you?'처럼 양쪽 시간을 함께 적어요.",
       "'I'm flexible on timing'으로 선택권을 넘기고, 'I'll send over a calendar invite'로 다음 단계를 알려요.",
       "일정 변경 메시지는 'Would you mind if we rescheduled?'에 짧은 이유와 대안 시간 두 개를 붙여요."
+    ]
+  },
+  "glosses": {
+    "Does Tuesday at 3 work for you? If not, I'm free Wednesday morning.": [
+      {
+        "text": "Does … work for you",
+        "ko": "~ 괜찮으세요?",
+        "base": "does ~ work for you"
+      },
+      {
+        "text": "Tuesday",
+        "ko": "화요일"
+      },
+      {
+        "text": "If not",
+        "ko": "안 되면"
+      },
+      {
+        "text": "free",
+        "ko": "(시간이) 비는, 한가한"
+      },
+      {
+        "text": "Wednesday",
+        "ko": "수요일"
+      },
+      {
+        "text": "morning",
+        "ko": "오전"
+      }
+    ],
+    "I'd like to go over the test results together. Does Tuesday at 3 work for you?": [
+      {
+        "text": "I'd like to",
+        "ko": "~하고 싶다",
+        "base": "would like to"
+      },
+      {
+        "text": "go over",
+        "ko": "검토하다, 살펴보다"
+      },
+      {
+        "text": "test",
+        "ko": "테스트"
+      },
+      {
+        "text": "results",
+        "ko": "결과",
+        "base": "result"
+      },
+      {
+        "text": "together",
+        "ko": "같이, 함께"
+      },
+      {
+        "text": "Does … work for you",
+        "ko": "~ 괜찮으세요?",
+        "base": "does ~ work for you"
+      },
+      {
+        "text": "Tuesday",
+        "ko": "화요일"
+      }
+    ],
+    "I'm flexible on timing, so just let me know what works best.": [
+      {
+        "text": "I'm flexible on timing",
+        "ko": "시간은 맞춰 드릴 수 있어요"
+      },
+      {
+        "text": "just",
+        "ko": "그냥"
+      },
+      {
+        "text": "let me know",
+        "ko": "~을 알려 주세요"
+      },
+      {
+        "text": "works best",
+        "ko": "가장 편하다(좋다)",
+        "base": "work best"
+      }
+    ],
+    "We'd love to meet sometime next week, and I'm flexible on timing.": [
+      {
+        "text": "We'd love to",
+        "ko": "꼭 ~하고 싶다",
+        "base": "would love to"
+      },
+      {
+        "text": "meet",
+        "ko": "만나다, 회의하다"
+      },
+      {
+        "text": "sometime next week",
+        "ko": "다음 주 중에"
+      },
+      {
+        "text": "I'm flexible on timing",
+        "ko": "시간은 맞춰 드릴 수 있어요"
+      }
+    ],
+    "I'm dealing with an urgent customer issue. Would you mind if we rescheduled?": [
+      {
+        "text": "dealing with",
+        "ko": "~을 처리하다",
+        "base": "deal with"
+      },
+      {
+        "text": "urgent",
+        "ko": "급한"
+      },
+      {
+        "text": "customer",
+        "ko": "고객"
+      },
+      {
+        "text": "issue",
+        "ko": "문제, 이슈"
+      },
+      {
+        "text": "Would you mind if",
+        "ko": "~해도 괜찮을까요?",
+        "base": "would you mind if ~"
+      },
+      {
+        "text": "rescheduled",
+        "ko": "일정을 다시 잡다",
+        "base": "reschedule"
+      }
+    ],
+    "Would you mind if we rescheduled? I could do Thursday or Friday instead.": [
+      {
+        "text": "Would you mind if",
+        "ko": "~해도 괜찮을까요?",
+        "base": "would you mind if ~"
+      },
+      {
+        "text": "rescheduled",
+        "ko": "일정을 다시 잡다",
+        "base": "reschedule"
+      },
+      {
+        "text": "could do",
+        "ko": "(그때면) 가능하다",
+        "base": "can do"
+      },
+      {
+        "text": "Thursday",
+        "ko": "목요일"
+      },
+      {
+        "text": "Friday",
+        "ko": "금요일"
+      },
+      {
+        "text": "instead",
+        "ko": "대신"
+      }
+    ],
+    "Great, I'll send over a calendar invite with the Zoom link.": [
+      {
+        "text": "Great",
+        "ko": "좋아요"
+      },
+      {
+        "text": "send over",
+        "ko": "보내 드리다"
+      },
+      {
+        "text": "calendar invite",
+        "ko": "캘린더 (일정) 초대"
+      },
+      {
+        "text": "link",
+        "ko": "링크"
+      }
+    ],
+    "Thursday at 9 it is. I'll send over a calendar invite.": [
+      {
+        "text": "Thursday",
+        "ko": "목요일"
+      },
+      {
+        "text": "it is",
+        "ko": "(그걸로) 하죠, 정해요",
+        "base": "~ it is"
+      },
+      {
+        "text": "send over",
+        "ko": "보내 드리다"
+      },
+      {
+        "text": "calendar invite",
+        "ko": "캘린더 (일정) 초대"
+      }
+    ],
+    "Let's touch base next week once you've had a chance to review the specs.": [
+      {
+        "text": "touch base",
+        "ko": "다시 연락해 이야기 나누다"
+      },
+      {
+        "text": "next week",
+        "ko": "다음 주"
+      },
+      {
+        "text": "once",
+        "ko": "~하면, ~한 뒤에"
+      },
+      {
+        "text": "had a chance to",
+        "ko": "~해 볼 기회가 있다",
+        "base": "have a chance to"
+      },
+      {
+        "text": "review",
+        "ko": "검토하다"
+      },
+      {
+        "text": "specs",
+        "ko": "사양(서)",
+        "base": "spec"
+      }
+    ],
+    "We don't have a decision yet, so let's touch base next week.": [
+      {
+        "text": "have",
+        "ko": "(~이) 있다"
+      },
+      {
+        "text": "decision",
+        "ko": "결정"
+      },
+      {
+        "text": "yet",
+        "ko": "아직"
+      },
+      {
+        "text": "touch base",
+        "ko": "다시 연락해 이야기 나누다"
+      },
+      {
+        "text": "next week",
+        "ko": "다음 주"
+      }
+    ],
+    "Sorry, Mike, I think you're on mute.": [
+      {
+        "text": "Sorry",
+        "ko": "죄송해요"
+      },
+      {
+        "text": "I think",
+        "ko": "~인 것 같아요(부드럽게)"
+      },
+      {
+        "text": "you're on mute",
+        "ko": "음소거 되어 있어요"
+      }
+    ],
+    "You're on mute. We can't hear you.": [
+      {
+        "text": "You're on mute",
+        "ko": "음소거 되어 있어요"
+      },
+      {
+        "text": "hear",
+        "ko": "(소리가) 들리다, 듣다"
+      }
+    ],
+    "Okay, I'm sharing now. Can everyone see my screen?": [
+      {
+        "text": "Okay",
+        "ko": "자(말을 시작할 때)"
+      },
+      {
+        "text": "sharing",
+        "ko": "(화면을) 공유하다",
+        "base": "share"
+      },
+      {
+        "text": "now",
+        "ko": "지금"
+      },
+      {
+        "text": "Can everyone see my screen",
+        "ko": "제 화면 다들 보이시나요?"
+      }
+    ],
+    "Can everyone see my screen? You should see the test schedule.": [
+      {
+        "text": "Can everyone see my screen",
+        "ko": "제 화면 다들 보이시나요?"
+      },
+      {
+        "text": "see",
+        "ko": "보이다, 보다"
+      },
+      {
+        "text": "test",
+        "ko": "테스트"
+      },
+      {
+        "text": "schedule",
+        "ko": "일정(표)"
+      }
+    ],
+    "Sorry, you cut out for a second. Could you repeat the last part?": [
+      {
+        "text": "Sorry",
+        "ko": "죄송해요"
+      },
+      {
+        "text": "cut out",
+        "ko": "(소리가) 끊기다"
+      },
+      {
+        "text": "for a second",
+        "ko": "잠깐"
+      },
+      {
+        "text": "repeat",
+        "ko": "다시 말하다"
+      },
+      {
+        "text": "last part",
+        "ko": "마지막 부분"
+      }
+    ],
+    "You cut out for a second there. Did you say Thursday or Friday?": [
+      {
+        "text": "cut out",
+        "ko": "(소리가) 끊기다"
+      },
+      {
+        "text": "for a second",
+        "ko": "잠깐"
+      },
+      {
+        "text": "say",
+        "ko": "말하다"
+      },
+      {
+        "text": "Thursday",
+        "ko": "목요일"
+      },
+      {
+        "text": "Friday",
+        "ko": "금요일"
+      }
+    ],
+    "Oh, sorry, go ahead. Mine can wait.": [
+      {
+        "text": "sorry, go ahead",
+        "ko": "아, 먼저 말씀하세요"
+      },
+      {
+        "text": "can wait",
+        "ko": "나중으로 미뤄도 되다"
+      }
+    ],
+    "Sorry, go ahead. You were saying?": [
+      {
+        "text": "Sorry, go ahead",
+        "ko": "아, 먼저 말씀하세요"
+      },
+      {
+        "text": "You were saying",
+        "ko": "하시던 말씀 계속하세요"
+      }
+    ],
+    "Just so you know, I have a hard stop at 4.": [
+      {
+        "text": "Just so you know",
+        "ko": "미리 말씀드리면, 참고로"
+      },
+      {
+        "text": "have a hard stop at",
+        "ko": "~시에는 꼭 나가야 하다"
+      }
+    ],
+    "I have a hard stop at 4, so let's start with the budget.": [
+      {
+        "text": "have a hard stop at",
+        "ko": "~시에는 꼭 나가야 하다"
+      },
+      {
+        "text": "start with",
+        "ko": "~부터 시작하다"
+      },
+      {
+        "text": "budget",
+        "ko": "예산"
+      }
+    ],
+    "Let's give it a couple more minutes for others to join.": [
+      {
+        "text": "give it a couple more minutes",
+        "ko": "2~3분만 더 기다리다"
+      },
+      {
+        "text": "others",
+        "ko": "다른 사람들"
+      },
+      {
+        "text": "join",
+        "ko": "(회의에) 들어오다"
+      }
+    ],
+    "Looks like Sarah isn't on yet. Let's give it a couple more minutes.": [
+      {
+        "text": "Looks like",
+        "ko": "~인 것 같네요",
+        "base": "it looks like"
+      },
+      {
+        "text": "on",
+        "ko": "(회의에) 접속한"
+      },
+      {
+        "text": "yet",
+        "ko": "아직"
+      },
+      {
+        "text": "give it a couple more minutes",
+        "ko": "2~3분만 더 기다리다"
+      }
+    ],
+    "Sorry, I need to drop off a few minutes early today.": [
+      {
+        "text": "Sorry",
+        "ko": "죄송해요"
+      },
+      {
+        "text": "need to",
+        "ko": "~해야 하다"
+      },
+      {
+        "text": "drop off",
+        "ko": "(회의에서) 먼저 빠지다"
+      },
+      {
+        "text": "a few minutes",
+        "ko": "몇 분"
+      },
+      {
+        "text": "early",
+        "ko": "일찍"
+      },
+      {
+        "text": "today",
+        "ko": "오늘"
+      }
+    ],
+    "I need to drop off a few minutes early, so I'll catch up on the notes later.": [
+      {
+        "text": "need to",
+        "ko": "~해야 하다"
+      },
+      {
+        "text": "drop off",
+        "ko": "(회의에서) 먼저 빠지다"
+      },
+      {
+        "text": "a few minutes",
+        "ko": "몇 분"
+      },
+      {
+        "text": "early",
+        "ko": "일찍"
+      },
+      {
+        "text": "catch up on",
+        "ko": "(놓친 것을) 나중에 확인하다"
+      },
+      {
+        "text": "notes",
+        "ko": "회의록",
+        "base": "note"
+      },
+      {
+        "text": "later",
+        "ko": "나중에"
+      }
+    ],
+    "Could you share your availability for next week?": [
+      {
+        "text": "share",
+        "ko": "알려 주다, 공유하다"
+      },
+      {
+        "text": "availability",
+        "ko": "(일정상) 가능한 시간"
+      },
+      {
+        "text": "next week",
+        "ko": "다음 주"
+      }
+    ],
+    "I've checked everyone's availability, and Thursday looks best.": [
+      {
+        "text": "checked",
+        "ko": "확인하다",
+        "base": "check"
+      },
+      {
+        "text": "everyone's",
+        "ko": "모두의",
+        "base": "everyone"
+      },
+      {
+        "text": "availability",
+        "ko": "(일정상) 가능한 시간"
+      },
+      {
+        "text": "Thursday",
+        "ko": "목요일"
+      },
+      {
+        "text": "looks best",
+        "ko": "가장 좋아 보이다",
+        "base": "look best"
+      }
+    ],
+    "Let's pencil in Friday as a tentative date.": [
+      {
+        "text": "pencil in",
+        "ko": "(일단) 잠정적으로 잡아 두다"
+      },
+      {
+        "text": "Friday",
+        "ko": "금요일"
+      },
+      {
+        "text": "tentative",
+        "ko": "잠정적인, 임시로 정한"
+      },
+      {
+        "text": "date",
+        "ko": "날짜"
+      }
+    ],
+    "The schedule is still tentative, so please don't book flights yet.": [
+      {
+        "text": "schedule",
+        "ko": "일정"
+      },
+      {
+        "text": "still",
+        "ko": "아직"
+      },
+      {
+        "text": "tentative",
+        "ko": "잠정적인, 임시로 정한"
+      },
+      {
+        "text": "please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "book",
+        "ko": "예약하다"
+      },
+      {
+        "text": "flights",
+        "ko": "항공권",
+        "base": "flight"
+      },
+      {
+        "text": "yet",
+        "ko": "아직"
+      }
+    ],
+    "I have a scheduling conflict on Monday morning.": [
+      {
+        "text": "have",
+        "ko": "(~이) 있다"
+      },
+      {
+        "text": "scheduling conflict",
+        "ko": "일정 겹침"
+      },
+      {
+        "text": "Monday",
+        "ko": "월요일"
+      },
+      {
+        "text": "morning",
+        "ko": "오전"
+      }
+    ],
+    "Sorry, I just noticed a scheduling conflict. Could we move to 2 p.m.?": [
+      {
+        "text": "Sorry",
+        "ko": "죄송해요"
+      },
+      {
+        "text": "just",
+        "ko": "방금"
+      },
+      {
+        "text": "noticed",
+        "ko": "알아차리다",
+        "base": "notice"
+      },
+      {
+        "text": "scheduling conflict",
+        "ko": "일정 겹침"
+      },
+      {
+        "text": "move to",
+        "ko": "(일정을) ~로 옮기다"
+      },
+      {
+        "text": "p.m.",
+        "ko": "오후"
+      }
+    ],
+    "Given the time zone difference, mornings work best for us.": [
+      {
+        "text": "Given",
+        "ko": "~을 고려하면"
+      },
+      {
+        "text": "time zone difference",
+        "ko": "시차"
+      },
+      {
+        "text": "mornings",
+        "ko": "오전 (시간)",
+        "base": "morning"
+      },
+      {
+        "text": "work best",
+        "ko": "가장 편하다(좋다)"
+      }
+    ],
+    "The time zone difference makes it hard to find a good slot.": [
+      {
+        "text": "time zone difference",
+        "ko": "시차"
+      },
+      {
+        "text": "makes it hard to",
+        "ko": "~하기 어렵게 하다",
+        "base": "make it hard to"
+      },
+      {
+        "text": "find",
+        "ko": "찾다"
+      },
+      {
+        "text": "good",
+        "ko": "좋은"
+      },
+      {
+        "text": "slot",
+        "ko": "(일정상의) 시간대"
+      }
+    ],
+    "Let's set up a recurring meeting every other Thursday.": [
+      {
+        "text": "set up",
+        "ko": "(회의·통화를) 잡다"
+      },
+      {
+        "text": "recurring",
+        "ko": "정기적으로 반복되는"
+      },
+      {
+        "text": "meeting",
+        "ko": "회의"
+      },
+      {
+        "text": "every other",
+        "ko": "하나 걸러, 격~"
+      },
+      {
+        "text": "Thursday",
+        "ko": "목요일"
+      }
+    ],
+    "I'll cancel our recurring meetings while you're on vacation.": [
+      {
+        "text": "cancel",
+        "ko": "취소하다"
+      },
+      {
+        "text": "recurring",
+        "ko": "정기적으로 반복되는"
+      },
+      {
+        "text": "meetings",
+        "ko": "회의",
+        "base": "meeting"
+      },
+      {
+        "text": "on vacation",
+        "ko": "휴가 중인"
+      }
+    ],
+    "Could you add one more attendee to the invite?": [
+      {
+        "text": "add … to",
+        "ko": "~을 …에 추가하다",
+        "base": "add ~ to ~"
+      },
+      {
+        "text": "one more",
+        "ko": "한 명 더"
+      },
+      {
+        "text": "attendee",
+        "ko": "참석자"
+      },
+      {
+        "text": "invite",
+        "ko": "(일정) 초대"
+      }
+    ],
+    "Each attendee will get the slides after the meeting.": [
+      {
+        "text": "attendee",
+        "ko": "참석자"
+      },
+      {
+        "text": "get",
+        "ko": "받다"
+      },
+      {
+        "text": "slides",
+        "ko": "(발표) 슬라이드",
+        "base": "slide"
+      },
+      {
+        "text": "after",
+        "ko": "~ 후에"
+      },
+      {
+        "text": "meeting",
+        "ko": "회의"
+      }
+    ],
+    "Most of our updates are asynchronous, so we only meet once a week.": [
+      {
+        "text": "Most of",
+        "ko": "대부분의"
+      },
+      {
+        "text": "updates",
+        "ko": "업데이트, 진행 공유",
+        "base": "update"
+      },
+      {
+        "text": "asynchronous",
+        "ko": "비동기의(실시간이 아닌)"
+      },
+      {
+        "text": "only",
+        "ko": "~만, 오직"
+      },
+      {
+        "text": "meet",
+        "ko": "만나다, 회의하다"
+      },
+      {
+        "text": "once a week",
+        "ko": "일주일에 한 번"
+      }
+    ],
+    "Let's keep the design review asynchronous and leave comments in the doc.": [
+      {
+        "text": "keep",
+        "ko": "(~한 상태로) 유지하다"
+      },
+      {
+        "text": "design review",
+        "ko": "설계 검토(리뷰)"
+      },
+      {
+        "text": "asynchronous",
+        "ko": "비동기의(실시간이 아닌)"
+      },
+      {
+        "text": "leave",
+        "ko": "남기다"
+      },
+      {
+        "text": "comments",
+        "ko": "코멘트, 의견",
+        "base": "comment"
+      },
+      {
+        "text": "doc",
+        "ko": "문서"
+      }
+    ],
+    "I'll dial in from the airport if my flight is delayed.": [
+      {
+        "text": "dial in",
+        "ko": "(회의에) 접속하다"
+      },
+      {
+        "text": "airport",
+        "ko": "공항"
+      },
+      {
+        "text": "flight",
+        "ko": "항공편, 비행기"
+      },
+      {
+        "text": "delayed",
+        "ko": "지연된",
+        "base": "delay"
+      }
+    ],
+    "Can you dial in, or should we move the meeting?": [
+      {
+        "text": "dial in",
+        "ko": "(회의에) 접속하다"
+      },
+      {
+        "text": "move",
+        "ko": "(일정을) 옮기다"
+      },
+      {
+        "text": "meeting",
+        "ko": "회의"
+      }
+    ],
+    "Let's meet on Tuesday at 3 p.m.": [
+      {
+        "text": "meet",
+        "ko": "만나다, 회의하다"
+      },
+      {
+        "text": "Tuesday",
+        "ko": "화요일"
+      },
+      {
+        "text": "p.m.",
+        "ko": "오후"
+      }
+    ],
+    "Are you available this Friday at noon?": [
+      {
+        "text": "available",
+        "ko": "(시간이) 되는"
+      },
+      {
+        "text": "Friday",
+        "ko": "금요일"
+      },
+      {
+        "text": "noon",
+        "ko": "정오"
+      }
+    ],
+    "Does Monday morning next week work for you?": [
+      {
+        "text": "Does … work for you",
+        "ko": "~ 괜찮으세요?",
+        "base": "does ~ work for you"
+      },
+      {
+        "text": "Monday",
+        "ko": "월요일"
+      },
+      {
+        "text": "morning",
+        "ko": "오전"
+      },
+      {
+        "text": "next week",
+        "ko": "다음 주"
+      }
+    ],
+    "Not at all. Does Thursday morning work for you instead?": [
+      {
+        "text": "Not at all",
+        "ko": "전혀요(괜찮아요)"
+      },
+      {
+        "text": "Does … work for you",
+        "ko": "~ 괜찮으세요?",
+        "base": "does ~ work for you"
+      },
+      {
+        "text": "Thursday",
+        "ko": "목요일"
+      },
+      {
+        "text": "morning",
+        "ko": "오전"
+      },
+      {
+        "text": "instead",
+        "ko": "대신"
+      }
+    ],
+    "Actually, I'd prefer to keep it if possible. We need the numbers by Friday.": [
+      {
+        "text": "Actually",
+        "ko": "사실은"
+      },
+      {
+        "text": "I'd prefer to",
+        "ko": "~하는 게 더 좋다",
+        "base": "would prefer to"
+      },
+      {
+        "text": "keep it",
+        "ko": "(일정을) 그대로 두다"
+      },
+      {
+        "text": "if possible",
+        "ko": "가능하면"
+      },
+      {
+        "text": "need",
+        "ko": "필요하다"
+      },
+      {
+        "text": "numbers",
+        "ko": "수치",
+        "base": "number"
+      },
+      {
+        "text": "Friday",
+        "ko": "금요일"
+      }
+    ],
+    "Hi, Mike! Good to see you. Let's give it a couple more minutes for others to join.": [
+      {
+        "text": "Hi",
+        "ko": "안녕하세요"
+      },
+      {
+        "text": "Good to see you",
+        "ko": "반가워요"
+      },
+      {
+        "text": "give it a couple more minutes",
+        "ko": "2~3분만 더 기다리다"
+      },
+      {
+        "text": "others",
+        "ko": "다른 사람들"
+      },
+      {
+        "text": "join",
+        "ko": "(회의에) 들어오다"
+      }
+    ],
+    "Sure. Just so you know, I have a hard stop at 5 my time.": [
+      {
+        "text": "Sure",
+        "ko": "네, 물론이죠"
+      },
+      {
+        "text": "Just so you know",
+        "ko": "미리 말씀드리면, 참고로"
+      },
+      {
+        "text": "have a hard stop at",
+        "ko": "~시에는 꼭 나가야 하다"
+      },
+      {
+        "text": "my time",
+        "ko": "제 쪽 시간(기준)으로"
+      }
+    ],
+    "Got it. Oh, hi, Lena! I think you're on mute.": [
+      {
+        "text": "Got it",
+        "ko": "알겠습니다"
+      },
+      {
+        "text": "hi",
+        "ko": "안녕하세요"
+      },
+      {
+        "text": "I think",
+        "ko": "~인 것 같아요(부드럽게)"
+      },
+      {
+        "text": "you're on mute",
+        "ko": "음소거 되어 있어요"
+      }
+    ],
+    "Oops, sorry! Can you hear me now?": [
+      {
+        "text": "Oops",
+        "ko": "앗"
+      },
+      {
+        "text": "sorry",
+        "ko": "죄송해요"
+      },
+      {
+        "text": "hear",
+        "ko": "(소리가) 들리다, 듣다"
+      },
+      {
+        "text": "now",
+        "ko": "이제"
+      }
+    ],
+    "Loud and clear. Okay, let me share the test plan. Can everyone see my screen?": [
+      {
+        "text": "Loud and clear",
+        "ko": "아주 잘 들려요"
+      },
+      {
+        "text": "Okay",
+        "ko": "자(말을 시작할 때)"
+      },
+      {
+        "text": "let me",
+        "ko": "제가 ~할게요"
+      },
+      {
+        "text": "share",
+        "ko": "공유하다"
+      },
+      {
+        "text": "test",
+        "ko": "테스트"
+      },
+      {
+        "text": "plan",
+        "ko": "계획"
+      },
+      {
+        "text": "Can everyone see my screen",
+        "ko": "제 화면 다들 보이시나요?"
+      }
+    ],
+    "Yep, we can see the test plan. Quick question about—": [
+      {
+        "text": "Yep",
+        "ko": "네"
+      },
+      {
+        "text": "see",
+        "ko": "보이다, 보다"
+      },
+      {
+        "text": "test",
+        "ko": "테스트"
+      },
+      {
+        "text": "plan",
+        "ko": "계획"
+      },
+      {
+        "text": "Quick question about",
+        "ko": "~에 대해 잠깐 질문이 있는데요"
+      }
+    ],
+    "So the first item is— Oh, sorry, go ahead.": [
+      {
+        "text": "So",
+        "ko": "그럼"
+      },
+      {
+        "text": "first",
+        "ko": "첫 번째"
+      },
+      {
+        "text": "item",
+        "ko": "안건, 항목"
+      },
+      {
+        "text": "sorry, go ahead",
+        "ko": "아, 먼저 말씀하세요"
+      }
+    ],
+    "Thanks! When does the second board ship?": [
+      {
+        "text": "Thanks",
+        "ko": "감사해요"
+      },
+      {
+        "text": "second",
+        "ko": "두 번째"
+      },
+      {
+        "text": "board",
+        "ko": "(회로) 기판, 보드"
+      },
+      {
+        "text": "ship",
+        "ko": "출고되다"
+      }
+    ],
+    "We're aiming for the 15th, but it depends on—": [
+      {
+        "text": "aiming for",
+        "ko": "~을 목표로 하다",
+        "base": "aim for"
+      },
+      {
+        "text": "depends on",
+        "ko": "~에 달려 있다",
+        "base": "depend on"
+      }
+    ],
+    "Sorry, Mike, you cut out for a second. Could you repeat the last part?": [
+      {
+        "text": "Sorry",
+        "ko": "죄송해요"
+      },
+      {
+        "text": "cut out",
+        "ko": "(소리가) 끊기다"
+      },
+      {
+        "text": "for a second",
+        "ko": "잠깐"
+      },
+      {
+        "text": "repeat",
+        "ko": "다시 말하다"
+      },
+      {
+        "text": "last part",
+        "ko": "마지막 부분"
+      }
+    ],
+    "Sure. It depends on our parts supplier. Let's touch base next week once we hear back from them.": [
+      {
+        "text": "Sure",
+        "ko": "네, 물론이죠"
+      },
+      {
+        "text": "depends on",
+        "ko": "~에 달려 있다",
+        "base": "depend on"
+      },
+      {
+        "text": "parts supplier",
+        "ko": "부품 공급업체"
+      },
+      {
+        "text": "touch base",
+        "ko": "다시 연락해 이야기 나누다"
+      },
+      {
+        "text": "next week",
+        "ko": "다음 주"
+      },
+      {
+        "text": "once",
+        "ko": "~하면, ~한 뒤에"
+      },
+      {
+        "text": "hear back from",
+        "ko": "~에게서 답을 받다"
+      }
+    ],
+    "Sounds good. I'll send over a calendar invite for Tuesday morning, my time.": [
+      {
+        "text": "Sounds good",
+        "ko": "좋아요"
+      },
+      {
+        "text": "send over",
+        "ko": "보내 드리다"
+      },
+      {
+        "text": "calendar invite",
+        "ko": "캘린더 (일정) 초대"
+      },
+      {
+        "text": "Tuesday",
+        "ko": "화요일"
+      },
+      {
+        "text": "morning",
+        "ko": "오전"
+      },
+      {
+        "text": "my time",
+        "ko": "제 쪽 시간(기준)으로"
+      }
+    ],
+    "Are you possible tomorrow?": [
+      {
+        "text": "possible",
+        "ko": "가능한"
+      },
+      {
+        "text": "tomorrow",
+        "ko": "내일"
+      }
+    ],
+    "We'd love to set up a call next week. What does your availability look like?": [
+      {
+        "text": "We'd love to",
+        "ko": "꼭 ~하고 싶다",
+        "base": "would love to"
+      },
+      {
+        "text": "set up",
+        "ko": "(회의·통화를) 잡다"
+      },
+      {
+        "text": "call",
+        "ko": "통화"
+      },
+      {
+        "text": "next week",
+        "ko": "다음 주"
+      },
+      {
+        "text": "What does … look like",
+        "ko": "~은 어떤가요?",
+        "base": "what does ~ look like"
+      },
+      {
+        "text": "availability",
+        "ko": "(일정상) 가능한 시간"
+      }
+    ],
+    "We have a ___ date of March 12 for the design review, but it might change.": [
+      {
+        "text": "have",
+        "ko": "(~이) 있다"
+      },
+      {
+        "text": "date",
+        "ko": "날짜"
+      },
+      {
+        "text": "March",
+        "ko": "3월"
+      },
+      {
+        "text": "design review",
+        "ko": "설계 검토(리뷰)"
+      },
+      {
+        "text": "change",
+        "ko": "바뀌다"
+      }
+    ],
+    "Would you mind if we rescheduled tomorrow's call?": [
+      {
+        "text": "Would you mind if",
+        "ko": "~해도 괜찮을까요?",
+        "base": "would you mind if ~"
+      },
+      {
+        "text": "rescheduled",
+        "ko": "일정을 다시 잡다",
+        "base": "reschedule"
+      },
+      {
+        "text": "tomorrow's",
+        "ko": "내일의",
+        "base": "tomorrow"
+      },
+      {
+        "text": "call",
+        "ko": "통화"
+      }
+    ],
+    "Let's touch base next week Monday.": [
+      {
+        "text": "touch base",
+        "ko": "다시 연락해 이야기 나누다"
+      },
+      {
+        "text": "next week",
+        "ko": "다음 주"
+      },
+      {
+        "text": "Monday",
+        "ko": "월요일"
+      }
+    ],
+    "Let's touch base next week. If the pilot goes well, we can set up a recurring meeting every other Monday.": [
+      {
+        "text": "touch base",
+        "ko": "다시 연락해 이야기 나누다"
+      },
+      {
+        "text": "next week",
+        "ko": "다음 주"
+      },
+      {
+        "text": "pilot",
+        "ko": "시범 운영"
+      },
+      {
+        "text": "goes well",
+        "ko": "잘 되다",
+        "base": "go well"
+      },
+      {
+        "text": "set up",
+        "ko": "(회의·통화를) 잡다"
+      },
+      {
+        "text": "recurring",
+        "ko": "정기적으로 반복되는"
+      },
+      {
+        "text": "meeting",
+        "ko": "회의"
+      },
+      {
+        "text": "every other",
+        "ko": "하나 걸러, 격~"
+      },
+      {
+        "text": "Monday",
+        "ko": "월요일"
+      }
+    ],
+    "My voice is hearing?": [
+      {
+        "text": "voice",
+        "ko": "목소리"
+      },
+      {
+        "text": "hearing",
+        "ko": "듣고 있는",
+        "base": "hear"
+      }
+    ],
+    "Is it just me, or can nobody hear Tom?": [
+      {
+        "text": "Is it just me",
+        "ko": "저만 그런가요?"
+      },
+      {
+        "text": "nobody",
+        "ko": "아무도 ~않다"
+      },
+      {
+        "text": "hear",
+        "ko": "(소리가) 들리다, 듣다"
+      }
+    ],
+    "Sorry, you ___ out for a second. Could you say that again?": [
+      {
+        "text": "Sorry",
+        "ko": "죄송해요"
+      },
+      {
+        "text": "out",
+        "ko": "(앞 동사와 함께) 끊기다"
+      },
+      {
+        "text": "for a second",
+        "ko": "잠깐"
+      },
+      {
+        "text": "say that again",
+        "ko": "(그 말을) 다시 말하다"
+      }
+    ],
+    "So I think we should— oh, sorry.": [
+      {
+        "text": "So",
+        "ko": "그래서"
+      },
+      {
+        "text": "I think",
+        "ko": "제 생각엔"
+      },
+      {
+        "text": "sorry",
+        "ko": "죄송해요"
+      }
     ]
   }
 }

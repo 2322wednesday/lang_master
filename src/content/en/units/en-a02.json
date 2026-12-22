@@ -852,6 +852,12 @@
             "Do you know the baseline?"
           ],
           "answer": 0,
+          "choicesKo": [
+            "하나만요. 기준 모델을 하나 더 넣어야 할지 의견을 듣고 싶어요.",
+            "기준 모델에 대해 피드백 주세요. (지시처럼 들림)",
+            "아니요. 최선을 다하겠습니다. (질문과 안 맞는 다짐)",
+            "기준 모델 아세요? (교수님을 시험하는 듯함)"
+          ],
           "itemIds": [
             "en-a02-e10"
           ],
@@ -873,6 +879,12 @@
         "Wait, seriously? You want an update now?"
       ],
       "answer": 0,
+      "choicesKo": [
+        "네, 진행 상황 간단히 공유드릴게요. 핵심은 정확도 손실 거의 없이 가중치 40%를 쳐낼 수 있다는 거예요.",
+        "실험을 많이 했어요. 결과는 좋아요. (정보가 없고 어색함)",
+        "배경부터 말씀드릴게요. 가지치기는 신경망에서 오랜 역사가… (핵심이 너무 늦게 나옴)",
+        "잠깐, 진짜요? 지금 보고하라고요? (놀라는 말이라 무례하게 들림)"
+      ],
       "itemIds": [
         "en-a02-e01",
         "en-a02-e02"
@@ -890,6 +902,11 @@
         "The accuracy increased to 2%."
       ],
       "answer": 0,
+      "choicesKo": [
+        "정확도가 2% 올랐어요.",
+        "정확도가 2% 증가되었다 (수동태·전치사 모두 틀림)",
+        "정확도가 2%로 올랐어요. (정확도 자체가 2%가 됐다는 뜻)"
+      ],
       "itemIds": [
         "en-a02-e02"
       ],
@@ -906,6 +923,11 @@
         "convergent"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(명) 수렴",
+        "(동) 수렴하다",
+        "(형) 수렴하는"
+      ],
       "itemIds": [
         "en-a02-w03"
       ],
@@ -943,6 +965,12 @@
         "Yes, it is too good. Thank you!"
       ],
       "answer": 0,
+      "choicesKo": [
+        "저도 그렇게 생각했어요. 검증 차원에서 시드 세 개로 다시 돌렸는데 결과가 그대로예요.",
+        "아니요, 제 코드엔 버그 없어요. 믿으세요. (방어적으로 들림)",
+        "모르겠어요. 버그일지도요. (아무 확인도 안 한 듯함)",
+        "네, 너무 좋죠. 감사합니다! (칭찬으로 오해한 엉뚱한 답)"
+      ],
       "itemIds": [
         "en-a02-e05"
       ],
@@ -995,6 +1023,11 @@
         "to"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(전) ~에 (문제·과제에 막힌)",
+        "(전) ~ 안에 (장소·상황에 갇힌)",
+        "(전) ~에 (달라붙은)"
+      ],
       "itemIds": [
         "en-a02-e12"
       ],
@@ -1011,6 +1044,11 @@
         "I ran an issue with the data loader."
       ],
       "answer": 0,
+      "choicesKo": [
+        "데이터 로더에서 문제가 생겼어요.",
+        "데이터 로더에서 문제가 생겼어요. (셀 수 없는 명사에 관사를 붙인 오류)",
+        "데이터 로더로 이슈를 실행했어요. (엉뚱한 뜻)"
+      ],
       "itemIds": [
         "en-a02-e03"
       ],
@@ -1028,6 +1066,12 @@
         "I'm stuck in it."
       ],
       "answer": 0,
+      "choicesKo": [
+        "완전히는 아니에요. 일단 우회 방법은 찾았고, 근본 원인은 아직 살펴보는 중이에요.",
+        "네, 영원히 완벽하게 고쳐졌어요. (지나친 과장)",
+        "아니요, 죄송해요, 죄송해요. 다 제 잘못이에요. (사과뿐, 상황 설명이 없음)",
+        "그 안에 갇혀 있어요. (전치사가 틀려 엉뚱한 뜻)"
+      ],
       "itemIds": [
         "en-a02-w09"
       ],
@@ -1044,6 +1088,11 @@
         "My next step will try a smaller learning rate."
       ],
       "answer": 0,
+      "choicesKo": [
+        "다음 단계로는 학습률을 낮춰서 다시 학습하려고 해요.",
+        "다음 단계는 더 작은 학습률로 재학습이에요. (문법 오류)",
+        "제 다음 단계가 더 작은 학습률을 시도할 거예요. (단계가 시도하는 셈)"
+      ],
       "itemIds": [
         "en-a02-e09"
       ],
@@ -1060,6 +1109,12 @@
         "Give me your feedback on the draft, please."
       ],
       "answer": 0,
+      "choicesKo": [
+        "초안에 대해 주실 의견이 있다면 무엇이든 정말 감사하겠습니다.",
+        "초안 어때? (동료끼리 쓰는 가벼운 말)",
+        "초안 어떤지 알려 줘! (가벼운 말투)",
+        "초안에 피드백 주세요. (명령문이라 공손하지 않음)"
+      ],
       "itemIds": [
         "en-a02-e10"
       ],
@@ -1096,6 +1151,11 @@
         "for"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(전) ~을 (다뤄 본 경험)",
+        "(전) ~에 관한",
+        "(전) ~을 위한"
+      ],
       "itemIds": [
         "en-a02-e11"
       ],
@@ -1127,6 +1187,1529 @@
       "첫 줄은 'Quick update on where I am with ~'로 열고, 바로 'The main takeaway is that ~'로 결론을 말해요.",
       "막힌 점은 'I ran into an issue with ~'나 'I'm a bit stuck on ~'으로 담담하게 쓰고, 이미 시도한 것을 한 줄 덧붙여요.",
       "'My next step is to ~'로 구체적인 실험과 날짜를 쓰고, 'I'd love to get your thoughts on ~'으로 마무리해요."
+    ]
+  },
+  "glosses": {
+    "Quick update on where I am with the pruning experiments.": [
+      {
+        "text": "Quick update on where I am with",
+        "ko": "~ 진행 상황 간단히 공유드릴게요"
+      },
+      {
+        "text": "pruning",
+        "ko": "가지치기 (모델 경량화)"
+      },
+      {
+        "text": "experiments",
+        "ko": "실험",
+        "base": "experiment"
+      }
+    ],
+    "Okay, quick update on where I am with the FPGA prototype.": [
+      {
+        "text": "Okay",
+        "ko": "자, 좋아요"
+      },
+      {
+        "text": "quick update on where I am with",
+        "ko": "~ 진행 상황 간단히 공유드릴게요"
+      },
+      {
+        "text": "prototype",
+        "ko": "시제품, 프로토타입"
+      }
+    ],
+    "Here's a quick update on where I am with the paper draft.": [
+      {
+        "text": "quick update on where I am with",
+        "ko": "~ 진행 상황 간단히 공유드릴게요"
+      },
+      {
+        "text": "paper draft",
+        "ko": "논문 초안"
+      }
+    ],
+    "The main takeaway is that the smaller model is just as accurate.": [
+      {
+        "text": "The main takeaway is that",
+        "ko": "핵심은 ~라는 점이다"
+      },
+      {
+        "text": "smaller",
+        "ko": "더 작은",
+        "base": "small"
+      },
+      {
+        "text": "model",
+        "ko": "모델"
+      },
+      {
+        "text": "just as",
+        "ko": "똑같이, 마찬가지로"
+      },
+      {
+        "text": "accurate",
+        "ko": "정확한"
+      }
+    ],
+    "The main takeaway is that memory, not compute, is our bottleneck.": [
+      {
+        "text": "The main takeaway is that",
+        "ko": "핵심은 ~라는 점이다"
+      },
+      {
+        "text": "memory",
+        "ko": "메모리"
+      },
+      {
+        "text": "compute",
+        "ko": "연산 (자원)"
+      },
+      {
+        "text": "bottleneck",
+        "ko": "병목"
+      }
+    ],
+    "The main takeaway is that the bigger batch didn't help.": [
+      {
+        "text": "The main takeaway is that",
+        "ko": "핵심은 ~라는 점이다"
+      },
+      {
+        "text": "bigger",
+        "ko": "더 큰",
+        "base": "big"
+      },
+      {
+        "text": "batch",
+        "ko": "배치 (한 번에 처리하는 데이터 묶음)"
+      },
+      {
+        "text": "help",
+        "ko": "도움이 되다, 효과가 있다"
+      }
+    ],
+    "I ran into an issue with the data loader last week.": [
+      {
+        "text": "I ran into an issue with",
+        "ko": "~에서 문제가 하나 생겼다"
+      },
+      {
+        "text": "data loader",
+        "ko": "데이터 로더"
+      },
+      {
+        "text": "last week",
+        "ko": "지난주"
+      }
+    ],
+    "I ran into an issue with the timing constraints on the FPGA.": [
+      {
+        "text": "I ran into an issue with",
+        "ko": "~에서 문제가 하나 생겼다"
+      },
+      {
+        "text": "timing constraints",
+        "ko": "타이밍 제약 조건",
+        "base": "timing constraint"
+      }
+    ],
+    "I'm still looking into why the loss spikes after epoch 10.": [
+      {
+        "text": "I'm still looking into why",
+        "ko": "왜 ~인지 아직 살펴보는 중이다"
+      },
+      {
+        "text": "loss",
+        "ko": "손실 (값)"
+      },
+      {
+        "text": "spikes",
+        "ko": "급등하다, 튀다",
+        "base": "spike"
+      },
+      {
+        "text": "after",
+        "ko": "~ 후에"
+      },
+      {
+        "text": "epoch",
+        "ko": "에폭 (데이터 전체를 한 번 학습)"
+      }
+    ],
+    "I'm still looking into why the latency is higher on the new board.": [
+      {
+        "text": "I'm still looking into why",
+        "ko": "왜 ~인지 아직 살펴보는 중이다"
+      },
+      {
+        "text": "latency",
+        "ko": "지연 시간"
+      },
+      {
+        "text": "higher",
+        "ko": "더 긴, 더 높은",
+        "base": "high"
+      },
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "board",
+        "ko": "(회로) 보드"
+      }
+    ],
+    "As a sanity check, I reran the baseline with the old config.": [
+      {
+        "text": "As a sanity check",
+        "ko": "기본 검증 차원에서"
+      },
+      {
+        "text": "reran",
+        "ko": "다시 돌리다",
+        "base": "rerun"
+      },
+      {
+        "text": "baseline",
+        "ko": "기준 모델"
+      },
+      {
+        "text": "old",
+        "ko": "예전의"
+      },
+      {
+        "text": "config",
+        "ko": "설정"
+      }
+    ],
+    "As a sanity check, we tested the design on a tiny input first.": [
+      {
+        "text": "As a sanity check",
+        "ko": "기본 검증 차원에서"
+      },
+      {
+        "text": "tested",
+        "ko": "테스트하다",
+        "base": "test"
+      },
+      {
+        "text": "design",
+        "ko": "설계"
+      },
+      {
+        "text": "tiny",
+        "ko": "아주 작은"
+      },
+      {
+        "text": "input",
+        "ko": "입력"
+      },
+      {
+        "text": "first",
+        "ko": "먼저"
+      }
+    ],
+    "Did you run that as a sanity check, or is that the full experiment?": [
+      {
+        "text": "run",
+        "ko": "(실험을) 돌리다"
+      },
+      {
+        "text": "as a sanity check",
+        "ko": "기본 검증 차원에서"
+      },
+      {
+        "text": "full experiment",
+        "ko": "본 실험"
+      }
+    ],
+    "This is still preliminary, but the gains look consistent.": [
+      {
+        "text": "This is still preliminary, but",
+        "ko": "아직 초기 결과이긴 한데"
+      },
+      {
+        "text": "gains",
+        "ko": "(성능) 향상",
+        "base": "gain"
+      },
+      {
+        "text": "look",
+        "ko": "~해 보이다"
+      },
+      {
+        "text": "consistent",
+        "ko": "일관된"
+      }
+    ],
+    "This is still preliminary, but I think we're onto something.": [
+      {
+        "text": "This is still preliminary, but",
+        "ko": "아직 초기 결과이긴 한데"
+      },
+      {
+        "text": "think",
+        "ko": "생각하다"
+      },
+      {
+        "text": "onto something",
+        "ko": "뭔가 제대로 찾아내다",
+        "base": "be onto something"
+      }
+    ],
+    "The numbers look promising so far, but I need more runs.": [
+      {
+        "text": "The numbers look promising so far",
+        "ko": "지금까지는 수치가 괜찮아 보이다"
+      },
+      {
+        "text": "need",
+        "ko": "필요하다"
+      },
+      {
+        "text": "more",
+        "ko": "더 많은"
+      },
+      {
+        "text": "runs",
+        "ko": "(실험) 실행",
+        "base": "run"
+      }
+    ],
+    "We've only tested two datasets, but the numbers look promising so far.": [
+      {
+        "text": "only",
+        "ko": "~만, 겨우"
+      },
+      {
+        "text": "tested",
+        "ko": "테스트하다",
+        "base": "test"
+      },
+      {
+        "text": "two",
+        "ko": "두 (개), 2"
+      },
+      {
+        "text": "datasets",
+        "ko": "데이터셋",
+        "base": "dataset"
+      },
+      {
+        "text": "the numbers look promising so far",
+        "ko": "지금까지는 수치가 괜찮아 보이다"
+      }
+    ],
+    "I haven't had a chance to run the ablation yet.": [
+      {
+        "text": "I haven't had a chance to",
+        "ko": "아직 ~할 틈이 없었다"
+      },
+      {
+        "text": "run",
+        "ko": "(실험을) 돌리다"
+      },
+      {
+        "text": "ablation",
+        "ko": "어블레이션 (구성 요소 제거 실험)"
+      },
+      {
+        "text": "yet",
+        "ko": "아직"
+      }
+    ],
+    "I haven't had a chance to look at your comments yet, but I will today.": [
+      {
+        "text": "I haven't had a chance to",
+        "ko": "아직 ~할 틈이 없었다"
+      },
+      {
+        "text": "look at",
+        "ko": "~을 보다, 검토하다"
+      },
+      {
+        "text": "comments",
+        "ko": "코멘트, 의견",
+        "base": "comment"
+      },
+      {
+        "text": "yet",
+        "ko": "아직"
+      },
+      {
+        "text": "today",
+        "ko": "오늘"
+      }
+    ],
+    "My next step is to rerun the baseline with a larger batch size.": [
+      {
+        "text": "My next step is to",
+        "ko": "다음 단계로 ~하려고 하다"
+      },
+      {
+        "text": "rerun",
+        "ko": "다시 돌리다"
+      },
+      {
+        "text": "baseline",
+        "ko": "기준 모델"
+      },
+      {
+        "text": "larger",
+        "ko": "더 큰",
+        "base": "large"
+      },
+      {
+        "text": "batch size",
+        "ko": "배치 크기"
+      }
+    ],
+    "My next step is to profile the memory usage on the board by Friday.": [
+      {
+        "text": "My next step is to",
+        "ko": "다음 단계로 ~하려고 하다"
+      },
+      {
+        "text": "profile",
+        "ko": "프로파일링하다 (성능을 측정·분석하다)"
+      },
+      {
+        "text": "memory usage",
+        "ko": "메모리 사용량"
+      },
+      {
+        "text": "board",
+        "ko": "(회로) 보드"
+      },
+      {
+        "text": "by",
+        "ko": "~까지 (기한)"
+      }
+    ],
+    "My next step is to compare it against two more baselines.": [
+      {
+        "text": "My next step is to",
+        "ko": "다음 단계로 ~하려고 하다"
+      },
+      {
+        "text": "compare … against",
+        "ko": "~을 …와 비교하다",
+        "base": "compare ~ against"
+      },
+      {
+        "text": "two more",
+        "ko": "두 개 더"
+      },
+      {
+        "text": "baselines",
+        "ko": "기준 모델",
+        "base": "baseline"
+      }
+    ],
+    "I'd love to get your thoughts on the new loss function.": [
+      {
+        "text": "I'd love to get your thoughts on",
+        "ko": "~에 대해 의견을 듣고 싶다"
+      },
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "loss function",
+        "ko": "손실 함수"
+      }
+    ],
+    "I'd love to get your thoughts on whether we should switch datasets.": [
+      {
+        "text": "I'd love to get your thoughts on",
+        "ko": "~에 대해 의견을 듣고 싶다"
+      },
+      {
+        "text": "switch",
+        "ko": "바꾸다"
+      },
+      {
+        "text": "datasets",
+        "ko": "데이터셋",
+        "base": "dataset"
+      }
+    ],
+    "Does anyone have experience with Vivado's timing reports?": [
+      {
+        "text": "Does anyone have experience with",
+        "ko": "혹시 ~ 경험 있는 분 있나요?"
+      },
+      {
+        "text": "timing reports",
+        "ko": "타이밍 리포트",
+        "base": "timing report"
+      }
+    ],
+    "Does anyone have experience with mixed-precision training on older GPUs?": [
+      {
+        "text": "Does anyone have experience with",
+        "ko": "혹시 ~ 경험 있는 분 있나요?"
+      },
+      {
+        "text": "mixed-precision training",
+        "ko": "혼합 정밀도 학습"
+      },
+      {
+        "text": "older",
+        "ko": "구형의",
+        "base": "old"
+      }
+    ],
+    "I'm a bit stuck on the timing closure for the accelerator.": [
+      {
+        "text": "I'm a bit stuck on",
+        "ko": "~에서 좀 막혀 있다"
+      },
+      {
+        "text": "timing closure",
+        "ko": "타이밍 클로저 (타이밍 요건 충족)"
+      },
+      {
+        "text": "accelerator",
+        "ko": "가속기"
+      }
+    ],
+    "I'm a bit stuck on how to batch the variable-length inputs.": [
+      {
+        "text": "I'm a bit stuck on",
+        "ko": "~에서 좀 막혀 있다"
+      },
+      {
+        "text": "how to",
+        "ko": "어떻게 ~할지"
+      },
+      {
+        "text": "batch",
+        "ko": "배치로 묶다"
+      },
+      {
+        "text": "variable-length",
+        "ko": "길이가 제각각인, 가변 길이의"
+      },
+      {
+        "text": "inputs",
+        "ko": "입력",
+        "base": "input"
+      }
+    ],
+    "We're still about one point below the baseline.": [
+      {
+        "text": "still",
+        "ko": "아직, 여전히"
+      },
+      {
+        "text": "about",
+        "ko": "약, ~ 정도"
+      },
+      {
+        "text": "one point",
+        "ko": "1포인트"
+      },
+      {
+        "text": "below",
+        "ko": "~보다 낮은"
+      },
+      {
+        "text": "baseline",
+        "ko": "기준 모델"
+      }
+    ],
+    "Let's add a stronger baseline before we submit.": [
+      {
+        "text": "add",
+        "ko": "추가하다"
+      },
+      {
+        "text": "stronger",
+        "ko": "더 강한",
+        "base": "strong"
+      },
+      {
+        "text": "baseline",
+        "ko": "기준 모델"
+      },
+      {
+        "text": "before",
+        "ko": "~하기 전에"
+      },
+      {
+        "text": "submit",
+        "ko": "(논문을) 제출하다"
+      }
+    ],
+    "We need an ablation to show that each module actually helps.": [
+      {
+        "text": "need",
+        "ko": "필요하다"
+      },
+      {
+        "text": "ablation",
+        "ko": "어블레이션 (구성 요소 제거 실험)"
+      },
+      {
+        "text": "show",
+        "ko": "보여 주다"
+      },
+      {
+        "text": "module",
+        "ko": "모듈"
+      },
+      {
+        "text": "actually",
+        "ko": "실제로"
+      },
+      {
+        "text": "helps",
+        "ko": "도움이 되다",
+        "base": "help"
+      }
+    ],
+    "The ablation shows that the attention layer matters most.": [
+      {
+        "text": "ablation",
+        "ko": "어블레이션 (구성 요소 제거 실험)"
+      },
+      {
+        "text": "shows",
+        "ko": "보여 주다",
+        "base": "show"
+      },
+      {
+        "text": "attention layer",
+        "ko": "어텐션 층"
+      },
+      {
+        "text": "matters",
+        "ko": "중요하다",
+        "base": "matter"
+      },
+      {
+        "text": "most",
+        "ko": "가장"
+      }
+    ],
+    "The new optimizer gives us faster convergence.": [
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "optimizer",
+        "ko": "옵티마이저 (최적화 알고리즘)"
+      },
+      {
+        "text": "gives",
+        "ko": "주다, 가져다주다",
+        "base": "give"
+      },
+      {
+        "text": "faster",
+        "ko": "더 빠른",
+        "base": "fast"
+      },
+      {
+        "text": "convergence",
+        "ko": "(학습의) 수렴"
+      }
+    ],
+    "We had some convergence issues with the larger learning rate.": [
+      {
+        "text": "had",
+        "ko": "(문제를) 겪다",
+        "base": "have"
+      },
+      {
+        "text": "convergence",
+        "ko": "(학습의) 수렴"
+      },
+      {
+        "text": "issues",
+        "ko": "문제",
+        "base": "issue"
+      },
+      {
+        "text": "larger",
+        "ko": "더 큰",
+        "base": "large"
+      },
+      {
+        "text": "learning rate",
+        "ko": "학습률"
+      }
+    ],
+    "Data loading turned out to be the real bottleneck.": [
+      {
+        "text": "Data loading",
+        "ko": "데이터 로딩"
+      },
+      {
+        "text": "turned out to be",
+        "ko": "알고 보니 ~였다",
+        "base": "turn out to be"
+      },
+      {
+        "text": "real",
+        "ko": "진짜의"
+      },
+      {
+        "text": "bottleneck",
+        "ko": "병목"
+      }
+    ],
+    "Memory bandwidth is the main bottleneck on this chip.": [
+      {
+        "text": "Memory bandwidth",
+        "ko": "메모리 대역폭"
+      },
+      {
+        "text": "main",
+        "ko": "주된"
+      },
+      {
+        "text": "bottleneck",
+        "ko": "병목"
+      },
+      {
+        "text": "chip",
+        "ko": "칩"
+      }
+    ],
+    "I'm running a hyperparameter sweep over the weekend.": [
+      {
+        "text": "running",
+        "ko": "(실험을) 돌리다",
+        "base": "run"
+      },
+      {
+        "text": "hyperparameter sweep",
+        "ko": "하이퍼파라미터 탐색"
+      },
+      {
+        "text": "over the weekend",
+        "ko": "주말 동안"
+      }
+    ],
+    "A small hyperparameter sweep might fix the convergence problem.": [
+      {
+        "text": "small",
+        "ko": "작은, 소규모의"
+      },
+      {
+        "text": "hyperparameter sweep",
+        "ko": "하이퍼파라미터 탐색"
+      },
+      {
+        "text": "fix",
+        "ko": "해결하다, 고치다"
+      },
+      {
+        "text": "convergence",
+        "ko": "(학습의) 수렴"
+      },
+      {
+        "text": "problem",
+        "ko": "문제"
+      }
+    ],
+    "Can you help me troubleshoot the training script?": [
+      {
+        "text": "help",
+        "ko": "돕다"
+      },
+      {
+        "text": "troubleshoot",
+        "ko": "문제 원인을 찾아 해결하다"
+      },
+      {
+        "text": "training script",
+        "ko": "학습 스크립트"
+      }
+    ],
+    "I spent two days trying to troubleshoot the board's power issue.": [
+      {
+        "text": "spent",
+        "ko": "(시간을) 쓰다",
+        "base": "spend"
+      },
+      {
+        "text": "two days",
+        "ko": "이틀"
+      },
+      {
+        "text": "trying to",
+        "ko": "~하려고 애쓰다",
+        "base": "try to"
+      },
+      {
+        "text": "troubleshoot",
+        "ko": "문제 원인을 찾아 해결하다"
+      },
+      {
+        "text": "board's",
+        "ko": "보드의",
+        "base": "board"
+      },
+      {
+        "text": "power issue",
+        "ko": "전원 문제"
+      }
+    ],
+    "Let's iterate on the design after we get feedback.": [
+      {
+        "text": "iterate on",
+        "ko": "~을 반복해서 개선하다"
+      },
+      {
+        "text": "design",
+        "ko": "설계"
+      },
+      {
+        "text": "after",
+        "ko": "~한 뒤에"
+      },
+      {
+        "text": "get",
+        "ko": "받다"
+      },
+      {
+        "text": "feedback",
+        "ko": "피드백, 의견"
+      }
+    ],
+    "We can iterate quickly because each run takes only ten minutes.": [
+      {
+        "text": "iterate",
+        "ko": "반복해서 개선하다"
+      },
+      {
+        "text": "quickly",
+        "ko": "빠르게"
+      },
+      {
+        "text": "each",
+        "ko": "각각의"
+      },
+      {
+        "text": "run",
+        "ko": "(실험) 1회 실행"
+      },
+      {
+        "text": "takes",
+        "ko": "(시간이) 걸리다",
+        "base": "take"
+      },
+      {
+        "text": "only",
+        "ko": "~밖에, 겨우"
+      },
+      {
+        "text": "ten minutes",
+        "ko": "10분"
+      }
+    ],
+    "We fixed the random seeds for reproducibility.": [
+      {
+        "text": "fixed",
+        "ko": "고정하다",
+        "base": "fix"
+      },
+      {
+        "text": "random seeds",
+        "ko": "랜덤 시드 (난수 초깃값)",
+        "base": "random seed"
+      },
+      {
+        "text": "reproducibility",
+        "ko": "재현성"
+      }
+    ],
+    "Reviewers care a lot about reproducibility these days.": [
+      {
+        "text": "Reviewers",
+        "ko": "리뷰어, 심사위원",
+        "base": "reviewer"
+      },
+      {
+        "text": "care … about",
+        "ko": "~을 중시하다, ~에 신경 쓰다",
+        "base": "care about"
+      },
+      {
+        "text": "a lot",
+        "ko": "많이, 매우"
+      },
+      {
+        "text": "reproducibility",
+        "ko": "재현성"
+      },
+      {
+        "text": "these days",
+        "ko": "요즘"
+      }
+    ],
+    "For now, I found a workaround for the memory leak.": [
+      {
+        "text": "For now",
+        "ko": "일단은, 당분간"
+      },
+      {
+        "text": "found",
+        "ko": "찾다",
+        "base": "find"
+      },
+      {
+        "text": "workaround",
+        "ko": "임시 해결책, 우회 방법"
+      },
+      {
+        "text": "memory leak",
+        "ko": "메모리 누수"
+      }
+    ],
+    "It's just a workaround, so we'll need a proper fix later.": [
+      {
+        "text": "just",
+        "ko": "그저, ~일 뿐"
+      },
+      {
+        "text": "workaround",
+        "ko": "임시 해결책, 우회 방법"
+      },
+      {
+        "text": "need",
+        "ko": "필요하다"
+      },
+      {
+        "text": "proper",
+        "ko": "제대로 된"
+      },
+      {
+        "text": "fix",
+        "ko": "해결책, 수정"
+      },
+      {
+        "text": "later",
+        "ko": "나중에"
+      }
+    ],
+    "Quick update on where I am with the quantization work. The main takeaway is that 4-bit weights barely hurt accuracy.": [
+      {
+        "text": "Quick update on where I am with",
+        "ko": "~ 진행 상황 간단히 공유드릴게요"
+      },
+      {
+        "text": "quantization",
+        "ko": "양자화"
+      },
+      {
+        "text": "work",
+        "ko": "작업"
+      },
+      {
+        "text": "The main takeaway is that",
+        "ko": "핵심은 ~라는 점이다"
+      },
+      {
+        "text": "weights",
+        "ko": "(모델의) 가중치",
+        "base": "weight"
+      },
+      {
+        "text": "barely",
+        "ko": "거의 ~ 않다"
+      },
+      {
+        "text": "hurt",
+        "ko": "해치다, 떨어뜨리다"
+      },
+      {
+        "text": "accuracy",
+        "ko": "정확도"
+      }
+    ],
+    "My next step is to test it on the larger model. I'd love to get your thoughts on which dataset to use.": [
+      {
+        "text": "My next step is to",
+        "ko": "다음 단계로 ~하려고 하다"
+      },
+      {
+        "text": "test",
+        "ko": "테스트하다"
+      },
+      {
+        "text": "larger",
+        "ko": "더 큰",
+        "base": "large"
+      },
+      {
+        "text": "model",
+        "ko": "모델"
+      },
+      {
+        "text": "I'd love to get your thoughts on",
+        "ko": "~에 대해 의견을 듣고 싶다"
+      },
+      {
+        "text": "dataset",
+        "ko": "데이터셋"
+      },
+      {
+        "text": "use",
+        "ko": "쓰다, 사용하다"
+      }
+    ],
+    "This is still preliminary, but the accuracy went up by 2%.": [
+      {
+        "text": "This is still preliminary, but",
+        "ko": "아직 초기 결과이긴 한데"
+      },
+      {
+        "text": "accuracy",
+        "ko": "정확도"
+      },
+      {
+        "text": "went up by",
+        "ko": "~만큼 오르다",
+        "base": "go up by"
+      }
+    ],
+    "As a sanity check, I ran it three times with different seeds.": [
+      {
+        "text": "As a sanity check",
+        "ko": "기본 검증 차원에서"
+      },
+      {
+        "text": "ran",
+        "ko": "(실험을) 돌리다",
+        "base": "run"
+      },
+      {
+        "text": "three times",
+        "ko": "세 번"
+      },
+      {
+        "text": "different",
+        "ko": "서로 다른"
+      },
+      {
+        "text": "seeds",
+        "ko": "(랜덤) 시드",
+        "base": "seed"
+      }
+    ],
+    "Okay, you're up next. How's the quantization work going?": [
+      {
+        "text": "Okay",
+        "ko": "자, 좋아요"
+      },
+      {
+        "text": "up next",
+        "ko": "다음 차례인",
+        "base": "be up next"
+      },
+      {
+        "text": "How's … going",
+        "ko": "~은 어떻게 돼 가요?",
+        "base": "how is ~ going"
+      },
+      {
+        "text": "quantization",
+        "ko": "양자화"
+      },
+      {
+        "text": "work",
+        "ko": "작업"
+      }
+    ],
+    "Quick update on where I am with the 4-bit models. The main takeaway is that we're still about two points below the baseline.": [
+      {
+        "text": "Quick update on where I am with",
+        "ko": "~ 진행 상황 간단히 공유드릴게요"
+      },
+      {
+        "text": "models",
+        "ko": "모델",
+        "base": "model"
+      },
+      {
+        "text": "The main takeaway is that",
+        "ko": "핵심은 ~라는 점이다"
+      },
+      {
+        "text": "still",
+        "ko": "아직, 여전히"
+      },
+      {
+        "text": "about",
+        "ko": "약, ~ 정도"
+      },
+      {
+        "text": "two points",
+        "ko": "2포인트"
+      },
+      {
+        "text": "below",
+        "ko": "~보다 낮은"
+      },
+      {
+        "text": "baseline",
+        "ko": "기준 모델"
+      }
+    ],
+    "Hmm. Is that consistent across all three datasets?": [
+      {
+        "text": "Hmm",
+        "ko": "음 (생각하는 소리)"
+      },
+      {
+        "text": "consistent",
+        "ko": "일관된"
+      },
+      {
+        "text": "across",
+        "ko": "~ 전반에 걸쳐"
+      },
+      {
+        "text": "all three",
+        "ko": "셋 모두"
+      },
+      {
+        "text": "datasets",
+        "ko": "데이터셋",
+        "base": "dataset"
+      }
+    ],
+    "On two of them, yes. As a sanity check, I reran the full-precision model, and it matches the paper.": [
+      {
+        "text": "two of them",
+        "ko": "그중 두 개"
+      },
+      {
+        "text": "As a sanity check",
+        "ko": "기본 검증 차원에서"
+      },
+      {
+        "text": "reran",
+        "ko": "다시 돌리다",
+        "base": "rerun"
+      },
+      {
+        "text": "full-precision",
+        "ko": "풀 프리시전의 (양자화하지 않은)"
+      },
+      {
+        "text": "model",
+        "ko": "모델"
+      },
+      {
+        "text": "matches",
+        "ko": "~와 일치하다",
+        "base": "match"
+      },
+      {
+        "text": "paper",
+        "ko": "논문 (속 수치)"
+      }
+    ],
+    "So the gap is coming from the quantization itself.": [
+      {
+        "text": "So",
+        "ko": "그럼, 그러니까"
+      },
+      {
+        "text": "gap",
+        "ko": "차이, 격차"
+      },
+      {
+        "text": "coming from",
+        "ko": "~에서 비롯되다",
+        "base": "come from"
+      },
+      {
+        "text": "quantization",
+        "ko": "양자화"
+      },
+      {
+        "text": "itself",
+        "ko": "그 자체"
+      }
+    ],
+    "That's my guess. I'm still looking into why the last few layers lose so much accuracy.": [
+      {
+        "text": "That's my guess",
+        "ko": "제 짐작도 그래요"
+      },
+      {
+        "text": "I'm still looking into why",
+        "ko": "왜 ~인지 아직 살펴보는 중이다"
+      },
+      {
+        "text": "last few",
+        "ko": "마지막 몇 개의"
+      },
+      {
+        "text": "layers",
+        "ko": "층, 레이어",
+        "base": "layer"
+      },
+      {
+        "text": "lose",
+        "ko": "잃다, 떨어지다"
+      },
+      {
+        "text": "so much",
+        "ko": "그렇게 많이"
+      },
+      {
+        "text": "accuracy",
+        "ko": "정확도"
+      }
+    ],
+    "Have you tried keeping those layers at 8 bits? That worked for me last year.": [
+      {
+        "text": "tried",
+        "ko": "(시험 삼아) ~해 보다",
+        "base": "try"
+      },
+      {
+        "text": "keeping … at",
+        "ko": "~을 …로 유지하다",
+        "base": "keep ~ at"
+      },
+      {
+        "text": "layers",
+        "ko": "층, 레이어",
+        "base": "layer"
+      },
+      {
+        "text": "8 bits",
+        "ko": "8비트"
+      },
+      {
+        "text": "worked",
+        "ko": "효과가 있다, 통하다",
+        "base": "work"
+      },
+      {
+        "text": "last year",
+        "ko": "작년"
+      }
+    ],
+    "No, I haven't had a chance to set that up yet. My next step is to rerun it with mixed precision and compare.": [
+      {
+        "text": "I haven't had a chance to",
+        "ko": "아직 ~할 틈이 없었다"
+      },
+      {
+        "text": "set … up",
+        "ko": "~을 세팅하다, 설정하다",
+        "base": "set ~ up"
+      },
+      {
+        "text": "yet",
+        "ko": "아직"
+      },
+      {
+        "text": "My next step is to",
+        "ko": "다음 단계로 ~하려고 하다"
+      },
+      {
+        "text": "rerun",
+        "ko": "다시 돌리다"
+      },
+      {
+        "text": "mixed precision",
+        "ko": "혼합 정밀도"
+      },
+      {
+        "text": "compare",
+        "ko": "비교하다"
+      }
+    ],
+    "Makes sense. It's a cheap experiment, so I'd start there. Anything else?": [
+      {
+        "text": "Makes sense",
+        "ko": "그게 좋겠네요, 말 되네요",
+        "base": "make sense"
+      },
+      {
+        "text": "cheap",
+        "ko": "비용이 적게 드는"
+      },
+      {
+        "text": "experiment",
+        "ko": "실험"
+      },
+      {
+        "text": "I'd start",
+        "ko": "(저라면) 시작하겠다",
+        "base": "would start"
+      },
+      {
+        "text": "Anything else",
+        "ko": "다른 건요?"
+      }
+    ],
+    "Just one thing. I'd love to get your thoughts on whether we need a third baseline.": [
+      {
+        "text": "Just one thing",
+        "ko": "하나만요"
+      },
+      {
+        "text": "I'd love to get your thoughts on",
+        "ko": "~에 대해 의견을 듣고 싶다"
+      },
+      {
+        "text": "need",
+        "ko": "필요하다"
+      },
+      {
+        "text": "third",
+        "ko": "세 번째의"
+      },
+      {
+        "text": "baseline",
+        "ko": "기준 모델"
+      }
+    ],
+    "Good question. Let's talk after the meeting. I have a couple of papers in mind.": [
+      {
+        "text": "Good question",
+        "ko": "좋은 질문이에요"
+      },
+      {
+        "text": "talk",
+        "ko": "이야기하다"
+      },
+      {
+        "text": "after",
+        "ko": "~ 후에"
+      },
+      {
+        "text": "meeting",
+        "ko": "회의"
+      },
+      {
+        "text": "have … in mind",
+        "ko": "~을 생각해 두다, 염두에 두다",
+        "base": "have ~ in mind"
+      },
+      {
+        "text": "a couple of",
+        "ko": "몇 개의, 두어 개의"
+      },
+      {
+        "text": "papers",
+        "ko": "논문",
+        "base": "paper"
+      }
+    ],
+    "Sounds good. Thank you!": [
+      {
+        "text": "Sounds good",
+        "ko": "좋아요",
+        "base": "sound good"
+      },
+      {
+        "text": "Thank you",
+        "ko": "감사합니다"
+      }
+    ],
+    "Okay, you're up. Where are we with the pruning experiments?": [
+      {
+        "text": "Okay",
+        "ko": "자, 좋아요"
+      },
+      {
+        "text": "up",
+        "ko": "(발표) 차례인",
+        "base": "be up"
+      },
+      {
+        "text": "Where are we with",
+        "ko": "~은 어디까지 진행됐어요?"
+      },
+      {
+        "text": "pruning",
+        "ko": "가지치기 (모델 경량화)"
+      },
+      {
+        "text": "experiments",
+        "ko": "실험",
+        "base": "experiment"
+      }
+    ],
+    "The accuracy is increased 2%.": [
+      {
+        "text": "accuracy",
+        "ko": "정확도"
+      },
+      {
+        "text": "is increased",
+        "ko": "(누군가에 의해) 증가되다",
+        "base": "be increased"
+      }
+    ],
+    "Lowering the learning rate helped, but ___ is still slow.": [
+      {
+        "text": "Lowering",
+        "ko": "낮추다",
+        "base": "lower"
+      },
+      {
+        "text": "learning rate",
+        "ko": "학습률"
+      },
+      {
+        "text": "helped",
+        "ko": "도움이 되다",
+        "base": "help"
+      },
+      {
+        "text": "still",
+        "ko": "아직, 여전히"
+      },
+      {
+        "text": "slow",
+        "ko": "느린"
+      }
+    ],
+    "A ten-point jump? That seems too good to be true.": [
+      {
+        "text": "ten-point",
+        "ko": "10포인트의"
+      },
+      {
+        "text": "jump",
+        "ko": "급상승"
+      },
+      {
+        "text": "seems",
+        "ko": "~인 것 같다",
+        "base": "seem"
+      },
+      {
+        "text": "too good to be true",
+        "ko": "너무 좋아서 믿기 어려운"
+      }
+    ],
+    "I'm a bit stuck ___ this bug. Could someone take a look?": [
+      {
+        "text": "a bit",
+        "ko": "좀, 약간"
+      },
+      {
+        "text": "stuck",
+        "ko": "(문제에) 막힌"
+      },
+      {
+        "text": "bug",
+        "ko": "버그, 오류"
+      },
+      {
+        "text": "someone",
+        "ko": "누군가"
+      },
+      {
+        "text": "take a look",
+        "ko": "한번 보다, 살펴보다"
+      }
+    ],
+    "I had a trouble in the data loader.": [
+      {
+        "text": "had",
+        "ko": "(문제를) 겪다",
+        "base": "have"
+      },
+      {
+        "text": "trouble",
+        "ko": "문제, 곤란 (셀 수 없는 명사)"
+      },
+      {
+        "text": "data loader",
+        "ko": "데이터 로더"
+      }
+    ],
+    "Did you manage to fix that memory leak?": [
+      {
+        "text": "manage to",
+        "ko": "(어렵게) ~해내다"
+      },
+      {
+        "text": "fix",
+        "ko": "해결하다, 고치다"
+      },
+      {
+        "text": "memory leak",
+        "ko": "메모리 누수"
+      }
+    ],
+    "Next week, I will try my best.": [
+      {
+        "text": "Next week",
+        "ko": "다음 주"
+      },
+      {
+        "text": "try my best",
+        "ko": "최선을 다하다",
+        "base": "try one's best"
+      }
+    ],
+    "I haven't had a chance to run the ablation yet, but my next step is to finish it by Thursday.": [
+      {
+        "text": "I haven't had a chance to",
+        "ko": "아직 ~할 틈이 없었다"
+      },
+      {
+        "text": "run",
+        "ko": "(실험을) 돌리다"
+      },
+      {
+        "text": "ablation",
+        "ko": "어블레이션 (구성 요소 제거 실험)"
+      },
+      {
+        "text": "yet",
+        "ko": "아직"
+      },
+      {
+        "text": "my next step is to",
+        "ko": "다음 단계로 ~하려고 하다"
+      },
+      {
+        "text": "finish",
+        "ko": "끝내다, 마치다"
+      },
+      {
+        "text": "by",
+        "ko": "~까지 (기한)"
+      }
+    ],
+    "Does anyone have experience ___ this oscilloscope? I can't get the trigger to work.": [
+      {
+        "text": "Does anyone have experience",
+        "ko": "혹시 ~ 경험 있는 분 있나요?"
+      },
+      {
+        "text": "oscilloscope",
+        "ko": "오실로스코프"
+      },
+      {
+        "text": "get … to work",
+        "ko": "~을 제대로 작동하게 하다",
+        "base": "get ~ to work"
+      },
+      {
+        "text": "trigger",
+        "ko": "트리거 (측정 시작 조건)"
+      }
     ]
   }
 }

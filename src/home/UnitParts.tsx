@@ -1,4 +1,5 @@
 // Building blocks of the unit page (#/unit/:unitId). Styles: src/styles/learn.css (".un-*", ".ls-*").
+// EN example sentences and dialogue lines are tap-to-gloss.
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { Dialogue, Example, GrammarPoint, Item, Lang, UnitContent } from '../types/content';
 import type { CardState, Progress } from '../types/state';
@@ -143,7 +144,7 @@ function ExampleRow({ ex, lang, ko }: { ex: Example; lang: Lang; ko: KoMode }) {
   return (
     <div className="un-ex">
       <div className="un-ex-main">
-        <TargetText text={ex.text} lang={lang} className="un-ex-text" />
+        <TargetText text={ex.text} lang={lang} className="un-ex-text" gloss />
         <KoPron text={ex.koPron} mode={ko} />
         <span className="un-ex-tr">{ex.translation}</span>
       </div>
@@ -259,7 +260,7 @@ function DialogueView({ d, lang, ko }: { d: Dialogue; lang: Lang; ko: KoMode }) 
                 <span className="un-speaker">
                   <MixedText text={d.speakers[l.speaker]?.name ?? l.speaker} />
                 </span>
-                <TargetText text={l.text} lang={lang} className="un-dlg-text" />
+                <TargetText text={l.text} lang={lang} className="un-dlg-text" gloss />
                 <KoPron text={l.koPron} mode={ko} />
                 {showTr && <span className="un-ex-tr">{l.translation}</span>}
               </div>

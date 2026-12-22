@@ -1,5 +1,6 @@
 // Typed answer (EN): an inline input in the blank of step.sentence, or a free input.
 // Enter = 확인; "힌트" shows the first letters (hint: true); "모르겠어요" reveals the answer.
+// Once answered (not in exam mode) the words around the blank are tap-to-gloss.
 import { useEffect, useRef, useState } from 'react';
 import type { TypeStep } from '../../engine/types';
 import { gradeType } from '../../engine/grade';
@@ -73,7 +74,7 @@ export function TypeView({ step, revealed, exam, onSubmit }: GradedViewProps<Typ
         {step.sentence ? (
           <>
             {step.translation && <p className="ss-translation lead">{step.translation}</p>}
-            <Cloze sentence={step.sentence} lang={step.lang} className="typing">
+            <Cloze sentence={step.sentence} lang={step.lang} className="typing" gloss={revealed && !exam && (step.glossKey ?? true)}>
               {field}
             </Cloze>
             {step.prompt && step.prompt !== step.translation && (

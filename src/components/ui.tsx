@@ -8,6 +8,7 @@ import { splitJa } from '../lib/richText';
 import { goBack, type Route } from '../lib/router';
 import { useStore } from '../state/store';
 import { Icon, type IconName } from './Icon';
+import { GlossedText } from './GlossText';
 
 // ---------------------------------------------------------------- TopBar
 export function TopBar({
@@ -137,9 +138,25 @@ export function ProgressBar({ value, max = 1, tone, thin, label }: { value: numb
 /**
  * Renders target-language text with the right `lang` attribute (CJK glyph selection) and,
  * for Japanese, ruby furigana from {漢字|かんじ} markup when furigana is enabled.
+ * `gloss` (EN, opt-in): tap-to-gloss — the words of a sentence that has gloss entries become tappable
+ * (components/GlossText.tsx); `true` looks the sentence up by its own text, a string by that key. Text
+ * without entries (and all JA text) renders exactly as without it.
  */
-export function TargetText({ text, lang, className, furigana }: { text: string; lang: Lang; className?: string; furigana?: boolean }) {
+export function TargetText({
+  text,
+  lang,
+  className,
+  furigana,
+  gloss,
+}: {
+  text: string;
+  lang: Lang;
+  className?: string;
+  furigana?: boolean;
+  gloss?: boolean | string;
+}) {
   const furiganaSetting = useStore((s) => s.settings.furigana);
+  if (gloss && lang === 'en') return <GlossedText text={text} glossKey={gloss === true ? text : gloss} className={className} />;
   const showRuby = lang === 'ja' && (furigana ?? furiganaSetting);
   if (lang !== 'ja' || !showRuby) {
     return (

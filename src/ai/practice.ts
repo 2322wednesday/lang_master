@@ -44,6 +44,16 @@ export function tokensSpell(tokens: string[], answer: string): boolean {
   return go(0, 0);
 }
 
+/** choices_ko (Korean meaning of each choice, shown after answering) pairs one string with every choice. */
+export function choicesKoFit(it: Partial<PracticeItemV1>): boolean {
+  return (
+    Array.isArray(it.choices_ko) &&
+    Array.isArray(it.choices) &&
+    it.choices_ko.length === it.choices.length &&
+    it.choices_ko.every((k) => typeof k === 'string')
+  );
+}
+
 export function validatePracticeItem(it: Partial<PracticeItemV1>, lang: Lang, i: number): { errors: string[]; warnings: string[] } {
   const errors: string[] = [];
   const warnings: string[] = [];
@@ -76,6 +86,11 @@ export function validatePracticeItem(it: Partial<PracticeItemV1>, lang: Lang, i:
       break;
   }
   if (it.accept !== undefined && (!Array.isArray(it.accept) || !it.accept.every((a) => typeof a === 'string'))) errors.push(`${at}: accept는 문자열 목록이어야 해요.`);
+  // optional meanings of the choices: a wrong shape only drops them (the question itself is fine)
+  if (it.choices_ko !== undefined) {
+    if (it.type !== 'mcq') warnings.push(`${at}: choices_ko는 mcq에만 써요 → 빼고 추가해요.`);
+    else if (!choicesKoFit(it)) warnings.push(`${at}: choices_ko는 choices와 개수가 같은 문자열 목록이어야 해요 → 뜻 없이 추가해요.`);
+  }
   if (lang === 'ja' && it.reading !== undefined && it.reading !== '' && !KANA_ONLY.test(it.reading)) warnings.push(`${at}: reading에 가나가 아닌 글자가 있어요.`);
   if (lang === 'en' && it.register !== undefined && it.register !== '' && !REGISTERS.has(it.register)) warnings.push(`${at}: register는 casual·neutral·formal 중 하나여야 해요.`);
   if (!str(it.explain_ko)) warnings.push(`${at}: explain_ko(해설)가 없어요.`);
@@ -119,7 +134,9 @@ export function parsePractice(text: string, expectUnit?: string, now = Date.now(
       warnings.push(...r.errors.map((e) => `${e} → 이 문항은 빼고 추가해요.`));
       return;
     }
-    ok.push({ ...it, accept: it.accept ?? [] } as PracticeItemV1);
+    const item = { ...it, accept: it.accept ?? [] } as PracticeItemV1;
+    if (item.choices_ko !== undefined && (item.type !== 'mcq' || !choicesKoFit(item))) delete item.choices_ko;
+    ok.push(item);
   });
   if (!ok.length) return { errors: ['추가할 수 있는 문항이 없어요.', ...warnings], warnings: [] };
   return { pack: { unitId, lang: lang as Lang, addedAt: now, items: ok }, errors: [], warnings };

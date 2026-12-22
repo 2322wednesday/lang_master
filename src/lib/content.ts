@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import manifestJson from '../content/manifest.json';
 import { KANA_PREFIX, kanaItem } from './items';
+import { registerGlosses } from './gloss';
 import type { PracticeItemV1 } from '../types/state';
 import type {
   CheckpointTest,
@@ -47,17 +48,23 @@ export function unitLang(unitId: string): Lang {
   return unitId.startsWith('ja-') ? 'ja' : 'en';
 }
 
+/** EN tap-to-gloss: a loaded unit or deck set adds its sentences' glosses to the index (lib/gloss.ts). */
+function withGlosses<T extends UnitContent | DeckSet>(c: T): T {
+  registerGlosses(c?.glosses);
+  return c;
+}
+
 export function loadUnit(unitId: string): Promise<UnitContent> {
   const lang = unitLang(unitId);
   const loader = unitFiles[`../content/${lang}/units/${unitId}.json`];
   if (!loader) return Promise.reject(new Error(`unit not found: ${unitId}`));
-  return once(`unit:${unitId}`, loader);
+  return once(`unit:${unitId}`, () => loader().then(withGlosses));
 }
 
 export function loadDeck(setId: string): Promise<DeckSet> {
   const loader = deckFiles[`../content/en/deck/${setId}.json`];
   if (!loader) return Promise.reject(new Error(`deck set not found: ${setId}`));
-  return once(`deck:${setId}`, loader);
+  return once(`deck:${setId}`, () => loader().then(withGlosses));
 }
 
 export function loadCheckpoint(id: string): Promise<CheckpointTest> {

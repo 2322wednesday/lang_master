@@ -189,6 +189,8 @@ export interface PracticeItemV1 {
   prompt_ko?: string;
   question?: string;
   choices?: string[];
+  /** mcq, optional: the Korean meaning of each choice (same order; "" for a choice that is already Korean), shown under the choices after answering */
+  choices_ko?: string[];
   answer: number | string;
   sentence?: string;
   accept?: string[];

@@ -209,6 +209,45 @@ function ranked(target: Item, cands: Item[]): Item[] {
 export interface Opt {
   value: string;
   itemId?: string;
+  /** Choice.note / noteLang: what the option shows under it once answered */
+  note?: string;
+  noteLang?: TextLang;
+}
+
+/** The note of a choice that stands for an item (Choice.note): the other side of that item. */
+type Side = (i: Item) => Pick<Opt, 'note' | 'noteLang'> | null;
+
+/** a choice showing an item's target text → its Korean meaning */
+const meaningNote: Side = (i) => (i.meaning?.trim() ? { note: i.meaning, noteLang: 'ko' } : null);
+/** a choice showing a Korean meaning (or a sound) → the item's text (JA keeps its ruby markup) */
+const textNote: Side = (i) => (i.text?.trim() ? { note: i.text, noteLang: i.lang } : null);
+/** a choice showing a kana character → its sound (한글) */
+const soundNote: Side = (i) => (i.koPron?.trim() ? { note: i.koPron, noteLang: 'ko' } : null);
+/** a choice showing a reading → the kanji word it spells and its meaning ("店 · 가게") */
+const kanjiNote: Side = (i) => {
+  const t = plain(i.text);
+  if (!t) return null;
+  return { note: i.meaning?.trim() ? `${t} · ${i.meaning}` : t, noteLang: 'ja' };
+};
+
+/**
+ * Adds the note of the item each option stands for (looked up by itemId in `items`). `keepIds: false`
+ * drops the item ids afterwards: kana choices never carried them (no confusion pairs between sounds).
+ */
+function withNotes(opts: Opt[], items: readonly Item[], side: Side, keepIds = true): Opt[] {
+  const byId = new Map(items.map((i) => [i.id, i]));
+  return opts.map((o) => {
+    const it = o.itemId ? byId.get(o.itemId) : undefined;
+    const n = it ? side(it) : null;
+    const out: Opt = n ? { ...o, ...n } : { ...o };
+    if (!keepIds) delete out.itemId;
+    return out;
+  });
+}
+
+/** The answer option of an item: its value and note (item id kept unless `keepId` is false). */
+function answerOpt(value: string, item: Item, side: Side, keepId = true): Opt {
+  return { value, ...(keepId ? { itemId: item.id } : {}), ...side(item) };
 }
 
 /**
@@ -246,7 +285,10 @@ function choiceSet(answer: Opt | string, others: (Opt | string)[], lang: TextLan
   const norm = (o: Opt | string): Opt => (typeof o === 'string' ? { value: o } : o);
   const a = norm(answer);
   const all = shuffle([a, ...others.map(norm)]);
-  return { choices: all.map((o) => ({ text: o.value, lang, itemId: o.itemId })), answer: all.indexOf(a) };
+  return {
+    choices: all.map((o) => ({ text: o.value, lang, itemId: o.itemId, ...(o.note?.trim() ? { note: o.note, noteLang: o.noteLang ?? 'ko' } : {}) })),
+    answer: all.indexOf(a),
+  };
 }
 
 function uniqueById(items: Item[]): Item[] {
@@ -272,9 +314,9 @@ export function tipStep(g: GrammarPoint, lang: Lang): TipStep {
 
 /** Target text (+audio) → Korean meaning. */
 export function meaningStep(item: Item, pool: Item[]): ChoiceStep | null {
-  const others = distractorItems(item, pool, 3, (i) => i.meaning);
+  const others = withNotes(distractorItems(item, pool, 3, (i) => i.meaning), pool, textNote);
   if (!others.length) return null;
-  const { choices, answer } = choiceSet({ value: item.meaning, itemId: item.id }, others, 'ko');
+  const { choices, answer } = choiceSet(answerOpt(item.meaning, item, textNote), others, 'ko');
   return {
     kind: 'choice',
     mode: 'meaning',
@@ -293,9 +335,9 @@ export function meaningStep(item: Item, pool: Item[]): ChoiceStep | null {
 
 /** Korean meaning → target text. */
 export function reverseStep(item: Item, pool: Item[]): ChoiceStep | null {
-  const others = distractorItems(item, pool, 3, (i) => i.text);
+  const others = withNotes(distractorItems(item, pool, 3, (i) => i.text), pool, meaningNote);
   if (!others.length) return null;
-  const { choices, answer } = choiceSet({ value: item.text, itemId: item.id }, others, item.lang);
+  const { choices, answer } = choiceSet(answerOpt(item.text, item, meaningNote), others, item.lang);
   return {
     kind: 'choice',
     mode: 'reverse',
@@ -314,9 +356,9 @@ export function reverseStep(item: Item, pool: Item[]): ChoiceStep | null {
 
 /** Audio only → which word was it? (never next to a word that sounds the same) */
 export function listenStep(item: Item, pool: Item[]): ChoiceStep | null {
-  const others = distractorItems(item, pool, 3, (i) => i.text, sameSoundAs(item));
+  const others = withNotes(distractorItems(item, pool, 3, (i) => i.text, sameSoundAs(item)), pool, meaningNote);
   if (!others.length) return null;
-  const { choices, answer } = choiceSet({ value: item.text, itemId: item.id }, others, item.lang);
+  const { choices, answer } = choiceSet(answerOpt(item.text, item, meaningNote), others, item.lang);
   return {
     kind: 'choice',
     mode: 'listen',
@@ -337,9 +379,9 @@ export function listenStep(item: Item, pool: Item[]): ChoiceStep | null {
 export function kanjiReadStep(item: Item, pool: Item[]): ChoiceStep | null {
   if (item.lang !== 'ja' || !item.reading || !/[\u3400-\u9fff]/.test(plain(item.text))) return null;
   const kanjiPool = pool.filter((p) => /[\u3400-\u9fff]/.test(plain(p.text)));
-  const others = distractorItems(item, kanjiPool.length >= 4 ? kanjiPool : pool, 3, (i) => i.reading);
+  const others = withNotes(distractorItems(item, kanjiPool.length >= 4 ? kanjiPool : pool, 3, (i) => i.reading), pool, kanjiNote);
   if (!others.length) return null;
-  const { choices, answer } = choiceSet({ value: item.reading, itemId: item.id }, others, 'ja');
+  const { choices, answer } = choiceSet(answerOpt(item.reading, item, kanjiNote), others, 'ja');
   return {
     kind: 'choice',
     mode: 'kanji-read',
@@ -361,12 +403,16 @@ export function fillStep(item: Item, pool: Item[]): ChoiceStep | null {
   for (const ex of shuffle(item.examples)) {
     const b = blankOut(ex.text, item);
     if (!b) continue;
-    const others = distractorItems(item, pool, 3, (i) => {
-      const c = coreText(i);
-      return i.lang === 'en' && hasPlaceholder(c) ? undefined : c;
-    });
+    const others = withNotes(
+      distractorItems(item, pool, 3, (i) => {
+        const c = coreText(i);
+        return i.lang === 'en' && hasPlaceholder(c) ? undefined : c;
+      }),
+      pool,
+      meaningNote,
+    );
     if (!others.length) return null;
-    const { choices, answer } = choiceSet({ value: b.answer, itemId: item.id }, others, item.lang);
+    const { choices, answer } = choiceSet(answerOpt(b.answer, item, meaningNote), others, item.lang);
     return {
       kind: 'choice',
       mode: 'fill',
@@ -375,6 +421,8 @@ export function fillStep(item: Item, pool: Item[]): ChoiceStep | null {
       itemIds: [item.id],
       instruction: '빈칸에 알맞은 말을 고르세요',
       sentence: b.sentence,
+      // the revealed sentence borrows the example's tap-to-gloss entries (the blanked word's entry is skipped)
+      ...(item.lang === 'en' ? { glossKey: ex.text } : {}),
       translation: ex.translation,
       answerAudio: audioText(ex.text, item.lang),
       choices,
@@ -453,6 +501,7 @@ export function typeStep(item: Item): TypeStep | null {
       instruction: '빈칸에 알맞은 표현을 입력하세요',
       prompt: item.meaning,
       sentence: b.sentence,
+      glossKey: ex.text,
       translation: ex.translation,
       answerAudio: audioText(ex.text, 'en'),
       answers: [b.answer],
@@ -502,9 +551,9 @@ export function speakStep(item: Item, ctx: BuildCtx, mode?: SpeakStep['mode']): 
 /** Audio only → Korean meaning (말해보카/Duolingo "듣고 뜻 고르기"); the text appears after answering. */
 export function listenMeaningStep(item: Item, pool: Item[]): ChoiceStep | null {
   // a homophone's meaning would be right too
-  const others = distractorItems(item, pool, 3, (i) => i.meaning, sameSoundAs(item));
+  const others = withNotes(distractorItems(item, pool, 3, (i) => i.meaning, sameSoundAs(item)), pool, textNote);
   if (!others.length) return null;
-  const { choices, answer } = choiceSet({ value: item.meaning, itemId: item.id }, others, 'ko');
+  const { choices, answer } = choiceSet(answerOpt(item.meaning, item, textNote), others, 'ko');
   return {
     kind: 'choice',
     mode: 'listen',
@@ -522,11 +571,15 @@ export function listenMeaningStep(item: Item, pool: Item[]): ChoiceStep | null {
   };
 }
 
-/** EN pitfalls (✗ → ✓): pick the natural sentence. */
+/**
+ * EN pitfalls (✗ → ✓): pick the natural sentence. The two sentences show the pair's `rightKo` / `wrongKo`
+ * once answered when the content has them; otherwise no line (the feedback's ✗ / ✓ / why explains the pair).
+ */
 export function pitfallStep(item: Item): ChoiceStep | null {
   const p = item.avoid?.find((a) => a.wrong && a.right);
   if (!p) return null;
-  const { choices, answer } = choiceSet(p.right, [p.wrong], item.lang);
+  const opt = (value: string, ko: unknown): Opt => (typeof ko === 'string' && ko.trim() ? { value, note: ko.trim(), noteLang: 'ko' } : { value });
+  const { choices, answer } = choiceSet(opt(p.right, p.rightKo), [opt(p.wrong, p.wrongKo)], item.lang);
   return {
     kind: 'choice',
     mode: 'fix',
@@ -613,9 +666,11 @@ function kanaPool(chars: KanaChar[]): Item[] {
 export function kanaReadStep(c: KanaChar, all: KanaChar[]): ChoiceStep | null {
   const item = kanaItem(c);
   const near = all.filter((x) => x.char !== c.char && x.script === c.script && (c.confusables?.includes(x.char) || x.row === c.row));
-  const others = distractors(item, kanaPool([...near, ...all.filter((x) => x.script === c.script)]), 3, (i) => i.koPron);
+  const pool = kanaPool([...near, ...all.filter((x) => x.script === c.script)]);
+  // each sound shows its kana once answered (시 → し)
+  const others = withNotes(distractorItems(item, pool, 3, (i) => i.koPron), pool, textNote, false);
   if (!others.length) return null;
-  const { choices, answer } = choiceSet(c.koPron, others, 'ko');
+  const { choices, answer } = choiceSet(answerOpt(c.koPron, item, textNote, false), others, 'ko');
   return {
     kind: 'choice',
     mode: 'kana-read',
@@ -642,9 +697,16 @@ export function kanaListenStep(c: KanaChar, all: KanaChar[]): ChoiceStep | null 
   const item = kanaItem(c);
   const conf = all.filter((x) => c.confusables?.includes(x.char));
   const same = all.filter((x) => x.script === c.script);
-  const others = distractors(item, kanaPool([...conf, ...same]), 3, (i) => i.text, (x) => silentKana(x.text) || soundsSame(item, x));
+  const pool = kanaPool([...conf, ...same]);
+  // each kana shows its sound once answered (し → 시)
+  const others = withNotes(
+    distractorItems(item, pool, 3, (i) => i.text, (x) => silentKana(x.text) || soundsSame(item, x)),
+    pool,
+    soundNote,
+    false,
+  );
   if (!others.length) return null;
-  const { choices, answer } = choiceSet(c.char, others, 'ja');
+  const { choices, answer } = choiceSet(answerOpt(c.char, item, soundNote, false), others, 'ja');
   return {
     kind: 'choice',
     mode: 'kana-listen',
@@ -678,9 +740,9 @@ export function kanaLessonWords(lesson: KanaLesson): Item[] {
 
 /** Kana-lesson word → how it is read (한글); distractors are the lesson's other words. */
 export function kanaWordReadStep(w: Item, words: Item[]): ChoiceStep | null {
-  const others = distractors(w, words, 3, (i) => i.koPron);
+  const others = withNotes(distractorItems(w, words, 3, (i) => i.koPron), words, textNote, false);
   if (!others.length) return null;
-  const { choices, answer } = choiceSet(w.koPron ?? '', others, 'ko');
+  const { choices, answer } = choiceSet(answerOpt(w.koPron ?? '', w, textNote, false), others, 'ko');
   return {
     kind: 'choice',
     mode: 'kana-read',
@@ -699,9 +761,9 @@ export function kanaWordReadStep(w: Item, words: Item[]): ChoiceStep | null {
 
 /** Heard kana-lesson word → which word it was (never next to a word that sounds the same). */
 export function kanaWordListenStep(w: Item, words: Item[]): ChoiceStep | null {
-  const others = distractors(w, words, 3, (i) => i.text, (x) => soundsSame(w, x));
+  const others = withNotes(distractorItems(w, words, 3, (i) => i.text, (x) => soundsSame(w, x)), words, meaningNote, false);
   if (!others.length) return null;
-  const { choices, answer } = choiceSet(w.text, others, 'ja');
+  const { choices, answer } = choiceSet(answerOpt(w.text, w, meaningNote, false), others, 'ja');
   return {
     kind: 'choice',
     mode: 'listen',
@@ -757,9 +819,26 @@ export function kanaWordStepFor(key: string, kana: KanaContent): Step | null {
 
 // ---------------------------------------------------------------- authored exercises
 
-function shuffled(choices: string[], answer: number): { choices: Choice[]; answer: number } {
+/**
+ * Authored choices in random order. `notes` (Exercise.choicesKo / practice choices_ko: the Korean meaning of
+ * each choice, same order) travel with their choice; "" = no note. Notes whose count does not match the
+ * choices are ignored as a whole (they could not be paired safely).
+ */
+function shuffled(choices: string[], answer: number, notes?: readonly unknown[]): { choices: Choice[]; answer: number } {
+  const paired = Array.isArray(notes) && notes.length === choices.length ? notes : null;
   const order = shuffle(choices.map((_, i) => i));
-  return { choices: order.map((i) => ({ text: choices[i], lang: detectLang(choices[i]) })), answer: order.indexOf(answer) };
+  return {
+    choices: order.map((i) => {
+      const c: Choice = { text: choices[i], lang: detectLang(choices[i]) };
+      const n = paired?.[i];
+      if (typeof n === 'string' && n.trim()) {
+        c.note = n.trim();
+        c.noteLang = 'ko';
+      }
+      return c;
+    }),
+    answer: order.indexOf(answer),
+  };
 }
 
 /**
@@ -772,7 +851,7 @@ export function fromExercise(ex: Exercise, lang: Lang, opts: { mode?: ChoiceMode
   const own = ex.instruction?.trim() || opts.instruction;
   switch (ex.type) {
     case 'mcq': {
-      const { choices, answer } = shuffled(ex.choices, ex.answer);
+      const { choices, answer } = shuffled(ex.choices, ex.answer, ex.choicesKo);
       const pl = detectLang(ex.prompt);
       return {
         kind: 'choice',
@@ -790,7 +869,7 @@ export function fromExercise(ex: Exercise, lang: Lang, opts: { mode?: ChoiceMode
       };
     }
     case 'fill': {
-      const { choices, answer } = shuffled(ex.choices, ex.answer);
+      const { choices, answer } = shuffled(ex.choices, ex.answer, ex.choicesKo);
       return {
         kind: 'choice',
         ...base,
@@ -806,7 +885,7 @@ export function fromExercise(ex: Exercise, lang: Lang, opts: { mode?: ChoiceMode
       };
     }
     case 'respond': {
-      const { choices, answer } = shuffled(ex.choices, ex.answer);
+      const { choices, answer } = shuffled(ex.choices, ex.answer, ex.choicesKo);
       return {
         kind: 'choice',
         ...base,
@@ -822,7 +901,7 @@ export function fromExercise(ex: Exercise, lang: Lang, opts: { mode?: ChoiceMode
       };
     }
     case 'fix': {
-      const { choices, answer } = shuffled(ex.choices, ex.answer);
+      const { choices, answer } = shuffled(ex.choices, ex.answer, ex.choicesKo);
       return {
         kind: 'choice',
         ...base,
@@ -855,7 +934,7 @@ export function fromExercise(ex: Exercise, lang: Lang, opts: { mode?: ChoiceMode
       };
     }
     case 'listen': {
-      const { choices, answer } = shuffled(ex.choices, ex.answer);
+      const { choices, answer } = shuffled(ex.choices, ex.answer, ex.choicesKo);
       return {
         kind: 'choice',
         ...base,
@@ -1251,18 +1330,20 @@ export function buildDeck(set: DeckSet, fresh: Item[], reviews: ReviewEntry[], c
 
 /** Example sentence audio → Korean meaning (choices = other examples' translations). */
 function listenSentenceStep(item: Item, ex: Example, pool: Item[]): ChoiceStep | null {
-  const others: string[] = [];
+  // each translation shows its sentence once answered
+  const others: Opt[] = [];
   const seen = new Set([normKey(ex.translation)]);
   for (const p of shuffle(pool)) {
     if (p.lang !== item.lang || p.id === item.id) continue;
-    const t = p.examples[0]?.translation;
+    const e = p.examples[0];
+    const t = e?.translation;
     if (!t || seen.has(normKey(t))) continue;
     seen.add(normKey(t));
-    others.push(t);
+    others.push({ value: t, ...(e.text?.trim() ? { note: e.text, noteLang: item.lang } : {}) });
     if (others.length >= 3) break;
   }
   if (!others.length) return null;
-  const { choices, answer } = choiceSet(ex.translation, others, 'ko');
+  const { choices, answer } = choiceSet({ value: ex.translation, note: ex.text, noteLang: item.lang }, others, 'ko');
   return {
     kind: 'choice',
     mode: 'listen',
@@ -1459,7 +1540,7 @@ export function practiceStep(pack: PracticePack, it: PracticeItemV1): Step | nul
   const lang = pack.lang;
   const base = { key: practiceKey(pack.unitId, it.id), lang, itemIds: [] as string[], explanation: it.explain_ko };
   if (it.type === 'mcq' && it.choices && typeof it.answer === 'number') {
-    const { choices, answer } = shuffled(it.choices, it.answer);
+    const { choices, answer } = shuffled(it.choices, it.answer, it.choices_ko);
     const prompt = it.question ?? it.prompt_ko ?? '';
     return { kind: 'choice', ...base, mode: 'test', instruction: it.question ? (it.prompt_ko ?? '') : '', prompt, promptLang: detectLang(prompt), choices, answer };
   }

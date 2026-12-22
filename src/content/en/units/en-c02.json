@@ -841,6 +841,12 @@
             "Nice to meet you. Goodbye!"
           ],
           "answer": 0,
+          "choicesKo": [
+            "아, 그럼요. 어서 가 보세요. 오랜만에 얘기 나눠서 좋았어요!",
+            "네. 안녕. (퉁명스럽게 들림)",
+            "왜요? 아직 얘기 중이잖아요. (붙잡는 말이라 실례)",
+            "만나서 반가워요. 안녕히 가세요! (처음 만난 사람에게 하는 인사)"
+          ],
           "itemIds": [
             "en-c02-e12"
           ],
@@ -862,6 +868,12 @@
         "Yes, it's going well. Bye."
       ],
       "answer": 0,
+      "choicesKo": [
+        "바쁘지만 잘 지내요. 금요일에 데모가 있거든요. 그쪽은요?",
+        "잘 지내요, 고마워요. 당신은요? (교과서식이라 기계적으로 들림)",
+        "제 주는 지금까지 가고 있어요. (말이 안 되는 문장)",
+        "네, 잘 되고 있어요. 안녕. (대화를 피하는 것처럼 들림)"
+      ],
       "itemIds": [
         "en-c02-e01",
         "en-c02-e07"
@@ -879,6 +891,11 @@
         "Hey, Tom! Did you have your meal?"
       ],
       "answer": 0,
+      "choicesKo": [
+        "안녕, 톰! 이번 주 어때?",
+        "안녕, 톰! 쌀밥 먹었어? (진짜 식사 여부를 묻는 말로 들림)",
+        "안녕, 톰! 식사는 했어? (인사가 아니라 끼니를 묻는 말로 들림)"
+      ],
       "itemIds": [
         "en-c02-e01"
       ],
@@ -895,6 +912,12 @@
         "I have a complaint."
       ],
       "answer": 0,
+      "choicesKo": [
+        "그럭저럭 괜찮아요.",
+        "잘 모르겠어요.",
+        "불평하지 마.",
+        "항의할 게 있어요."
+      ],
       "itemIds": [
         "en-c02-e06"
       ],
@@ -911,6 +934,11 @@
         "approached"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(형) 다가가기 편한, 친근한",
+        "(동·현재분사) 다가오는, 가까워지는",
+        "(동·과거형/과거분사) 다가갔다, 접근을 받은"
+      ],
       "itemIds": [
         "en-c02-w08"
       ],
@@ -928,6 +956,12 @@
         "were you"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(현재완료) 그동안 ~해 왔나요?",
+        "(현재) 지금 ~인가요?",
+        "(과거) ~했나요?",
+        "(과거) ~였나요?"
+      ],
       "itemIds": [
         "en-c02-e03"
       ],
@@ -944,6 +978,12 @@
         "Hey, stranger! Where have you been hiding?"
       ],
       "answer": 0,
+      "choicesKo": [
+        "박 교수님! 정말 반가워요. 그동안 잘 지내셨어요?",
+        "야, 박 교수님! 별일 없어? (친구끼리 쓰는 말이라 너무 가벼움)",
+        "박 교수님! 늘 똑같죠, 뭐? (대답할 때 쓰는 말이라 인사로 어색함)",
+        "이게 누구야! 그동안 어디 숨어 있었어? (친구끼리 하는 장난스러운 말)"
+      ],
       "itemIds": [
         "en-c02-e03"
       ],
@@ -999,6 +1039,11 @@
         "So, how do you know with Emily?"
       ],
       "answer": 0,
+      "choicesKo": [
+        "그럼 에밀리랑은 어떻게 아는 사이예요?",
+        "그럼 에밀리를 얼마나 오래 알아요? (시제가 틀린 문장)",
+        "그럼 에밀리와 어떻게 알아요? (전치사가 틀린 문장)"
+      ],
       "itemIds": [
         "en-c02-e09"
       ],
@@ -1015,6 +1060,12 @@
         "What will you do in weekend?"
       ],
       "answer": 0,
+      "choicesKo": [
+        "주말에 뭐 해요? (계획 있어요?)",
+        "주말 일정이 어떻게 되세요? (업무 확인처럼 딱딱함)",
+        "주말 계획 하나 있어요? (단수형이라 어색함)",
+        "주말 안에 뭐 할 거예요? (관사·전치사가 틀린 문장)"
+      ],
       "itemIds": [
         "en-c02-e02"
       ],
@@ -1031,6 +1082,11 @@
         "breaking up"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(대화를) 트다, 말을 걸다",
+        "(이야기를) 지어내다; 화해하다",
+        "헤어지다; (모임을) 해산시키다"
+      ],
       "itemIds": [
         "en-c02-w06"
       ],
@@ -1048,6 +1104,12 @@
         "Okay. I'm busy too, so let's stop talking."
       ],
       "answer": 0,
+      "choicesKo": [
+        "으, 힘들겠어요. 아무튼 하던 일 계속하세요. 잘 되길 바라요!",
+        "저 이제 갈게요. 안녕. (갑자기 끊는 느낌)",
+        "이제 일하러 돌아가셔야죠. (명령처럼 들림)",
+        "네. 저도 바쁘니까 그만 얘기해요. (무례하게 들림)"
+      ],
       "itemIds": [
         "en-c02-e11"
       ],
@@ -1064,6 +1126,11 @@
         "It was great catch up!"
       ],
       "answer": 0,
+      "choicesKo": [
+        "오랜만에 얘기 나눠서 좋았어요!",
+        "얘기 나눠서 좋았어요! (동사 형태를 섞어 쓴 틀린 문장)",
+        "얘기 나눠서 좋았어요! (동사원형을 써서 틀린 문장)"
+      ],
       "itemIds": [
         "en-c02-e12"
       ],
@@ -1116,6 +1183,1433 @@
       "바쁠 때는 'Busy, but good.' 뒤에 무엇 때문에 바쁜지 한 줄 덧붙여요.",
       "별일 없을 때는 'Same old, same old.'나 'Can't complain.'으로 시작해 작은 소식 하나를 더해요.",
       "세 답변 모두 'How about you?'나 'What about you?'로 질문을 돌려주며 끝내요."
+    ]
+  },
+  "glosses": {
+    "Hey, Dana! How's your week going so far?": [
+      {
+        "text": "Hey",
+        "ko": "안녕(가벼운 인사)"
+      },
+      {
+        "text": "How's … going",
+        "ko": "~은 어때요?",
+        "base": "how is ~ going"
+      },
+      {
+        "text": "week",
+        "ko": "(이번) 주"
+      },
+      {
+        "text": "so far",
+        "ko": "지금까지"
+      }
+    ],
+    "How's your week going so far? Mine's been nonstop.": [
+      {
+        "text": "How's … going",
+        "ko": "~은 어때요?",
+        "base": "how is ~ going"
+      },
+      {
+        "text": "week",
+        "ko": "(이번) 주"
+      },
+      {
+        "text": "so far",
+        "ko": "지금까지"
+      },
+      {
+        "text": "Mine's",
+        "ko": "제 (한 주)는",
+        "base": "mine has"
+      },
+      {
+        "text": "nonstop",
+        "ko": "쉴 틈 없는"
+      }
+    ],
+    "So, how's your week going so far? Surviving?": [
+      {
+        "text": "So",
+        "ko": "그나저나"
+      },
+      {
+        "text": "how's … going",
+        "ko": "~은 어때요?",
+        "base": "how is ~ going"
+      },
+      {
+        "text": "week",
+        "ko": "(이번) 주"
+      },
+      {
+        "text": "so far",
+        "ko": "지금까지"
+      },
+      {
+        "text": "Surviving",
+        "ko": "(잘) 버티다",
+        "base": "survive"
+      }
+    ],
+    "It's finally Friday! Got any plans for the weekend?": [
+      {
+        "text": "finally",
+        "ko": "드디어"
+      },
+      {
+        "text": "Friday",
+        "ko": "금요일"
+      },
+      {
+        "text": "Got any plans",
+        "ko": "(무슨) 계획 있어요?",
+        "base": "have you got any plans"
+      },
+      {
+        "text": "weekend",
+        "ko": "주말"
+      }
+    ],
+    "Got any plans for the weekend? I'm thinking about going hiking if the weather holds.": [
+      {
+        "text": "Got any plans",
+        "ko": "(무슨) 계획 있어요?",
+        "base": "have you got any plans"
+      },
+      {
+        "text": "weekend",
+        "ko": "주말"
+      },
+      {
+        "text": "thinking about",
+        "ko": "~할까 생각하다",
+        "base": "think about"
+      },
+      {
+        "text": "going hiking",
+        "ko": "등산 가다",
+        "base": "go hiking"
+      },
+      {
+        "text": "weather",
+        "ko": "날씨"
+      },
+      {
+        "text": "holds",
+        "ko": "(날씨가) 계속 좋다",
+        "base": "hold"
+      }
+    ],
+    "Jun! It's so good to see you. How've you been?": [
+      {
+        "text": "good to see you",
+        "ko": "(다시) 만나서 반갑다"
+      },
+      {
+        "text": "How've you been",
+        "ko": "그동안 잘 지냈어요?",
+        "base": "how have you been"
+      }
+    ],
+    "How've you been? I heard you moved to Boston.": [
+      {
+        "text": "How've you been",
+        "ko": "그동안 잘 지냈어요?",
+        "base": "how have you been"
+      },
+      {
+        "text": "heard",
+        "ko": "(소식을) 듣다",
+        "base": "hear"
+      },
+      {
+        "text": "moved",
+        "ko": "이사하다",
+        "base": "move"
+      }
+    ],
+    "So, what have you been up to lately?": [
+      {
+        "text": "So",
+        "ko": "그래서"
+      },
+      {
+        "text": "been up to",
+        "ko": "(요즘) ~하며 지내다",
+        "base": "be up to"
+      },
+      {
+        "text": "lately",
+        "ko": "요즘, 최근에"
+      }
+    ],
+    "What have you been up to lately? Still working on that robotics project?": [
+      {
+        "text": "been up to",
+        "ko": "(요즘) ~하며 지내다",
+        "base": "be up to"
+      },
+      {
+        "text": "lately",
+        "ko": "요즘, 최근에"
+      },
+      {
+        "text": "Still",
+        "ko": "아직, 여전히"
+      },
+      {
+        "text": "working on",
+        "ko": "~을 작업하다",
+        "base": "work on"
+      },
+      {
+        "text": "robotics",
+        "ko": "로봇 공학"
+      },
+      {
+        "text": "project",
+        "ko": "프로젝트"
+      }
+    ],
+    "Sarah? Oh my gosh, it's been ages!": [
+      {
+        "text": "Oh my gosh",
+        "ko": "어머, 세상에"
+      },
+      {
+        "text": "it's been ages",
+        "ko": "진짜 오랜만이다",
+        "base": "it has been ages"
+      }
+    ],
+    "It's been ages! When was the last time we saw each other?": [
+      {
+        "text": "It's been ages",
+        "ko": "진짜 오랜만이다",
+        "base": "it has been ages"
+      },
+      {
+        "text": "last time",
+        "ko": "마지막으로 ~한 때"
+      },
+      {
+        "text": "saw",
+        "ko": "보다, 만나다",
+        "base": "see"
+      },
+      {
+        "text": "each other",
+        "ko": "서로"
+      }
+    ],
+    "Oh, can't complain. How about you?": [
+      {
+        "text": "can't complain",
+        "ko": "그럭저럭 괜찮아요"
+      },
+      {
+        "text": "How about you",
+        "ko": "그쪽은요?"
+      }
+    ],
+    "Can't complain. The weather's been great, so that helps.": [
+      {
+        "text": "Can't complain",
+        "ko": "그럭저럭 괜찮아요"
+      },
+      {
+        "text": "weather's",
+        "ko": "날씨",
+        "base": "weather has"
+      },
+      {
+        "text": "great",
+        "ko": "아주 좋은"
+      },
+      {
+        "text": "helps",
+        "ko": "도움이 되다",
+        "base": "help"
+      }
+    ],
+    "Busy, but good. We've got a paper deadline next week.": [
+      {
+        "text": "Busy, but good",
+        "ko": "바쁘지만 잘 지내요"
+      },
+      {
+        "text": "got",
+        "ko": "(~이) 있다",
+        "base": "have got"
+      },
+      {
+        "text": "paper",
+        "ko": "논문"
+      },
+      {
+        "text": "deadline",
+        "ko": "마감"
+      },
+      {
+        "text": "next week",
+        "ko": "다음 주"
+      }
+    ],
+    "Busy, but good! I'm teaching two classes this semester.": [
+      {
+        "text": "Busy, but good",
+        "ko": "바쁘지만 잘 지내요"
+      },
+      {
+        "text": "teaching",
+        "ko": "(수업을) 맡다, 가르치다",
+        "base": "teach"
+      },
+      {
+        "text": "two",
+        "ko": "두(2)"
+      },
+      {
+        "text": "classes",
+        "ko": "수업",
+        "base": "class"
+      },
+      {
+        "text": "semester",
+        "ko": "학기"
+      }
+    ],
+    "Oh, same old, same old. What's new with you?": [
+      {
+        "text": "same old, same old",
+        "ko": "늘 똑같죠, 뭐"
+      },
+      {
+        "text": "What's new with you",
+        "ko": "넌 별일 없어?"
+      }
+    ],
+    "Same old, same old. Lab, gym, sleep, repeat.": [
+      {
+        "text": "Same old, same old",
+        "ko": "늘 똑같죠, 뭐"
+      },
+      {
+        "text": "Lab",
+        "ko": "연구실"
+      },
+      {
+        "text": "gym",
+        "ko": "헬스장"
+      },
+      {
+        "text": "sleep",
+        "ko": "잠"
+      },
+      {
+        "text": "repeat",
+        "ko": "(무한) 반복"
+      }
+    ],
+    "So, how do you know Emily?": [
+      {
+        "text": "So",
+        "ko": "그럼"
+      },
+      {
+        "text": "how do you know",
+        "ko": "~와는 어떻게 아는 사이예요?"
+      }
+    ],
+    "I know Emily from grad school. How do you know her?": [
+      {
+        "text": "know … from",
+        "ko": "~와 …에서 알게 된 사이다",
+        "base": "know ~ from ~"
+      },
+      {
+        "text": "grad school",
+        "ko": "대학원"
+      },
+      {
+        "text": "How do you know",
+        "ko": "~와는 어떻게 아는 사이예요?"
+      }
+    ],
+    "How do you know the host, by the way?": [
+      {
+        "text": "How do you know",
+        "ko": "~와는 어떻게 아는 사이예요?"
+      },
+      {
+        "text": "host",
+        "ko": "(모임) 주최자"
+      },
+      {
+        "text": "by the way",
+        "ko": "그런데, 그나저나"
+      }
+    ],
+    "That reminds me, are you going to the department picnic?": [
+      {
+        "text": "That reminds me",
+        "ko": "그 얘기 하니까 생각났는데"
+      },
+      {
+        "text": "going",
+        "ko": "가다",
+        "base": "go"
+      },
+      {
+        "text": "department",
+        "ko": "학과"
+      },
+      {
+        "text": "picnic",
+        "ko": "소풍"
+      }
+    ],
+    "Oh, that reminds me! Did you end up trying that ramen place?": [
+      {
+        "text": "that reminds me",
+        "ko": "그 얘기 하니까 생각났는데"
+      },
+      {
+        "text": "end up",
+        "ko": "결국 ~하게 되다"
+      },
+      {
+        "text": "trying",
+        "ko": "(가서) 먹어 보다",
+        "base": "try"
+      },
+      {
+        "text": "ramen place",
+        "ko": "라멘집"
+      }
+    ],
+    "Anyway, I'll let you get back to it. Good luck with the deadline!": [
+      {
+        "text": "Anyway",
+        "ko": "아무튼(마무리 신호)"
+      },
+      {
+        "text": "I'll let you get back to it",
+        "ko": "하던 일 계속하세요"
+      },
+      {
+        "text": "Good luck with",
+        "ko": "~ 잘 되길 바라요"
+      },
+      {
+        "text": "deadline",
+        "ko": "마감"
+      }
+    ],
+    "Well, anyway, I'll let you get back to it. Let's grab lunch soon.": [
+      {
+        "text": "Well",
+        "ko": "음, 그럼"
+      },
+      {
+        "text": "anyway",
+        "ko": "아무튼(마무리 신호)"
+      },
+      {
+        "text": "I'll let you get back to it",
+        "ko": "하던 일 계속하세요"
+      },
+      {
+        "text": "grab",
+        "ko": "(간단히) 먹다"
+      },
+      {
+        "text": "lunch",
+        "ko": "점심"
+      },
+      {
+        "text": "soon",
+        "ko": "조만간, 곧"
+      }
+    ],
+    "It was great catching up! Let's do this again soon.": [
+      {
+        "text": "great",
+        "ko": "즐거운, 좋은"
+      },
+      {
+        "text": "catching up",
+        "ko": "(오랜만에) 근황을 나누다",
+        "base": "catch up"
+      },
+      {
+        "text": "do this again",
+        "ko": "또 이렇게 만나다"
+      },
+      {
+        "text": "soon",
+        "ko": "조만간, 곧"
+      }
+    ],
+    "Well, it was great catching up! Say hi to your team for me.": [
+      {
+        "text": "Well",
+        "ko": "음, 그럼"
+      },
+      {
+        "text": "great",
+        "ko": "즐거운, 좋은"
+      },
+      {
+        "text": "catching up",
+        "ko": "(오랜만에) 근황을 나누다",
+        "base": "catch up"
+      },
+      {
+        "text": "Say hi to … for me",
+        "ko": "~에게 안부 전해 주세요",
+        "base": "say hi to ~ for me"
+      },
+      {
+        "text": "team",
+        "ko": "팀(원들)"
+      }
+    ],
+    "She's more of an acquaintance than a friend.": [
+      {
+        "text": "more of … than",
+        "ko": "…라기보다는 ~에 가까운",
+        "base": "more of a ~ than ~"
+      },
+      {
+        "text": "acquaintance",
+        "ko": "아는 사람, 지인"
+      },
+      {
+        "text": "friend",
+        "ko": "친구"
+      }
+    ],
+    "I bumped into an old acquaintance from grad school at the conference.": [
+      {
+        "text": "bumped into",
+        "ko": "~와 우연히 마주치다",
+        "base": "bump into"
+      },
+      {
+        "text": "old",
+        "ko": "예전의, 옛"
+      },
+      {
+        "text": "acquaintance",
+        "ko": "아는 사람, 지인"
+      },
+      {
+        "text": "grad school",
+        "ko": "대학원"
+      },
+      {
+        "text": "conference",
+        "ko": "학회"
+      }
+    ],
+    "We met through a mutual acquaintance.": [
+      {
+        "text": "met",
+        "ko": "만나다, 알게 되다",
+        "base": "meet"
+      },
+      {
+        "text": "through",
+        "ko": "~을 통해"
+      },
+      {
+        "text": "mutual",
+        "ko": "서로 아는, 공통의"
+      },
+      {
+        "text": "acquaintance",
+        "ko": "아는 사람, 지인"
+      }
+    ],
+    "I should probably go mingle for a bit.": [
+      {
+        "text": "probably",
+        "ko": "아마, 아무래도"
+      },
+      {
+        "text": "go",
+        "ko": "(~하러) 가다"
+      },
+      {
+        "text": "mingle",
+        "ko": "(여러 사람과) 어울리다"
+      },
+      {
+        "text": "for a bit",
+        "ko": "잠깐, 잠시"
+      }
+    ],
+    "The reception is a good chance to mingle with people from other labs.": [
+      {
+        "text": "reception",
+        "ko": "리셉션, 환영회"
+      },
+      {
+        "text": "good",
+        "ko": "좋은"
+      },
+      {
+        "text": "chance",
+        "ko": "기회"
+      },
+      {
+        "text": "mingle with",
+        "ko": "~와 (두루) 어울리다"
+      },
+      {
+        "text": "people",
+        "ko": "사람들"
+      },
+      {
+        "text": "labs",
+        "ko": "연구실",
+        "base": "lab"
+      }
+    ],
+    "Asking about the food is an easy icebreaker.": [
+      {
+        "text": "Asking about",
+        "ko": "~에 대해 묻다",
+        "base": "ask about"
+      },
+      {
+        "text": "food",
+        "ko": "음식"
+      },
+      {
+        "text": "easy",
+        "ko": "쉬운"
+      },
+      {
+        "text": "icebreaker",
+        "ko": "어색함을 깨는 말"
+      }
+    ],
+    "We started the workshop with a quick icebreaker.": [
+      {
+        "text": "started",
+        "ko": "시작하다",
+        "base": "start"
+      },
+      {
+        "text": "workshop",
+        "ko": "워크숍"
+      },
+      {
+        "text": "quick",
+        "ko": "간단한, 짧은"
+      },
+      {
+        "text": "icebreaker",
+        "ko": "어색함을 깨는 활동"
+      }
+    ],
+    "There was an awkward silence after his joke.": [
+      {
+        "text": "awkward silence",
+        "ko": "어색한 침묵"
+      },
+      {
+        "text": "after",
+        "ko": "~ 뒤에"
+      },
+      {
+        "text": "joke",
+        "ko": "농담"
+      }
+    ],
+    "I asked about her trip just to fill the awkward silence.": [
+      {
+        "text": "asked about",
+        "ko": "~에 대해 묻다",
+        "base": "ask about"
+      },
+      {
+        "text": "trip",
+        "ko": "여행"
+      },
+      {
+        "text": "just",
+        "ko": "그저, 단지"
+      },
+      {
+        "text": "fill",
+        "ko": "(침묵을) 메우다"
+      },
+      {
+        "text": "awkward silence",
+        "ko": "어색한 침묵"
+      }
+    ],
+    "We found some common ground: we both love hiking.": [
+      {
+        "text": "found",
+        "ko": "찾다",
+        "base": "find"
+      },
+      {
+        "text": "common ground",
+        "ko": "공통점, 공감대"
+      },
+      {
+        "text": "both",
+        "ko": "둘 다"
+      },
+      {
+        "text": "love",
+        "ko": "정말 좋아하다"
+      },
+      {
+        "text": "hiking",
+        "ko": "등산"
+      }
+    ],
+    "Small talk is really about finding common ground.": [
+      {
+        "text": "Small talk",
+        "ko": "스몰토크, 가벼운 잡담"
+      },
+      {
+        "text": "is … about",
+        "ko": "핵심은 ~이다",
+        "base": "be about ~"
+      },
+      {
+        "text": "really",
+        "ko": "사실상, 결국"
+      },
+      {
+        "text": "finding",
+        "ko": "찾다",
+        "base": "find"
+      },
+      {
+        "text": "common ground",
+        "ko": "공통점, 공감대"
+      }
+    ],
+    "It's easier to strike up a conversation at the coffee station.": [
+      {
+        "text": "easier",
+        "ko": "더 쉬운",
+        "base": "easy"
+      },
+      {
+        "text": "strike up a conversation",
+        "ko": "대화를 트다, 말을 걸다"
+      },
+      {
+        "text": "coffee station",
+        "ko": "커피 코너"
+      }
+    ],
+    "I tried to strike up a conversation with the person next to me on the plane.": [
+      {
+        "text": "tried",
+        "ko": "~하려고 하다",
+        "base": "try"
+      },
+      {
+        "text": "strike up a conversation",
+        "ko": "대화를 트다, 말을 걸다"
+      },
+      {
+        "text": "person",
+        "ko": "사람"
+      },
+      {
+        "text": "next to",
+        "ko": "~ 옆의"
+      },
+      {
+        "text": "plane",
+        "ko": "비행기"
+      }
+    ],
+    "It was nice to reconnect with my old labmates.": [
+      {
+        "text": "nice",
+        "ko": "좋은"
+      },
+      {
+        "text": "reconnect with",
+        "ko": "~와 다시 연락이 닿다"
+      },
+      {
+        "text": "old",
+        "ko": "예전의, 옛"
+      },
+      {
+        "text": "labmates",
+        "ko": "연구실 동료",
+        "base": "labmate"
+      }
+    ],
+    "Conferences are a great way to reconnect with former colleagues.": [
+      {
+        "text": "Conferences",
+        "ko": "학회",
+        "base": "conference"
+      },
+      {
+        "text": "great",
+        "ko": "아주 좋은"
+      },
+      {
+        "text": "way",
+        "ko": "방법"
+      },
+      {
+        "text": "reconnect with",
+        "ko": "~와 다시 연락이 닿다"
+      },
+      {
+        "text": "former",
+        "ko": "예전의, 전(前)"
+      },
+      {
+        "text": "colleagues",
+        "ko": "동료",
+        "base": "colleague"
+      }
+    ],
+    "Our new advisor is surprisingly approachable.": [
+      {
+        "text": "new",
+        "ko": "새로 온, 새"
+      },
+      {
+        "text": "advisor",
+        "ko": "지도교수"
+      },
+      {
+        "text": "surprisingly",
+        "ko": "의외로"
+      },
+      {
+        "text": "approachable",
+        "ko": "다가가기 편한, 친근한"
+      }
+    ],
+    "A smile makes you look more approachable at networking events.": [
+      {
+        "text": "smile",
+        "ko": "미소"
+      },
+      {
+        "text": "makes … look",
+        "ko": "~을 …해 보이게 하다",
+        "base": "make ~ look ~"
+      },
+      {
+        "text": "more",
+        "ko": "더"
+      },
+      {
+        "text": "approachable",
+        "ko": "다가가기 편한, 친근한"
+      },
+      {
+        "text": "networking events",
+        "ko": "네트워킹 행사",
+        "base": "networking event"
+      }
+    ],
+    "We're having a small get-together on Saturday.": [
+      {
+        "text": "having",
+        "ko": "(모임을) 열다, 하다",
+        "base": "have"
+      },
+      {
+        "text": "small",
+        "ko": "작은, 조촐한"
+      },
+      {
+        "text": "get-together",
+        "ko": "(가벼운) 모임"
+      },
+      {
+        "text": "Saturday",
+        "ko": "토요일"
+      }
+    ],
+    "Thanks for coming to our little get-together!": [
+      {
+        "text": "Thanks for",
+        "ko": "~해 줘서 고마워요"
+      },
+      {
+        "text": "coming",
+        "ko": "오다",
+        "base": "come"
+      },
+      {
+        "text": "little",
+        "ko": "작은, 조촐한"
+      },
+      {
+        "text": "get-together",
+        "ko": "(가벼운) 모임"
+      }
+    ],
+    "Busy, but good. We've got a big demo on Friday. How about you?": [
+      {
+        "text": "Busy, but good",
+        "ko": "바쁘지만 잘 지내요"
+      },
+      {
+        "text": "got",
+        "ko": "(~이) 있다",
+        "base": "have got"
+      },
+      {
+        "text": "big",
+        "ko": "큰, 중요한"
+      },
+      {
+        "text": "demo",
+        "ko": "시연, 데모"
+      },
+      {
+        "text": "Friday",
+        "ko": "금요일"
+      },
+      {
+        "text": "How about you",
+        "ko": "그쪽은요?"
+      }
+    ],
+    "Can't complain. I finally took a few days off. What about you?": [
+      {
+        "text": "Can't complain",
+        "ko": "그럭저럭 괜찮아요"
+      },
+      {
+        "text": "finally",
+        "ko": "드디어"
+      },
+      {
+        "text": "took … off",
+        "ko": "(휴가를) 내다, 쉬다",
+        "base": "take ~ off"
+      },
+      {
+        "text": "a few days",
+        "ko": "며칠"
+      },
+      {
+        "text": "What about you",
+        "ko": "그쪽은 어때요?"
+      }
+    ],
+    "Anyway, I'll let you get back to it. It was great catching up!": [
+      {
+        "text": "Anyway",
+        "ko": "아무튼(마무리 신호)"
+      },
+      {
+        "text": "I'll let you get back to it",
+        "ko": "하던 일 계속하세요"
+      },
+      {
+        "text": "great",
+        "ko": "즐거운, 좋은"
+      },
+      {
+        "text": "catching up",
+        "ko": "(오랜만에) 근황을 나누다",
+        "base": "catch up"
+      }
+    ],
+    "Well, I should go say hi to a few people. It was nice meeting you!": [
+      {
+        "text": "Well",
+        "ko": "음, 그럼"
+      },
+      {
+        "text": "go say hi to",
+        "ko": "~에게 인사하러 가다"
+      },
+      {
+        "text": "a few",
+        "ko": "몇몇의, 몇"
+      },
+      {
+        "text": "people",
+        "ko": "사람들"
+      },
+      {
+        "text": "nice meeting you",
+        "ko": "(처음) 만나서 반가웠다"
+      }
+    ],
+    "Rachel? Wow, it's been ages!": [
+      {
+        "text": "Wow",
+        "ko": "와"
+      },
+      {
+        "text": "it's been ages",
+        "ko": "진짜 오랜만이다",
+        "base": "it has been ages"
+      }
+    ],
+    "Oh my gosh, hi! It really has. How've you been?": [
+      {
+        "text": "Oh my gosh",
+        "ko": "어머, 세상에"
+      },
+      {
+        "text": "hi",
+        "ko": "안녕"
+      },
+      {
+        "text": "It really has",
+        "ko": "정말 그렇네요",
+        "base": "it really has been ages"
+      },
+      {
+        "text": "How've you been",
+        "ko": "그동안 잘 지냈어요?",
+        "base": "how have you been"
+      }
+    ],
+    "Busy, but good. I'm trying to finish my thesis by summer. What have you been up to lately?": [
+      {
+        "text": "Busy, but good",
+        "ko": "바쁘지만 잘 지내요"
+      },
+      {
+        "text": "trying",
+        "ko": "~하려고 하다",
+        "base": "try"
+      },
+      {
+        "text": "finish",
+        "ko": "끝내다"
+      },
+      {
+        "text": "thesis",
+        "ko": "학위 논문"
+      },
+      {
+        "text": "summer",
+        "ko": "여름"
+      },
+      {
+        "text": "been up to",
+        "ko": "(요즘) ~하며 지내다",
+        "base": "be up to"
+      },
+      {
+        "text": "lately",
+        "ko": "요즘, 최근에"
+      }
+    ],
+    "Oh, you know, same old, same old. Still at the startup, still fighting with our GPU cluster.": [
+      {
+        "text": "you know",
+        "ko": "뭐, 있잖아요"
+      },
+      {
+        "text": "same old, same old",
+        "ko": "늘 똑같죠, 뭐"
+      },
+      {
+        "text": "Still",
+        "ko": "아직, 여전히"
+      },
+      {
+        "text": "startup",
+        "ko": "스타트업"
+      },
+      {
+        "text": "still",
+        "ko": "아직, 여전히"
+      },
+      {
+        "text": "fighting with",
+        "ko": "~와 씨름하다",
+        "base": "fight with"
+      },
+      {
+        "text": "GPU",
+        "ko": "그래픽 처리 장치"
+      },
+      {
+        "text": "cluster",
+        "ko": "클러스터(서버 묶음)"
+      }
+    ],
+    "Ha, that sounds familiar. Is the team still pretty small?": [
+      {
+        "text": "Ha",
+        "ko": "하하"
+      },
+      {
+        "text": "sounds familiar",
+        "ko": "남 얘기 같지 않다",
+        "base": "sound familiar"
+      },
+      {
+        "text": "team",
+        "ko": "팀"
+      },
+      {
+        "text": "still",
+        "ko": "아직, 여전히"
+      },
+      {
+        "text": "pretty",
+        "ko": "꽤, 제법"
+      },
+      {
+        "text": "small",
+        "ko": "작은"
+      }
+    ],
+    "Not anymore. We're almost forty people now. Oh, that reminds me, we're hiring interns for next summer.": [
+      {
+        "text": "Not anymore",
+        "ko": "이젠 아니에요"
+      },
+      {
+        "text": "almost",
+        "ko": "거의"
+      },
+      {
+        "text": "forty",
+        "ko": "마흔"
+      },
+      {
+        "text": "people",
+        "ko": "사람(명)"
+      },
+      {
+        "text": "now",
+        "ko": "지금"
+      },
+      {
+        "text": "that reminds me",
+        "ko": "그 얘기 하니까 생각났는데"
+      },
+      {
+        "text": "hiring",
+        "ko": "채용하다, 뽑다",
+        "base": "hire"
+      },
+      {
+        "text": "interns",
+        "ko": "인턴",
+        "base": "intern"
+      },
+      {
+        "text": "next summer",
+        "ko": "내년 여름"
+      }
+    ],
+    "Wait, seriously? I'd love to hear more about that.": [
+      {
+        "text": "Wait",
+        "ko": "잠깐"
+      },
+      {
+        "text": "seriously",
+        "ko": "진짜?(놀람)"
+      },
+      {
+        "text": "I'd love to",
+        "ko": "정말 ~하고 싶다",
+        "base": "would love to"
+      },
+      {
+        "text": "hear … about",
+        "ko": "~에 대해 듣다",
+        "base": "hear about ~"
+      },
+      {
+        "text": "more",
+        "ko": "더 (자세히)"
+      }
+    ],
+    "Sure! I'll send you the link. Same email as before?": [
+      {
+        "text": "Sure",
+        "ko": "그럼요, 물론이죠"
+      },
+      {
+        "text": "send",
+        "ko": "보내다"
+      },
+      {
+        "text": "link",
+        "ko": "링크"
+      },
+      {
+        "text": "Same … as before",
+        "ko": "예전과 같은 ~",
+        "base": "the same ~ as before"
+      },
+      {
+        "text": "email",
+        "ko": "이메일(주소)"
+      }
+    ],
+    "Yep, same one. Thanks so much!": [
+      {
+        "text": "Yep",
+        "ko": "네, 응"
+      },
+      {
+        "text": "same one",
+        "ko": "같은 것(그대로)"
+      },
+      {
+        "text": "Thanks so much",
+        "ko": "정말 고마워요"
+      }
+    ],
+    "Of course. Oh, I should go say hi to Professor Kim before he leaves.": [
+      {
+        "text": "Of course",
+        "ko": "당연하죠, 물론이죠"
+      },
+      {
+        "text": "go say hi to",
+        "ko": "~에게 인사하러 가다"
+      },
+      {
+        "text": "Professor",
+        "ko": "교수(님)"
+      },
+      {
+        "text": "before",
+        "ko": "~하기 전에"
+      },
+      {
+        "text": "leaves",
+        "ko": "떠나다, 가다",
+        "base": "leave"
+      }
+    ],
+    "Oh, definitely. I'll let you go. It was great catching up!": [
+      {
+        "text": "definitely",
+        "ko": "그럼요(강한 동의)"
+      },
+      {
+        "text": "I'll let you go",
+        "ko": "더 붙잡지 않을게요"
+      },
+      {
+        "text": "great",
+        "ko": "즐거운, 좋은"
+      },
+      {
+        "text": "catching up",
+        "ko": "(오랜만에) 근황을 나누다",
+        "base": "catch up"
+      }
+    ],
+    "You too! Let's not wait another two years, okay?": [
+      {
+        "text": "You too",
+        "ko": "저도요"
+      },
+      {
+        "text": "wait",
+        "ko": "기다리다"
+      },
+      {
+        "text": "another two years",
+        "ko": "또다시 2년"
+      }
+    ],
+    "Not anymore. We're almost forty people now.": [
+      {
+        "text": "Not anymore",
+        "ko": "이젠 아니에요"
+      },
+      {
+        "text": "almost",
+        "ko": "거의"
+      },
+      {
+        "text": "forty",
+        "ko": "마흔"
+      },
+      {
+        "text": "people",
+        "ko": "사람(명)"
+      },
+      {
+        "text": "now",
+        "ko": "지금"
+      }
+    ],
+    "Oh, I should go say hi to Professor Kim before he leaves.": [
+      {
+        "text": "go say hi to",
+        "ko": "~에게 인사하러 가다"
+      },
+      {
+        "text": "Professor",
+        "ko": "교수(님)"
+      },
+      {
+        "text": "before",
+        "ko": "~하기 전에"
+      },
+      {
+        "text": "leaves",
+        "ko": "떠나다, 가다",
+        "base": "leave"
+      }
+    ],
+    "Hey! How's your week going so far?": [
+      {
+        "text": "Hey",
+        "ko": "안녕(가벼운 인사)"
+      },
+      {
+        "text": "How's … going",
+        "ko": "~은 어때요?",
+        "base": "how is ~ going"
+      },
+      {
+        "text": "week",
+        "ko": "(이번) 주"
+      },
+      {
+        "text": "so far",
+        "ko": "지금까지"
+      }
+    ],
+    "Hey, Tom! Did you eat?": [
+      {
+        "text": "Hey",
+        "ko": "안녕(가벼운 인사)"
+      },
+      {
+        "text": "eat",
+        "ko": "(밥을) 먹다"
+      }
+    ],
+    "Professor Lee is really ___, so don't be afraid to ask her questions.": [
+      {
+        "text": "Professor",
+        "ko": "교수(님)"
+      },
+      {
+        "text": "really",
+        "ko": "정말"
+      },
+      {
+        "text": "be afraid to",
+        "ko": "~하는 걸 겁내다"
+      },
+      {
+        "text": "ask … questions",
+        "ko": "~에게 질문하다",
+        "base": "ask ~ questions"
+      }
+    ],
+    "Jun! It's been ages! How ___ been?": [
+      {
+        "text": "It's been ages",
+        "ko": "진짜 오랜만이다",
+        "base": "it has been ages"
+      }
+    ],
+    "Hey, stranger! What have you been up to lately?": [
+      {
+        "text": "Hey, stranger",
+        "ko": "이게 누구야, 오랜만이야!"
+      },
+      {
+        "text": "been up to",
+        "ko": "(요즘) ~하며 지내다",
+        "base": "be up to"
+      },
+      {
+        "text": "lately",
+        "ko": "요즘, 최근에"
+      }
+    ],
+    "What's your relationship with Emily?": [
+      {
+        "text": "relationship",
+        "ko": "관계, 사이"
+      }
+    ],
+    "I'm trying to get better at ___ conversations with strangers.": [
+      {
+        "text": "trying",
+        "ko": "~하려고 하다",
+        "base": "try"
+      },
+      {
+        "text": "get better at",
+        "ko": "~을 더 잘하게 되다"
+      },
+      {
+        "text": "conversations",
+        "ko": "대화",
+        "base": "conversation"
+      },
+      {
+        "text": "strangers",
+        "ko": "낯선 사람",
+        "base": "stranger"
+      }
+    ],
+    "Yeah, so that's why I've been stuck in the lab all week.": [
+      {
+        "text": "that's why",
+        "ko": "그래서 ~한 거다",
+        "base": "that is why"
+      },
+      {
+        "text": "stuck in",
+        "ko": "~에 갇혀 꼼짝 못 하는",
+        "base": "be stuck in"
+      },
+      {
+        "text": "lab",
+        "ko": "연구실"
+      },
+      {
+        "text": "all week",
+        "ko": "일주일 내내"
+      }
+    ],
+    "It was nice to meet you again after so long!": [
+      {
+        "text": "nice to meet you",
+        "ko": "만나서 반갑다(주로 첫 만남)"
+      },
+      {
+        "text": "again",
+        "ko": "다시"
+      },
+      {
+        "text": "after so long",
+        "ko": "오랜만에"
+      }
     ]
   }
 }

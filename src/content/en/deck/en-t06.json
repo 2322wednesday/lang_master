@@ -637,6 +637,12 @@
         "within"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(전) ~까지 (계속)",
+        "(전) ~까지 (완료 기한)",
+        "(전) ~ 이후로",
+        "(전) ~ 이내에"
+      ],
       "itemIds": [
         "en-t06-w02"
       ],
@@ -654,6 +660,12 @@
         "called off"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(일정이) 앞당겨진",
+        "미뤄진, 연기된",
+        "(뒤로) 미뤄진",
+        "취소된"
+      ],
       "itemIds": [
         "en-t06-w05"
       ],
@@ -671,6 +683,12 @@
         "until"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(전) ~으로 (예정 날짜·명사 앞)",
+        "~하기로 (뒤에 동사원형이 옴)",
+        "(전) ~에 (시각 앞)",
+        "(전) ~까지 (계속)"
+      ],
       "itemIds": [
         "en-t06-w17"
       ],
@@ -688,6 +706,12 @@
         "within"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(전) 늦어도 ~까지",
+        "(전) ~까지 (계속)",
+        "(전) ~ 이후로",
+        "(전) ~ 이내에 (기간 앞)"
+      ],
       "itemIds": [
         "en-t06-w07"
       ],
@@ -705,6 +729,12 @@
         "prior"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(형) ~할 예정인",
+        "(형) ~의 대상인 (뒤에 명사가 옴)",
+        "(부) 앞서, 미리",
+        "(형) 이전의, 사전의 (뒤에 명사가 옴)"
+      ],
       "itemIds": [
         "en-t06-w16"
       ],
@@ -722,6 +752,12 @@
         "availed"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(명) (이용) 가능 여부, 가용성",
+        "(형) 이용 가능한",
+        "(동) 도움이 되다 · (명) 이익, 효용",
+        "(동·과거형/과거분사) 도움이 됐다"
+      ],
       "itemIds": [
         "en-t06-w08"
       ],
@@ -739,6 +775,12 @@
         "allots"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(동·과거분사) 할당된",
+        "(동·현재분사) 할당하는",
+        "(명) 할당(량), 배분",
+        "(동·3인칭 단수) 할당하다"
+      ],
       "itemIds": [
         "en-t06-w09"
       ],
@@ -756,10 +798,1075 @@
         "speak"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(동) (회의를) 주재하다",
+        "(동) 주재하다 (자동사라 전치사가 필요)",
+        "(동) 참여하다 (자동사라 전치사가 필요)",
+        "(동) 연설하다, 말하다"
+      ],
       "itemIds": [
         "en-t06-w04"
       ],
       "explanation": "빈칸 뒤에 전치사 없이 목적어(the meeting)가 오므로 타동사 chair(주재하다)가 정답이에요. preside는 preside over, participate는 participate in, speak는 speak at처럼 전치사가 있어야 회의를 목적어로 쓸 수 있어요."
     }
-  ]
+  ],
+  "glosses": {
+    "We need to reschedule the meeting for Friday morning.": [
+      {
+        "text": "need to",
+        "ko": "~해야 하다"
+      },
+      {
+        "text": "reschedule",
+        "ko": "일정을 다시 잡다, 변경하다"
+      },
+      {
+        "text": "meeting",
+        "ko": "회의"
+      },
+      {
+        "text": "morning",
+        "ko": "오전"
+      }
+    ],
+    "Please call our office if you need to reschedule an appointment.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "call",
+        "ko": "전화하다"
+      },
+      {
+        "text": "office",
+        "ko": "사무실"
+      },
+      {
+        "text": "need to",
+        "ko": "~해야 하다"
+      },
+      {
+        "text": "reschedule",
+        "ko": "일정을 다시 잡다, 변경하다"
+      },
+      {
+        "text": "appointment",
+        "ko": "예약, 약속"
+      }
+    ],
+    "The manager decided to postpone the meeting until next week.": [
+      {
+        "text": "manager",
+        "ko": "관리자, 매니저"
+      },
+      {
+        "text": "decided to",
+        "ko": "~하기로 결정하다",
+        "base": "decide to"
+      },
+      {
+        "text": "postpone … until",
+        "ko": "~을 …로 연기하다",
+        "base": "postpone ~ until"
+      },
+      {
+        "text": "meeting",
+        "ko": "회의"
+      },
+      {
+        "text": "next week",
+        "ko": "다음 주"
+      }
+    ],
+    "We may have to postpone the product launch because of supply delays.": [
+      {
+        "text": "have to",
+        "ko": "~해야 하다"
+      },
+      {
+        "text": "postpone",
+        "ko": "연기하다, 미루다"
+      },
+      {
+        "text": "product launch",
+        "ko": "제품 출시"
+      },
+      {
+        "text": "because of",
+        "ko": "~ 때문에"
+      },
+      {
+        "text": "supply delays",
+        "ko": "공급 지연",
+        "base": "supply delay"
+      }
+    ],
+    "The next item on the agenda is the budget for the spring campaign.": [
+      {
+        "text": "next",
+        "ko": "다음의"
+      },
+      {
+        "text": "item",
+        "ko": "항목, 안건"
+      },
+      {
+        "text": "agenda",
+        "ko": "안건 (목록), 의제"
+      },
+      {
+        "text": "budget",
+        "ko": "예산"
+      },
+      {
+        "text": "spring campaign",
+        "ko": "봄 캠페인"
+      }
+    ],
+    "The committee chair will set the agenda for Thursday's meeting.": [
+      {
+        "text": "committee chair",
+        "ko": "위원장"
+      },
+      {
+        "text": "set",
+        "ko": "정하다"
+      },
+      {
+        "text": "agenda",
+        "ko": "안건 (목록), 의제"
+      },
+      {
+        "text": "meeting",
+        "ko": "회의"
+      }
+    ],
+    "Ms. Lindqvist will chair the committee for the next two years.": [
+      {
+        "text": "chair",
+        "ko": "(위원회의) 의장을 맡다"
+      },
+      {
+        "text": "committee",
+        "ko": "위원회"
+      },
+      {
+        "text": "next two years",
+        "ko": "앞으로 2년"
+      }
+    ],
+    "The vice president will chair the board meeting while the CEO is overseas.": [
+      {
+        "text": "vice president",
+        "ko": "부사장"
+      },
+      {
+        "text": "chair",
+        "ko": "(회의를) 주재하다"
+      },
+      {
+        "text": "board meeting",
+        "ko": "이사회 (회의)"
+      },
+      {
+        "text": "CEO",
+        "ko": "최고경영자"
+      },
+      {
+        "text": "overseas",
+        "ko": "해외에 (있는)"
+      }
+    ],
+    "The client has asked us to move up the deadline by one week.": [
+      {
+        "text": "client",
+        "ko": "고객"
+      },
+      {
+        "text": "asked … to",
+        "ko": "~에게 …해 달라고 요청하다",
+        "base": "ask ~ to"
+      },
+      {
+        "text": "move up",
+        "ko": "(일정을) 앞당기다"
+      },
+      {
+        "text": "deadline",
+        "ko": "마감 (기한)"
+      },
+      {
+        "text": "by one week",
+        "ko": "일주일만큼"
+      }
+    ],
+    "Could we move up tomorrow's call to 10 A.M.?": [
+      {
+        "text": "move up",
+        "ko": "(일정을) 앞당기다"
+      },
+      {
+        "text": "tomorrow's",
+        "ko": "내일의",
+        "base": "tomorrow"
+      },
+      {
+        "text": "call",
+        "ko": "통화"
+      },
+      {
+        "text": "10 A.M.",
+        "ko": "오전 10시"
+      }
+    ],
+    "Attendance is mandatory for all department heads.": [
+      {
+        "text": "Attendance",
+        "ko": "참석"
+      },
+      {
+        "text": "mandatory",
+        "ko": "의무적인, 필수의"
+      },
+      {
+        "text": "all",
+        "ko": "모든"
+      },
+      {
+        "text": "department heads",
+        "ko": "부서장",
+        "base": "department head"
+      }
+    ],
+    "Attendance at this year's conference was higher than expected.": [
+      {
+        "text": "Attendance",
+        "ko": "참석자 수"
+      },
+      {
+        "text": "this year's",
+        "ko": "올해의",
+        "base": "this year"
+      },
+      {
+        "text": "conference",
+        "ko": "회의, 콘퍼런스"
+      },
+      {
+        "text": "higher",
+        "ko": "더 많은",
+        "base": "high"
+      },
+      {
+        "text": "than expected",
+        "ko": "예상보다"
+      }
+    ],
+    "Please submit the registration form no later than May 5.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "submit",
+        "ko": "제출하다"
+      },
+      {
+        "text": "registration form",
+        "ko": "등록 신청서"
+      },
+      {
+        "text": "no later than",
+        "ko": "늦어도 ~까지"
+      }
+    ],
+    "All proposals must be received no later than noon on Friday.": [
+      {
+        "text": "All",
+        "ko": "모든"
+      },
+      {
+        "text": "proposals",
+        "ko": "제안서",
+        "base": "proposal"
+      },
+      {
+        "text": "received",
+        "ko": "접수되다, 받다",
+        "base": "receive"
+      },
+      {
+        "text": "no later than",
+        "ko": "늦어도 ~까지"
+      },
+      {
+        "text": "noon",
+        "ko": "정오"
+      }
+    ],
+    "All prices are subject to change without notice.": [
+      {
+        "text": "All",
+        "ko": "모든"
+      },
+      {
+        "text": "prices",
+        "ko": "가격",
+        "base": "price"
+      },
+      {
+        "text": "subject to",
+        "ko": "~될 수 있는, ~의 대상인",
+        "base": "be subject to"
+      },
+      {
+        "text": "change",
+        "ko": "변경"
+      },
+      {
+        "text": "without notice",
+        "ko": "예고 없이"
+      }
+    ],
+    "The new travel policy is subject to management approval.": [
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "travel policy",
+        "ko": "출장 규정"
+      },
+      {
+        "text": "subject to",
+        "ko": "~을 조건으로 하는",
+        "base": "be subject to"
+      },
+      {
+        "text": "management",
+        "ko": "경영진"
+      },
+      {
+        "text": "approval",
+        "ko": "승인"
+      }
+    ],
+    "We will allot ten minutes to each speaker.": [
+      {
+        "text": "allot … to",
+        "ko": "~을 …에게 할당하다",
+        "base": "allot ~ to"
+      },
+      {
+        "text": "ten minutes",
+        "ko": "10분"
+      },
+      {
+        "text": "speaker",
+        "ko": "발표자, 연사"
+      }
+    ],
+    "The committee agreed to allot more funds to employee training.": [
+      {
+        "text": "committee",
+        "ko": "위원회"
+      },
+      {
+        "text": "agreed to",
+        "ko": "~하기로 합의하다",
+        "base": "agree to"
+      },
+      {
+        "text": "allot … to",
+        "ko": "~을 …에 할당하다",
+        "base": "allot ~ to"
+      },
+      {
+        "text": "more",
+        "ko": "더 많은"
+      },
+      {
+        "text": "funds",
+        "ko": "자금",
+        "base": "fund"
+      },
+      {
+        "text": "employee training",
+        "ko": "직원 교육"
+      }
+    ],
+    "The preliminary results of the survey will be shared on Monday.": [
+      {
+        "text": "preliminary",
+        "ko": "예비의, 사전의"
+      },
+      {
+        "text": "results",
+        "ko": "결과",
+        "base": "result"
+      },
+      {
+        "text": "survey",
+        "ko": "설문 조사"
+      },
+      {
+        "text": "shared",
+        "ko": "공유되다",
+        "base": "share"
+      }
+    ],
+    "We held a preliminary meeting with the architects last week.": [
+      {
+        "text": "held",
+        "ko": "(회의를) 열다",
+        "base": "hold"
+      },
+      {
+        "text": "preliminary",
+        "ko": "예비의, 사전의"
+      },
+      {
+        "text": "meeting",
+        "ko": "회의"
+      },
+      {
+        "text": "architects",
+        "ko": "건축가",
+        "base": "architect"
+      },
+      {
+        "text": "last week",
+        "ko": "지난주"
+      }
+    ],
+    "Ms. Abe will brief the team on the project before the client visit.": [
+      {
+        "text": "brief … on",
+        "ko": "~에게 …에 대해 간단히 설명하다",
+        "base": "brief ~ on"
+      },
+      {
+        "text": "team",
+        "ko": "팀"
+      },
+      {
+        "text": "project",
+        "ko": "프로젝트"
+      },
+      {
+        "text": "before",
+        "ko": "~ 전에"
+      },
+      {
+        "text": "client visit",
+        "ko": "고객 방문"
+      }
+    ],
+    "There will be a brief meeting in the lobby at 8:30 A.M.": [
+      {
+        "text": "brief",
+        "ko": "짧은, 간단한"
+      },
+      {
+        "text": "meeting",
+        "ko": "회의"
+      },
+      {
+        "text": "lobby",
+        "ko": "로비"
+      },
+      {
+        "text": "8:30 A.M.",
+        "ko": "오전 8시 30분"
+      }
+    ],
+    "Please set aside time for questions at the end of your presentation.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "set aside",
+        "ko": "(시간을) 따로 마련하다"
+      },
+      {
+        "text": "time",
+        "ko": "시간"
+      },
+      {
+        "text": "questions",
+        "ko": "질문",
+        "base": "question"
+      },
+      {
+        "text": "at the end of",
+        "ko": "~의 마지막에"
+      },
+      {
+        "text": "presentation",
+        "ko": "발표"
+      }
+    ],
+    "The building manager plans to set aside funds for repairs each year.": [
+      {
+        "text": "building manager",
+        "ko": "건물 관리자"
+      },
+      {
+        "text": "plans to",
+        "ko": "~할 계획이다",
+        "base": "plan to"
+      },
+      {
+        "text": "set aside",
+        "ko": "(돈을) 따로 떼어 두다"
+      },
+      {
+        "text": "funds",
+        "ko": "자금",
+        "base": "fund"
+      },
+      {
+        "text": "repairs",
+        "ko": "수리",
+        "base": "repair"
+      },
+      {
+        "text": "each year",
+        "ko": "매년"
+      }
+    ],
+    "Unfortunately, the two training sessions overlap, so you can attend only one.": [
+      {
+        "text": "Unfortunately",
+        "ko": "아쉽게도, 유감스럽게도"
+      },
+      {
+        "text": "two",
+        "ko": "두 (개의), 2"
+      },
+      {
+        "text": "training sessions",
+        "ko": "교육 세션",
+        "base": "training session"
+      },
+      {
+        "text": "overlap",
+        "ko": "(일정이) 겹치다"
+      },
+      {
+        "text": "attend",
+        "ko": "참석하다"
+      },
+      {
+        "text": "only",
+        "ko": "~만"
+      }
+    ],
+    "Clear roles will help avoid overlap between teams.": [
+      {
+        "text": "Clear",
+        "ko": "분명한"
+      },
+      {
+        "text": "roles",
+        "ko": "역할",
+        "base": "role"
+      },
+      {
+        "text": "help",
+        "ko": "~하는 데 도움이 되다"
+      },
+      {
+        "text": "avoid",
+        "ko": "피하다"
+      },
+      {
+        "text": "overlap",
+        "ko": "중복"
+      },
+      {
+        "text": "between",
+        "ko": "~ 사이의"
+      },
+      {
+        "text": "teams",
+        "ko": "팀",
+        "base": "team"
+      }
+    ],
+    "The board reached a unanimous decision to open a new branch.": [
+      {
+        "text": "board",
+        "ko": "이사회"
+      },
+      {
+        "text": "reached",
+        "ko": "(결정에) 이르다",
+        "base": "reach"
+      },
+      {
+        "text": "unanimous",
+        "ko": "만장일치의"
+      },
+      {
+        "text": "decision",
+        "ko": "결정"
+      },
+      {
+        "text": "open",
+        "ko": "열다"
+      },
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "branch",
+        "ko": "지점"
+      }
+    ],
+    "The vote on the new budget was unanimous.": [
+      {
+        "text": "vote",
+        "ko": "표결, 투표"
+      },
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "budget",
+        "ko": "예산(안)"
+      },
+      {
+        "text": "unanimous",
+        "ko": "만장일치의"
+      }
+    ],
+    "We will hold a teleconference with the London office on Tuesday.": [
+      {
+        "text": "hold",
+        "ko": "(회의를) 열다"
+      },
+      {
+        "text": "teleconference",
+        "ko": "원격 회의"
+      },
+      {
+        "text": "office",
+        "ko": "사무소"
+      }
+    ],
+    "Please join the teleconference five minutes early to test your connection.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "join",
+        "ko": "참여하다, 접속하다"
+      },
+      {
+        "text": "teleconference",
+        "ko": "원격 회의"
+      },
+      {
+        "text": "five minutes",
+        "ko": "5분"
+      },
+      {
+        "text": "early",
+        "ko": "일찍"
+      },
+      {
+        "text": "test",
+        "ko": "점검하다"
+      },
+      {
+        "text": "connection",
+        "ko": "(인터넷) 연결"
+      }
+    ],
+    "The quarterly report is due on Friday.": [
+      {
+        "text": "quarterly",
+        "ko": "분기의"
+      },
+      {
+        "text": "report",
+        "ko": "보고서"
+      },
+      {
+        "text": "due",
+        "ko": "(제출) 기한인"
+      }
+    ],
+    "The shipment is due to arrive at noon.": [
+      {
+        "text": "shipment",
+        "ko": "화물"
+      },
+      {
+        "text": "due to",
+        "ko": "~할 예정인",
+        "base": "be due to"
+      },
+      {
+        "text": "arrive",
+        "ko": "도착하다"
+      },
+      {
+        "text": "noon",
+        "ko": "정오"
+      }
+    ],
+    "The keynote speech is scheduled to begin at 9 A.M.": [
+      {
+        "text": "keynote speech",
+        "ko": "기조연설"
+      },
+      {
+        "text": "scheduled to",
+        "ko": "(일정상) ~할 예정인",
+        "base": "be scheduled to"
+      },
+      {
+        "text": "begin",
+        "ko": "시작하다"
+      },
+      {
+        "text": "9 A.M.",
+        "ko": "오전 9시"
+      }
+    ],
+    "The new branch is scheduled to open in early March.": [
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "branch",
+        "ko": "지점"
+      },
+      {
+        "text": "scheduled to",
+        "ko": "(일정상) ~할 예정인",
+        "base": "be scheduled to"
+      },
+      {
+        "text": "open",
+        "ko": "문을 열다"
+      },
+      {
+        "text": "early",
+        "ko": "~ 초의, 초순의"
+      }
+    ],
+    "The construction crew finished the renovation two weeks ahead of schedule.": [
+      {
+        "text": "construction crew",
+        "ko": "시공팀"
+      },
+      {
+        "text": "finished",
+        "ko": "끝내다, 마치다",
+        "base": "finish"
+      },
+      {
+        "text": "renovation",
+        "ko": "보수 공사"
+      },
+      {
+        "text": "two weeks",
+        "ko": "2주"
+      },
+      {
+        "text": "ahead of schedule",
+        "ko": "예정보다 일찍"
+      }
+    ],
+    "Thanks to the new software, the project was completed ahead of schedule.": [
+      {
+        "text": "Thanks to",
+        "ko": "~ 덕분에"
+      },
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "software",
+        "ko": "소프트웨어"
+      },
+      {
+        "text": "project",
+        "ko": "프로젝트"
+      },
+      {
+        "text": "completed",
+        "ko": "완료되다",
+        "base": "complete"
+      },
+      {
+        "text": "ahead of schedule",
+        "ko": "예정보다 일찍"
+      }
+    ],
+    "We need a caterer who is available on short notice.": [
+      {
+        "text": "need",
+        "ko": "필요하다"
+      },
+      {
+        "text": "caterer",
+        "ko": "출장 요리 업체"
+      },
+      {
+        "text": "available",
+        "ko": "(일정상) 응할 수 있는"
+      },
+      {
+        "text": "on short notice",
+        "ko": "촉박하게, 갑작스러운 요청에도"
+      }
+    ],
+    "Thank you for agreeing to speak at the event on short notice.": [
+      {
+        "text": "Thank you for",
+        "ko": "~해 주셔서 감사합니다"
+      },
+      {
+        "text": "agreeing to",
+        "ko": "~하기로 동의하다",
+        "base": "agree to"
+      },
+      {
+        "text": "speak",
+        "ko": "연설하다"
+      },
+      {
+        "text": "event",
+        "ko": "행사"
+      },
+      {
+        "text": "on short notice",
+        "ko": "촉박하게, 갑작스러운 요청에도"
+      }
+    ],
+    "Please reply to this e-mail at your earliest convenience.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "reply to",
+        "ko": "~에 회신하다"
+      },
+      {
+        "text": "e-mail",
+        "ko": "이메일"
+      },
+      {
+        "text": "at your earliest convenience",
+        "ko": "편하신 때 가급적 빨리"
+      }
+    ],
+    "Could you send me the signed contract at your earliest convenience?": [
+      {
+        "text": "send",
+        "ko": "보내다"
+      },
+      {
+        "text": "signed",
+        "ko": "서명된"
+      },
+      {
+        "text": "contract",
+        "ko": "계약서"
+      },
+      {
+        "text": "at your earliest convenience",
+        "ko": "편하신 때 가급적 빨리"
+      }
+    ],
+    "Because of the storm, the outdoor reception has been postponed ___ next Saturday.": [
+      {
+        "text": "Because of",
+        "ko": "~ 때문에"
+      },
+      {
+        "text": "storm",
+        "ko": "폭풍"
+      },
+      {
+        "text": "outdoor",
+        "ko": "야외의"
+      },
+      {
+        "text": "reception",
+        "ko": "리셉션, 환영 연회"
+      },
+      {
+        "text": "postponed",
+        "ko": "연기되다",
+        "base": "postpone"
+      },
+      {
+        "text": "next Saturday",
+        "ko": "다음 주 토요일"
+      }
+    ],
+    "Because the client has to leave early, the meeting has been ___ from 3 P.M. to 1 P.M.": [
+      {
+        "text": "client",
+        "ko": "고객"
+      },
+      {
+        "text": "has to",
+        "ko": "~해야 하다",
+        "base": "have to"
+      },
+      {
+        "text": "leave",
+        "ko": "떠나다"
+      },
+      {
+        "text": "early",
+        "ko": "일찍"
+      },
+      {
+        "text": "meeting",
+        "ko": "회의"
+      },
+      {
+        "text": "3 P.M.",
+        "ko": "오후 3시"
+      },
+      {
+        "text": "1 P.M.",
+        "ko": "오후 1시"
+      }
+    ],
+    "The grand opening of our new branch is scheduled ___ Saturday, June 14.": [
+      {
+        "text": "grand opening",
+        "ko": "개점 행사, 개업식"
+      },
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "branch",
+        "ko": "지점"
+      },
+      {
+        "text": "scheduled",
+        "ko": "(일정이) 잡힌, 예정된",
+        "base": "schedule"
+      }
+    ],
+    "All expense reports must be submitted ___ Friday, March 3.": [
+      {
+        "text": "All",
+        "ko": "모든"
+      },
+      {
+        "text": "expense reports",
+        "ko": "경비 보고서",
+        "base": "expense report"
+      },
+      {
+        "text": "submitted",
+        "ko": "제출되다",
+        "base": "submit"
+      }
+    ],
+    "The new CEO is ___ to arrive at headquarters on Monday.": [
+      {
+        "text": "new",
+        "ko": "신임의, 새로운"
+      },
+      {
+        "text": "CEO",
+        "ko": "최고경영자"
+      },
+      {
+        "text": "arrive",
+        "ko": "도착하다"
+      },
+      {
+        "text": "headquarters",
+        "ko": "본사"
+      }
+    ],
+    "All reservations are subject to ___, so please book early.": [
+      {
+        "text": "All",
+        "ko": "모든"
+      },
+      {
+        "text": "reservations",
+        "ko": "예약",
+        "base": "reservation"
+      },
+      {
+        "text": "subject to",
+        "ko": "~에 따라 달라지는",
+        "base": "be subject to"
+      },
+      {
+        "text": "please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "book",
+        "ko": "예약하다"
+      },
+      {
+        "text": "early",
+        "ko": "일찍"
+      }
+    ],
+    "Each presenter must finish within the ___ time of fifteen minutes.": [
+      {
+        "text": "presenter",
+        "ko": "발표자"
+      },
+      {
+        "text": "finish",
+        "ko": "마치다, 끝내다"
+      },
+      {
+        "text": "within",
+        "ko": "~ 이내에"
+      },
+      {
+        "text": "time",
+        "ko": "시간"
+      },
+      {
+        "text": "fifteen minutes",
+        "ko": "15분"
+      }
+    ],
+    "Ms. Okoye will ___ the meeting in the president's absence.": [
+      {
+        "text": "meeting",
+        "ko": "회의"
+      },
+      {
+        "text": "in … absence",
+        "ko": "~의 부재 시에",
+        "base": "in one's absence"
+      },
+      {
+        "text": "president's",
+        "ko": "사장의",
+        "base": "president"
+      }
+    ]
+  }
 }

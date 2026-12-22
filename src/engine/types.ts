@@ -25,6 +25,14 @@ export interface Choice {
   lang: TextLang;
   /** the item this choice stands for (confusion pairs) */
   itemId?: string;
+  /**
+   * Shown under the choice once the answer is revealed (never in exam mode): the other side of what the
+   * choice stands for — a word's Korean meaning, the target text of a Korean meaning, the kana of a sound —
+   * or an authored exercise's `choicesKo` entry. Absent or "" = nothing.
+   */
+  note?: string;
+  /** language of `note` (default 'ko'); 'ja' notes may carry ruby markup */
+  noteLang?: TextLang;
 }
 
 interface StepBase {
@@ -60,6 +68,11 @@ export interface ChoiceStep extends StepBase {
   quote?: string;
   /** sentence containing "___" (fill) */
   sentence?: string;
+  /**
+   * EN: tap-to-gloss key of `sentence` when it was cut from an example (generated fill): the revealed
+   * sentence borrows that example's glosses (lib/gloss.ts). Absent = the sentence's own text.
+   */
+  glossKey?: string;
   /** Korean translation shown under the sentence */
   translation?: string;
   choices: Choice[];
@@ -102,6 +115,8 @@ export interface TypeStep extends StepBase {
   prompt: string;
   /** cloze: English sentence with "___" where the answer goes */
   sentence?: string;
+  /** tap-to-gloss key of `sentence` when it was cut from an example (see ChoiceStep.glossKey) */
+  glossKey?: string;
   /** Korean translation of the sentence */
   translation?: string;
   /** full sentence spoken after answering */

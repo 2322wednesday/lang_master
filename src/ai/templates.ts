@@ -95,7 +95,7 @@ const LINE_FORMAT = {
 const EXAMPLE_RULE: Record<Lang, string> = { ja: '읽기와 한국어 뜻 포함, N5 수준', en: '한국어 뜻 포함, 실제로 자연스러운 문장' };
 const LANG_RULE: Record<Lang, string> = {
   ja: '일본어 문장에는 reading(전체 히라가나 읽기) 필드를 넣고, 한자는 N5 범위만 써 줘.',
-  en: '원어민이 실제로 쓰는 자연스러운 문장으로 쓰고, 항목마다 register(casual/neutral/formal) 필드를 넣어 줘.',
+  en: '원어민이 실제로 쓰는 자연스러운 문장으로 쓰고, 항목마다 register(casual/neutral/formal) 필드를 넣어 줘. mcq에는 choices_ko(선택지마다 짧은 한국어 뜻, choices와 같은 순서) 필드도 넣어 줘.',
 };
 export const DEFAULT_QUESTION = '특별한 질문은 없어. 핵심 위주로 알려 줘.';
 export const DIFFICULTY = {

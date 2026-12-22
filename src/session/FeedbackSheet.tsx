@@ -46,6 +46,7 @@ export function FeedbackSheet({
   result,
   autoplay,
   onContinue,
+  onShown,
 }: {
   session: Session;
   step: GradedStep;
@@ -53,6 +54,11 @@ export function FeedbackSheet({
   /** settings.autoplayAudio (and audio unlocked): the answer is spoken after a correct answer */
   autoplay: boolean;
   onContinue: () => void;
+  /**
+   * once, when the sheet has slid up and the learner has not touched the page meanwhile (the caller can
+   * bring what the answer revealed into view above the sheet without moving the page under a finger)
+   */
+  onShown?: (sheet: HTMLElement) => void;
 }) {
   const tone = feedbackTone(result);
   const lang = step.lang;
@@ -61,6 +67,9 @@ export function FeedbackSheet({
   const explanation = explanationOf(step);
   const maxUrlLen = useStore((s) => s.settings.claude.maxUrlLen);
   const next = useRef<HTMLButtonElement>(null);
+  const sheet = useRef<HTMLElement>(null);
+  const onShownRef = useRef(onShown);
+  onShownRef.current = onShown;
 
   // typed / built answers: what differs from the (closest) accepted answer
   const typed = step.kind === 'type' || step.kind === 'build';
@@ -81,6 +90,35 @@ export function FeedbackSheet({
     next.current?.focus({ preventScroll: true });
   }, []);
 
+  // once the sheet has slid up (400 ms at the latest: with reduced motion there is no animation), unless
+  // the learner has touched, scrolled or typed since
+  useEffect(() => {
+    const el = sheet.current;
+    if (!el) return;
+    let done = false;
+    const fire = () => {
+      if (done) return;
+      done = true;
+      onShownRef.current?.(el);
+    };
+    const onEnd = (e: AnimationEvent) => {
+      if (e.target === el) fire();
+    };
+    const busy = () => {
+      done = true;
+    };
+    const touches = ['pointerdown', 'wheel', 'keydown'] as const;
+    el.addEventListener('animationend', onEnd);
+    for (const type of touches) window.addEventListener(type, busy, { capture: true, passive: true });
+    const timer = window.setTimeout(fire, 400);
+    return () => {
+      done = true;
+      el.removeEventListener('animationend', onEnd);
+      for (const type of touches) window.removeEventListener(type, busy, { capture: true });
+      window.clearTimeout(timer);
+    };
+  }, []);
+
   const fitted = useMemo(() => {
     if (tone !== 'bad') return null;
     return mistakeQuestion(
@@ -98,48 +136,56 @@ export function FeedbackSheet({
   }, [tone, lang, session, step, result, maxUrlLen]);
 
   const title = tone === 'ok' ? '정답이에요!' : tone === 'near' ? '거의 맞았어요' : result.gaveUp ? '정답을 확인해 봐요' : '정답은 이거예요';
+  const answer = tone === 'bad' && shown && !diff ? shown : null;
+  const hasBody = tone === 'near' || !!answer || !!diff || !!alt || !!explanation;
 
   return (
-    <section className={`ss-feedback ${tone}`} role="status" aria-live="polite" aria-label="채점 결과">
+    <section ref={sheet} className={`ss-feedback ${tone}`} role="status" aria-live="polite" aria-label="채점 결과">
       <div className="ss-fb-head">
         <Icon name={tone === 'bad' ? 'xCircle' : 'checkCircle'} size={26} />
         <h2 className="ss-fb-title">{title}</h2>
         {voice && <AudioPair lines={[voice.text]} lang={voice.lang} />}
       </div>
 
-      {tone === 'near' && <p className="ss-fb-note">철자를 한 번 더 확인해 보세요.</p>}
+      {/* answer and explanation scroll inside the sheet, which never takes more than about half the screen:
+          the question, its choices and their meanings stay reachable above it on small phones */}
+      {hasBody && (
+        <div className="ss-fb-body">
+          {tone === 'near' && <p className="ss-fb-note">철자를 한 번 더 확인해 보세요.</p>}
 
-      {tone === 'bad' && shown && !diff && (
-        <p className="ss-fb-answer">
-          <span className="ss-label">정답</span>
-          <TextIn text={shown.text} lang={shown.lang} className="ss-fb-answer-text" />
-        </p>
-      )}
+          {answer && (
+            <p className="ss-fb-answer">
+              <span className="ss-label">정답</span>
+              <TextIn text={answer.text} lang={answer.lang} className="ss-fb-answer-text" />
+            </p>
+          )}
 
-      {diff && (
-        <div className="ss-fb-diff">
-          <p>
-            <span className="ss-label">내 답</span>
-            <DiffText parts={diff.given} lang={lang} />
-          </p>
-          <p>
-            <span className="ss-label">정답</span>
-            <DiffText parts={diff.expected} lang={lang} />
-          </p>
+          {diff && (
+            <div className="ss-fb-diff">
+              <p>
+                <span className="ss-label">내 답</span>
+                <DiffText parts={diff.given} lang={lang} />
+              </p>
+              <p>
+                <span className="ss-label">정답</span>
+                <DiffText parts={diff.expected} lang={lang} />
+              </p>
+            </div>
+          )}
+
+          {alt && (
+            <p className="ss-fb-answer small">
+              <span className="ss-label">기본 표현</span>
+              <TextIn text={alt.text} lang={alt.lang} />
+            </p>
+          )}
+
+          {explanation && (
+            <p className="ss-fb-expl">
+              <RichText text={explanation} lang={lang} />
+            </p>
+          )}
         </div>
-      )}
-
-      {alt && (
-        <p className="ss-fb-answer small">
-          <span className="ss-label">기본 표현</span>
-          <TextIn text={alt.text} lang={alt.lang} />
-        </p>
-      )}
-
-      {explanation && (
-        <p className="ss-fb-expl">
-          <RichText text={explanation} lang={lang} />
-        </p>
       )}
 
       <div className="ss-fb-actions">

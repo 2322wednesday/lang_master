@@ -953,6 +953,12 @@
             "Thanks in advance for finishing the review by tomorrow!"
           ],
           "answer": 0,
+          "choicesKo": [
+            "Sarah 씨, 정말 감사해요! 최종 수치를 수요일까지 받을 수 있을까요?",
+            "검토가 왜 아직 안 끝났어요? (따지는 말)",
+            "최종 수치 최대한 빨리 보내 주세요. (재촉하는 명령조)",
+            "내일까지 검토 끝내 주셔서 미리 감사해요! (들어준 것처럼 굴어 부담스러움)"
+          ],
           "explanation": "먼저 감사 인사를 하고 Would it be possible to ~ by Wednesday?로 기한을 공손하게 제시해요. 검토가 왜 안 끝났냐고 따지거나 ASAP로 재촉하는 건 무례하고, Thanks in advance for ~는 상대가 이미 들어준 것처럼 들려서 일정을 당겨 달라는 큰 부탁에는 부담스러워요."
         }
       ]
@@ -973,6 +979,11 @@
         "since"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(전) ~까지 (마감 기한)",
+        "(전) ~까지 (계속)",
+        "(전·접) ~ 이후로"
+      ],
       "explanation": "마감(그때까지 한 번 끝내기)은 by예요. until은 '목요일까지 계속'이라는 뜻이라 마감에 쓰면 어색하고, since는 '~ 이후로'라서 과거 시점과 함께 써요."
     },
     {
@@ -989,6 +1000,11 @@
         "Check it and answer me quickly."
       ],
       "answer": 0,
+      "choicesKo": [
+        "한번 보시고 수요일까지 회신 주실 수 있을까요?",
+        "확인하고 최대한 빨리 답 주세요!! (강하게 재촉하는 느낌)",
+        "그거 확인하고 빨리 답해. (명령조라 강압적)"
+      ],
       "explanation": "ASAP를 남발하면 재촉하는 무례한 말로 들릴 수 있어요. Could you ~ by Wednesday?처럼 구체적인 기한을 공손하게 제시해요. 느낌표를 겹쳐 쓰거나 명령문(Check it ~)으로 말하면 더 강압적으로 들려요."
     },
     {
@@ -1006,6 +1022,12 @@
         "Tell me about it."
       ],
       "answer": 0,
+      "choicesKo": [
+        "좋아요. 불분명한 점 있으면 알려 주세요.",
+        "네. 저한테 질문은 하지 마세요. (무례함)",
+        "내일까지 전부 이해해 주세요. (일방적인 요구)",
+        "누가 아니래요. (맞장구라 맥락에 안 맞음)"
+      ],
       "explanation": "자료를 보낸 뒤에는 Let me know if anything is unclear.로 질문을 환영한다는 신호를 줘요. 질문하지 말라는 말은 무례하고, 내일까지 다 이해하라는 건 일방적인 요구예요. Tell me about it.은 '누가 아니래'라는 맞장구라 맥락에 맞지 않아요."
     },
     {
@@ -1022,6 +1044,11 @@
         "I attach the file as below."
       ],
       "answer": 0,
+      "choicesKo": [
+        "파일을 첨부했습니다.",
+        "첨부와 같이 파일을 보냅니다. (한국식 직역이라 어색함)",
+        "아래와 같이 파일을 첨부합니다. (한국식 직역이라 어색함)"
+      ],
       "explanation": "'as attached', 'as below'는 한국식 직역이라 어색해요. 이미 첨부해 둔 상태이니 현재완료로 I've attached the file.이라고 하거나, 격식 있게 Please find the file attached.라고 해요."
     },
     {
@@ -1037,6 +1064,11 @@
         "Here's the contract, FYI."
       ],
       "answer": 0,
+      "choicesKo": [
+        "서명한 계약서를 첨부합니다.",
+        "서명한 계약서 첨부했어요. (일상 업무 메일 말투)",
+        "계약서 여기요, 참고하세요. (친한 동료끼리 쓰는 가벼운 말투)"
+      ],
       "explanation": "Please find attached ~가 가장 격식 있는 첨부 안내예요. I've attached ~는 일상 업무 메일에 두루 쓰는 중립적인 표현이고, Here's ~, FYI는 친한 동료에게 쓰는 가벼운 말투예요."
     },
     {
@@ -1072,6 +1104,11 @@
         "recipe"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(명) 수신자, 받는 사람",
+        "(명) 영수증",
+        "(명) 요리법"
+      ],
       "explanation": "메일을 받는 사람은 recipient(수신자)예요. receipt는 '영수증', recipe는 '요리법'이라 철자가 비슷해도 뜻이 전혀 달라요."
     },
     {
@@ -1089,6 +1126,12 @@
         "Gotcha. Have a good weekend!"
       ],
       "answer": 0,
+      "choicesKo": [
+        "Mark 씨, 사양서 건 어떻게 되어 가나요? 언제쯤 준비될지 아실까요?",
+        "왜 아직 안 보내셨어요? 이번 주라면서요. (상대를 탓함)",
+        "Mark 씨, 첨부와 같이 사양서 요청을 보냅니다. (어색한 직역)",
+        "알겠어요. 주말 잘 보내세요! (정작 사양서 얘기가 빠짐)"
+      ],
       "explanation": "답이 늦을 때는 Just checking in on ~으로 부담 없이 진행 상황을 묻고, 구체적인 질문 하나를 붙여요. 상대를 탓하는 질문(Why didn't you ~?)은 관계를 해치고, as attached는 어색한 직역이에요. Gotcha. Have a good weekend!는 정작 필요한 사양서 이야기를 빠뜨렸어요."
     },
     {
@@ -1139,6 +1182,11 @@
         "Third reminder: why are you ignoring my emails?"
       ],
       "answer": 0,
+      "choicesKo": [
+        "테스트 날짜를 지키려면 수요일까지 사양서가 필요해요. 가능할지 알려 주실래요?",
+        "다시 한번 알려 드려요, 저 아직도 기다려요!!! (수동공격적)",
+        "세 번째 알림: 왜 제 메일을 무시하세요? (상대를 탓함)"
+      ],
       "explanation": "부드러운 확인을 두 번 했다면 이제 이유와 함께 기한을 분명히 적어요. 같은 사람에게 gentle reminder를 반복하거나 대문자·느낌표로 강조하면 수동공격적으로 들리고, 무시한다고 탓하는 말은 관계를 해쳐요."
     },
     {
@@ -1157,6 +1205,12 @@
         "Would it be possible to ship them until the 10th?"
       ],
       "answer": 0,
+      "choicesKo": [
+        "미리 알려 주셔서 감사해요. 샘플 두 개만이라도 앞당겨 주실 수 있을까요? 추가 비용은 저희가 낼게요.",
+        "받아들일 수 없어요. 내일 보내세요. (명령조라 무례함)",
+        "말도 안 돼! 잘됐네요! (축하하는 반응이라 안 맞음)",
+        "10일까지 계속 출고해 주실 수 있을까요? (기한 표현이 틀림)"
+      ],
       "explanation": "상대 사정을 먼저 인정하고(Thanks for the heads-up) Would it be possible to ~?로 완곡하게 부탁하면서, 추가 비용 부담 같은 대안을 함께 제시해요. 명령조는 무례하고, No way! Good for you!는 축하하는 반응이라 맞지 않아요. 마감은 until이 아니라 by the 10th예요(상대 말의 won't ship until the 20th는 '20일이 돼야 출고된다'는 뜻이에요)."
     },
     {
@@ -1193,6 +1247,11 @@
         "accumulate"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(동) (요청을) 받아들이다, 맞춰 주다",
+        "(동) 동행하다, 동반하다",
+        "(동) 쌓다, 축적하다"
+      ],
       "explanation": "요청이나 변경 사항을 받아들여 맞춰 주는 것은 accommodate예요. accompany는 '동행하다', accumulate는 '쌓다, 축적하다'라 뜻이 달라요."
     }
   ],
@@ -1221,6 +1280,2179 @@
       "요청은 Could you send me ~ by Friday?처럼 무엇과 언제까지를 한 문장에 담아요(마감은 by).",
       "첫 팔로업은 Just checking in on ~이나 Circling back on this.로 부드럽게 시작해요.",
       "두 번째 팔로업에서는 ASAP 대신 We'll need ~ by Wednesday to ~처럼 이유와 구체적인 기한을 적어요."
+    ]
+  },
+  "glosses": {
+    "Could you send me the file by Friday? I'd like to review it before our Monday call.": [
+      {
+        "text": "Could you send me the file by Friday",
+        "ko": "금요일까지 파일 보내 주실 수 있을까요?"
+      },
+      {
+        "text": "like to",
+        "ko": "~하고 싶다",
+        "base": "would like to"
+      },
+      {
+        "text": "review",
+        "ko": "검토하다"
+      },
+      {
+        "text": "before",
+        "ko": "~ 전에"
+      },
+      {
+        "text": "Monday",
+        "ko": "월요일"
+      },
+      {
+        "text": "call",
+        "ko": "통화"
+      }
+    ],
+    "Our design review got moved up. Could you send me the file by Friday?": [
+      {
+        "text": "design review",
+        "ko": "설계 검토"
+      },
+      {
+        "text": "got moved up",
+        "ko": "(일정이) 앞당겨지다",
+        "base": "get moved up"
+      },
+      {
+        "text": "Could you send me the file by Friday",
+        "ko": "금요일까지 파일 보내 주실 수 있을까요?"
+      }
+    ],
+    "Hi Mark, could you send me the file by Friday? The client wants to see it early next week.": [
+      {
+        "text": "Hi",
+        "ko": "안녕하세요"
+      },
+      {
+        "text": "could you send me the file by Friday",
+        "ko": "금요일까지 파일 보내 주실 수 있을까요?"
+      },
+      {
+        "text": "client",
+        "ko": "고객(사)"
+      },
+      {
+        "text": "wants to",
+        "ko": "~하고 싶어 하다",
+        "base": "want to"
+      },
+      {
+        "text": "see",
+        "ko": "보다"
+      },
+      {
+        "text": "early next week",
+        "ko": "다음 주 초에"
+      }
+    ],
+    "I've attached the full test procedure. Let me know if anything is unclear.": [
+      {
+        "text": "attached",
+        "ko": "첨부하다",
+        "base": "attach"
+      },
+      {
+        "text": "full",
+        "ko": "전체의"
+      },
+      {
+        "text": "test procedure",
+        "ko": "테스트 절차"
+      },
+      {
+        "text": "Let me know if anything is unclear",
+        "ko": "불분명한 점 있으면 알려 주세요"
+      }
+    ],
+    "Let me know if anything is unclear. I'm happy to walk you through it on a call.": [
+      {
+        "text": "Let me know if anything is unclear",
+        "ko": "불분명한 점 있으면 알려 주세요"
+      },
+      {
+        "text": "happy to",
+        "ko": "기꺼이 ~하다",
+        "base": "be happy to"
+      },
+      {
+        "text": "walk … through",
+        "ko": "~에게 하나하나 설명해 주다",
+        "base": "walk ~ through"
+      },
+      {
+        "text": "on a call",
+        "ko": "통화로"
+      }
+    ],
+    "That's the plan for Saturday. Let me know if anything is unclear.": [
+      {
+        "text": "plan",
+        "ko": "계획"
+      },
+      {
+        "text": "Saturday",
+        "ko": "토요일"
+      },
+      {
+        "text": "Let me know if anything is unclear",
+        "ko": "불분명한 점 있으면 알려 주세요"
+      }
+    ],
+    "Could you double-check the part numbers? Thanks in advance!": [
+      {
+        "text": "Could you",
+        "ko": "~해 주실 수 있을까요?"
+      },
+      {
+        "text": "double-check",
+        "ko": "한 번 더 확인하다"
+      },
+      {
+        "text": "part numbers",
+        "ko": "부품 번호",
+        "base": "part number"
+      },
+      {
+        "text": "Thanks in advance",
+        "ko": "미리 감사드립니다"
+      }
+    ],
+    "Thanks in advance! I owe you one.": [
+      {
+        "text": "Thanks in advance",
+        "ko": "미리 감사드립니다"
+      },
+      {
+        "text": "I owe you one",
+        "ko": "신세 졌어, 꼭 갚을게"
+      }
+    ],
+    "If you could fill out the survey by Friday, that would be great. Thanks in advance!": [
+      {
+        "text": "If you could",
+        "ko": "~해 주시면"
+      },
+      {
+        "text": "fill out",
+        "ko": "(양식을) 작성하다"
+      },
+      {
+        "text": "survey",
+        "ko": "설문"
+      },
+      {
+        "text": "by",
+        "ko": "~까지 (기한)"
+      },
+      {
+        "text": "Friday",
+        "ko": "금요일"
+      },
+      {
+        "text": "that would be great",
+        "ko": "그러면 좋겠습니다"
+      },
+      {
+        "text": "Thanks in advance",
+        "ko": "미리 감사드립니다"
+      }
+    ],
+    "This is a bit time-sensitive, so I'd appreciate a reply by noon.": [
+      {
+        "text": "a bit",
+        "ko": "조금, 약간"
+      },
+      {
+        "text": "time-sensitive",
+        "ko": "기한이 중요한, 시급한"
+      },
+      {
+        "text": "I'd appreciate",
+        "ko": "~해 주시면 감사하겠습니다"
+      },
+      {
+        "text": "reply",
+        "ko": "답장, 회신"
+      },
+      {
+        "text": "by",
+        "ko": "~까지 (기한)"
+      },
+      {
+        "text": "noon",
+        "ko": "정오"
+      }
+    ],
+    "The client sent us a time-sensitive request this morning.": [
+      {
+        "text": "client",
+        "ko": "고객(사)"
+      },
+      {
+        "text": "sent",
+        "ko": "보내다",
+        "base": "send"
+      },
+      {
+        "text": "time-sensitive",
+        "ko": "기한이 중요한, 시급한"
+      },
+      {
+        "text": "request",
+        "ko": "요청"
+      },
+      {
+        "text": "this morning",
+        "ko": "오늘 아침"
+      }
+    ],
+    "Visa paperwork is time-sensitive, so don't leave it until the last minute.": [
+      {
+        "text": "Visa",
+        "ko": "비자"
+      },
+      {
+        "text": "paperwork",
+        "ko": "서류 (작업)"
+      },
+      {
+        "text": "time-sensitive",
+        "ko": "기한이 중요한, 시급한"
+      },
+      {
+        "text": "leave … until the last minute",
+        "ko": "~을 막판까지 미루다",
+        "base": "leave ~ until the last minute"
+      }
+    ],
+    "What's your usual turnaround time for test reports?": [
+      {
+        "text": "usual",
+        "ko": "평소의, 보통의"
+      },
+      {
+        "text": "turnaround time",
+        "ko": "처리에 걸리는 시간, 소요 기간"
+      },
+      {
+        "text": "test reports",
+        "ko": "테스트 보고서",
+        "base": "test report"
+      }
+    ],
+    "The PCB vendor quoted a turnaround time of three weeks for the new boards.": [
+      {
+        "text": "PCB",
+        "ko": "인쇄 회로 기판"
+      },
+      {
+        "text": "vendor",
+        "ko": "공급업체, 업체"
+      },
+      {
+        "text": "quoted",
+        "ko": "(가격·기간을) 제시하다",
+        "base": "quote"
+      },
+      {
+        "text": "turnaround time",
+        "ko": "처리에 걸리는 시간, 소요 기간"
+      },
+      {
+        "text": "three weeks",
+        "ko": "3주"
+      },
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "boards",
+        "ko": "(회로) 기판, 보드",
+        "base": "board"
+      }
+    ],
+    "We need a shorter turnaround time if we want to launch in May.": [
+      {
+        "text": "need",
+        "ko": "필요하다"
+      },
+      {
+        "text": "shorter",
+        "ko": "더 짧은",
+        "base": "short"
+      },
+      {
+        "text": "turnaround time",
+        "ko": "처리에 걸리는 시간, 소요 기간"
+      },
+      {
+        "text": "want to",
+        "ko": "~하고 싶다, ~하려고 하다"
+      },
+      {
+        "text": "launch",
+        "ko": "출시하다"
+      },
+      {
+        "text": "May",
+        "ko": "5월"
+      }
+    ],
+    "Please find attached the revised quote for the test boards.": [
+      {
+        "text": "Please find attached",
+        "ko": "~을 첨부합니다"
+      },
+      {
+        "text": "revised",
+        "ko": "수정된",
+        "base": "revise"
+      },
+      {
+        "text": "quote",
+        "ko": "견적(서)"
+      },
+      {
+        "text": "test",
+        "ko": "테스트"
+      },
+      {
+        "text": "boards",
+        "ko": "(회로) 기판, 보드",
+        "base": "board"
+      }
+    ],
+    "Please find attached the minutes from today's meeting.": [
+      {
+        "text": "Please find attached",
+        "ko": "~을 첨부합니다"
+      },
+      {
+        "text": "minutes",
+        "ko": "회의록"
+      },
+      {
+        "text": "today's",
+        "ko": "오늘의",
+        "base": "today"
+      },
+      {
+        "text": "meeting",
+        "ko": "회의"
+      }
+    ],
+    "Please find attached the signed NDA for your records.": [
+      {
+        "text": "Please find attached",
+        "ko": "~을 첨부합니다"
+      },
+      {
+        "text": "signed",
+        "ko": "서명한",
+        "base": "sign"
+      },
+      {
+        "text": "NDA",
+        "ko": "비밀유지계약(서)"
+      },
+      {
+        "text": "for your records",
+        "ko": "보관용으로"
+      }
+    ],
+    "Per our conversation, I've attached the updated timeline.": [
+      {
+        "text": "Per our conversation",
+        "ko": "앞서 이야기 나눈 대로"
+      },
+      {
+        "text": "attached",
+        "ko": "첨부하다",
+        "base": "attach"
+      },
+      {
+        "text": "updated",
+        "ko": "수정된, 최신의",
+        "base": "update"
+      },
+      {
+        "text": "timeline",
+        "ko": "일정(표)"
+      }
+    ],
+    "Per our conversation this morning, we'll push the design review to next Tuesday.": [
+      {
+        "text": "Per our conversation",
+        "ko": "앞서 이야기 나눈 대로"
+      },
+      {
+        "text": "this morning",
+        "ko": "오늘 아침"
+      },
+      {
+        "text": "push",
+        "ko": "(일정을) 미루다, 옮기다"
+      },
+      {
+        "text": "design review",
+        "ko": "설계 검토"
+      },
+      {
+        "text": "next Tuesday",
+        "ko": "다음 주 화요일"
+      }
+    ],
+    "Per our conversation, Sarah will handle all shipping paperwork from now on.": [
+      {
+        "text": "Per our conversation",
+        "ko": "앞서 이야기 나눈 대로"
+      },
+      {
+        "text": "handle",
+        "ko": "처리하다, 담당하다"
+      },
+      {
+        "text": "all",
+        "ko": "모든"
+      },
+      {
+        "text": "shipping",
+        "ko": "배송"
+      },
+      {
+        "text": "paperwork",
+        "ko": "서류 (작업)"
+      },
+      {
+        "text": "from now on",
+        "ko": "앞으로, 지금부터"
+      }
+    ],
+    "Looping in Sarah, who handles our test equipment.": [
+      {
+        "text": "Looping in",
+        "ko": "~를 메일에 추가합니다"
+      },
+      {
+        "text": "handles",
+        "ko": "담당하다, 처리하다",
+        "base": "handle"
+      },
+      {
+        "text": "test",
+        "ko": "테스트"
+      },
+      {
+        "text": "equipment",
+        "ko": "장비"
+      }
+    ],
+    "Looping in Dev from our legal team, since this affects the contract.": [
+      {
+        "text": "Looping in",
+        "ko": "~를 메일에 추가합니다"
+      },
+      {
+        "text": "legal team",
+        "ko": "법무팀"
+      },
+      {
+        "text": "since",
+        "ko": "~이므로, ~라서"
+      },
+      {
+        "text": "affects",
+        "ko": "~에 영향을 주다",
+        "base": "affect"
+      },
+      {
+        "text": "contract",
+        "ko": "계약"
+      }
+    ],
+    "I'm looping in my manager so she can approve the budget directly.": [
+      {
+        "text": "looping in",
+        "ko": "(메일에) ~를 추가하다",
+        "base": "loop in"
+      },
+      {
+        "text": "manager",
+        "ko": "매니저, 관리자"
+      },
+      {
+        "text": "so",
+        "ko": "~하도록 (목적)"
+      },
+      {
+        "text": "approve",
+        "ko": "승인하다"
+      },
+      {
+        "text": "budget",
+        "ko": "예산"
+      },
+      {
+        "text": "directly",
+        "ko": "직접, 바로"
+      }
+    ],
+    "I'll send a quick follow-up after the meeting.": [
+      {
+        "text": "send",
+        "ko": "보내다"
+      },
+      {
+        "text": "quick",
+        "ko": "간단한, 짧은"
+      },
+      {
+        "text": "follow-up",
+        "ko": "후속 연락, 후속 메일"
+      },
+      {
+        "text": "after",
+        "ko": "~ 후에"
+      },
+      {
+        "text": "meeting",
+        "ko": "회의"
+      }
+    ],
+    "This is a follow-up to my email from last Tuesday.": [
+      {
+        "text": "follow-up",
+        "ko": "후속 연락, 후속 메일"
+      },
+      {
+        "text": "email",
+        "ko": "이메일"
+      },
+      {
+        "text": "last Tuesday",
+        "ko": "지난주 화요일"
+      }
+    ],
+    "The doctor wants me to come back for a follow-up next month.": [
+      {
+        "text": "doctor",
+        "ko": "의사"
+      },
+      {
+        "text": "wants … to",
+        "ko": "~가 …하길 원하다",
+        "base": "want ~ to"
+      },
+      {
+        "text": "come back",
+        "ko": "다시 오다"
+      },
+      {
+        "text": "follow-up",
+        "ko": "(병원) 경과 진료, 재진"
+      },
+      {
+        "text": "next month",
+        "ko": "다음 달"
+      }
+    ],
+    "Double-check the recipient list before you hit send.": [
+      {
+        "text": "Double-check",
+        "ko": "한 번 더 확인하다"
+      },
+      {
+        "text": "recipient",
+        "ko": "수신자, 받는 사람"
+      },
+      {
+        "text": "list",
+        "ko": "목록"
+      },
+      {
+        "text": "before",
+        "ko": "~ 전에"
+      },
+      {
+        "text": "hit send",
+        "ko": "전송 버튼을 누르다"
+      }
+    ],
+    "Each recipient will get a personalized link to the survey.": [
+      {
+        "text": "Each",
+        "ko": "각각의, 각"
+      },
+      {
+        "text": "recipient",
+        "ko": "수신자, 받는 사람"
+      },
+      {
+        "text": "get",
+        "ko": "받다"
+      },
+      {
+        "text": "personalized",
+        "ko": "개인별 맞춤의",
+        "base": "personalize"
+      },
+      {
+        "text": "link",
+        "ko": "링크"
+      },
+      {
+        "text": "survey",
+        "ko": "설문"
+      }
+    ],
+    "She was the youngest recipient of the award.": [
+      {
+        "text": "youngest",
+        "ko": "가장 어린",
+        "base": "young"
+      },
+      {
+        "text": "recipient",
+        "ko": "수상자, 받는 사람"
+      },
+      {
+        "text": "award",
+        "ko": "상"
+      }
+    ],
+    "Hi Mark, just checking in on the spec sheet. Any idea when it might be ready?": [
+      {
+        "text": "Hi",
+        "ko": "안녕하세요"
+      },
+      {
+        "text": "just checking in on",
+        "ko": "~ 건 어떻게 되어 가는지 여쭤봅니다"
+      },
+      {
+        "text": "spec sheet",
+        "ko": "사양서"
+      },
+      {
+        "text": "Any idea",
+        "ko": "~인지 혹시 아세요?"
+      },
+      {
+        "text": "ready",
+        "ko": "준비된"
+      }
+    ],
+    "Just checking in on the budget request. Any news?": [
+      {
+        "text": "Just checking in on",
+        "ko": "~ 건 어떻게 되어 가는지 여쭤봅니다"
+      },
+      {
+        "text": "budget",
+        "ko": "예산"
+      },
+      {
+        "text": "request",
+        "ko": "요청"
+      },
+      {
+        "text": "Any news",
+        "ko": "소식 있나요?"
+      }
+    ],
+    "Just checking in on you. How's the recovery going?": [
+      {
+        "text": "Just checking in on",
+        "ko": "~의 안부를 물으려고 연락했어"
+      },
+      {
+        "text": "How's … going",
+        "ko": "~은 잘 되어 가?",
+        "base": "how is ~ going"
+      },
+      {
+        "text": "recovery",
+        "ko": "회복"
+      }
+    ],
+    "Hi Mark, circling back on this. Are we still on track for the Monday launch?": [
+      {
+        "text": "Hi",
+        "ko": "안녕하세요"
+      },
+      {
+        "text": "circling back on this",
+        "ko": "이 건 다시 확인드립니다"
+      },
+      {
+        "text": "still",
+        "ko": "아직, 여전히"
+      },
+      {
+        "text": "on track for",
+        "ko": "~에 맞춰 예정대로 진행 중인"
+      },
+      {
+        "text": "Monday",
+        "ko": "월요일"
+      },
+      {
+        "text": "launch",
+        "ko": "출시"
+      }
+    ],
+    "Circling back on this. Do you have an estimate for when the parts will ship?": [
+      {
+        "text": "Circling back on this",
+        "ko": "이 건 다시 확인드립니다"
+      },
+      {
+        "text": "have",
+        "ko": "(~이) 있다, 가지고 있다"
+      },
+      {
+        "text": "estimate",
+        "ko": "예상(치), 추정"
+      },
+      {
+        "text": "parts",
+        "ko": "부품",
+        "base": "part"
+      },
+      {
+        "text": "ship",
+        "ko": "출고되다, 배송되다"
+      }
+    ],
+    "Circling back on this. I know things have been busy, but we'll need a decision by Thursday.": [
+      {
+        "text": "Circling back on this",
+        "ko": "이 건 다시 확인드립니다"
+      },
+      {
+        "text": "know",
+        "ko": "알다"
+      },
+      {
+        "text": "things",
+        "ko": "(전반적인) 상황, 일",
+        "base": "thing"
+      },
+      {
+        "text": "busy",
+        "ko": "바쁜"
+      },
+      {
+        "text": "need",
+        "ko": "필요하다"
+      },
+      {
+        "text": "decision",
+        "ko": "결정"
+      },
+      {
+        "text": "by",
+        "ko": "~까지 (기한)"
+      },
+      {
+        "text": "Thursday",
+        "ko": "목요일"
+      }
+    ],
+    "Just bumping this up. Could you take a look when you get a chance?": [
+      {
+        "text": "Just bumping this up",
+        "ko": "이 메일 다시 올려 드려요"
+      },
+      {
+        "text": "Could you",
+        "ko": "~해 주실 수 있을까요?"
+      },
+      {
+        "text": "take a look",
+        "ko": "한번 보다, 살펴보다"
+      },
+      {
+        "text": "get a chance",
+        "ko": "시간이 나다, 짬이 나다"
+      }
+    ],
+    "Hi Dana, just bumping this up. It may have gotten buried in your inbox.": [
+      {
+        "text": "Hi",
+        "ko": "안녕하세요"
+      },
+      {
+        "text": "just bumping this up",
+        "ko": "이 메일 다시 올려 드려요"
+      },
+      {
+        "text": "gotten buried",
+        "ko": "(메일 더미에) 묻히다",
+        "base": "get buried"
+      },
+      {
+        "text": "inbox",
+        "ko": "받은편지함"
+      }
+    ],
+    "Just bumping this up. We need a quick yes or no by tomorrow to keep the launch date.": [
+      {
+        "text": "Just bumping this up",
+        "ko": "이 메일 다시 올려 드려요"
+      },
+      {
+        "text": "need",
+        "ko": "필요하다"
+      },
+      {
+        "text": "quick",
+        "ko": "빠른, 간단한"
+      },
+      {
+        "text": "yes or no",
+        "ko": "가부 (예인지 아닌지)"
+      },
+      {
+        "text": "by",
+        "ko": "~까지 (기한)"
+      },
+      {
+        "text": "tomorrow",
+        "ko": "내일"
+      },
+      {
+        "text": "keep",
+        "ko": "지키다"
+      },
+      {
+        "text": "launch date",
+        "ko": "출시일"
+      }
+    ],
+    "Hi Mark, any update on this? Thanks!": [
+      {
+        "text": "Hi",
+        "ko": "안녕하세요"
+      },
+      {
+        "text": "any update on this",
+        "ko": "이 건 진행된 것 있을까요?"
+      },
+      {
+        "text": "Thanks",
+        "ko": "고마워요, 감사합니다"
+      }
+    ],
+    "Any update on this? No rush, I'm just trying to plan next week's tests.": [
+      {
+        "text": "Any update on this",
+        "ko": "이 건 진행된 것 있을까요?"
+      },
+      {
+        "text": "No rush",
+        "ko": "급한 건 아니에요"
+      },
+      {
+        "text": "just",
+        "ko": "그냥, 단지"
+      },
+      {
+        "text": "trying to",
+        "ko": "~하려고 하다",
+        "base": "try to"
+      },
+      {
+        "text": "plan",
+        "ko": "계획하다, 계획을 세우다"
+      },
+      {
+        "text": "next week's",
+        "ko": "다음 주의",
+        "base": "next week"
+      },
+      {
+        "text": "tests",
+        "ko": "테스트",
+        "base": "test"
+      }
+    ],
+    "Any update on this? The client asked about it again this morning.": [
+      {
+        "text": "Any update on this",
+        "ko": "이 건 진행된 것 있을까요?"
+      },
+      {
+        "text": "client",
+        "ko": "고객(사)"
+      },
+      {
+        "text": "asked about",
+        "ko": "~에 대해 묻다",
+        "base": "ask about"
+      },
+      {
+        "text": "again",
+        "ko": "다시, 또"
+      },
+      {
+        "text": "this morning",
+        "ko": "오늘 아침"
+      }
+    ],
+    "The order is still pending approval from finance.": [
+      {
+        "text": "order",
+        "ko": "주문"
+      },
+      {
+        "text": "still",
+        "ko": "아직, 여전히"
+      },
+      {
+        "text": "pending",
+        "ko": "(~을) 기다리는 중인, 대기 중인"
+      },
+      {
+        "text": "approval",
+        "ko": "승인"
+      },
+      {
+        "text": "finance",
+        "ko": "재무(팀)"
+      }
+    ],
+    "We have three pending requests from the supplier.": [
+      {
+        "text": "have",
+        "ko": "(~이) 있다, 가지고 있다"
+      },
+      {
+        "text": "three",
+        "ko": "3, 셋(의)"
+      },
+      {
+        "text": "pending",
+        "ko": "(처리) 대기 중인"
+      },
+      {
+        "text": "requests",
+        "ko": "요청",
+        "base": "request"
+      },
+      {
+        "text": "supplier",
+        "ko": "공급업체"
+      }
+    ],
+    "My visa application is still pending, so I can't book flights yet.": [
+      {
+        "text": "visa",
+        "ko": "비자"
+      },
+      {
+        "text": "application",
+        "ko": "신청(서)"
+      },
+      {
+        "text": "still",
+        "ko": "아직, 여전히"
+      },
+      {
+        "text": "pending",
+        "ko": "(처리) 대기 중인"
+      },
+      {
+        "text": "book",
+        "ko": "예약하다"
+      },
+      {
+        "text": "flights",
+        "ko": "항공편, 비행기표",
+        "base": "flight"
+      },
+      {
+        "text": "yet",
+        "ko": "아직 (~않다)"
+      }
+    ],
+    "We still have two outstanding issues to fix before launch.": [
+      {
+        "text": "still",
+        "ko": "아직, 여전히"
+      },
+      {
+        "text": "have",
+        "ko": "(~이) 있다, 가지고 있다"
+      },
+      {
+        "text": "two",
+        "ko": "2, 둘(의)"
+      },
+      {
+        "text": "outstanding",
+        "ko": "(해결 안 되고) 남아 있는"
+      },
+      {
+        "text": "issues",
+        "ko": "문제",
+        "base": "issue"
+      },
+      {
+        "text": "fix",
+        "ko": "해결하다, 고치다"
+      },
+      {
+        "text": "before",
+        "ko": "~ 전에"
+      },
+      {
+        "text": "launch",
+        "ko": "출시"
+      }
+    ],
+    "Please settle the outstanding invoice by the end of the month.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요 (정중한 부탁)"
+      },
+      {
+        "text": "settle",
+        "ko": "(대금을) 정산하다, 지불하다"
+      },
+      {
+        "text": "outstanding",
+        "ko": "미지불의"
+      },
+      {
+        "text": "invoice",
+        "ko": "청구서, 송장"
+      },
+      {
+        "text": "by",
+        "ko": "~까지 (기한)"
+      },
+      {
+        "text": "end of the month",
+        "ko": "월말, 이달 말"
+      }
+    ],
+    "Are there any outstanding questions before we wrap up?": [
+      {
+        "text": "outstanding",
+        "ko": "(해결 안 되고) 남아 있는"
+      },
+      {
+        "text": "questions",
+        "ko": "질문",
+        "base": "question"
+      },
+      {
+        "text": "before",
+        "ko": "~ 전에"
+      },
+      {
+        "text": "wrap up",
+        "ko": "마무리하다"
+      }
+    ],
+    "Just a gentle reminder that expense reports are due Friday.": [
+      {
+        "text": "Just a gentle reminder that",
+        "ko": "~라는 점 다시 한번 알려 드립니다"
+      },
+      {
+        "text": "expense reports",
+        "ko": "경비 보고서",
+        "base": "expense report"
+      },
+      {
+        "text": "due",
+        "ko": "(~이) 마감인, 기한인"
+      },
+      {
+        "text": "Friday",
+        "ko": "금요일"
+      }
+    ],
+    "Hi all, just a gentle reminder that the vendor portal closes at 5 p.m. today.": [
+      {
+        "text": "Hi all",
+        "ko": "여러분, 안녕하세요"
+      },
+      {
+        "text": "just a gentle reminder that",
+        "ko": "~라는 점 다시 한번 알려 드립니다"
+      },
+      {
+        "text": "vendor portal",
+        "ko": "협력사 포털"
+      },
+      {
+        "text": "closes",
+        "ko": "닫히다, 마감되다",
+        "base": "close"
+      },
+      {
+        "text": "p.m.",
+        "ko": "오후"
+      },
+      {
+        "text": "today",
+        "ko": "오늘"
+      }
+    ],
+    "Just a gentle reminder that we need your sign-off before we can place the order.": [
+      {
+        "text": "Just a gentle reminder that",
+        "ko": "~라는 점 다시 한번 알려 드립니다"
+      },
+      {
+        "text": "need",
+        "ko": "필요하다"
+      },
+      {
+        "text": "sign-off",
+        "ko": "(최종) 승인"
+      },
+      {
+        "text": "before",
+        "ko": "~ 전에"
+      },
+      {
+        "text": "place the order",
+        "ko": "주문을 넣다",
+        "base": "place an order"
+      }
+    ],
+    "Would it be possible to move our call to Thursday?": [
+      {
+        "text": "Would it be possible to",
+        "ko": "~하는 것이 가능할까요?"
+      },
+      {
+        "text": "move",
+        "ko": "(일정을) 옮기다"
+      },
+      {
+        "text": "call",
+        "ko": "통화"
+      },
+      {
+        "text": "Thursday",
+        "ko": "목요일"
+      }
+    ],
+    "Would it be possible to get the samples a week earlier? Our test schedule just changed.": [
+      {
+        "text": "Would it be possible to",
+        "ko": "~하는 것이 가능할까요?"
+      },
+      {
+        "text": "get",
+        "ko": "받다"
+      },
+      {
+        "text": "samples",
+        "ko": "샘플, 견본",
+        "base": "sample"
+      },
+      {
+        "text": "week",
+        "ko": "일주일"
+      },
+      {
+        "text": "earlier",
+        "ko": "더 일찍",
+        "base": "early"
+      },
+      {
+        "text": "test",
+        "ko": "테스트"
+      },
+      {
+        "text": "schedule",
+        "ko": "일정"
+      },
+      {
+        "text": "just",
+        "ko": "막, 방금"
+      },
+      {
+        "text": "changed",
+        "ko": "바뀌다",
+        "base": "change"
+      }
+    ],
+    "Would it be possible to split the shipment into two batches?": [
+      {
+        "text": "Would it be possible to",
+        "ko": "~하는 것이 가능할까요?"
+      },
+      {
+        "text": "split … into",
+        "ko": "~을 …으로 나누다",
+        "base": "split ~ into"
+      },
+      {
+        "text": "shipment",
+        "ko": "배송(품), 출하"
+      },
+      {
+        "text": "two",
+        "ko": "2, 둘(의)"
+      },
+      {
+        "text": "batches",
+        "ko": "(나눠 보내는) 묶음, 회차",
+        "base": "batch"
+      }
+    ],
+    "We may need to ask the client for a deadline extension.": [
+      {
+        "text": "need to",
+        "ko": "~해야 하다"
+      },
+      {
+        "text": "ask … for",
+        "ko": "~에게 …을 요청하다",
+        "base": "ask ~ for"
+      },
+      {
+        "text": "client",
+        "ko": "고객(사)"
+      },
+      {
+        "text": "deadline extension",
+        "ko": "마감 연장"
+      }
+    ],
+    "The client agreed to a one-week deadline extension.": [
+      {
+        "text": "client",
+        "ko": "고객(사)"
+      },
+      {
+        "text": "agreed to",
+        "ko": "~에 동의하다",
+        "base": "agree to"
+      },
+      {
+        "text": "one-week",
+        "ko": "일주일(간)의"
+      },
+      {
+        "text": "deadline extension",
+        "ko": "마감 연장"
+      }
+    ],
+    "A deadline extension won't help if the scope keeps changing.": [
+      {
+        "text": "deadline extension",
+        "ko": "마감 연장"
+      },
+      {
+        "text": "help",
+        "ko": "도움이 되다"
+      },
+      {
+        "text": "scope",
+        "ko": "(업무) 범위"
+      },
+      {
+        "text": "keeps changing",
+        "ko": "계속 바뀌다",
+        "base": "keep changing"
+      }
+    ],
+    "Is there any way to expedite the order?": [
+      {
+        "text": "Is there any way",
+        "ko": "혹시 ~할 방법이 있을까요?"
+      },
+      {
+        "text": "expedite",
+        "ko": "신속히 처리하다, 앞당기다"
+      },
+      {
+        "text": "order",
+        "ko": "주문"
+      }
+    ],
+    "We can expedite shipping for an extra fee.": [
+      {
+        "text": "expedite",
+        "ko": "신속히 처리하다, 앞당기다"
+      },
+      {
+        "text": "shipping",
+        "ko": "배송"
+      },
+      {
+        "text": "extra",
+        "ko": "추가의"
+      },
+      {
+        "text": "fee",
+        "ko": "요금, 수수료"
+      }
+    ],
+    "A quick reply from your team would help us expedite the review.": [
+      {
+        "text": "quick",
+        "ko": "빠른"
+      },
+      {
+        "text": "reply",
+        "ko": "답장, 회신"
+      },
+      {
+        "text": "team",
+        "ko": "팀"
+      },
+      {
+        "text": "help",
+        "ko": "(~가 …하는 데) 도움이 되다"
+      },
+      {
+        "text": "expedite",
+        "ko": "신속히 처리하다, 앞당기다"
+      },
+      {
+        "text": "review",
+        "ko": "검토"
+      }
+    ],
+    "We'll do our best to accommodate your request.": [
+      {
+        "text": "do our best",
+        "ko": "최선을 다하다",
+        "base": "do one's best"
+      },
+      {
+        "text": "accommodate",
+        "ko": "(요청을) 들어주다, 반영해 주다"
+      },
+      {
+        "text": "request",
+        "ko": "요청"
+      }
+    ],
+    "I'm afraid we can't accommodate last-minute changes to the order.": [
+      {
+        "text": "I'm afraid",
+        "ko": "죄송하지만 (완곡한 거절)"
+      },
+      {
+        "text": "accommodate",
+        "ko": "(요청을) 들어주다, 반영해 주다"
+      },
+      {
+        "text": "last-minute",
+        "ko": "막판의, 마지막 순간의"
+      },
+      {
+        "text": "changes",
+        "ko": "변경",
+        "base": "change"
+      },
+      {
+        "text": "order",
+        "ko": "주문"
+      }
+    ],
+    "Is there any way you could accommodate a shorter timeline?": [
+      {
+        "text": "Is there any way",
+        "ko": "혹시 ~할 방법이 있을까요?"
+      },
+      {
+        "text": "accommodate",
+        "ko": "(~에) 맞춰 주다, 편의를 봐 주다"
+      },
+      {
+        "text": "shorter",
+        "ko": "더 짧은",
+        "base": "short"
+      },
+      {
+        "text": "timeline",
+        "ko": "일정"
+      }
+    ],
+    "Could you send me the test results by Wednesday?": [
+      {
+        "text": "Could you",
+        "ko": "~해 주실 수 있을까요?"
+      },
+      {
+        "text": "send",
+        "ko": "보내다"
+      },
+      {
+        "text": "test",
+        "ko": "테스트"
+      },
+      {
+        "text": "results",
+        "ko": "결과",
+        "base": "result"
+      },
+      {
+        "text": "by",
+        "ko": "~까지 (기한)"
+      },
+      {
+        "text": "Wednesday",
+        "ko": "수요일"
+      }
+    ],
+    "I'm out of the office until Monday.": [
+      {
+        "text": "out of the office",
+        "ko": "부재중인, 사무실에 없는"
+      },
+      {
+        "text": "until",
+        "ko": "~까지 (계속)"
+      },
+      {
+        "text": "Monday",
+        "ko": "월요일"
+      }
+    ],
+    "Could you get back to me by end of day Thursday? Our design review is Friday morning.": [
+      {
+        "text": "Could you",
+        "ko": "~해 주실 수 있을까요?"
+      },
+      {
+        "text": "get back to",
+        "ko": "~에게 회신하다, 다시 연락하다"
+      },
+      {
+        "text": "by",
+        "ko": "~까지 (기한)"
+      },
+      {
+        "text": "end of day",
+        "ko": "그날 업무 마감 시각"
+      },
+      {
+        "text": "Thursday",
+        "ko": "목요일"
+      },
+      {
+        "text": "design review",
+        "ko": "설계 검토"
+      },
+      {
+        "text": "Friday",
+        "ko": "금요일"
+      },
+      {
+        "text": "morning",
+        "ko": "오전, 아침"
+      }
+    ],
+    "Just checking in on the quote. No rush!": [
+      {
+        "text": "Just checking in on",
+        "ko": "~ 건 어떻게 되어 가는지 여쭤봅니다"
+      },
+      {
+        "text": "quote",
+        "ko": "견적(서)"
+      },
+      {
+        "text": "No rush",
+        "ko": "급한 건 아니에요"
+      }
+    ],
+    "Circling back on this. Any update on your end?": [
+      {
+        "text": "Circling back on this",
+        "ko": "이 건 다시 확인드립니다"
+      },
+      {
+        "text": "Any update",
+        "ko": "진행된 것 있나요?"
+      },
+      {
+        "text": "on your end",
+        "ko": "그쪽에서는, 그쪽은"
+      }
+    ],
+    "We'll need the specs by Wednesday to keep the test date.": [
+      {
+        "text": "need",
+        "ko": "필요하다"
+      },
+      {
+        "text": "specs",
+        "ko": "사양(서)",
+        "base": "spec"
+      },
+      {
+        "text": "by",
+        "ko": "~까지 (기한)"
+      },
+      {
+        "text": "Wednesday",
+        "ko": "수요일"
+      },
+      {
+        "text": "keep",
+        "ko": "지키다"
+      },
+      {
+        "text": "test",
+        "ko": "테스트"
+      },
+      {
+        "text": "date",
+        "ko": "날짜"
+      }
+    ],
+    "Hi Mark, thanks again for the call on Monday. Per our conversation, we're planning to start testing the new board on the 15th.": [
+      {
+        "text": "Hi",
+        "ko": "안녕하세요"
+      },
+      {
+        "text": "thanks",
+        "ko": "고마워요, 감사합니다"
+      },
+      {
+        "text": "again",
+        "ko": "다시 한번"
+      },
+      {
+        "text": "call",
+        "ko": "통화"
+      },
+      {
+        "text": "Monday",
+        "ko": "월요일"
+      },
+      {
+        "text": "Per our conversation",
+        "ko": "앞서 이야기 나눈 대로"
+      },
+      {
+        "text": "planning to",
+        "ko": "~할 계획이다",
+        "base": "plan to"
+      },
+      {
+        "text": "start",
+        "ko": "시작하다"
+      },
+      {
+        "text": "testing",
+        "ko": "테스트하다",
+        "base": "test"
+      },
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "board",
+        "ko": "(회로) 기판, 보드"
+      }
+    ],
+    "Could you send me the spec sheet by Friday? We need it to set up our test environment. Thanks in advance!": [
+      {
+        "text": "Could you",
+        "ko": "~해 주실 수 있을까요?"
+      },
+      {
+        "text": "send",
+        "ko": "보내다"
+      },
+      {
+        "text": "spec sheet",
+        "ko": "사양서"
+      },
+      {
+        "text": "by",
+        "ko": "~까지 (기한)"
+      },
+      {
+        "text": "Friday",
+        "ko": "금요일"
+      },
+      {
+        "text": "need",
+        "ko": "필요하다"
+      },
+      {
+        "text": "set up",
+        "ko": "구성하다, 세팅하다"
+      },
+      {
+        "text": "test environment",
+        "ko": "테스트 환경"
+      },
+      {
+        "text": "Thanks in advance",
+        "ko": "미리 감사드립니다"
+      }
+    ],
+    "Hi Mark, just checking in on the spec sheet. Is Friday still realistic on your end?": [
+      {
+        "text": "Hi",
+        "ko": "안녕하세요"
+      },
+      {
+        "text": "just checking in on",
+        "ko": "~ 건 어떻게 되어 가는지 여쭤봅니다"
+      },
+      {
+        "text": "spec sheet",
+        "ko": "사양서"
+      },
+      {
+        "text": "Friday",
+        "ko": "금요일"
+      },
+      {
+        "text": "still",
+        "ko": "아직, 여전히"
+      },
+      {
+        "text": "realistic",
+        "ko": "현실적인, 가능한"
+      },
+      {
+        "text": "on your end",
+        "ko": "그쪽에서는, 그쪽은"
+      }
+    ],
+    "It's a bit time-sensitive for us, since our test slot on the 15th is already booked.": [
+      {
+        "text": "a bit",
+        "ko": "조금, 약간"
+      },
+      {
+        "text": "time-sensitive",
+        "ko": "기한이 중요한, 시급한"
+      },
+      {
+        "text": "since",
+        "ko": "~이므로, ~라서"
+      },
+      {
+        "text": "test",
+        "ko": "테스트"
+      },
+      {
+        "text": "slot",
+        "ko": "(배정된) 시간대, 일정"
+      },
+      {
+        "text": "already",
+        "ko": "이미"
+      },
+      {
+        "text": "booked",
+        "ko": "예약된, 잡힌",
+        "base": "book"
+      }
+    ],
+    "Hi Jiwoo, sorry for the slow reply. It's been a hectic week over here.": [
+      {
+        "text": "Hi",
+        "ko": "안녕하세요"
+      },
+      {
+        "text": "sorry for",
+        "ko": "~해서 미안하다"
+      },
+      {
+        "text": "slow",
+        "ko": "늦은, 느린"
+      },
+      {
+        "text": "reply",
+        "ko": "답장, 회신"
+      },
+      {
+        "text": "hectic",
+        "ko": "정신없이 바쁜"
+      },
+      {
+        "text": "week",
+        "ko": "한 주, 주"
+      },
+      {
+        "text": "over here",
+        "ko": "이쪽은, 여기는"
+      }
+    ],
+    "Looping in Sarah, who handles our board documentation. She has the latest version.": [
+      {
+        "text": "Looping in",
+        "ko": "~를 메일에 추가합니다"
+      },
+      {
+        "text": "handles",
+        "ko": "담당하다, 처리하다",
+        "base": "handle"
+      },
+      {
+        "text": "board",
+        "ko": "(회로) 기판, 보드"
+      },
+      {
+        "text": "documentation",
+        "ko": "문서 (자료)"
+      },
+      {
+        "text": "has",
+        "ko": "가지고 있다",
+        "base": "have"
+      },
+      {
+        "text": "latest",
+        "ko": "최신의"
+      },
+      {
+        "text": "version",
+        "ko": "버전, 판"
+      }
+    ],
+    "Hi Jiwoo, nice to meet you! Please find attached version 2.3 of the spec sheet.": [
+      {
+        "text": "Hi",
+        "ko": "안녕하세요"
+      },
+      {
+        "text": "nice to meet you",
+        "ko": "만나서 반가워요"
+      },
+      {
+        "text": "Please find attached",
+        "ko": "~을 첨부합니다"
+      },
+      {
+        "text": "version",
+        "ko": "버전, 판"
+      },
+      {
+        "text": "spec sheet",
+        "ko": "사양서"
+      }
+    ],
+    "One heads-up: the power section is still pending a final review, so a few values might change next week.": [
+      {
+        "text": "heads-up",
+        "ko": "미리 알려 드리는 말, 귀띔"
+      },
+      {
+        "text": "power section",
+        "ko": "전원부"
+      },
+      {
+        "text": "still",
+        "ko": "아직, 여전히"
+      },
+      {
+        "text": "pending",
+        "ko": "(~을) 기다리는 중인, 대기 중인"
+      },
+      {
+        "text": "final",
+        "ko": "최종의"
+      },
+      {
+        "text": "review",
+        "ko": "검토"
+      },
+      {
+        "text": "a few",
+        "ko": "몇몇의, 몇 개의"
+      },
+      {
+        "text": "values",
+        "ko": "(설정) 값, 수치",
+        "base": "value"
+      },
+      {
+        "text": "change",
+        "ko": "바뀌다"
+      },
+      {
+        "text": "next week",
+        "ko": "다음 주"
+      }
+    ],
+    "Thanks so much, Sarah! This is really helpful.": [
+      {
+        "text": "Thanks so much",
+        "ko": "정말 감사해요"
+      },
+      {
+        "text": "really",
+        "ko": "정말"
+      },
+      {
+        "text": "helpful",
+        "ko": "도움이 되는"
+      }
+    ],
+    "Would it be possible to get the final values by Wednesday? That way we can still start testing on the 15th.": [
+      {
+        "text": "Would it be possible to",
+        "ko": "~하는 것이 가능할까요?"
+      },
+      {
+        "text": "get",
+        "ko": "받다"
+      },
+      {
+        "text": "final",
+        "ko": "최종의"
+      },
+      {
+        "text": "values",
+        "ko": "(설정) 값, 수치",
+        "base": "value"
+      },
+      {
+        "text": "by",
+        "ko": "~까지 (기한)"
+      },
+      {
+        "text": "Wednesday",
+        "ko": "수요일"
+      },
+      {
+        "text": "That way",
+        "ko": "그러면, 그렇게 하면"
+      },
+      {
+        "text": "still",
+        "ko": "그래도 (예정대로)"
+      },
+      {
+        "text": "start",
+        "ko": "시작하다"
+      },
+      {
+        "text": "testing",
+        "ko": "테스트하다",
+        "base": "test"
+      }
+    ],
+    "Absolutely. I'll send them over as soon as the review wraps up.": [
+      {
+        "text": "Absolutely",
+        "ko": "물론이죠"
+      },
+      {
+        "text": "send … over",
+        "ko": "~을 보내 주다",
+        "base": "send ~ over"
+      },
+      {
+        "text": "as soon as",
+        "ko": "~하자마자, ~하는 대로"
+      },
+      {
+        "text": "review",
+        "ko": "검토"
+      },
+      {
+        "text": "wraps up",
+        "ko": "끝나다, 마무리되다",
+        "base": "wrap up"
+      }
+    ],
+    "Perfect, thank you! I'll keep Mark in the loop.": [
+      {
+        "text": "Perfect",
+        "ko": "좋아요, 완벽해요"
+      },
+      {
+        "text": "thank you",
+        "ko": "감사합니다"
+      },
+      {
+        "text": "keep … in the loop",
+        "ko": "~에게 계속 진행 상황을 공유하다",
+        "base": "keep ~ in the loop"
+      }
+    ],
+    "Please find attached version 2.3 of the spec sheet. The power section is still pending a final review.": [
+      {
+        "text": "Please find attached",
+        "ko": "~을 첨부합니다"
+      },
+      {
+        "text": "version",
+        "ko": "버전, 판"
+      },
+      {
+        "text": "spec sheet",
+        "ko": "사양서"
+      },
+      {
+        "text": "power section",
+        "ko": "전원부"
+      },
+      {
+        "text": "still",
+        "ko": "아직, 여전히"
+      },
+      {
+        "text": "pending",
+        "ko": "(~을) 기다리는 중인, 대기 중인"
+      },
+      {
+        "text": "final",
+        "ko": "최종의"
+      },
+      {
+        "text": "review",
+        "ko": "검토"
+      }
+    ],
+    "Could you send me the updated slides ___ Thursday? I need to review them before the board meeting.": [
+      {
+        "text": "Could you",
+        "ko": "~해 주실 수 있을까요?"
+      },
+      {
+        "text": "send",
+        "ko": "보내다"
+      },
+      {
+        "text": "updated",
+        "ko": "수정된, 최신의",
+        "base": "update"
+      },
+      {
+        "text": "slides",
+        "ko": "슬라이드",
+        "base": "slide"
+      },
+      {
+        "text": "Thursday",
+        "ko": "목요일"
+      },
+      {
+        "text": "need to",
+        "ko": "~해야 하다"
+      },
+      {
+        "text": "review",
+        "ko": "검토하다"
+      },
+      {
+        "text": "before",
+        "ko": "~ 전에"
+      },
+      {
+        "text": "board meeting",
+        "ko": "이사회 (회의)"
+      }
+    ],
+    "Please check and reply ASAP.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요 (정중한 부탁)"
+      },
+      {
+        "text": "check",
+        "ko": "확인하다"
+      },
+      {
+        "text": "reply",
+        "ko": "답장하다"
+      },
+      {
+        "text": "ASAP",
+        "ko": "가능한 한 빨리"
+      }
+    ],
+    "Thanks for the detailed write-up. I'll go through it with my team tomorrow.": [
+      {
+        "text": "Thanks for",
+        "ko": "~해 주셔서 감사해요"
+      },
+      {
+        "text": "detailed",
+        "ko": "자세한"
+      },
+      {
+        "text": "write-up",
+        "ko": "정리한 글, 보고서"
+      },
+      {
+        "text": "go through",
+        "ko": "~을 꼼꼼히 살펴보다"
+      },
+      {
+        "text": "team",
+        "ko": "팀"
+      },
+      {
+        "text": "tomorrow",
+        "ko": "내일"
+      }
+    ],
+    "I send the file as attached.": [
+      {
+        "text": "send",
+        "ko": "보내다"
+      },
+      {
+        "text": "file",
+        "ko": "파일"
+      },
+      {
+        "text": "as attached",
+        "ko": "첨부된 대로"
+      }
+    ],
+    "The email bounced because one ___ address had a typo.": [
+      {
+        "text": "email",
+        "ko": "이메일"
+      },
+      {
+        "text": "bounced",
+        "ko": "(메일이) 반송되다",
+        "base": "bounce"
+      },
+      {
+        "text": "address",
+        "ko": "주소"
+      },
+      {
+        "text": "had",
+        "ko": "(~이) 있다",
+        "base": "have"
+      },
+      {
+        "text": "typo",
+        "ko": "오타"
+      }
+    ],
+    "Sure, I'll get the spec sheet over to you this week.": [
+      {
+        "text": "Sure",
+        "ko": "물론이죠, 그럼요"
+      },
+      {
+        "text": "get … over to",
+        "ko": "~을 …에게 보내 주다",
+        "base": "get ~ over to"
+      },
+      {
+        "text": "spec sheet",
+        "ko": "사양서"
+      },
+      {
+        "text": "this week",
+        "ko": "이번 주"
+      }
+    ],
+    "Hi Mark, circling back on this.": [
+      {
+        "text": "Hi",
+        "ko": "안녕하세요"
+      },
+      {
+        "text": "circling back on this",
+        "ko": "이 건 다시 확인드립니다"
+      }
+    ],
+    "We still haven't received the updated drawings. Any update on your end?": [
+      {
+        "text": "still",
+        "ko": "아직, 여전히"
+      },
+      {
+        "text": "received",
+        "ko": "받다",
+        "base": "receive"
+      },
+      {
+        "text": "updated",
+        "ko": "수정된, 최신의",
+        "base": "update"
+      },
+      {
+        "text": "drawings",
+        "ko": "도면",
+        "base": "drawing"
+      },
+      {
+        "text": "Any update",
+        "ko": "진행된 것 있나요?"
+      },
+      {
+        "text": "on your end",
+        "ko": "그쪽에서는, 그쪽은"
+      }
+    ],
+    "We're running a bit behind, so the samples won't ship until the 20th.": [
+      {
+        "text": "running … behind",
+        "ko": "(일정이) 밀리다, 늦어지다",
+        "base": "run behind"
+      },
+      {
+        "text": "a bit",
+        "ko": "조금, 약간"
+      },
+      {
+        "text": "samples",
+        "ko": "샘플, 견본",
+        "base": "sample"
+      },
+      {
+        "text": "ship",
+        "ko": "출고되다, 배송되다"
+      },
+      {
+        "text": "until",
+        "ko": "~이 되어서야 (부정문과 함께)"
+      }
+    ],
+    "Unfortunately, we can't ___ any more design changes at this stage.": [
+      {
+        "text": "Unfortunately",
+        "ko": "안타깝게도"
+      },
+      {
+        "text": "any more",
+        "ko": "더 이상의"
+      },
+      {
+        "text": "design",
+        "ko": "설계"
+      },
+      {
+        "text": "changes",
+        "ko": "변경",
+        "base": "change"
+      },
+      {
+        "text": "at this stage",
+        "ko": "이 단계에서"
+      }
     ]
   }
 }

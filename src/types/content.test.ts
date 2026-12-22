@@ -31,11 +31,17 @@ const items = Array.from({ length: 10 }, (_, i) => ({
 const fill = (id: string, instruction?: unknown) => ({
   id,
   type: 'fill',
-  sentence: 'I ___ it.',
+  sentence: 'We ___ the plan.',
   choices: ['like', 'liked'],
   answer: 0,
+  choicesKo: ['(동) 좋아하다', '(동·과거형) 좋아했다'],
   ...(instruction === undefined ? {} : { instruction }),
 });
+/** tap-to-gloss entries for every English sentence of the en-t99 fixture */
+const glosses: Record<string, { text: string; ko: string; base?: string }[]> = {
+  ...Object.fromEntries(items.map((_, i) => [`Example ${i + 1}.`, [{ text: 'Example', ko: '예시' }]])),
+  'We ___ the plan.': [{ text: 'plan', ko: '계획' }],
+};
 
 beforeAll(() => {
   dir = fs.mkdtempSync(path.join(os.tmpdir(), 'lm-content-'));
@@ -46,7 +52,7 @@ afterAll(() => {
 
 describe('validate-content', () => {
   it('accepts a Korean exercise instruction and kana notes with bold', () => {
-    write('en/deck/en-t99.json', { id: 'en-t99', title: '테스트', theme: 'Test', items, exercises: [fill('en-t99-x01', '시제에 맞는 **동사**를 고르세요'), fill('en-t99-x02')] });
+    write('en/deck/en-t99.json', { id: 'en-t99', title: '테스트', theme: 'Test', items, exercises: [fill('en-t99-x01', '시제에 맞는 **동사**를 고르세요'), fill('en-t99-x02')], glosses });
     write('ja/kana.json', {
       chars: [{ char: 'あ', romaji: 'a', koPron: '아', row: 'あ행', script: 'hiragana', group: 'basic' }],
       lessons: [{ id: 'kana-h01', script: 'hiragana', title: 'あ', chars: ['あ'], words: [], notes: '**あ**는 입을 크게 벌려요.' }],
@@ -64,6 +70,7 @@ describe('validate-content', () => {
       theme: 'Test',
       items,
       exercises: [fill('en-t99-x01', ''), fill('en-t99-x02', 5), fill('en-t99-x03', '한 줄\n두 줄'), fill('en-t99-x04', 'Choose the best word'), fill('en-t99-x05', '**굵게 고르세요')],
+      glosses,
     });
     write('ja/kana.json', {
       chars: [{ char: 'あ', romaji: 'a', koPron: '아', row: 'あ행', script: 'hiragana', group: 'basic' }],
@@ -78,6 +85,80 @@ describe('validate-content', () => {
     expect(r.out).toMatch(/WARN .*exercises\[3\]: instruction should be Korean/);
     expect(r.out).toMatch(/exercises\[4\]: unbalanced \*\* in instruction/);
     expect(r.out).toMatch(/kana-h01\): notes must be a non-empty string/);
+  });
+
+  it('requires glosses for every English sentence and Korean meanings for English choices', () => {
+    fs.rmSync(path.join(dir, 'ja'), { recursive: true, force: true });
+    const ex = [{ ...fill('en-t99-x01'), choicesKo: undefined }, { ...fill('en-t99-x02'), choicesKo: ['좋아하다'] }];
+    write('en/deck/en-t99.json', {
+      id: 'en-t99',
+      title: '테스트',
+      theme: 'Test',
+      items,
+      exercises: ex,
+      glosses: {
+        ...glosses,
+        'Example 1.': [{ text: 'Sample', ko: '견본' }],
+        'Example 2.': [{ text: 'Example', ko: 'example' }],
+        'Example 3.': [],
+        'Not a sentence here.': [{ text: 'sentence', ko: '문장' }],
+        'We ___ the plan.': undefined,
+      },
+    });
+    const r = validate();
+    expect(r.code).toBe(1);
+    expect(r.out).toContain('en-t99.exercises[0]: English choices need choicesKo');
+    expect(r.out).toContain('en-t99.exercises[1]: choicesKo must have one entry per choice (2)');
+    expect(r.out).toContain('"Sample": does not fit the sentence');
+    expect(r.out).toContain('"Example": ko must be Korean');
+    expect(r.out).toContain('not a sentence of this file');
+    expect(r.out).toContain('no glosses for en-t99-x01 sentence: "We ___ the plan."');
+    expect(r.out).toMatch(/glosses\["Example 3\."\]: no entries/);
+    expect(r.out).toMatch(/glosses\["Example 1\."\]: words without a gloss: Example/);
+  });
+
+  it('reports a null exercise instead of crashing, and wants glosses for an English prompt', () => {
+    fs.rmSync(path.join(dir, 'ja'), { recursive: true, force: true });
+    const mcq = { id: 'en-t99-x02', type: 'mcq', prompt: 'Sales rose, but costs rose faster. What happened to the margin?', choices: ['It shrank.', 'It grew.'], answer: 0, choicesKo: ['줄었다.', '늘었다.'] };
+    const koMcq = { ...mcq, id: 'en-t99-x03', prompt: '이익률은 어떻게 됐나요?' };
+    write('en/deck/en-t99.json', { id: 'en-t99', title: '테스트', theme: 'Test', items, exercises: [fill('en-t99-x01'), null, mcq, koMcq], glosses });
+    let r = validate();
+    expect(r.out).not.toMatch(/TypeError|at file:/);
+    expect(r.out).toMatch(/exercises\[1\]: missing id/);
+    expect(r.out).toMatch(/exercises\[1\]: exercise must be an object/);
+    expect(r.out).toContain('no glosses for en-t99-x02 prompt: "Sales rose, but costs rose faster. What happened');
+    expect(r.out).not.toContain('en-t99-x03 prompt'); // a Korean prompt is never glossed
+    expect(r.out).toMatch(/checked \d+ file\(s\): 3 error\(s\)/);
+    expect(r.code).toBe(1);
+
+    write('en/deck/en-t99.json', {
+      id: 'en-t99',
+      title: '테스트',
+      theme: 'Test',
+      items,
+      exercises: [fill('en-t99-x01'), mcq],
+      glosses: { ...glosses, [mcq.prompt]: [{ text: 'Sales', ko: '매출' }, { text: 'rose', ko: '오르다', base: 'rise' }, { text: 'costs', ko: '비용', base: 'cost' }, { text: 'rose faster', ko: '더 빨리 오르다' }, { text: 'happened to', ko: '(~이) 어떻게 되다', base: 'happen to' }, { text: 'margin', ko: '이익률' }] },
+    });
+    r = validate();
+    expect(r.out).toContain('0 error(s), 0 warning(s)');
+    expect(r.code).toBe(0);
+  });
+
+  it('checks the Korean lines of pitfall pairs and warns about "!," separators', () => {
+    const avoid = (rightKo?: unknown, wrongKo?: unknown) => [{ wrong: 'I word1 it.', right: 'I word1ed it.', why: '과거형', ...(rightKo === undefined ? {} : { rightKo }), ...(wrongKo === undefined ? {} : { wrongKo }) }];
+    const ex = [{ ...fill('en-t99-x01'), choicesKo: ['좋아하다!, 즐기다!', '좋아했다'] }];
+    const withAvoid = (a: unknown[]) => [{ ...items[0], avoid: a }, ...items.slice(1)];
+    write('en/deck/en-t99.json', { id: 'en-t99', title: '테스트', theme: 'Test', items: withAvoid(avoid('그걸 했어요.', 'wrong')), exercises: ex, glosses: { ...glosses, 'Example 2.': [{ text: 'Example', ko: '예?, 보기?' }] } });
+    let r = validate();
+    expect(r.code).toBe(1);
+    expect(r.out).toContain('en-t99.items[0]: avoid wrongKo must be Korean');
+    expect(r.out).not.toContain('avoid rightKo');
+    expect(r.out).toMatch(/WARN .*choicesKo\[0\] "좋아하다!, 즐기다!": separate alternatives with " \/ "/);
+    expect(r.out).toMatch(/WARN .*glosses\["Example 2\."\]\[0\] "Example": ko "예\?, 보기\?": separate alternatives/);
+
+    write('en/deck/en-t99.json', { id: 'en-t99', title: '테스트', theme: 'Test', items: withAvoid(avoid('그걸 했어요.', '그걸 해요 (시제가 틀린 문장)')), exercises: [fill('en-t99-x01')], glosses });
+    r = validate();
+    expect(r.out).toContain('0 error(s), 0 warning(s)');
   });
 });
 

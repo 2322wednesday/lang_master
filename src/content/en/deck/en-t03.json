@@ -700,6 +700,12 @@
         "applicants"
       ],
       "answer": 3,
+      "choicesKo": [
+        "(명·복수) 지원서; 지원",
+        "(동·-ing형) 지원하는 것, 지원하는",
+        "(동·3인칭 단수) 지원하다; 적용되다",
+        "(명·복수) 지원자들"
+      ],
       "itemIds": [
         "en-t03-w01"
       ],
@@ -717,6 +723,12 @@
         "supervised"
       ],
       "answer": 1,
+      "choicesKo": [
+        "(명) 감독자, 관리자 (사람)",
+        "(명) 감독, 관리 (행위)",
+        "(동) 감독하다, 관리하다",
+        "(동·과거형/과거분사) 감독했다, 감독받은"
+      ],
       "itemIds": [
         "en-t03-w19"
       ],
@@ -734,6 +746,12 @@
         "application"
       ],
       "answer": 2,
+      "choicesKo": [
+        "(동·-ing형) 지원하는 것",
+        "(동·과거형/과거분사) 지원했다; 적용된",
+        "(동·to부정사) 지원할, 지원하는 것",
+        "(명) 지원(서); 적용"
+      ],
       "itemIds": [
         "en-t03-w04"
       ],
@@ -751,6 +769,12 @@
         "promotes"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(동·과거형/과거분사) 승진시켰다; 승진된",
+        "(명) 승진; 판촉",
+        "(동·-ing형) 승진시키는; 홍보하는",
+        "(동·3인칭 단수) 승진시키다; 홍보하다"
+      ],
       "itemIds": [
         "en-t03-w08"
       ],
@@ -768,6 +792,12 @@
         "personally"
       ],
       "answer": 1,
+      "choicesKo": [
+        "(형) 개인의, 개인적인",
+        "(명) 직원, 인원; 인사과",
+        "(명) 성격, 개성",
+        "(부) 개인적으로; 직접"
+      ],
       "itemIds": [
         "en-t03-w18"
       ],
@@ -785,6 +815,12 @@
         "shortlists"
       ],
       "answer": 2,
+      "choicesKo": [
+        "(동) 최종 후보로 선정하다 · (명) 최종 후보 명단",
+        "(동·-ing형) 최종 후보를 선정하는",
+        "(동·과거형/과거분사) 최종 후보로 선정했다, 선정된",
+        "(동·3인칭 단수) 최종 후보로 선정하다"
+      ],
       "itemIds": [
         "en-t03-w14"
       ],
@@ -802,6 +838,12 @@
         "extension"
       ],
       "answer": 0,
+      "choicesKo": [
+        "(형) 폭넓은, 광범위한",
+        "(동) 연장하다; 확장하다",
+        "(부) 광범위하게, 폭넓게",
+        "(명) 연장; 확장; 내선 번호"
+      ],
       "itemIds": [
         "en-t03-w21"
       ],
@@ -819,10 +861,1304 @@
         "preferred"
       ],
       "answer": 3,
+      "choicesKo": [
+        "(명) 선호; 우선권",
+        "(동) 선호하다",
+        "(동·-ing형) 선호하는",
+        "(형) 우대되는, 선호되는"
+      ],
       "itemIds": [
         "en-t03-w17"
       ],
       "explanation": "not required(필수는 아닌)와 나란히 쓰인 보어 자리로, '우대되는'이라는 뜻의 preferred가 정답이에요. 채용 공고에서 required(필수)와 preferred(우대)는 짝으로 자주 나와요. preference는 명사, prefer는 동사원형, preferring은 현재분사예요."
     }
-  ]
+  ],
+  "glosses": {
+    "The successful applicant will report directly to the regional sales director.": [
+      {
+        "text": "successful applicant",
+        "ko": "최종 합격자"
+      },
+      {
+        "text": "report … to",
+        "ko": "~에게 보고하다",
+        "base": "report to"
+      },
+      {
+        "text": "directly",
+        "ko": "직접"
+      },
+      {
+        "text": "regional",
+        "ko": "지역의"
+      },
+      {
+        "text": "sales director",
+        "ko": "영업 이사"
+      }
+    ],
+    "Every applicant will receive a confirmation e-mail within 24 hours.": [
+      {
+        "text": "applicant",
+        "ko": "지원자"
+      },
+      {
+        "text": "receive",
+        "ko": "받다"
+      },
+      {
+        "text": "confirmation e-mail",
+        "ko": "확인 이메일"
+      },
+      {
+        "text": "within",
+        "ko": "~ 이내에"
+      },
+      {
+        "text": "24 hours",
+        "ko": "24시간"
+      }
+    ],
+    "With ten years of experience in logistics, Mr. Park is highly qualified for the position.": [
+      {
+        "text": "ten years",
+        "ko": "10년"
+      },
+      {
+        "text": "experience",
+        "ko": "경력"
+      },
+      {
+        "text": "logistics",
+        "ko": "물류"
+      },
+      {
+        "text": "highly",
+        "ko": "매우"
+      },
+      {
+        "text": "qualified for",
+        "ko": "~에 적임인, ~의 자격을 갖춘"
+      },
+      {
+        "text": "position",
+        "ko": "직책"
+      }
+    ],
+    "We are looking for a qualified accountant to join our finance team.": [
+      {
+        "text": "looking for",
+        "ko": "~을 찾다",
+        "base": "look for"
+      },
+      {
+        "text": "qualified",
+        "ko": "자격을 갖춘"
+      },
+      {
+        "text": "accountant",
+        "ko": "회계사"
+      },
+      {
+        "text": "join",
+        "ko": "합류하다"
+      },
+      {
+        "text": "finance team",
+        "ko": "재무팀"
+      }
+    ],
+    "All of the finalists have impressive credentials in software engineering.": [
+      {
+        "text": "All",
+        "ko": "모두"
+      },
+      {
+        "text": "finalists",
+        "ko": "최종 후보자",
+        "base": "finalist"
+      },
+      {
+        "text": "have",
+        "ko": "갖고 있다"
+      },
+      {
+        "text": "impressive",
+        "ko": "인상적인"
+      },
+      {
+        "text": "credentials",
+        "ko": "자격, 경력"
+      },
+      {
+        "text": "software engineering",
+        "ko": "소프트웨어 공학"
+      }
+    ],
+    "Applicants must present their professional credentials at the interview.": [
+      {
+        "text": "Applicants",
+        "ko": "지원자",
+        "base": "applicant"
+      },
+      {
+        "text": "present",
+        "ko": "제시하다"
+      },
+      {
+        "text": "professional",
+        "ko": "전문(직)의"
+      },
+      {
+        "text": "credentials",
+        "ko": "자격 증명서"
+      },
+      {
+        "text": "interview",
+        "ko": "면접"
+      }
+    ],
+    "Employees become eligible for a promotion after two years of service.": [
+      {
+        "text": "Employees",
+        "ko": "직원",
+        "base": "employee"
+      },
+      {
+        "text": "become",
+        "ko": "~이 되다"
+      },
+      {
+        "text": "eligible for",
+        "ko": "~의 대상인"
+      },
+      {
+        "text": "promotion",
+        "ko": "승진"
+      },
+      {
+        "text": "after",
+        "ko": "~ 후에"
+      },
+      {
+        "text": "two years",
+        "ko": "2년"
+      },
+      {
+        "text": "service",
+        "ko": "근속, 근무"
+      }
+    ],
+    "Only current employees are eligible to apply for the internal position.": [
+      {
+        "text": "Only",
+        "ko": "오직 ~만"
+      },
+      {
+        "text": "current",
+        "ko": "현재의"
+      },
+      {
+        "text": "employees",
+        "ko": "직원",
+        "base": "employee"
+      },
+      {
+        "text": "are eligible to",
+        "ko": "~할 자격이 있다",
+        "base": "be eligible to"
+      },
+      {
+        "text": "apply for",
+        "ko": "~에 지원하다"
+      },
+      {
+        "text": "internal",
+        "ko": "사내의, 내부의"
+      },
+      {
+        "text": "position",
+        "ko": "직책"
+      }
+    ],
+    "The hotel plans to recruit new staff before the busy summer season.": [
+      {
+        "text": "hotel",
+        "ko": "호텔"
+      },
+      {
+        "text": "plans to",
+        "ko": "~할 계획이다",
+        "base": "plan to"
+      },
+      {
+        "text": "recruit",
+        "ko": "(신입을) 채용하다"
+      },
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "staff",
+        "ko": "직원"
+      },
+      {
+        "text": "before",
+        "ko": "~ 전에"
+      },
+      {
+        "text": "busy",
+        "ko": "바쁜"
+      },
+      {
+        "text": "summer season",
+        "ko": "여름 성수기"
+      }
+    ],
+    "Each new recruit will be paired with an experienced mentor.": [
+      {
+        "text": "new recruit",
+        "ko": "신입 사원"
+      },
+      {
+        "text": "be paired with",
+        "ko": "~와 짝이 되다"
+      },
+      {
+        "text": "experienced",
+        "ko": "경험 많은"
+      },
+      {
+        "text": "mentor",
+        "ko": "멘토"
+      }
+    ],
+    "Applicants must provide at least one professional reference from a previous employer.": [
+      {
+        "text": "Applicants",
+        "ko": "지원자",
+        "base": "applicant"
+      },
+      {
+        "text": "provide",
+        "ko": "제시하다"
+      },
+      {
+        "text": "at least",
+        "ko": "최소, 적어도"
+      },
+      {
+        "text": "professional",
+        "ko": "업무 관련의"
+      },
+      {
+        "text": "reference",
+        "ko": "추천인"
+      },
+      {
+        "text": "previous",
+        "ko": "이전의"
+      },
+      {
+        "text": "employer",
+        "ko": "고용주, 직장"
+      }
+    ],
+    "Please keep this confirmation number for future reference.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "keep",
+        "ko": "보관하다"
+      },
+      {
+        "text": "confirmation number",
+        "ko": "확인 번호"
+      },
+      {
+        "text": "for future reference",
+        "ko": "나중에 참고하도록"
+      }
+    ],
+    "We hope to fill the vacancy in our accounting team by the end of the month.": [
+      {
+        "text": "hope to",
+        "ko": "~하기를 바라다"
+      },
+      {
+        "text": "fill",
+        "ko": "채우다"
+      },
+      {
+        "text": "vacancy",
+        "ko": "공석"
+      },
+      {
+        "text": "accounting team",
+        "ko": "회계팀"
+      },
+      {
+        "text": "by",
+        "ko": "~까지"
+      },
+      {
+        "text": "end of the month",
+        "ko": "이달 말"
+      }
+    ],
+    "The hotel has only one vacancy left for Friday night.": [
+      {
+        "text": "hotel",
+        "ko": "호텔"
+      },
+      {
+        "text": "has … left",
+        "ko": "~이 남아 있다",
+        "base": "have ~ left"
+      },
+      {
+        "text": "only",
+        "ko": "겨우, ~밖에"
+      },
+      {
+        "text": "vacancy",
+        "ko": "빈방"
+      },
+      {
+        "text": "Friday night",
+        "ko": "금요일 밤"
+      }
+    ],
+    "The company plans to promote Ms. Rivera to sales manager next month.": [
+      {
+        "text": "company",
+        "ko": "회사"
+      },
+      {
+        "text": "plans to",
+        "ko": "~할 계획이다",
+        "base": "plan to"
+      },
+      {
+        "text": "promote … to",
+        "ko": "~을 ~으로 승진시키다",
+        "base": "promote ~ to"
+      },
+      {
+        "text": "sales manager",
+        "ko": "영업부장"
+      },
+      {
+        "text": "next month",
+        "ko": "다음 달"
+      }
+    ],
+    "The marketing team will use social media to promote the new product line.": [
+      {
+        "text": "marketing team",
+        "ko": "마케팅팀"
+      },
+      {
+        "text": "use",
+        "ko": "활용하다"
+      },
+      {
+        "text": "social media",
+        "ko": "소셜 미디어"
+      },
+      {
+        "text": "promote",
+        "ko": "홍보하다"
+      },
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "product line",
+        "ko": "제품군"
+      }
+    ],
+    "Mr. Novak will transfer to the Tokyo branch in September.": [
+      {
+        "text": "transfer to",
+        "ko": "~으로 전근 가다"
+      },
+      {
+        "text": "branch",
+        "ko": "지점"
+      },
+      {
+        "text": "September",
+        "ko": "9월"
+      }
+    ],
+    "Ms. Kim has requested a transfer to the London office.": [
+      {
+        "text": "requested",
+        "ko": "신청하다, 요청하다",
+        "base": "request"
+      },
+      {
+        "text": "transfer",
+        "ko": "전근"
+      },
+      {
+        "text": "office",
+        "ko": "사무소"
+      }
+    ],
+    "Mr. Ortiz has decided to resign from his position at the end of the year.": [
+      {
+        "text": "decided to",
+        "ko": "~하기로 결정하다",
+        "base": "decide to"
+      },
+      {
+        "text": "resign from",
+        "ko": "~에서 사임하다"
+      },
+      {
+        "text": "position",
+        "ko": "직책"
+      },
+      {
+        "text": "end of the year",
+        "ko": "연말"
+      }
+    ],
+    "Dr. Shah will resign as director of the research center in June.": [
+      {
+        "text": "resign as",
+        "ko": "~직에서 사임하다"
+      },
+      {
+        "text": "director",
+        "ko": "소장, 책임자"
+      },
+      {
+        "text": "research center",
+        "ko": "연구소"
+      },
+      {
+        "text": "June",
+        "ko": "6월"
+      }
+    ],
+    "The board will name a successor before the CEO retires in March.": [
+      {
+        "text": "board",
+        "ko": "이사회"
+      },
+      {
+        "text": "name",
+        "ko": "지명하다"
+      },
+      {
+        "text": "successor",
+        "ko": "후임자"
+      },
+      {
+        "text": "before",
+        "ko": "~하기 전에"
+      },
+      {
+        "text": "CEO",
+        "ko": "최고경영자"
+      },
+      {
+        "text": "retires",
+        "ko": "은퇴하다",
+        "base": "retire"
+      },
+      {
+        "text": "March",
+        "ko": "3월"
+      }
+    ],
+    "Mr. Grant has been chosen as the successor to Ms. Lee, who is retiring next month.": [
+      {
+        "text": "chosen",
+        "ko": "선정되다",
+        "base": "choose"
+      },
+      {
+        "text": "successor to",
+        "ko": "~의 후임자"
+      },
+      {
+        "text": "retiring",
+        "ko": "은퇴하다",
+        "base": "retire"
+      },
+      {
+        "text": "next month",
+        "ko": "다음 달"
+      }
+    ],
+    "Headquarters is expected to appoint a new manager for the Busan branch next week.": [
+      {
+        "text": "Headquarters",
+        "ko": "본사"
+      },
+      {
+        "text": "is expected to",
+        "ko": "~할 것으로 예상되다",
+        "base": "be expected to"
+      },
+      {
+        "text": "appoint",
+        "ko": "임명하다"
+      },
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "manager",
+        "ko": "관리자"
+      },
+      {
+        "text": "branch",
+        "ko": "지점"
+      },
+      {
+        "text": "next week",
+        "ko": "다음 주"
+      }
+    ],
+    "The board has decided to appoint Ms. Wong as director of operations.": [
+      {
+        "text": "board",
+        "ko": "이사회"
+      },
+      {
+        "text": "decided to",
+        "ko": "~하기로 결정하다",
+        "base": "decide to"
+      },
+      {
+        "text": "appoint … as",
+        "ko": "~을 ~으로 임명하다",
+        "base": "appoint ~ as"
+      },
+      {
+        "text": "director of operations",
+        "ko": "운영 이사"
+      }
+    ],
+    "Our HR team will screen applicants and invite the strongest ones for interviews.": [
+      {
+        "text": "HR team",
+        "ko": "인사팀"
+      },
+      {
+        "text": "screen",
+        "ko": "심사하다, 선별하다"
+      },
+      {
+        "text": "applicants",
+        "ko": "지원자",
+        "base": "applicant"
+      },
+      {
+        "text": "invite",
+        "ko": "부르다, 초청하다"
+      },
+      {
+        "text": "strongest",
+        "ko": "가장 유력한",
+        "base": "strong"
+      },
+      {
+        "text": "interviews",
+        "ko": "면접",
+        "base": "interview"
+      }
+    ],
+    "Recruiters screen résumés carefully before scheduling any interviews.": [
+      {
+        "text": "Recruiters",
+        "ko": "채용 담당자",
+        "base": "recruiter"
+      },
+      {
+        "text": "screen",
+        "ko": "심사하다, 선별하다"
+      },
+      {
+        "text": "résumés",
+        "ko": "이력서",
+        "base": "résumé"
+      },
+      {
+        "text": "carefully",
+        "ko": "꼼꼼히"
+      },
+      {
+        "text": "before",
+        "ko": "~하기 전에"
+      },
+      {
+        "text": "scheduling",
+        "ko": "일정을 잡다",
+        "base": "schedule"
+      },
+      {
+        "text": "interviews",
+        "ko": "면접",
+        "base": "interview"
+      }
+    ],
+    "The committee will shortlist four candidates for the position by Friday.": [
+      {
+        "text": "committee",
+        "ko": "위원회"
+      },
+      {
+        "text": "shortlist",
+        "ko": "최종 후보로 선정하다"
+      },
+      {
+        "text": "four candidates",
+        "ko": "후보자 4명"
+      },
+      {
+        "text": "position",
+        "ko": "직책"
+      },
+      {
+        "text": "by",
+        "ko": "~까지"
+      },
+      {
+        "text": "Friday",
+        "ko": "금요일"
+      }
+    ],
+    "Ms. Ito was delighted to learn that she had made the shortlist.": [
+      {
+        "text": "was delighted to",
+        "ko": "~해서 기뻐하다",
+        "base": "be delighted to"
+      },
+      {
+        "text": "learn",
+        "ko": "알게 되다"
+      },
+      {
+        "text": "made the shortlist",
+        "ko": "최종 후보 명단에 들다",
+        "base": "make the shortlist"
+      }
+    ],
+    "We need a consultant with expertise in digital marketing.": [
+      {
+        "text": "need",
+        "ko": "필요로 하다"
+      },
+      {
+        "text": "consultant",
+        "ko": "컨설턴트"
+      },
+      {
+        "text": "expertise",
+        "ko": "전문 지식, 전문 기술"
+      },
+      {
+        "text": "digital marketing",
+        "ko": "디지털 마케팅"
+      }
+    ],
+    "The project requires a high level of technical expertise.": [
+      {
+        "text": "project",
+        "ko": "프로젝트"
+      },
+      {
+        "text": "requires",
+        "ko": "필요로 하다",
+        "base": "require"
+      },
+      {
+        "text": "high",
+        "ko": "높은"
+      },
+      {
+        "text": "level",
+        "ko": "수준"
+      },
+      {
+        "text": "technical",
+        "ko": "기술적인"
+      },
+      {
+        "text": "expertise",
+        "ko": "전문 지식, 전문 기술"
+      }
+    ],
+    "Proficiency in Spanish is required for this customer service position.": [
+      {
+        "text": "Proficiency in",
+        "ko": "~에 능숙함"
+      },
+      {
+        "text": "Spanish",
+        "ko": "스페인어"
+      },
+      {
+        "text": "required",
+        "ko": "필수인, 요구되는",
+        "base": "require"
+      },
+      {
+        "text": "customer service",
+        "ko": "고객 서비스"
+      },
+      {
+        "text": "position",
+        "ko": "직책"
+      }
+    ],
+    "Candidates will take a short test to demonstrate their computer proficiency.": [
+      {
+        "text": "Candidates",
+        "ko": "지원자",
+        "base": "candidate"
+      },
+      {
+        "text": "take",
+        "ko": "(시험을) 보다"
+      },
+      {
+        "text": "short",
+        "ko": "간단한, 짧은"
+      },
+      {
+        "text": "test",
+        "ko": "시험"
+      },
+      {
+        "text": "demonstrate",
+        "ko": "보여 주다, 입증하다"
+      },
+      {
+        "text": "computer proficiency",
+        "ko": "컴퓨터 활용 능력"
+      }
+    ],
+    "Experience in sales is preferred, and training will be provided.": [
+      {
+        "text": "Experience",
+        "ko": "경력"
+      },
+      {
+        "text": "sales",
+        "ko": "영업"
+      },
+      {
+        "text": "preferred",
+        "ko": "우대되는"
+      },
+      {
+        "text": "training",
+        "ko": "교육"
+      },
+      {
+        "text": "provided",
+        "ko": "제공되다",
+        "base": "provide"
+      }
+    ],
+    "Lindell Paper has been our preferred supplier for over ten years.": [
+      {
+        "text": "preferred supplier",
+        "ko": "우선 거래처"
+      },
+      {
+        "text": "over",
+        "ko": "~ 넘게"
+      },
+      {
+        "text": "ten years",
+        "ko": "10년"
+      }
+    ],
+    "Questions about vacation policy should be directed to the personnel department.": [
+      {
+        "text": "Questions",
+        "ko": "문의, 질문",
+        "base": "question"
+      },
+      {
+        "text": "about",
+        "ko": "~에 관한"
+      },
+      {
+        "text": "vacation",
+        "ko": "휴가"
+      },
+      {
+        "text": "policy",
+        "ko": "정책"
+      },
+      {
+        "text": "be directed to",
+        "ko": "(문의 등이) ~로 보내지다"
+      },
+      {
+        "text": "personnel department",
+        "ko": "인사부"
+      }
+    ],
+    "Only qualified personnel may operate the heavy machinery.": [
+      {
+        "text": "Only",
+        "ko": "오직 ~만"
+      },
+      {
+        "text": "qualified",
+        "ko": "자격을 갖춘"
+      },
+      {
+        "text": "personnel",
+        "ko": "인원, 직원"
+      },
+      {
+        "text": "operate",
+        "ko": "조작하다"
+      },
+      {
+        "text": "heavy machinery",
+        "ko": "중장비"
+      }
+    ],
+    "The new shift leader will supervise a team of ten warehouse workers.": [
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "shift leader",
+        "ko": "교대조 책임자"
+      },
+      {
+        "text": "supervise",
+        "ko": "감독하다, 관리하다"
+      },
+      {
+        "text": "team",
+        "ko": "팀"
+      },
+      {
+        "text": "ten warehouse workers",
+        "ko": "창고 직원 10명"
+      }
+    ],
+    "Ms. Diaz will supervise the installation of the new equipment.": [
+      {
+        "text": "supervise",
+        "ko": "감독하다, 관리하다"
+      },
+      {
+        "text": "installation",
+        "ko": "설치"
+      },
+      {
+        "text": "new",
+        "ko": "새로운"
+      },
+      {
+        "text": "equipment",
+        "ko": "장비"
+      }
+    ],
+    "A farewell dinner will be held in honor of the outgoing president.": [
+      {
+        "text": "farewell dinner",
+        "ko": "송별 만찬"
+      },
+      {
+        "text": "held",
+        "ko": "열리다",
+        "base": "hold"
+      },
+      {
+        "text": "in honor of",
+        "ko": "~을 기리기 위해"
+      },
+      {
+        "text": "outgoing",
+        "ko": "퇴임하는"
+      },
+      {
+        "text": "president",
+        "ko": "회장"
+      }
+    ],
+    "We are looking for an outgoing person to greet visitors at the front desk.": [
+      {
+        "text": "looking for",
+        "ko": "~을 찾다",
+        "base": "look for"
+      },
+      {
+        "text": "outgoing",
+        "ko": "외향적인"
+      },
+      {
+        "text": "person",
+        "ko": "사람"
+      },
+      {
+        "text": "greet",
+        "ko": "맞이하다"
+      },
+      {
+        "text": "visitors",
+        "ko": "방문객",
+        "base": "visitor"
+      },
+      {
+        "text": "front desk",
+        "ko": "안내 데스크"
+      }
+    ],
+    "Ms. Moreno has extensive experience in sales and customer relations.": [
+      {
+        "text": "has",
+        "ko": "갖고 있다",
+        "base": "have"
+      },
+      {
+        "text": "extensive",
+        "ko": "폭넓은"
+      },
+      {
+        "text": "experience",
+        "ko": "경력"
+      },
+      {
+        "text": "sales",
+        "ko": "영업"
+      },
+      {
+        "text": "customer relations",
+        "ko": "고객 관리"
+      }
+    ],
+    "The museum will be closed for six months while it undergoes extensive renovations.": [
+      {
+        "text": "museum",
+        "ko": "박물관"
+      },
+      {
+        "text": "closed",
+        "ko": "문을 닫다",
+        "base": "close"
+      },
+      {
+        "text": "six months",
+        "ko": "6개월"
+      },
+      {
+        "text": "undergoes",
+        "ko": "(공사 등을) 받다, 겪다",
+        "base": "undergo"
+      },
+      {
+        "text": "extensive",
+        "ko": "대규모의"
+      },
+      {
+        "text": "renovations",
+        "ko": "보수 공사",
+        "base": "renovation"
+      }
+    ],
+    "The workshop will be led by a seasoned professional with 20 years in the hotel industry.": [
+      {
+        "text": "workshop",
+        "ko": "워크숍"
+      },
+      {
+        "text": "led",
+        "ko": "진행되다",
+        "base": "lead"
+      },
+      {
+        "text": "seasoned",
+        "ko": "노련한, 경험 많은"
+      },
+      {
+        "text": "professional",
+        "ko": "전문가"
+      },
+      {
+        "text": "20 years",
+        "ko": "20년"
+      },
+      {
+        "text": "hotel",
+        "ko": "호텔"
+      },
+      {
+        "text": "industry",
+        "ko": "업계"
+      }
+    ],
+    "Our seasoned sales staff can help you choose the right software package.": [
+      {
+        "text": "seasoned",
+        "ko": "노련한, 경험 많은"
+      },
+      {
+        "text": "sales staff",
+        "ko": "영업 직원"
+      },
+      {
+        "text": "help",
+        "ko": "돕다"
+      },
+      {
+        "text": "choose",
+        "ko": "고르다"
+      },
+      {
+        "text": "right",
+        "ko": "알맞은"
+      },
+      {
+        "text": "software package",
+        "ko": "소프트웨어 패키지"
+      }
+    ],
+    "All ___ for the marketing coordinator position must submit a writing sample by May 15.": [
+      {
+        "text": "All",
+        "ko": "모든"
+      },
+      {
+        "text": "marketing coordinator",
+        "ko": "마케팅 코디네이터"
+      },
+      {
+        "text": "position",
+        "ko": "직책"
+      },
+      {
+        "text": "submit",
+        "ko": "제출하다"
+      },
+      {
+        "text": "writing sample",
+        "ko": "작문 샘플"
+      },
+      {
+        "text": "by",
+        "ko": "~까지"
+      },
+      {
+        "text": "May",
+        "ko": "5월"
+      }
+    ],
+    "New employees will work under the ___ of an experienced team leader during their first three months.": [
+      {
+        "text": "New employees",
+        "ko": "신입 사원",
+        "base": "new employee"
+      },
+      {
+        "text": "work",
+        "ko": "근무하다"
+      },
+      {
+        "text": "under",
+        "ko": "~ 아래에서"
+      },
+      {
+        "text": "experienced",
+        "ko": "경험 많은"
+      },
+      {
+        "text": "team leader",
+        "ko": "팀장"
+      },
+      {
+        "text": "during",
+        "ko": "~ 동안"
+      },
+      {
+        "text": "first",
+        "ko": "처음의"
+      },
+      {
+        "text": "three months",
+        "ko": "3개월"
+      }
+    ],
+    "Employees with at least two years of service are eligible ___ for the overseas training program.": [
+      {
+        "text": "Employees",
+        "ko": "직원",
+        "base": "employee"
+      },
+      {
+        "text": "at least",
+        "ko": "최소, 적어도"
+      },
+      {
+        "text": "two years",
+        "ko": "2년"
+      },
+      {
+        "text": "service",
+        "ko": "근속, 근무"
+      },
+      {
+        "text": "eligible",
+        "ko": "자격이 있는"
+      },
+      {
+        "text": "overseas",
+        "ko": "해외의"
+      },
+      {
+        "text": "training program",
+        "ko": "연수 프로그램"
+      }
+    ],
+    "After only two years with the firm, Mr. Okafor was ___ to senior account manager.": [
+      {
+        "text": "After",
+        "ko": "~ 후에, ~ 만에"
+      },
+      {
+        "text": "only",
+        "ko": "겨우, ~밖에"
+      },
+      {
+        "text": "two years",
+        "ko": "2년"
+      },
+      {
+        "text": "firm",
+        "ko": "회사"
+      },
+      {
+        "text": "senior account manager",
+        "ko": "수석 고객 관리자"
+      }
+    ],
+    "Please submit your signed employment contract to the ___ department by Friday.": [
+      {
+        "text": "Please",
+        "ko": "~해 주세요"
+      },
+      {
+        "text": "submit",
+        "ko": "제출하다"
+      },
+      {
+        "text": "signed",
+        "ko": "서명한"
+      },
+      {
+        "text": "employment contract",
+        "ko": "근로 계약서"
+      },
+      {
+        "text": "department",
+        "ko": "부서"
+      },
+      {
+        "text": "by",
+        "ko": "~까지"
+      },
+      {
+        "text": "Friday",
+        "ko": "금요일"
+      }
+    ],
+    "Only five of the 120 applicants were ___ for the final round of interviews.": [
+      {
+        "text": "Only",
+        "ko": "오직 ~만"
+      },
+      {
+        "text": "five",
+        "ko": "5명"
+      },
+      {
+        "text": "applicants",
+        "ko": "지원자",
+        "base": "applicant"
+      },
+      {
+        "text": "final round",
+        "ko": "최종 단계"
+      },
+      {
+        "text": "interviews",
+        "ko": "면접",
+        "base": "interview"
+      }
+    ],
+    "Applicants for the position should have ___ experience in managing large construction projects.": [
+      {
+        "text": "Applicants",
+        "ko": "지원자",
+        "base": "applicant"
+      },
+      {
+        "text": "position",
+        "ko": "직책"
+      },
+      {
+        "text": "have",
+        "ko": "갖고 있다"
+      },
+      {
+        "text": "experience",
+        "ko": "경력"
+      },
+      {
+        "text": "managing",
+        "ko": "관리하다",
+        "base": "manage"
+      },
+      {
+        "text": "large",
+        "ko": "대규모의"
+      },
+      {
+        "text": "construction projects",
+        "ko": "건설 프로젝트",
+        "base": "construction project"
+      }
+    ],
+    "A master's degree in finance is ___ but not required for this position.": [
+      {
+        "text": "master's degree",
+        "ko": "석사 학위"
+      },
+      {
+        "text": "finance",
+        "ko": "재무, 금융"
+      },
+      {
+        "text": "required",
+        "ko": "필수인, 요구되는",
+        "base": "require"
+      },
+      {
+        "text": "position",
+        "ko": "직책"
+      }
+    ]
+  }
 }

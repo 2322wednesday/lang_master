@@ -5,6 +5,7 @@ import type { TextLang } from '../../engine/types';
 import { audioText } from '../../engine/build';
 import { plain } from '../../lib/ruby';
 import { TargetText } from '../../components/ui';
+import { GlossText, useGlossEntries } from '../../components/GlossText';
 import { Icon } from '../../components/Icon';
 import { AudioPair, SpeakButton } from '../audio';
 import { RichText } from '../RichText';
@@ -41,11 +42,23 @@ export function KoPrompt({ text, lang, className = 'ss-ko-prompt' }: { text: str
   );
 }
 
-/** Big target-language prompt with ▶ / 🐢. */
-export function TargetPrompt({ text, lang, audio, onPlay }: { text: string; lang: Lang; audio?: readonly string[]; onPlay?: () => void }) {
+/** Big target-language prompt with ▶ / 🐢. `gloss`: tap-to-gloss (TargetText). */
+export function TargetPrompt({
+  text,
+  lang,
+  audio,
+  onPlay,
+  gloss,
+}: {
+  text: string;
+  lang: Lang;
+  audio?: readonly string[];
+  onPlay?: () => void;
+  gloss?: boolean | string;
+}) {
   return (
     <div className="ss-target-prompt">
-      <TargetText text={text} lang={lang} className={promptSize(text, lang)} />
+      <TargetText text={text} lang={lang} className={promptSize(text, lang)} gloss={gloss} />
       {audio && audio.length > 0 && <AudioPair lines={audio} lang={lang} onPlay={onPlay} />}
     </div>
   );
@@ -61,22 +74,47 @@ export function ListenPrompt({ lines, lang, caption, onPlay }: { lines: readonly
   );
 }
 
-/** Sentence with a "___" blank; `children` fills the blank (choice preview, typed input …). */
-export function Cloze({ sentence, lang, children, className }: { sentence: string; lang: Lang; children?: ReactNode; className?: string }) {
+/**
+ * Sentence with a "___" blank; `children` fills the blank (choice preview, typed input …).
+ * `gloss` (EN, after answering): the words around the blank become tappable — `true` looks the sentence up
+ * by its own text, a string by that key (the example a generated fill-in was cut from).
+ */
+export function Cloze({
+  sentence,
+  lang,
+  children,
+  className,
+  gloss,
+}: {
+  sentence: string;
+  lang: Lang;
+  children?: ReactNode;
+  className?: string;
+  gloss?: boolean | string;
+}) {
+  const key = gloss && lang === 'en' ? (gloss === true ? sentence : gloss) : null;
+  const entries = useGlossEntries(key);
   const at = sentence.indexOf('___');
   const before = at < 0 ? sentence : sentence.slice(0, at);
   const after = at < 0 ? '' : sentence.slice(at + 3);
+  const blank = <span className="ss-blank">{children ?? <span className="ss-blank-empty" aria-label="빈칸" />}</span>;
+  if (key && entries?.length)
+    return (
+      <p className={`ss-cloze ${lang} ${className ?? ''}`}>
+        <GlossText text={sentence} entries={entries} glossKey={key} blank={blank} />
+      </p>
+    );
   return (
     <p className={`ss-cloze ${lang} ${className ?? ''}`}>
       {before && <TargetText text={before} lang={lang} />}
-      <span className="ss-blank">{children ?? <span className="ss-blank-empty" aria-label="빈칸" />}</span>
+      {blank}
       {after && <TargetText text={after} lang={lang} />}
     </p>
   );
 }
 
-/** Listening transcript revealed after answering. */
-export function Transcript({ lines, lang }: { lines: readonly string[]; lang: Lang }) {
+/** Listening transcript revealed after answering (`gloss`: tap-to-gloss on its lines). */
+export function Transcript({ lines, lang, gloss }: { lines: readonly string[]; lang: Lang; gloss?: boolean }) {
   return (
     <div className="ss-transcript">
       <span className="ss-label">
@@ -84,7 +122,7 @@ export function Transcript({ lines, lang }: { lines: readonly string[]; lang: La
       </span>
       {lines.map((l, i) => (
         <p key={i}>
-          <TargetText text={l} lang={lang} />
+          <TargetText text={l} lang={lang} gloss={gloss} />
         </p>
       ))}
     </div>
@@ -98,19 +136,21 @@ function speakerOrder(d: Dialogue): string[] {
   return out;
 }
 
-/** Dialogue lines as chat bubbles, each with ▶. */
+/** Dialogue lines as chat bubbles, each with ▶ (`gloss`: tap-to-gloss on the lines). */
 export function DialogueLines({
   dialogue,
   lang,
   count,
   showTranslation,
   showKoPron,
+  gloss,
 }: {
   dialogue: Dialogue;
   lang: Lang;
   count?: number;
   showTranslation: boolean;
   showKoPron: boolean;
+  gloss?: boolean;
 }) {
   const order = speakerOrder(dialogue);
   return (
@@ -122,7 +162,7 @@ export function DialogueLines({
             <span className="ss-line-name">{dialogue.speakers[line.speaker]?.name ?? line.speaker}</span>
             <div className="ss-line-bubble">
               <div className="ss-line-main">
-                <TargetText text={line.text} lang={lang} className="ss-line-text" />
+                <TargetText text={line.text} lang={lang} className="ss-line-text" gloss={gloss} />
                 <SpeakButton lines={[audioText(line.text, lang)]} lang={lang} label="이 대사 듣기" />
               </div>
               {showKoPron && line.koPron && <div className="ss-kopron">{line.koPron}</div>}
@@ -135,15 +175,15 @@ export function DialogueLines({
   );
 }
 
-/** Story questions: the dialogue can be read again. */
-export function DialogueRecall({ dialogue, lang }: { dialogue: Dialogue; lang: Lang }) {
+/** Story questions: the dialogue can be read again (`gloss`: after answering only). */
+export function DialogueRecall({ dialogue, lang, gloss }: { dialogue: Dialogue; lang: Lang; gloss?: boolean }) {
   const [open, setOpen] = useState(false);
   return (
     <div className="ss-recall">
       <button type="button" className="chip" aria-expanded={open} onClick={() => setOpen(!open)}>
         <Icon name="chat" size={16} /> {open ? '대화 접기' : '대화 다시 보기'}
       </button>
-      {open && <DialogueLines dialogue={dialogue} lang={lang} showTranslation={false} showKoPron={false} />}
+      {open && <DialogueLines dialogue={dialogue} lang={lang} showTranslation={false} showKoPron={false} gloss={gloss} />}
     </div>
   );
 }

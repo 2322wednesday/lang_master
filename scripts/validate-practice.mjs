@@ -9,6 +9,7 @@ const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const TYPES = new Set(['mcq', 'cloze', 'order', 'translate']);
 const REGISTERS = new Set(['casual', 'neutral', 'formal']);
 const KANA_ONLY = /^[\u3040-\u309f\u30a0-\u30ffー・、。！？!?「」『』（）()\s〜~…]+$/;
+const HANGUL = /[\uac00-\ud7a3\u3131-\u318e]/;
 const norm = (s) => s.normalize('NFKC').replace(/\s+/g, '').toLowerCase();
 const str = (v) => typeof v === 'string' && v.trim().length > 0;
 
@@ -79,6 +80,21 @@ function check(file) {
       if (!str(it.answer)) errors.push(`${at}: missing answer`);
     }
     if (it.accept !== undefined && (!Array.isArray(it.accept) || !it.accept.every((a) => typeof a === 'string'))) errors.push(`${at}: accept must be a string array`);
+    // optional: Korean meaning of each choice (same order), shown under every choice after answering
+    if (it.choices_ko !== undefined) {
+      if (it.type !== 'mcq') errors.push(`${at}: choices_ko only goes with mcq items`);
+      else if (!Array.isArray(it.choices_ko) || !it.choices_ko.every((k) => typeof k === 'string'))
+        errors.push(`${at}: choices_ko must be a string array`);
+      else if (!Array.isArray(it.choices) || it.choices_ko.length !== it.choices.length)
+        errors.push(`${at}: choices_ko must have one entry per choice (${it.choices?.length ?? 0})`);
+      else
+        it.choices_ko.forEach((k, j) => {
+          const c = it.choices[j];
+          // an English choice needs its Korean meaning; "" is for a choice that is already Korean
+          if (typeof c === 'string' && /[A-Za-z]/.test(c) && !HANGUL.test(c) && !HANGUL.test(k)) warns.push(`${at}: choices_ko[${j}] should be the Korean meaning of "${c}"`);
+          if (k.length > 60) warns.push(`${at}: choices_ko[${j}] is long (${k.length} chars) — keep it to a short line`);
+        });
+    }
     if (d.lang === 'ja' && str(it.reading) && !KANA_ONLY.test(it.reading)) errors.push(`${at}: reading must be kana only`);
     if (d.lang === 'en' && it.register !== undefined && !REGISTERS.has(it.register)) errors.push(`${at}: register must be casual|neutral|formal`);
     if (!str(it.explain_ko)) warns.push(`${at}: missing explain_ko`);

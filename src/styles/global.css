@@ -961,3 +961,160 @@ rt {
   min-height: 44px;
   padding: 8px 12px;
 }
+
+/* ---------------------------------------------------------------- choice notes (session choices, deck triage)
+   The second line of a choice once answered: the meaning of a word, the word of a meaning, the kana of a sound. */
+.choice-note {
+  display: block;
+  margin-top: 2px;
+  color: var(--ink-2);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+/* ---------------------------------------------------------------- tap-to-gloss (components/GlossText.tsx)
+   Glossed runs of an English sentence: a dotted underline (the only sign a word can be tapped: ≥ 3:1 against
+   the card in every skin and theme); a tap opens .gl-pop (portalled into <body>, position: absolute in page
+   coordinates so it scrolls with the words) pointing at the word. Tokens only: right in both skins, light and dark. */
+.gl-run {
+  cursor: pointer;
+  border-radius: 4px;
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-decoration-thickness: 2px;
+  text-decoration-color: color-mix(in srgb, var(--en) 80%, transparent);
+  text-underline-offset: 0.22em;
+  text-decoration-skip-ink: none;
+  touch-action: manipulation;
+  transition: background-color 0.12s ease, box-shadow 0.12s ease;
+}
+.gl-run.on {
+  background: color-mix(in srgb, var(--en) 16%, transparent);
+  /* a little room around the highlight without moving the text */
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--en) 16%, transparent);
+  text-decoration-color: var(--en);
+}
+.gl-run:focus-visible {
+  outline: 2px solid var(--en);
+  outline-offset: 2px;
+}
+.gl-pop {
+  position: absolute;
+  z-index: 70; /* above the session bars, the feedback sheet and bottom sheets; below toasts */
+  width: max-content;
+  min-width: 132px;
+  max-width: min(300px, calc(100vw - 20px));
+  padding: 8px 8px 10px 14px;
+  border: 1px solid var(--line-2);
+  border-radius: 14px;
+  background: var(--card);
+  color: var(--ink);
+  box-shadow: 0 10px 28px rgba(16, 24, 40, 0.16), 0 2px 6px rgba(16, 24, 40, 0.08);
+  text-align: left;
+  animation: gl-pop-in 0.14s ease-out both;
+}
+.gl-pop:focus {
+  outline: none; /* focused only when opened from the keyboard and there is no 🔊 to focus */
+}
+.gl-pop.above {
+  transform-origin: var(--gl-arrow, 50%) 100%;
+}
+.gl-pop.below {
+  transform-origin: var(--gl-arrow, 50%) 0;
+}
+@keyframes gl-pop-in {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+}
+.gl-pop-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.gl-pop-word {
+  flex: 1;
+  color: var(--en-ink);
+  font-size: 16px;
+  font-weight: 750;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+.gl-pop-say {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--en-soft);
+  color: var(--en-ink);
+}
+.gl-pop-say:active,
+.gl-pop-say.playing {
+  background: color-mix(in srgb, var(--en) 24%, var(--card));
+}
+.gl-pop-ko {
+  margin: 2px 6px 0 0;
+  color: var(--ink);
+  font-size: 15.5px;
+  font-weight: 600;
+  line-height: 1.45;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+/* a rotated square that covers the bubble's border where it meets it: two visible sides form the arrow */
+.gl-pop-arrow {
+  position: absolute;
+  left: var(--gl-arrow, 50%);
+  width: 12px;
+  height: 12px;
+  background: var(--card);
+  border: 1px solid var(--line-2);
+  pointer-events: none;
+}
+.gl-pop.above .gl-pop-arrow {
+  bottom: -7px;
+  border-top: 0;
+  border-left: 0;
+  transform: translateX(-50%) rotate(45deg);
+}
+.gl-pop.below .gl-pop-arrow {
+  top: -7px;
+  border-bottom: 0;
+  border-right: 0;
+  transform: translateX(-50%) rotate(45deg);
+}
+/* the live region that reads a bubble's meaning to screen readers (visually hidden, never display: none) */
+.gl-live {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .gl-pop {
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55), 0 2px 6px rgba(0, 0, 0, 0.35);
+  }
+}
+:root[data-theme='dark'] .gl-pop {
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55), 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+@media (prefers-reduced-motion: reduce) {
+  .gl-pop {
+    animation: none;
+  }
+  .gl-run {
+    transition: none;
+  }
+}
