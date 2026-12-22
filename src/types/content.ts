@@ -77,9 +77,10 @@ export interface Item {
   confusables?: string[];
   /**
    * EN: common Korean-learner mistakes for this item: wrong sentence → natural sentence, with a Korean reason.
-   * `rightKo` / `wrongKo` (optional, short Korean): the lines under the two sentences of the generated ✗/✓
-   * question once answered — what the natural sentence says, and what the wrong one says or why it sounds off
-   * (like a fix exercise's `choicesKo`: "늦게 답장해서 미안합니다 (어순이 어색한 틀린 문장)").
+   * `rightKo` / `wrongKo` (short Korean, on every content pair — validate-content errors without them; the engine
+   * just shows no line for a missing one): the lines under the two sentences of the generated ✗/✓ question once
+   * answered — what the natural sentence says, and what the wrong one says or why it sounds off, like a fix
+   * exercise's `choicesKo` (wrongKo "지금까지만 해도 수치가 괜찮아 보였어요. (뜻이 달라짐: 이제는 아니라는 뜻)").
    */
   avoid?: { wrong: string; right: string; why: string; rightKo?: string; wrongKo?: string }[];
   tags?: string[];

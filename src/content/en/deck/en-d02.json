@@ -350,7 +350,9 @@
       "avoid": [
         {
           "wrong": "The audit confirmed our compliance to the new data protection rules.",
+          "wrongKo": "감사 결과 새 데이터 보호 규정을 준수하는 것으로 확인됐어요. (문법 오류: 전치사가 틀림)",
           "right": "The audit confirmed our compliance with the new data protection rules.",
+          "rightKo": "감사 결과 새 데이터 보호 규정을 준수하는 것으로 확인됐어요.",
           "why": "compliance는 with와 짝을 이뤄요(compliance with ~, in compliance with ~). to나 of를 쓰지 않고, 동사도 comply with예요."
         }
       ],
@@ -1800,8 +1802,8 @@
       },
       {
         "text": "signs",
-        "ko": "서명하다",
-        "base": "sign"
+        "ko": "~을 최종 승인하다",
+        "base": "sign off on"
       },
       {
         "text": "budget",

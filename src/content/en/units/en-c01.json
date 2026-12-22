@@ -39,7 +39,9 @@
       "avoid": [
         {
           "wrong": "You're going to Lisbon? I see. I see.",
+          "wrongKo": "리스본 간다고? 그렇구나. 그렇구나. (사무적이고 관심 없게 들림)",
           "right": "You're going to Lisbon? Oh, nice!",
+          "rightKo": "리스본 간다고? 오, 좋겠다!",
           "why": "친구의 신나는 소식에 I see만 반복하면 사무적이고 관심 없게 들려요. Oh, nice!처럼 반가움을 실어 반응해요."
         }
       ],
@@ -113,7 +115,9 @@
       "avoid": [
         {
           "wrong": "Dr. Lee, I heard your flight was canceled. That sucks.",
+          "wrongKo": "이 박사님, 항공편이 취소됐다고 들었어요. 완전 짜증 나겠다. (친구 말투라 무례하게 들림)",
           "right": "Dr. Lee, I heard your flight was canceled. I'm sorry to hear that.",
+          "rightKo": "이 박사님, 항공편이 취소됐다고 들었어요. 정말 안타깝네요.",
           "why": "sucks는 친구 사이 말투라 교수님이나 고객에게 쓰면 무례하게 들릴 수 있어요. 격식 있는 자리에서는 I'm sorry to hear that이 안전해요."
         }
       ]
@@ -208,12 +212,16 @@
       "avoid": [
         {
           "wrong": "Really? You slept at the airport? Really?",
+          "wrongKo": "진짜? 공항에서 잤어? 진짜? (건성으로 듣는 것처럼 들림)",
           "right": "Wait, seriously? You slept at the airport?",
+          "rightKo": "잠깐, 진짜로? 공항에서 잤다고?",
           "why": "Really?만 반복하면 건성으로 듣는 것처럼 들려요. 놀람·공감·축하에 맞춰 Wait, seriously?, No way!, Oh, nice!처럼 표현을 바꿔 써요."
         },
         {
           "wrong": "Is it real? The demo is today?",
+          "wrongKo": "그게 진짜 물건이야? 데모가 오늘이야? (어색한 직역)",
           "right": "Wait, seriously? The demo is today?",
+          "rightKo": "잠깐, 진짜로? 데모가 오늘이라고?",
           "why": "'진짜야?'를 Is it real?로 직역하면 '그게 진짜 물건이야?'처럼 들려요. 놀라서 되물을 때는 Seriously?나 Are you serious?를 써요."
         }
       ],
@@ -255,7 +263,9 @@
       "avoid": [
         {
           "wrong": "He ate forty dumplings? That's a jackpot!",
+          "wrongKo": "걔가 만두를 40개 먹었다고? 횡재했네! (뜻이 달라짐: 도박의 대박·횡재)",
           "right": "He ate forty dumplings? That's wild.",
+          "rightKo": "걔가 만두를 40개 먹었다고? 와, 대박이다.",
           "why": "'대박'은 영어로 직역되지 않아요. jackpot은 '도박에서 대박, 큰 횡재'라 놀라운 이야기에는 안 맞아요. 어이없거나 놀라우면 That's wild, 믿기 힘들면 No way!를 써요."
         }
       ]
@@ -292,7 +302,9 @@
       "avoid": [
         {
           "wrong": "Professor Kim, you won the best paper award? Good for you!",
+          "wrongKo": "김 교수님, 최우수 논문상 받으셨어요? 잘했네요! (윗사람에겐 내려다보는 칭찬)",
           "right": "Professor Kim, you won the best paper award? That's great news. Congratulations!",
+          "rightKo": "김 교수님, 최우수 논문상 받으셨어요? 정말 좋은 소식이네요. 축하드려요!",
           "why": "Good for you!는 윗사람에게 쓰면 내려다보며 칭찬하는 느낌이 날 수 있어요. 교수님·상사의 좋은 소식에는 That's great news나 Congratulations가 안전해요."
         }
       ],
@@ -458,7 +470,9 @@
       "avoid": [
         {
           "wrong": "Ah, I understood. Room 320.",
+          "wrongKo": "아, 이해했습니다. 320호. (어색한 직역)",
           "right": "Ah, gotcha. Room 320.",
+          "rightKo": "아, 알겠어. 320호구나.",
           "why": "'이해했어요'를 I understood로 옮기면 어색해요. 방금 들은 정보를 확인할 때는 Gotcha나 Got it처럼 짧게 말해요."
         }
       ],
@@ -498,7 +512,9 @@
       "avoid": [
         {
           "wrong": "Yes, yes, yes. Go on.",
+          "wrongKo": "네, 네, 네. 계속하세요. (빨리 끝내라는 말처럼 들림)",
           "right": "Uh-huh. Go on.",
+          "rightKo": "응. 계속 얘기해 봐.",
           "why": "'네네네'처럼 Yes를 연달아 말하면 '알았으니 빨리 끝내'처럼 들릴 수 있어요. 듣는 중에는 Uh-huh, Yeah, Right처럼 짧게 맞장구쳐요."
         }
       ]

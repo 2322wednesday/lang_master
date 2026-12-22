@@ -39,7 +39,9 @@
       "avoid": [
         {
           "wrong": "Dear Professor Kim Minsu, I hope this email finds you well.",
+          "wrongKo": "김민수 교수님께, 잘 지내고 계시길 바랍니다. (호칭 뒤에 풀네임을 써서 어색함)",
           "right": "Dear Professor Kim, I hope this email finds you well.",
+          "rightKo": "김 교수님께, 잘 지내고 계시길 바랍니다.",
           "why": "Professor 뒤에는 성(last name)만 써요. 풀네임이나 이름(first name)만 붙이면 어색해요."
         }
       ]
@@ -165,7 +167,9 @@
       "avoid": [
         {
           "wrong": "I am a master student of Seoul University.",
+          "wrongKo": "저는 서울대의 석사 학생입니다. (소유격·전치사·학교 이름 모두 틀림)",
           "right": "I'm a master's student at Seoul National University.",
+          "rightKo": "저는 서울대학교 석사과정 학생입니다.",
           "why": "석사과정 학생은 master's student(소유격 's)이고, 소속 학교 앞에는 at을 써요. 학교 이름도 공식 영문명으로 정확히 적어요."
         }
       ]
@@ -202,7 +206,9 @@
       "avoid": [
         {
           "wrong": "I was wondering if you would be open to share the code.",
+          "wrongKo": "혹시 코드를 공유해 주실 의향이 있으신지요. (문법 오류: 전치사 뒤에 동사원형)",
           "right": "I was wondering if you would be open to sharing the code.",
+          "rightKo": "혹시 코드를 공유해 주실 의향이 있으신지요.",
           "why": "open to의 to는 전치사라서 뒤에 동사원형이 아니라 -ing나 명사가 와요."
         }
       ]
@@ -240,7 +246,9 @@
       "avoid": [
         {
           "wrong": "Please send me the code.",
+          "wrongKo": "코드를 보내 주세요. (명령문이라 요구처럼 들림)",
           "right": "Would you be willing to share the code?",
+          "rightKo": "코드를 공유해 주실 수 있을까요?",
           "why": "please가 있어도 명령문은 요구처럼 들려요. 처음 연락하는 사이에는 의문문이나 가정법으로 부드럽게 부탁해요."
         }
       ]
@@ -487,7 +495,9 @@
       "avoid": [
         {
           "wrong": "I'm a perspective PhD student.",
+          "wrongKo": "저는 관점 박사과정 학생입니다. (뜻이 달라짐: '관점'이라는 명사)",
           "right": "I'm a prospective PhD student.",
+          "rightKo": "저는 박사과정 지원 예정 학생입니다.",
           "why": "perspective는 '관점'이에요. '지원 예정인, 장래의'는 prospective예요."
         }
       ]
@@ -556,7 +566,9 @@
       "avoid": [
         {
           "wrong": "Sorry for late reply.",
+          "wrongKo": "답장이 늦어서 죄송해요. (문법 오류: 관사 빠짐)",
           "right": "Sorry for the late reply.",
+          "rightKo": "답장이 늦어서 죄송해요.",
           "why": "reply처럼 셀 수 있는 단수 명사 앞에는 관사(the)가 필요해요. 한국인 메일에서 가장 흔한 실수 중 하나예요. 더 격식 있게는 Apologies for the late reply.라고 해요."
         }
       ]

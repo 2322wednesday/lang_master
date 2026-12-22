@@ -61,7 +61,9 @@
       "avoid": [
         {
           "wrong": "We decided to postpone to announce the results.",
+          "wrongKo": "결과 발표를 미루기로 했어요. (문법 오류: 동명사 자리에 부정사)",
           "right": "We decided to postpone announcing the results.",
+          "rightKo": "결과 발표를 미루기로 했어요.",
           "why": "postpone 뒤에 동사가 올 때는 to부정사가 아니라 동명사(-ing)를 써요."
         }
       ]
@@ -97,7 +99,9 @@
       "avoid": [
         {
           "wrong": "Let's move on to the next agenda.",
+          "wrongKo": "다음 안건 목록으로 넘어가죠. (뜻이 달라짐: 목록 전체를 가리킴)",
           "right": "Let's move on to the next item on the agenda.",
+          "rightKo": "다음 안건으로 넘어가죠.",
           "why": "agenda는 안건 목록 전체예요. 안건 하나는 an item on the agenda라고 해요."
         }
       ]
@@ -188,7 +192,9 @@
       "avoid": [
         {
           "wrong": "Attendance to the safety workshop is required.",
+          "wrongKo": "안전 워크숍 참석은 필수입니다. (문법 오류: 전치사가 틀림)",
           "right": "Attendance at the safety workshop is required.",
+          "rightKo": "안전 워크숍 참석은 필수입니다.",
           "why": "'~에 참석'이라고 할 때 attendance 뒤에는 at을 써요."
         }
       ]
@@ -251,7 +257,9 @@
       "avoid": [
         {
           "wrong": "The schedule is subject to be changed.",
+          "wrongKo": "일정은 변경될 수 있습니다. (문법 오류: 전치사 뒤에 동사)",
           "right": "The schedule is subject to change.",
+          "rightKo": "일정은 변경될 수 있습니다.",
           "why": "subject to의 to는 전치사라 뒤에 명사(change)가 와요. to be changed처럼 동사를 쓰지 않아요."
         }
       ]
@@ -344,7 +352,9 @@
       "avoid": [
         {
           "wrong": "I will brief to the team about the changes.",
+          "wrongKo": "팀원들에게 변경 사항을 간단히 설명할게요. (문법 오류: 타동사 뒤에 전치사)",
           "right": "I will brief the team on the changes.",
+          "rightKo": "팀원들에게 변경 사항을 간단히 설명할게요.",
           "why": "brief는 타동사라 사람을 바로 목적어로 쓰고, 내용은 on(또는 about)으로 연결해요."
         }
       ]
@@ -435,7 +445,9 @@
       "avoid": [
         {
           "wrong": "The board reached an unanimous decision.",
+          "wrongKo": "이사회는 만장일치로 결정을 내렸습니다. (문법 오류: 관사가 틀림)",
           "right": "The board reached a unanimous decision.",
+          "rightKo": "이사회는 만장일치로 결정을 내렸습니다.",
           "why": "unanimous는 모음 글자로 시작하지만 [유] 소리로 시작해서 관사 a를 써요."
         }
       ]
@@ -499,7 +511,9 @@
       "avoid": [
         {
           "wrong": "The report is due to Friday.",
+          "wrongKo": "보고서는 금요일 때문이에요. (뜻이 달라짐: '~ 때문에'로 읽힘)",
           "right": "The report is due on Friday.",
+          "rightKo": "보고서 마감은 금요일이에요.",
           "why": "'~까지 마감'은 due + 날짜(due Friday, due on Friday, due by Friday)로 써요. due to 뒤에는 동사원형(~할 예정)이나 명사(~ 때문에)가 와요."
         }
       ]
@@ -590,7 +604,9 @@
       "avoid": [
         {
           "wrong": "Thank you for coming in such short notice.",
+          "wrongKo": "갑작스러운 연락에도 와 주셔서 감사합니다. (문법 오류: 전치사가 틀림)",
           "right": "Thank you for coming on such short notice.",
+          "rightKo": "갑작스러운 연락에도 와 주셔서 감사합니다.",
           "why": "'촉박한 통보에도'는 on short notice(영국식 at short notice)라고 해요. in은 쓰지 않아요."
         }
       ]

@@ -69,7 +69,9 @@
       "avoid": [
         {
           "wrong": "The main takeaway is that the accuracy is increased.",
+          "wrongKo": "핵심은 정확도가 올려졌다는 점이에요. (수동태라 어색하고 수치도 없음)",
           "right": "The main takeaway is that the accuracy went up by 2%.",
+          "rightKo": "핵심은 정확도가 2% 올랐다는 점이에요.",
           "why": "'오르다'는 increase나 go up을 자동사로 쓰면 돼요. 'is increased'처럼 수동태로 쓰면 누군가 일부러 올린 것처럼 들려 어색하고, 'went up by 2%'처럼 얼마나 올랐는지까지 말해야 보고가 돼요."
         }
       ]
@@ -103,7 +105,9 @@
       "avoid": [
         {
           "wrong": "I had a trouble with the data loader.",
+          "wrongKo": "데이터 로더 때문에 애를 먹었어요. (문법 오류: 셀 수 없는 명사에 관사)",
           "right": "I ran into an issue with the data loader.",
+          "rightKo": "데이터 로더에서 문제가 하나 생겼어요.",
           "why": "trouble은 셀 수 없는 명사라 a를 붙이지 않고, 문제가 생겼다고 보고할 때는 'ran into an issue'가 자연스러워요."
         }
       ]
@@ -137,7 +141,9 @@
       "avoid": [
         {
           "wrong": "I'm still looking into why does the loss spike.",
+          "wrongKo": "왜 손실이 튀는지는 아직 살펴보는 중이에요. (문법 오류: 간접 의문문 어순)",
           "right": "I'm still looking into why the loss spikes.",
+          "rightKo": "왜 손실이 튀는지는 아직 살펴보는 중이에요.",
           "why": "why 뒤에 오는 간접 의문문은 '주어 + 동사'의 평서문 어순이에요. does를 넣어 의문문 어순으로 쓰면 틀려요."
         }
       ]
@@ -229,12 +235,16 @@
       "avoid": [
         {
           "wrong": "The numbers look promising until now.",
+          "wrongKo": "지금까지만 해도 수치가 괜찮아 보였어요. (뜻이 달라짐: 이제는 아니라는 뜻)",
           "right": "The numbers look promising so far.",
+          "rightKo": "지금까지는 수치가 괜찮아 보여요.",
           "why": "'지금까지는'을 until now로 옮기기 쉽지만, until now는 '지금까지는 그랬는데 이제는 달라졌다'는 뜻을 품어요. 지금까지의 상태가 이어지고 있을 때는 so far를 써요."
         },
         {
           "wrong": "I did many experiments but the result is not good.",
+          "wrongKo": "실험을 많이 했는데 결과가 안 좋아요. (어색한 직역: 딱딱하고 단정적)",
           "right": "I ran a few more experiments, but the results aren't quite there yet.",
+          "rightKo": "실험을 몇 번 더 돌려 봤는데, 결과가 아직 기대에는 좀 못 미쳐요.",
           "why": "실험 보고에서는 run experiments가 가장 자연스럽고, 긍정문의 many는 딱딱하게 들려요. 결과는 보통 복수 results로 말하고, 'not good'이라고 단정하기보다 'aren't quite there yet'처럼 담담하게 표현해요."
         }
       ]
@@ -299,7 +309,9 @@
       "avoid": [
         {
           "wrong": "Next week, I will try my best.",
+          "wrongKo": "다음 주에는 최선을 다하겠습니다. (다짐일 뿐 보고가 아님)",
           "right": "My next step is to rerun the baseline with a larger batch size.",
+          "rightKo": "다음 단계로는 배치 크기를 키워서 기준 모델을 다시 돌려 보려고 해요.",
           "why": "'최선을 다하겠다'는 의지 표명일 뿐 보고가 아니니, 다음에 할 구체적인 실험을 말해요."
         }
       ]
@@ -332,7 +344,9 @@
       "avoid": [
         {
           "wrong": "Please give me feedback.",
+          "wrongKo": "피드백을 주세요. (명령문이라 교수님께 지시처럼 들림)",
           "right": "I'd love to get your thoughts on this.",
+          "rightKo": "이 부분에 대해 의견을 듣고 싶어요.",
           "why": "please가 있어도 명령문이라 교수님께는 지시처럼 들릴 수 있으니, 의견을 '듣고 싶다'고 부탁해요."
         }
       ]
@@ -391,7 +405,9 @@
       "avoid": [
         {
           "wrong": "I'm a bit stuck in the timing closure.",
+          "wrongKo": "타이밍 클로저 안에 좀 갇혀 있어요. (뜻이 달라짐: 장소·상황에 갇힘)",
           "right": "I'm a bit stuck on the timing closure.",
+          "rightKo": "타이밍 클로저에서 좀 막혀 있어요.",
           "why": "'(문제)에서 막히다'는 stuck on이에요. stuck in은 'stuck in traffic'처럼 장소나 상황에 갇혔을 때 써요."
         }
       ]

@@ -33,7 +33,9 @@
       "avoid": [
         {
           "wrong": "We need to order more office stationary.",
+          "wrongKo": "사무용 문구류를 더 주문해야 해요. (철자 혼동: '정지된'이라는 형용사)",
           "right": "We need to order more office stationery.",
+          "rightKo": "사무용 문구류를 더 주문해야 해요.",
           "why": "'문구류'는 명사 stationery예요. stationary는 '움직이지 않는, 정지된'이라는 형용사예요."
         }
       ]
@@ -97,7 +99,9 @@
       "avoid": [
         {
           "wrong": "We worked overtime to keep the deadline.",
+          "wrongKo": "마감을 지키려고 야근했어요. (어색한 직역)",
           "right": "We worked overtime to meet the deadline.",
+          "rightKo": "마감을 맞추려고 야근했어요.",
           "why": "'마감을 지키다, 맞추다'는 meet the deadline이에요. keep the deadline은 한국어를 직역한 어색한 표현이에요."
         }
       ]
@@ -275,7 +279,9 @@
       "avoid": [
         {
           "wrong": "She decided to file a complain about the late delivery.",
+          "wrongKo": "그녀는 배송 지연에 대해 항의를 제기하기로 했어요. (문법 오류: 명사 자리에 동사)",
           "right": "She decided to file a complaint about the late delivery.",
+          "rightKo": "그녀는 배송 지연에 대해 항의를 제기하기로 했어요.",
           "why": "file 뒤에는 명사가 와야 해요. complain은 동사(불평하다)이고, 명사는 complaint(불만, 항의)예요."
         }
       ]
@@ -423,7 +429,9 @@
       "avoid": [
         {
           "wrong": "I still have a lot of paperworks to finish.",
+          "wrongKo": "아직 끝내야 할 서류 작업이 많아요. (문법 오류: 셀 수 없는 명사에 복수형)",
           "right": "I still have a lot of paperwork to finish.",
+          "rightKo": "아직 끝내야 할 서류 작업이 많아요.",
           "why": "paperwork는 셀 수 없는 명사라 -s를 붙이지 않아요."
         }
       ]
@@ -514,7 +522,9 @@
       "avoid": [
         {
           "wrong": "Please keep track on your daily expenses.",
+          "wrongKo": "매일 지출을 꼼꼼히 기록해 주세요. (문법 오류: 전치사가 틀림)",
           "right": "Please keep track of your daily expenses.",
+          "rightKo": "매일 지출을 꼼꼼히 기록해 주세요.",
           "why": "keep track 뒤에는 전치사 of를 써요."
         }
       ]

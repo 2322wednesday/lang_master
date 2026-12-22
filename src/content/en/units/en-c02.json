@@ -39,7 +39,9 @@
       "avoid": [
         {
           "wrong": "Hey, Tom! Did you eat?",
+          "wrongKo": "안녕, 톰! 밥 먹었어? (진짜 끼니를 묻는 말로 들림)",
           "right": "Hey, Tom! How's your day going?",
+          "rightKo": "안녕, 톰! 오늘 하루 어때?",
           "why": "'밥 먹었어?'는 한국식 안부 인사지만, 영어로 옮기면 정말 식사를 했는지 묻는 질문으로 들리고 같이 먹자는 제안으로 오해받기도 해요. 지나가며 하는 인사는 'How's your day going?'처럼 해요."
         }
       ]
@@ -72,7 +74,9 @@
       "avoid": [
         {
           "wrong": "What is your hobby?",
+          "wrongKo": "당신의 취미는 무엇입니까? (설문지처럼 딱딱하게 들림)",
           "right": "What do you like to do for fun?",
+          "rightKo": "쉴 때 뭐 하는 거 좋아해요?",
           "why": "'What is your hobby?'는 설문지나 자기소개 질문처럼 딱딱하게 들려요. 여가를 물을 때는 'What do you like to do for fun?'이나 'What do you do outside of work?'처럼 물어요."
         }
       ]
@@ -221,7 +225,9 @@
       "avoid": [
         {
           "wrong": "I'm fine, thank you. And you?",
+          "wrongKo": "잘 지냅니다, 감사합니다. 당신은요? (교과서식이라 기계적으로 들림)",
           "right": "Busy, but good! How about you?",
+          "rightKo": "바쁘지만 잘 지내요! 그쪽은요?",
           "why": "교과서식 문장은 기계적으로 들리니, 짧고 가볍게 답한 뒤 질문을 돌려주는 게 자연스러워요."
         }
       ]
@@ -285,7 +291,9 @@
       "avoid": [
         {
           "wrong": "What's your relationship with Emily?",
+          "wrongKo": "에밀리랑은 무슨 관계예요? (사적인 관계를 캐묻는 듯 들림)",
           "right": "So, how do you know Emily?",
+          "rightKo": "그럼 에밀리랑은 어떻게 아는 사이예요?",
           "why": "'관계가 어떻게 되세요?'를 직역하면 연인 관계처럼 사적인 관계를 캐묻는 질문으로 들릴 수 있어요."
         }
       ]
@@ -346,7 +354,9 @@
       "avoid": [
         {
           "wrong": "I'm going to go now. Bye.",
+          "wrongKo": "이제 갈게요. 그럼 이만. (대화가 지루했다는 듯 들림)",
           "right": "Anyway, I'll let you get back to it. It was great catching up!",
+          "rightKo": "아무튼, 하던 일 계속하세요. 오랜만에 얘기해서 좋았어요!",
           "why": "갑자기 'I'm going to go now'로 끊으면 대화가 지루했다는 뜻으로 들릴 수 있으니, 마무리 신호를 주고 긍정적인 인사로 닫아요."
         }
       ]
@@ -380,7 +390,9 @@
       "avoid": [
         {
           "wrong": "It was nice to meet you again after so long!",
+          "wrongKo": "오랜만에 다시 만나서 반가웠어요! (첫 만남 인사처럼 들림)",
           "right": "It was great catching up after so long!",
+          "rightKo": "오랜만에 얘기 나눠서 정말 좋았어요!",
           "why": "meet은 주로 처음 만난 사람에게 쓰는 말이라, 이미 아는 사람과 헤어질 때는 'It was great catching up!'이나 'It was good to see you!'를 써요."
         }
       ]

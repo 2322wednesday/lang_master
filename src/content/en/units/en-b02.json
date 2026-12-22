@@ -36,12 +36,16 @@
       "avoid": [
         {
           "wrong": "Are you possible tomorrow?",
+          "wrongKo": "내일 가능하세요? (어색한 직역: 사람을 주어로 씀)",
           "right": "Does tomorrow work for you?",
+          "rightKo": "내일 괜찮으세요?",
           "why": "possible은 사람을 주어로 쓰지 않으니, '가능하세요?'는 사람이면 available, 시간이면 work for you로 말해요."
         },
         {
           "wrong": "Let's have a meeting on 3 PM Tuesday.",
+          "wrongKo": "오후 3시 화요일에 회의합시다. (문법 오류: 전치사·어순)",
           "right": "Let's meet on Tuesday at 3 p.m.",
+          "rightKo": "화요일 오후 3시에 만나요.",
           "why": "요일 앞에는 on, 시각 앞에는 at을 쓰고, 'on Tuesday at 3 p.m.'처럼 요일을 먼저 말하는 경우가 많아요."
         }
       ]
@@ -102,7 +106,9 @@
       "avoid": [
         {
           "wrong": "Would you mind to reschedule?",
+          "wrongKo": "일정을 다시 잡아도 괜찮을까요? (문법 오류: 동명사·절 자리에 부정사)",
           "right": "Would you mind if we rescheduled?",
+          "rightKo": "일정을 다시 잡아도 괜찮을까요?",
           "why": "mind 뒤에는 to부정사를 쓰지 않아요. 우리 쪽 사정으로 바꾸고 싶으면 'Would you mind if we rescheduled?', 상대에게 바꿔 달라고 할 때는 'Would you mind rescheduling?'처럼 -ing를 써요."
         }
       ]
@@ -163,7 +169,9 @@
       "avoid": [
         {
           "wrong": "Let's touch base next week Monday.",
+          "wrongKo": "다음 주 월요일에 다시 이야기 나눠요. (어색한 직역: 한국어 어순 그대로)",
           "right": "Let's touch base on Monday next week.",
+          "rightKo": "다음 주 월요일에 다시 이야기 나눠요.",
           "why": "'next week Monday'는 한국어 어순 그대로라 어색하니, 'on Monday next week'나 'next Monday'라고 해요."
         }
       ]
@@ -196,7 +204,9 @@
       "avoid": [
         {
           "wrong": "You are mute.",
+          "wrongKo": "당신은 말을 못 하는 사람이네요. (뜻이 달라져 무례하게 들림)",
           "right": "You're on mute.",
+          "rightKo": "음소거 되어 있어요.",
           "why": "on을 빼고 'You are mute.'라고 하면 '말을 못 하는 사람'이라는 뜻이 되어 실례가 될 수 있어요."
         }
       ]
@@ -230,7 +240,9 @@
       "avoid": [
         {
           "wrong": "My voice is hearing?",
+          "wrongKo": "제 목소리가 듣고 있나요? (어색한 직역: 주어·태가 틀림)",
           "right": "Can you hear me okay?",
+          "rightKo": "제 말 잘 들리세요?",
           "why": "'제 목소리 들리세요?'를 그대로 옮기면 주어와 태가 어긋나니, 듣는 사람(you)을 주어로 'Can you hear me okay?'라고 물어요."
         }
       ]
@@ -380,7 +392,9 @@
       "avoid": [
         {
           "wrong": "Sorry, I need to go out a few minutes early.",
+          "wrongKo": "죄송하지만 몇 분 일찍 외출해야 해요. (뜻이 달라짐: 외출·놀러 나감)",
           "right": "Sorry, I need to drop off a few minutes early.",
+          "rightKo": "죄송하지만 몇 분 일찍 나가 봐야 해요.",
           "why": "'나가다'를 go out으로 옮기면 '외출하다, 놀러 나가다'처럼 들려요. 화상회의에서 먼저 빠질 때는 drop off(또는 hop off)를 써요."
         }
       ]
@@ -484,7 +498,9 @@
       "avoid": [
         {
           "wrong": "There's a 17-hour jet lag between Seoul and San Jose.",
+          "wrongKo": "서울과 산호세 사이에 17시간의 시차 피로가 있어요. (뜻이 달라짐: 비행 후 피로)",
           "right": "There's a 17-hour time zone difference between Seoul and San Jose.",
+          "rightKo": "서울과 산호세는 17시간 시차가 나요.",
           "why": "jet lag는 비행 후 몸이 겪는 시차 피로이고, 두 지역의 시간 차이는 time zone difference라고 해요."
         }
       ]

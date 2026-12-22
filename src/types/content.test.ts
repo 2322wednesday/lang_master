@@ -160,6 +160,39 @@ describe('validate-content', () => {
     r = validate();
     expect(r.out).toContain('0 error(s), 0 warning(s)');
   });
+
+  it('requires both Korean lines on every EN pitfall pair', () => {
+    fs.rmSync(path.join(dir, 'ja'), { recursive: true, force: true });
+    const pair = { wrong: 'I word1 it.', right: 'I word1ed it.', why: '과거형' };
+    const lines = { wrongKo: '그걸 해요. (문법 오류: 시제)', rightKo: '그걸 했어요.' };
+    write('en/deck/en-t99.json', {
+      id: 'en-t99',
+      title: '테스트',
+      theme: 'Test',
+      items: [
+        // no lines / a blank rightKo / both lines
+        { ...items[0], avoid: [pair, { ...pair, wrongKo: lines.wrongKo, rightKo: '  ' }, { ...pair, ...lines }] },
+        // both given: the length and separator warnings still apply
+        { ...items[1], avoid: [{ ...pair, wrongKo: `${'아주 '.repeat(20)}길어요`, rightKo: '했어!, 끝냈어!' }] },
+        { ...items[2], avoid: 'I word3 it.' },
+        ...items.slice(3),
+      ],
+      exercises: [fill('en-t99-x01')],
+      glosses,
+    });
+    const r = validate();
+    expect(r.out).not.toMatch(/TypeError|at file:/);
+    expect(r.code).toBe(1);
+    expect(r.out).toContain('en-t99.items[0]: avoid[0] needs rightKo (the Korean line under its natural sentence)');
+    expect(r.out).toContain('en-t99.items[0]: avoid[0] needs wrongKo (the Korean line under its wrong sentence)');
+    expect(r.out).toContain('en-t99.items[0]: avoid[1] needs rightKo');
+    expect(r.out).not.toContain('avoid[1] needs wrongKo');
+    expect(r.out).not.toContain('avoid[2]');
+    expect(r.out).toMatch(/WARN .*en-t99\.items\[1\]: avoid wrongKo is long \(63 chars\)/);
+    expect(r.out).toMatch(/WARN .*en-t99\.items\[1\]: avoid rightKo "했어!, 끝냈어!": separate alternatives with " \/ "/);
+    expect(r.out).toContain('en-t99.items[2]: avoid must be an array');
+    expect(r.out).toMatch(/checked \d+ file\(s\): 4 error\(s\), 2 warning\(s\)/);
+  });
 });
 
 describe('package scripts', () => {

@@ -40,12 +40,16 @@
       "avoid": [
         {
           "wrong": "Please send me the file until Friday.",
+          "wrongKo": "금요일까지 계속 파일을 보내 주세요. (뜻이 달라짐: 계속 보내라는 말)",
           "right": "Please send me the file by Friday.",
+          "rightKo": "금요일까지 파일을 보내 주세요.",
           "why": "마감은 by예요. until은 '금요일까지 계속'이라는 뜻이라 금요일까지 계속 보내 달라는 말처럼 들려요."
         },
         {
           "wrong": "Please check and reply ASAP.",
+          "wrongKo": "확인하고 최대한 빨리 답 주세요. (재촉하는 말이라 무례하게 들림)",
           "right": "Could you take a look and get back to me by Wednesday?",
+          "rightKo": "한번 보시고 수요일까지 회신 주실 수 있을까요?",
           "why": "ASAP를 남발하면 재촉하는 무례한 말로 들릴 수 있어요. 구체적인 기한을 공손하게 제시해요."
         }
       ]
@@ -113,7 +117,9 @@
       "avoid": [
         {
           "wrong": "Thanks in advance for extending our deadline by two weeks!",
+          "wrongKo": "마감을 2주 연장해 주셔서 미리 감사드려요! (이미 들어준 것처럼 굴어 부담스러움)",
           "right": "I'd really appreciate it if you could extend our deadline by two weeks.",
+          "rightKo": "마감을 2주 연장해 주시면 정말 감사하겠습니다.",
           "why": "Thanks in advance는 상대가 이미 들어준 것처럼 들려서, 거절할 수도 있는 큰 부탁에는 I'd really appreciate it if ~가 더 정중해요."
         }
       ]
@@ -207,7 +213,9 @@
       "avoid": [
         {
           "wrong": "I send the file as attached.",
+          "wrongKo": "첨부와 같이 파일을 보냅니다. (어색한 직역)",
           "right": "I've attached the file.",
+          "rightKo": "파일을 첨부했습니다.",
           "why": "'as attached'는 한국식 직역이에요. I've attached ~나 Please find the file attached.처럼 써요."
         }
       ]
@@ -303,7 +311,9 @@
       "avoid": [
         {
           "wrong": "I'll follow-up with Mark tomorrow.",
+          "wrongKo": "내일 마크에게 다시 연락해 볼게요. (표기 오류: 동사엔 하이픈 없음)",
           "right": "I'll follow up with Mark tomorrow.",
+          "rightKo": "내일 마크에게 다시 연락해 볼게요.",
           "why": "동사는 하이픈 없이 follow up으로 쓰고, 하이픈을 넣은 follow-up은 명사·형용사(a follow-up email)예요."
         }
       ]
@@ -370,7 +380,9 @@
       "avoid": [
         {
           "wrong": "Why didn't you reply yet?",
+          "wrongKo": "왜 아직 답장 안 하셨어요? (상대를 탓해서 무례하게 들림)",
           "right": "Just checking in on this.",
+          "rightKo": "이 건 어떻게 되어 가는지 여쭤봅니다.",
           "why": "답이 늦은 상대를 탓하는 질문 대신, 중립적인 팔로업 표현으로 부드럽게 진행 상황을 물어요."
         }
       ],
@@ -481,7 +493,9 @@
       "avoid": [
         {
           "wrong": "Is there any update for this?",
+          "wrongKo": "이걸 위한 업데이트 버전이 있나요? (뜻이 달라짐: 새 버전을 묻는 말)",
           "right": "Is there any update on this?",
+          "rightKo": "이 건 진행된 것 있을까요?",
           "why": "진행 상황을 물을 때 update 뒤에는 on을 써요. update for는 '~용 업데이트(새 버전)'처럼 들려요."
         }
       ],

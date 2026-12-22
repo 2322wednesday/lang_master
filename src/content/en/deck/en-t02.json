@@ -30,7 +30,9 @@
       "avoid": [
         {
           "wrong": "All employees must comply the new security rules.",
+          "wrongKo": "모든 직원은 새 보안 규정을 준수해야 합니다. (문법 오류: 자동사 뒤 전치사 빠짐)",
           "right": "All employees must comply with the new security rules.",
+          "rightKo": "모든 직원은 새 보안 규정을 준수해야 합니다.",
           "why": "comply는 자동사라 목적어 앞에 with가 필요해요. 전치사 없이 쓰려면 observe를 써요(observe the rules)."
         }
       ],
@@ -69,7 +71,9 @@
       "avoid": [
         {
           "wrong": "All tenants must abide the building rules.",
+          "wrongKo": "모든 입주자는 건물 규칙을 지켜야 합니다. (문법 오류: 전치사 빠짐)",
           "right": "All tenants must abide by the building rules.",
+          "rightKo": "모든 입주자는 건물 규칙을 지켜야 합니다.",
           "why": "'규칙을 지키다'라는 뜻일 때 abide는 by와 함께 써요."
         }
       ],
@@ -107,7 +111,9 @@
       "avoid": [
         {
           "wrong": "Please refrain to talk during the performance.",
+          "wrongKo": "공연 중에는 대화를 삼가 주세요. (문법 오류: 전치사+동명사 자리에 부정사)",
           "right": "Please refrain from talking during the performance.",
+          "rightKo": "공연 중에는 대화를 삼가 주세요.",
           "why": "refrain은 to부정사가 아니라 from + -ing와 함께 써요."
         }
       ],
@@ -198,7 +204,9 @@
       "avoid": [
         {
           "wrong": "Visitors are prohibited to take photos in the laboratory.",
+          "wrongKo": "방문객은 실험실 내 사진 촬영이 금지되어 있습니다. (문법 오류: 전치사+동명사 자리에 부정사)",
           "right": "Visitors are prohibited from taking photos in the laboratory.",
+          "rightKo": "방문객은 실험실 내 사진 촬영이 금지되어 있습니다.",
           "why": "prohibit은 prohibit A from -ing 구조라서 수동태도 be prohibited from -ing로 써요."
         }
       ],
@@ -350,7 +358,9 @@
       "avoid": [
         {
           "wrong": "Please notify the schedule change to all staff.",
+          "wrongKo": "전 직원에게 일정 변경을 알려 주세요. (문법 오류: 사람 자리에 내용을 씀)",
           "right": "Please notify all staff of the schedule change.",
+          "rightKo": "전 직원에게 일정 변경을 알려 주세요.",
           "why": "notify는 보통 알릴 사람을 목적어로 받아 notify + 사람 + of + 내용으로 써요. 내용을 목적어로 하려면 announce가 자연스러워요."
         }
       ],
@@ -506,7 +516,9 @@
       "avoid": [
         {
           "wrong": "Students are exempt of the entrance fee.",
+          "wrongKo": "학생은 입장료가 면제됩니다. (문법 오류: 전치사가 틀림)",
           "right": "Students are exempt from the entrance fee.",
+          "rightKo": "학생은 입장료가 면제됩니다.",
           "why": "exempt는 from과 함께 써서 '~이 면제된'이라는 뜻이 돼요."
         }
       ],
@@ -570,7 +582,9 @@
       "avoid": [
         {
           "wrong": "Please wear business attires to the awards ceremony.",
+          "wrongKo": "시상식에는 정장 차림으로 와 주세요. (문법 오류: 셀 수 없는 명사에 복수형)",
           "right": "Please wear business attire to the awards ceremony.",
+          "rightKo": "시상식에는 정장 차림으로 와 주세요.",
           "why": "attire는 셀 수 없는 명사라 복수형(-s)을 쓰지 않아요."
         }
       ],

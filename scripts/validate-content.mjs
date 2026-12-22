@@ -337,17 +337,19 @@ function checkItem(f, ctx, it, lang, unit, prefix) {
   } else {
     if (KANJI.test(it.text) || HIRA.test(it.text)) err(f, `${ctx}: EN item contains CJK text`);
     if (it.register && !['casual', 'neutral', 'formal'].includes(it.register)) err(f, `${ctx}: bad register`);
-    for (const a of it.avoid ?? []) {
+    if (it.avoid !== undefined && !Array.isArray(it.avoid)) err(f, `${ctx}: avoid must be an array`);
+    for (const [i, a] of (Array.isArray(it.avoid) ? it.avoid : []).entries()) {
       if (!a || typeof a !== 'object') {
         err(f, `${ctx}: avoid entries need wrong + right + why`);
         continue;
       }
       if (!isStr(a.wrong) || !isStr(a.right) || !isStr(a.why)) err(f, `${ctx}: avoid entries need wrong + right + why`);
       else if (a.wrong.trim() === a.right.trim()) err(f, `${ctx}: avoid entry wrong === right`);
-      // optional Korean lines under the two sentences of the generated ✗/✓ question (shown after answering)
+      // the Korean lines under the two sentences of the generated ✗/✓ question (shown after answering): every pair has both
       for (const k of ['rightKo', 'wrongKo']) {
-        if (a[k] === undefined) continue;
-        if (!isStr(a[k]) || !HANGUL.test(a[k])) err(f, `${ctx}: avoid ${k} must be Korean`);
+        if (a[k] == null || (typeof a[k] === 'string' && !a[k].trim()))
+          err(f, `${ctx}: avoid[${i}] needs ${k} (the Korean line under its ${k === 'rightKo' ? 'natural' : 'wrong'} sentence)`);
+        else if (!isStr(a[k]) || !HANGUL.test(a[k])) err(f, `${ctx}: avoid ${k} must be Korean`);
         else {
           if (a[k].length > 60) warn(f, `${ctx}: avoid ${k} is long (${a[k].length} chars) — keep it to a short line`);
           koSeparator(f, `${ctx}: avoid ${k}`, a[k]);

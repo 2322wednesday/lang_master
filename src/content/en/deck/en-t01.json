@@ -120,7 +120,9 @@
       "avoid": [
         {
           "wrong": "Please read the safety manual prior to you enter the lab.",
+          "wrongKo": "실험실에 들어가기 전에 안전 매뉴얼을 읽어 주세요. (문법 오류: 전치사 뒤에 절)",
           "right": "Please read the safety manual prior to entering the lab.",
+          "rightKo": "실험실에 들어가기 전에 안전 매뉴얼을 읽어 주세요.",
           "why": "prior to는 전치사라 뒤에 절(주어+동사)이 올 수 없어요. 명사나 -ing 형태를 써요."
         }
       ],
@@ -159,7 +161,9 @@
       "avoid": [
         {
           "wrong": "We redesigned our website in an effort to attracting new customers.",
+          "wrongKo": "신규 고객을 유치하기 위해 웹사이트를 새로 단장했어요. (문법 오류: 부정사 자리에 동명사)",
           "right": "We redesigned our website in an effort to attract new customers.",
+          "rightKo": "신규 고객을 유치하기 위해 웹사이트를 새로 단장했어요.",
           "why": "in an effort to의 to는 전치사가 아니라 to부정사라서 뒤에 동사원형이 와요."
         }
       ],
@@ -479,7 +483,9 @@
       "avoid": [
         {
           "wrong": "In the event of it rains, the picnic will be held indoors.",
+          "wrongKo": "비가 올 경우 야유회는 실내에서 열립니다. (문법 오류: 전치사 뒤에 절)",
           "right": "In the event of rain, the picnic will be held indoors.",
+          "rightKo": "비가 올 경우 야유회는 실내에서 열립니다.",
           "why": "in the event of 뒤에는 명사가 와요. 절을 이으려면 in the event that it rains처럼 써요."
         }
       ],
@@ -514,7 +520,9 @@
       "avoid": [
         {
           "wrong": "All staff must attend the training regardless their position.",
+          "wrongKo": "전 직원은 직급에 상관없이 교육에 참석해야 합니다. (문법 오류: 전치사 빠짐)",
           "right": "All staff must attend the training regardless of their position.",
+          "rightKo": "전 직원은 직급에 상관없이 교육에 참석해야 합니다.",
           "why": "regardless 뒤에 명사를 이을 때는 of를 빼면 안 돼요."
         }
       ],
@@ -550,7 +558,9 @@
       "avoid": [
         {
           "wrong": "Owing to the weather was bad, the event was postponed.",
+          "wrongKo": "날씨가 나빴기 때문에 행사가 연기되었습니다. (문법 오류: 전치사 뒤에 절)",
           "right": "Owing to bad weather, the event was postponed.",
+          "rightKo": "악천후로 인해 행사가 연기되었습니다.",
           "why": "owing to는 전치사(= due to)라 뒤에 절이 올 수 없어요. 절을 쓰려면 because를 써요."
         }
       ],
@@ -653,7 +663,9 @@
       "avoid": [
         {
           "wrong": "Rents in the downtown area are considerable higher this year.",
+          "wrongKo": "올해는 도심 지역 임대료가 상당히 비싸졌어요. (문법 오류: 부사 자리에 형용사)",
           "right": "Rents in the downtown area are considerably higher this year.",
+          "rightKo": "올해는 도심 지역 임대료가 상당히 비싸졌어요.",
           "why": "비교급 형용사(higher)를 꾸미는 자리에는 부사 considerably를 써요. considerable은 형용사예요."
         }
       ],

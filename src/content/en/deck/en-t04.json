@@ -34,7 +34,9 @@
       "avoid": [
         {
           "wrong": "We need to address about this problem right away.",
+          "wrongKo": "이 문제를 당장 처리해야 해요. (문법 오류: 타동사 뒤에 전치사)",
           "right": "We need to address this problem right away.",
+          "rightKo": "이 문제를 당장 처리해야 해요.",
           "why": "address(처리하다)는 타동사라 about 없이 바로 목적어를 써요."
         }
       ]
@@ -611,7 +613,9 @@
       "avoid": [
         {
           "wrong": "The company held a concert to rise funds for the hospital.",
+          "wrongKo": "그 회사는 병원 기금을 모으려고 콘서트를 열었어요. (문법 오류: '오르다'라는 자동사)",
           "right": "The company held a concert to raise funds for the hospital.",
+          "rightKo": "그 회사는 병원 기금을 모으려고 콘서트를 열었어요.",
           "why": "'(자금을) 모으다'는 타동사 raise예요. rise는 '오르다'라는 자동사라 목적어를 쓸 수 없어요."
         }
       ]

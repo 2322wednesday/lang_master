@@ -63,7 +63,9 @@
       "avoid": [
         {
           "wrong": "I'll follow through with you next week to check on the status.",
+          "wrongKo": "진행 상황 확인차 다음 주에 함께 끝까지 해낼게요. (뜻이 달라짐: 연락이 아니라 끝까지 실행)",
           "right": "I'll follow up with you next week to check on the status.",
+          "rightKo": "진행 상황 확인차 다음 주에 다시 연락드릴게요.",
           "why": "진행 상황을 확인하려고 다시 연락하는 것은 follow up (with sb)이에요. follow through는 약속·계획을 '끝까지 실행한다'는 뜻이에요."
         }
       ],
@@ -99,7 +101,9 @@
       "avoid": [
         {
           "wrong": "Could you weigh in the discussion?",
+          "wrongKo": "이 논의에 의견 좀 보태 주시겠어요? (문법 오류: 전치사 빠짐)",
           "right": "Could you weigh in on the discussion?",
+          "rightKo": "이 논의에 의견 좀 보태 주시겠어요?",
           "why": "weigh in 뒤에 주제를 쓰려면 on이 필요해요: weigh in on ~."
         }
       ],
@@ -231,7 +235,9 @@
       "avoid": [
         {
           "wrong": "Don't worry, I'll sort out it.",
+          "wrongKo": "걱정 마세요, 제가 처리할게요. (문법 오류: 대명사는 동사와 부사 사이에)",
           "right": "Don't worry, I'll sort it out.",
+          "rightKo": "걱정 마세요, 제가 처리할게요.",
           "why": "목적어가 it·them 같은 대명사면 sort와 out 사이에 넣어요. 명사는 양쪽 다 돼요(sort out the problem / sort the problem out)."
         }
       ],
@@ -325,7 +331,9 @@
       "avoid": [
         {
           "wrong": "It boils down that we need more data.",
+          "wrongKo": "결국 데이터가 더 필요하다는 거예요. (문법 오류: 전치사와 명사가 빠짐)",
           "right": "It boils down to one thing: we need more data.",
+          "rightKo": "결국 한 가지로 귀결돼요. 데이터가 더 필요하다는 거죠.",
           "why": "boil down 뒤에는 to + 명사가 와요. 문장을 이어 쓰려면 to the fact that ~이나 to one thing: ~처럼 써요."
         }
       ],
@@ -600,7 +608,9 @@
       "avoid": [
         {
           "wrong": "The deal was fallen through at the last minute.",
+          "wrongKo": "그 거래는 막판에 무산됐어요. (문법 오류: 자동사를 수동태로 씀)",
           "right": "The deal fell through at the last minute.",
+          "rightKo": "그 거래는 막판에 무산됐어요.",
           "why": "fall through는 자동사라 수동태로 쓰지 않아요. 과거형은 fell through예요."
         }
       ],
