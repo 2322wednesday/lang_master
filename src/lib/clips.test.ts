@@ -889,10 +889,10 @@ describe('app start', () => {
       expect(await get(clips.downloadAll())).toMatchObject({ ok: false, message: expect.stringContaining('공간이 부족') });
       expect(server.asked()).toContain('en-c02.bbbbbbbb.bin');
       // and so does the next deploy: its recordings may fit
-      publish(next());
+      publish(record(LINES, 'cccccccc'));
       await restart();
       await get(clips.startClips(() => true));
-      expect(packs()).toEqual(['en-c01.bbbbbbbb.bin', 'en-t01.bbbbbbbb.bin', 'ja-u01.bbbbbbbb.bin']);
+      expect(packs()).toEqual(['en-c01.cccccccc.bin', 'en-t01.cccccccc.bin', 'ja-u01.cccccccc.bin']);
     });
 
     it('a line whose first recording came with the deploy is heard offline before the app is updated, too', async () => {
@@ -967,6 +967,67 @@ describe('the list of stored packs and the stored indexes', () => {
     server.requests = [];
     await get(clips.startClips(() => true));
     expect(server.asked()).toEqual([]);
+  });
+
+  it.each(['open', 'match'] as const)('caches.%s() fails once while the older indexes are read: the packs from before the deploy stay', async (what) => {
+    await get(clips.downloadAll());
+    publish(record(LINES, 'bbbbbbbb'));
+    server.tamper = async (r, q) => {
+      if (q.file.endsWith('.bin')) throw new TypeError('Load failed'); // the connection is gone before the new packs are here
+      return r;
+    };
+    const { open } = storage;
+    let opened = 0;
+    let failed = false;
+    const trouble = () => {
+      failed = true;
+      return new DOMException('Connection lost', 'InvalidStateError');
+    };
+    storage.open = async (name: string) => {
+      if (what === 'open' && name === PACKS && ++opened === 2) throw trouble(); // the first one reads the list
+      const c = await open.call(storage, name);
+      const match = async (r: string | { url: string }) => {
+        if (what === 'match' && !failed && String(r).includes('/index.')) throw trouble();
+        return c.match(r);
+      };
+      return { ...c, match };
+    };
+    await restart();
+    await get(clips.startClips(() => true));
+    expect(failed).toBe(true);
+    vi.stubGlobal('navigator', { onLine: false });
+    expect(await hear('Fair enough.')).toBe('|Fair enough.');
+  });
+
+  it('a pack that could not be put away does not count as saved: it is fetched once more', async () => {
+    const { open } = storage;
+    let n = 0;
+    server.tamper = async (r, q) => {
+      if (q.file.endsWith('.bin') && !n++)
+        storage.open = async () => {
+          storage.open = open;
+          throw new DOMException('Connection lost', 'InvalidStateError');
+        };
+      return r;
+    };
+    expect(await get(clips.downloadAll())).toEqual({ ok: true });
+    expect(n).toBe(4);
+    expect(packs()).toHaveLength(3);
+  });
+
+  it('storage trouble while room is made: the download ends and says why', async () => {
+    storage.room = [...server.files.get('index.json')!].length + 100;
+    const { open } = storage;
+    storage.open = async (name: string) => {
+      const c = await open.call(storage, name);
+      const keys = async () => {
+        throw new DOMException('Connection lost', 'InvalidStateError');
+      };
+      return name === CLIPS ? { ...c, keys } : c;
+    };
+    expect(await get(clips.downloadAll())).toMatchObject({ ok: false, message: expect.stringContaining('공간이 부족') });
+    await pass(3000);
+    expect(clips.currentDownload()).toBeNull(); // nobody goes on behind the scenes
   });
 
   it('another page saves or deletes them: known when the learner is back here', async () => {

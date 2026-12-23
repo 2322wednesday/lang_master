@@ -166,22 +166,25 @@ const idOf = (c: Clip) => `${c.pack.file}?bytes=${c.offset}-${c.offset + c.lengt
 const fileOf = (url: string) => new URL(url, 'http://x').pathname.split('/').pop() ?? '';
 const respond = (body: Blob, type: string) => new Response(body, { headers: { 'Content-Type': type, 'Content-Length': String(body.size) } });
 
-let saved: Promise<{ file: string; index: AudioIndex }[]> | null = null;
-/** The indexes of the packs that 모두 저장하기 has put on this phone, the newest first: after a deploy they know the older packs. */
-function savedIndexes(): Promise<{ file: string; index: AudioIndex }[]> {
+let saved: Promise<{ file: string; index: AudioIndex }[] | null> | null = null;
+/**
+ * The indexes of the packs that 모두 저장하기 has put on this phone, the newest first: after a deploy they know the
+ * older packs. null: the storage could not be read just now (asked again the next time).
+ */
+function savedIndexes(): Promise<{ file: string; index: AudioIndex }[] | null> {
   saved ??= (async () => {
     const all: { file: string; index: AudioIndex }[] = [];
     try {
-      const cache = await open(PACKS);
-      for (const file of [...(await storedPacks())]) {
-        const res = SAVED.test(file) && (await cache?.match(BASE + file));
+      for (const file of [...(await storedPacks())].filter((f) => SAVED.test(f))) {
+        const res = await (await open(PACKS))!.match(BASE + file);
         const own = res && (await readIndex(res).catch(() => null)); // a damaged one is as good as none
         if (own) all.unshift({ file, index: own });
       }
+      return all;
     } catch {
-      /* storage trouble */
+      saved = null;
+      return null;
     }
-    return all;
   })();
   return saved;
 }
@@ -273,7 +276,7 @@ function load(c: Clip, low = false): Promise<{ blob: Blob; source: AudioSource }
     p = (async () => {
       let own = await stored(c);
       // after a deploy the line is in a new pack; until that is here, its recording from before is as good
-      for (const from of own ? [] : [shipped, ...(await savedIndexes()).map((s) => s.index)]) {
+      for (const from of own ? [] : [shipped, ...((await savedIndexes()) ?? []).map((s) => s.index)]) {
         const old = clipIn(from, c.key);
         if (old && old.pack.file !== c.pack.file) own = await stored(old);
         if (own) break;
@@ -345,7 +348,7 @@ export async function clipFor(line: LineRef): Promise<Blob | null> {
 /** A line that got its first recording with a deploy: this app version does not know it before it is updated, but the packs that came since do. */
 async function savedClip({ lang, text, voice }: LineRef): Promise<Clip | null> {
   for (const key of voice ? [lineKey(lang, text, voice), lineKey(lang, text)] : [lineKey(lang, text)])
-    for (const s of await savedIndexes()) {
+    for (const s of (await savedIndexes()) ?? []) {
       const c = clipIn(s.index, key);
       if (c) return c;
     }
@@ -418,7 +421,7 @@ if (typeof document !== 'undefined') document.addEventListener('visibilitychange
 /** Every write to and removal from the pack storage goes through these two. */
 async function putPack(file: string, body: Blob, type: string): Promise<void> {
   const cache = await open(PACKS);
-  if (!cache) return;
+  if (!cache) throw new Error('the storage cannot be opened');
   try {
     await cache.put(BASE + file, respond(body, type));
     (await storedPacks()).add(file);
@@ -513,9 +516,13 @@ const noteRoom = (version: string) => {
 /** The phone is full: recordings from before a deploy, and single clips, make room for the wanted packs. false = there were none. */
 async function makeRoom(wanted: Set<string>): Promise<boolean> {
   let freed = false;
-  const clips = await open(CLIPS);
-  for (const q of (await clips?.keys()) ?? []) freed = (await clips!.delete(q)) || freed;
-  for (const file of [...(await storedPacks())]) if (!wanted.has(file)) freed = (await dropPack(file)) || freed;
+  try {
+    const clips = await open(CLIPS);
+    for (const q of (await clips?.keys()) ?? []) freed = (await clips!.delete(q)) || freed;
+    for (const file of [...(await storedPacks())]) if (!wanted.has(file)) freed = (await dropPack(file)) || freed;
+  } catch {
+    /* storage trouble: what is gone is gone, and the download goes on or says that there is no room */
+  }
   saved = null;
   return freed;
 }
@@ -653,6 +660,7 @@ async function cleanUp(offline: boolean) {
   const own = await storedPacks();
   const named = new Set([...(shipped?.packs ?? []), ...(index?.packs ?? [])].map((p) => p.file));
   const before = await savedIndexes();
+  if (!before) return; // what the older packs are good for is not known just now: nothing is thrown away
   // the index of the version in use stays (a download may be writing it just now), unless it is there and cannot be read
   const now = index ? savedAs(index) : '';
   if (!own.has(now) || before.some((s) => s.file === now)) named.add(now);

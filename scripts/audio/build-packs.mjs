@@ -109,6 +109,6 @@ const total = listed.reduce((n, p) => n + p.bytes, 0);
 console.log(
   listed.length
     ? `audio: ${lines.length - missing} clips in ${listed.length} packs (${(total / 1e6).toFixed(1)} MB, ${written} written)` +
-        `${missing ? `; ${missing} lines without a clip use the device voice` : ''}${unused ? `; ${unused} recorded clips are not used any more` : ''}`
+        `${missing ? `; ${missing} lines have no clip in their voice (another recording or the device voice says them)` : ''}${unused ? `; ${unused} recorded clips are not used any more` : ''}`
     : `audio: no recorded clips yet, the device voice says all ${lines.length} lines`,
 );

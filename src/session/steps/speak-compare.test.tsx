@@ -17,6 +17,7 @@ vi.mock('../../lib/speech', async (importOriginal) => ({
 vi.mock('../../lib/sfx', () => ({ unlockAudio: () => {}, sfx: { correct: vi.fn(), wrong: vi.fn(), complete: vi.fn(), tap: vi.fn() } }));
 
 const step: SpeakStep = { kind: 'speak', mode: 'recall', key: 'k', lang: 'ja', itemIds: ['i'], instruction: '말해 보세요', text: '水をください', translation: '물을 주세요' };
+let phone: ReturnType<typeof fakePhone>;
 let host: HTMLDivElement;
 let root: Root;
 let hidden = false;
@@ -30,13 +31,23 @@ const tap = async (label: string) => {
   await act(async () => b.click());
   await wait();
 };
+async function show(s: SpeakStep) {
+  const { SpeakView } = await import('./SpeakView');
+  host = document.body.appendChild(document.createElement('div'));
+  root = createRoot(host);
+  await act(async () => root.render(<SpeakView step={s} autoplay={false} speechAutoScore={false} onSubmit={() => {}} />));
+}
+async function leave() {
+  await act(async () => root.unmount());
+  host.remove();
+}
 
 beforeAll(() => {
   (globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }).IS_REACT_ACT_ENVIRONMENT = true;
 });
 beforeEach(async () => {
   vi.resetModules();
-  fakePhone(record({ 'ja-u01': [{ text: '水をください', lang: 'ja' }] }).files);
+  phone = fakePhone(record({ 'ja-u01': [{ text: '水をください', lang: 'ja' }, { text: 'お水をください', lang: 'ja' }] }).files);
   own = 0;
   const play = FakeAudio.prototype.play;
   vi.spyOn(FakeAudio.prototype, 'play').mockImplementation(function (this: FakeAudio) {
@@ -47,10 +58,7 @@ beforeEach(async () => {
   vi.spyOn(document, 'hidden', 'get').mockImplementation(() => hidden);
   const { useStore, initialState } = await import('../../state/store');
   useStore.setState({ ...initialState(), hydrated: true });
-  const { SpeakView } = await import('./SpeakView');
-  host = document.body.appendChild(document.createElement('div'));
-  root = createRoot(host);
-  await act(async () => root.render(<SpeakView step={step} autoplay={false} speechAutoScore={false} onSubmit={() => {}} />));
+  await show(step);
   await tap('녹음해서 비교');
   await tap('녹음 멈추기');
   await tap('말해 봤어요');
@@ -59,13 +67,14 @@ beforeEach(async () => {
   expect(own).toBe(0); // the model sentence comes first
 });
 afterEach(async () => {
-  await act(async () => root.unmount());
-  host.remove();
+  await leave();
   vi.restoreAllMocks();
   vi.unstubAllGlobals();
 });
 
 const model = () => FakeAudio.all.find((a) => a.src !== MINE && !a.paused);
+const mine = () => FakeAudio.all.find((a) => a.src === MINE && !a.paused);
+const mineButton = () => [...host.querySelectorAll('button')].find((b) => b.textContent?.includes('내 녹음 듣기'))!;
 
 it('plays the own recording after the model sentence', async () => {
   await act(async () => model()!.finish());
@@ -74,13 +83,33 @@ it('plays the own recording after the model sentence', async () => {
 });
 
 it('interrupted half way, both can be heard again at once', async () => {
-  const button = () => [...host.querySelectorAll('button')].find((b) => b.textContent?.includes('내 녹음 듣기'))!;
   await act(async () => model()!.finish());
   await wait();
-  expect(button().disabled).toBe(true);
-  await act(async () => FakeAudio.all.find((a) => a.src === MINE && !a.paused)!.interrupt()); // a call
+  expect(mineButton().disabled).toBe(true);
+  await act(async () => mine()!.interrupt()); // a call
   await wait();
-  expect(button().disabled).toBe(false);
+  expect(mineButton().disabled).toBe(false);
+});
+
+it('the pause from priming it inside the tap may be reported late: that does not end it', async () => {
+  await act(async () => model()!.finish());
+  await wait();
+  const a = mine()!;
+  await act(async () => a.onpause?.());
+  await wait();
+  expect(mineButton().disabled).toBe(true);
+  await act(async () => a.finish());
+  await wait();
+  expect(mineButton().disabled).toBe(false);
+});
+
+it('says what the step wants to be said, not what is written on the card', async () => {
+  await leave();
+  await show({ ...step, say: 'お水をください' });
+  await tap('말해 봤어요');
+  await tap('듣기');
+  await wait(100);
+  expect((await phone.heard()).at(-1)).toBe('|お水をください');
 });
 
 it('▶ stops it: only the model sentence is heard again', async () => {

@@ -174,7 +174,7 @@ describe('build-packs.mjs', () => {
     save({ ...clips, [gone]: { lang: 'en', voice: 'm1', text: 'An old line.', ms: 500, bytes: 3 } });
     const r = run('build-packs');
     expect(r.code).toBe(0);
-    expect(r.out).toMatch(/audio: 1 clips in 1 packs .*; 9 lines without a clip use the device voice; 1 recorded clips are not used any more/);
+    expect(r.out).toMatch(/audio: 1 clips in 1 packs .*; 9 lines have no clip in their voice \(.*\); 1 recorded clips are not used any more/);
     expect(Object.keys(index().keys)).toEqual([lineKey('en', 'Fair enough')]);
   });
 
@@ -196,7 +196,7 @@ describe('build-packs.mjs', () => {
     );
     const r = run('build-packs');
     expect(r.code).toBe(0);
-    expect(r.out).toContain('1 lines without a clip');
+    expect(r.out).toContain('1 lines have no clip in their voice');
     expect(r.out).not.toContain('not used any more');
     expect(heard(index(), plain)).toBe(`${before}|Sounds good.|1`);
     expect(index().keys[lineKey('en', 'Sounds good.', other)]).toBeUndefined();
