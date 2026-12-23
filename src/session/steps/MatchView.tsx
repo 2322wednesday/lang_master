@@ -36,7 +36,7 @@ export function MatchView({ step, autoplay, onDone }: { step: MatchStep; autopla
     if (finished || flash || matched.has(id)) return;
     const pair = step.pairs.find((p) => p.id === id);
     if (!pair) return;
-    const text = side === 'l' ? pair.left : pair.right;
+    const text = side === 'l' ? (pair.say ?? pair.left) : pair.right;
     const tl = side === 'l' ? pair.leftLang : pair.rightLang;
     // っ / ー alone make no sound: nothing to say
     if (autoplay && tl !== 'ko' && !silentKana(text)) void speak(audioText(text, tl), tl);

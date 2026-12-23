@@ -26,6 +26,7 @@ import type { GlossEntry } from '../types/content';
 import { placeGlosses } from '../lib/glossMatch';
 import { clozeEntries, glossesFor, subscribeGlosses } from '../lib/gloss';
 import { plain } from '../lib/ruby';
+import { glossSpeech } from '../lib/spoken';
 import { speak, unlockTts } from '../lib/tts';
 import { unlockAudio } from '../lib/sfx';
 import { Icon } from './Icon';
@@ -76,18 +77,7 @@ export function glossHeadword(e: GlossEntry): string {
     .join(' … ');
 }
 
-/** What 🔊 says: the base, or the text without " … "; placeholders ("~", "~ing", "(…)") are skipped, sb/sth read out. */
-export function glossSpeech(e: GlossEntry): string {
-  return (e.base?.trim() || e.text)
-    .replace(GAP, ' ')
-    .replace(/[（(][^）)]*[）)]/g, ' ')
-    .replace(/[~〜～]\p{L}*/gu, ' ')
-    .replace(/\bsb\b/g, 'someone')
-    .replace(/\bsth\b/g, 'something')
-    .replace(/\//g, ' or ')
-    .replace(/\s+/g, ' ')
-    .trim();
-}
+export { glossSpeech };
 
 /** The entries of a sentence from the index; re-renders when they are registered (content loads lazily). */
 export function useGlossEntries(key: string | null | undefined): readonly GlossEntry[] | undefined {

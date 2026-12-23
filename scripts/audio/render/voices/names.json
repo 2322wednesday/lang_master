@@ -1,0 +1,36 @@
+{
+ "en": {
+  "f1": {
+   "name": "Emma",
+   "model": "Qwen3-TTS 1.7B",
+   "credit": "AI 음성 · Qwen3-TTS (Apache-2.0)"
+  },
+  "m1": {
+   "name": "Noah",
+   "model": "Qwen3-TTS 1.7B",
+   "credit": "AI 음성 · Qwen3-TTS (Apache-2.0)"
+  },
+  "f2": {
+   "name": "Olivia",
+   "model": "Qwen3-TTS 1.7B",
+   "credit": "AI 음성 · Qwen3-TTS (Apache-2.0)"
+  },
+  "m2": {
+   "name": "Liam",
+   "model": "Qwen3-TTS 1.7B",
+   "credit": "AI 음성 · Qwen3-TTS (Apache-2.0)"
+  }
+ },
+ "ja": {
+  "f1": {
+   "name": "ゆい",
+   "model": "Qwen3-TTS 1.7B",
+   "credit": "AI 음성 · Qwen3-TTS (Apache-2.0)"
+  },
+  "m1": {
+   "name": "はると",
+   "model": "Qwen3-TTS 1.7B",
+   "credit": "AI 음성 · Qwen3-TTS (Apache-2.0)"
+  }
+ }
+}

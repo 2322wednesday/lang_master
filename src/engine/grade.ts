@@ -2,6 +2,7 @@
 import type { Lang } from '../types/content';
 import { plain } from '../lib/ruby';
 import { similarity } from '../lib/speech';
+import { joinChunks } from '../lib/text';
 import type { BuildStep, ChoiceStep, SpeakStep, TypeStep } from './types';
 
 export interface Graded {
@@ -63,9 +64,7 @@ export function gradeChoice(step: ChoiceStep, picked: number): Graded {
   };
 }
 
-export function joinChunks(chunks: string[], lang: Lang): string {
-  return lang === 'ja' ? chunks.join('') : chunks.join(' ');
-}
+export { joinChunks };
 
 export function gradeBuild(step: BuildStep, chunks: string[]): Graded {
   const given = joinChunks(chunks, step.lang);

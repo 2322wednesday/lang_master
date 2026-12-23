@@ -9,6 +9,7 @@ import { retryOf } from '../engine/build';
 import { finishSession, type FinishReport } from '../engine/finish';
 import { goBack, navigate } from '../lib/router';
 import { sfx } from '../lib/sfx';
+import { prefetch } from '../lib/clips';
 import { stopSpeaking } from '../lib/tts';
 import { useStore } from '../state/store';
 import { dayKey } from '../lib/dates';
@@ -28,6 +29,7 @@ import { clearInflight, readInflight, saveInflight, type InflightRecord } from '
 import { matchOutcomes, stepOutcome } from './outcome';
 import { answeredSteps, isEmptySession, MAX_REDRILLS, partialSession, progressOf, queueEntry, remainingSteps, withRedrill, type QueueEntry } from './queue';
 import { ResultView } from './ResultView';
+import { sessionLines } from './spokenLines';
 import { PausableClock, responseTime, stepClock } from './timer';
 import type { MatchPairResult, StepResult } from './types';
 import { BuildView } from './steps/BuildView';
@@ -43,6 +45,11 @@ import { TypeView } from './steps/TypeView';
 const LAP_CAP_MS = 180_000;
 /** Prompt audio that never reports its end stops pausing the response time after this. */
 const AUDIO_PAUSE_GUARD_MS = 20_000;
+
+/** Gets the recordings of a session while its start card is on screen. */
+async function fetchVoices(session: Session) {
+  if (useStore.getState().settings.voiceMode !== 'device') await prefetch(sessionLines(session.steps));
+}
 
 // ---------------------------------------------------------------- frame
 
@@ -100,7 +107,9 @@ export function SessionRunner({
     prepareRef
       .current()
       .then((session) => {
-        if (alive) setLoad({ state: 'ready', session, resume: readInflight(routeKey, session.id) });
+        if (!alive) return;
+        setLoad({ state: 'ready', session, resume: readInflight(routeKey, session.id) });
+        fetchVoices(session).catch(() => {}); // a line that is not there in time is said by the device voice
       })
       .catch((e: unknown) => {
         if (alive) setLoad({ state: 'error', detail: e instanceof Error ? e.message : String(e) });

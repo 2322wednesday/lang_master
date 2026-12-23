@@ -5,6 +5,7 @@ import type { Dialogue, Example, GrammarPoint, Item, Lang, UnitContent } from '.
 import type { CardState, Progress } from '../types/state';
 import { lessonDone } from '../engine/plan';
 import { link } from '../lib/router';
+import { dialogueLines } from '../lib/spoken';
 import { speakLines, stopSpeaking } from '../lib/tts';
 import { useStore } from '../state/store';
 import { writingReview } from '../ai/templates';
@@ -195,6 +196,7 @@ function DialogueView({ d, lang, ko }: { d: Dialogue; lang: Lang; ko: KoMode }) 
   const playingRef = useRef(false);
   const mounted = useRef(true);
   const speakerKeys = useMemo(() => Object.keys(d.speakers), [d]);
+  const said = useMemo(() => dialogueLines(d, lang), [d, lang]); // each line in its speaker's voice
 
   useEffect(() => {
     mounted.current = true;
@@ -222,10 +224,7 @@ function DialogueView({ d, lang, ko }: { d: Dialogue; lang: Lang; ko: KoMode }) 
     unlockAllAudio();
     playingRef.current = true;
     setPlaying(true);
-    void speakLines(
-      d.lines.map((l) => l.text),
-      lang,
-    ).finally(() => {
+    void speakLines(said, lang).finally(() => {
       playingRef.current = false;
       if (mounted.current) setPlaying(false);
     });
@@ -264,7 +263,7 @@ function DialogueView({ d, lang, ko }: { d: Dialogue; lang: Lang; ko: KoMode }) 
                 <KoPron text={l.koPron} mode={ko} />
                 {showTr && <span className="un-ex-tr">{l.translation}</span>}
               </div>
-              <AudioButton text={l.text} lang={lang} />
+              <AudioButton text={said[i].text} lang={lang} voice={said[i].voice} />
             </li>
           );
         })}

@@ -1,11 +1,16 @@
-// Text-to-speech on top of the Web Speech API (speechSynthesis), hardened for iOS Safari / home-screen PWAs:
+// What the app says out loud. Recorded voices come first (settings.voiceMode 'natural', lib/clips.ts + lib/player.ts);
+// a line without a recording, or one that cannot be fetched or played in time, is said by the device voice, so the
+// app is never silent because of a clip.
+// The device voice is the Web Speech API (speechSynthesis), hardened for iOS Safari / home-screen PWAs:
 // - voices load asynchronously (voiceschanged) → wait briefly, cache per language
 // - the first utterance must come from a user gesture → unlock() on first tap
 // - cancel() immediately followed by speak() can drop the new utterance → small delay
 // - onend sometimes never fires → length-based timeout resolves the promise
 import type { Lang } from '../types/content';
 import { useStore } from '../state/store';
-import { speakable } from './ruby';
+import { clipFor, noClips, noteSource, preload } from './clips';
+import { play, playing, stop, unlock } from './player';
+import { spokenText, textOf, voiceOf, type Line, type VoiceId } from './spoken';
 
 const LOCALE: Record<Lang, string> = { en: 'en-US', ja: 'ja-JP' };
 /** Higher = preferred. Matches voice names on iOS/macOS/Android/Windows. */
@@ -13,10 +18,14 @@ const PREFERRED: Record<Lang, RegExp[]> = {
   ja: [/premium/i, /enhanced|拡張/i, /o-?ren/i, /kyoko/i, /otoya/i, /hattori/i, /google 日本語/i, /nanami|haruka|ayumi/i],
   en: [/premium/i, /enhanced/i, /ava|zoe|evan|nathan|samantha|allison|tom/i, /google us english/i, /aria|jenny|guy/i],
 };
+/** 🐢: recordings are slowed a little less than the device voice (they sound worse when stretched). */
+const SLOW_CLIP = 0.75;
+const SLOW_DEVICE = 0.7;
 
 let voices: SpeechSynthesisVoice[] = [];
 let voicesReady: Promise<void> | null = null;
 
+/** The device has a voice of its own (recorded voices need none: see lib/clips.ts). */
 export function ttsSupported(): boolean {
   return typeof window !== 'undefined' && 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
 }
@@ -67,8 +76,9 @@ async function pickVoice(lang: Lang): Promise<SpeechSynthesisVoice | undefined> 
 }
 
 let unlocked = false;
-/** Call from the first user gesture (tap) so iOS allows later programmatic speech. */
+/** Call from the first user gesture (tap) so iOS allows later programmatic speech, recorded or not. */
 export function unlockTts() {
+  if (natural() && !noClips()) unlock();
   if (unlocked || !ttsSupported()) return;
   unlocked = true;
   try {
@@ -81,13 +91,34 @@ export function unlockTts() {
   void loadVoices();
 }
 
-let seq = 0;
+// ---------------------------------------------------------------- turns
 
+/** Every speak()/speakLines() call is a turn; the newest one has the floor. */
+let turn = 0;
+let interrupt: () => void = () => {};
+
+/** Silences whatever speaks, or is still being fetched, and settles its promise. */
 export function stopSpeaking() {
-  seq++;
-  readingSeq++;
+  turn++;
+  stop();
   if (ttsSupported()) speechSynthesis.cancel();
+  interrupt();
 }
+
+function take(say: (mine: () => boolean) => Promise<void>): Promise<void> {
+  stopSpeaking();
+  const my = turn;
+  // an interrupted caller hears about it at once, not when its clip or its pause is over
+  const interrupted = new Promise<void>((resolve) => {
+    interrupt = resolve;
+  });
+  return Promise.race([say(() => my === turn), interrupted]);
+}
+
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+const clampRate = (r: number) => Math.max(0.5, Math.min(1.5, r));
+
+// ---------------------------------------------------------------- device voice
 
 /** Split long text at sentence boundaries; iOS cuts very long utterances. */
 function chunks(text: string): string[] {
@@ -105,9 +136,8 @@ function chunks(text: string): string[] {
   return out;
 }
 
-function speakOne(text: string, lang: Lang, voice: SpeechSynthesisVoice | undefined, rate: number, my: number): Promise<void> {
+function speakOne(text: string, lang: Lang, voice: SpeechSynthesisVoice | undefined, rate: number): Promise<void> {
   return new Promise((resolve) => {
-    if (my !== seq) return resolve();
     const u = new SpeechSynthesisUtterance(text);
     u.lang = voice?.lang ?? LOCALE[lang];
     if (voice) u.voice = voice;
@@ -129,49 +159,71 @@ function speakOne(text: string, lang: Lang, voice: SpeechSynthesisVoice | undefi
   });
 }
 
-export interface SpeakOptions {
-  /** multiply the user's rate (e.g. 0.7 for the turtle button) */
-  slow?: boolean;
-  rate?: number;
-  /** speak the kana reading instead of the kanji text */
-  preferKana?: boolean;
-}
-
-let readingSeq = 0;
-const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
-
-async function speakInternal(text: string, lang: Lang, opts: SpeakOptions): Promise<void> {
-  if (!ttsSupported() || !text) return;
-  const my = ++seq;
+async function sayWithDevice(text: string, lang: Lang, opts: SpeakOptions, mine: () => boolean): Promise<void> {
+  noteSource('device');
+  if (!ttsSupported()) return;
   speechSynthesis.cancel();
   const voice = await pickVoice(lang);
   await sleep(60); // iOS: let cancel() settle
-  if (my !== seq) return;
-  const base = opts.rate ?? useStore.getState().settings.ttsRate[lang];
-  const rate = Math.max(0.5, Math.min(1.5, base * (opts.slow ? 0.7 : 1)));
-  for (const part of chunks(speakable(text, opts.preferKana))) {
-    if (my !== seq) break;
-    await speakOne(part, lang, voice, rate, my);
+  const rate = clampRate((opts.rate ?? useStore.getState().settings.ttsRate[lang]) * (opts.slow ? SLOW_DEVICE : 1));
+  for (const part of chunks(text)) {
+    if (!mine()) return;
+    await speakOne(part, lang, voice, rate);
   }
 }
 
-/** Speak target-language text. Resolves when finished (or interrupted by a newer call). */
-export function speak(text: string, lang: Lang, opts: SpeakOptions = {}): Promise<void> {
-  readingSeq++; // a direct call interrupts any multi-line reading
-  return speakInternal(text, lang, opts);
+// ---------------------------------------------------------------- speaking
+
+export interface SpeakOptions {
+  /** the turtle button: slower than the learner's own speed */
+  slow?: boolean;
+  /** instead of the speed in the settings */
+  rate?: number;
 }
 
-/** Speak several lines in order (dialogues, listening questions). */
-export async function speakLines(lines: string[], lang: Lang, opts: SpeakOptions & { gapMs?: number } = {}): Promise<void> {
-  const token = ++readingSeq;
-  for (const line of lines) {
-    if (token !== readingSeq) return;
-    await speakInternal(line, lang, opts);
-    if (token !== readingSeq) return;
-    await sleep(opts.gapMs ?? 300);
+const natural = () => useStore.getState().settings.voiceMode !== 'device';
+
+/** false = the phone cut the line off (a call, the lock screen): do not go on with the next one. */
+async function sayLine(line: Line, lang: Lang, opts: SpeakOptions, mine: () => boolean): Promise<boolean> {
+  const text = spokenText(textOf(line), lang);
+  if (!text) return true;
+  const clip = natural() ? await clipFor({ lang, text, voice: voiceOf(line) }) : null;
+  if (!mine()) return false;
+  if (clip) {
+    const rate = clampRate((opts.rate ?? useStore.getState().settings.clipRate[lang]) * (opts.slow ? SLOW_CLIP : 1));
+    const played = await play(clip, rate);
+    if (played !== 'failed') return played === 'ended';
+    if (!mine()) return false;
   }
+  await sayWithDevice(text, lang, opts, mine);
+  return true;
+}
+
+/**
+ * Speak target-language text. Resolves when finished (or interrupted by a newer call). `voice`: whose recording
+ * to play when there are several (dialogue lines).
+ */
+export function speak(text: string, lang: Lang, opts: SpeakOptions & { voice?: VoiceId } = {}): Promise<void> {
+  return take(async (mine) => {
+    await sayLine({ text, voice: opts.voice }, lang, opts, mine);
+  });
+}
+
+/** Speak several lines in order, `gapMs` apart (dialogues, listening questions). */
+export function speakLines(lines: readonly Line[], lang: Lang, opts: SpeakOptions & { gapMs?: number } = {}): Promise<void> {
+  return take(async (mine) => {
+    for (const [i, line] of lines.entries()) {
+      if (i) await sleep(opts.gapMs ?? 300);
+      if (!mine()) return;
+      const said = sayLine(line, lang, opts, mine);
+      // fetched while this one plays, so that the pause between them is only the intended one
+      const next = lines[i + 1];
+      if (next !== undefined && natural()) preload({ lang, text: textOf(next), voice: voiceOf(next) });
+      if (!(await said)) return;
+    }
+  });
 }
 
 export function isSpeaking(): boolean {
-  return ttsSupported() && speechSynthesis.speaking;
+  return playing() || (ttsSupported() && speechSynthesis.speaking);
 }

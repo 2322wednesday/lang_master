@@ -1,10 +1,13 @@
 // 진단 (docs/SPEC.md §3.17, docs/research/ios-pwa.md Recommendation 11): one snapshot of what this
-// device/browser offers — UA, iOS version, display mode, voices (+ load time), storage persistence and
-// quota, recording/recognition support, service worker, state and revlog size, Claude settings.
+// device/browser offers — UA, iOS version, display mode, recorded voices (what is on the phone, where the last
+// sound came from), device voices (+ load time), storage persistence and quota, recording/recognition support,
+// service worker, state and revlog size, Claude settings.
 // Every probe is guarded: a failing probe becomes a "확인 실패" row, never an exception.
 import { iosVersion } from '../ai/handoff';
 import { useStore } from '../state/store';
+import { lastSource, ready, status, voices, type AudioSource } from '../lib/clips';
 import { manifest } from '../lib/content';
+import { formatMb } from '../lib/recordings';
 import { exportRevlog } from '../lib/revlog';
 import { ttsSupported, voicesFor } from '../lib/tts';
 import { recognitionSupported, recordingSupported } from '../lib/speech';
@@ -65,6 +68,35 @@ function deviceRows(): DiagRow[] {
     { label: '화면', value: `${window.innerWidth}×${window.innerHeight} @${window.devicePixelRatio}x` },
     { label: '다크 모드(시스템)', value: yesNo(media('(prefers-color-scheme: dark)')) },
     { label: '터치 포인트', value: String(navigator.maxTouchPoints ?? 0) },
+  ];
+}
+
+export const SOURCE_KO: Record<AudioSource, string> = {
+  memory: '녹음(메모리)',
+  pack: '녹음(저장한 묶음)',
+  clip: '녹음(받아 둔 문장)',
+  network: '녹음(인터넷)',
+  device: '기기 음성',
+};
+
+async function recordingRows(): Promise<DiagRow[]> {
+  if (!(await ready())) return [{ label: '녹음 파일', value: '목록을 불러오지 못함' }];
+  const st = await status();
+  if (!st.total) return [{ label: '녹음 파일', value: '없음' }];
+  const last = lastSource();
+  const s = useStore.getState().settings;
+  const names = (lang: 'en' | 'ja') =>
+    Object.entries(voices()[lang] ?? {})
+      .map(([id, v]) => `${id} ${v.name}${v.model ? ` (${v.model})` : ''}`)
+      .join(', ') || '없음';
+  return [
+    { label: '녹음 파일', value: `${st.clips.toLocaleString('ko-KR')}개 · 묶음 ${st.total}개 · ${formatMb(st.bytes)}` },
+    { label: '이 기기에 저장', value: `묶음 ${st.have}개 · ${formatMb(st.bytesHave)}` },
+    { label: '영어 녹음 음성', value: names('en') },
+    { label: '일본어 녹음 음성', value: names('ja') },
+    { label: '마지막으로 들은 소리', value: last ? SOURCE_KO[last] : '아직 없음' },
+    { label: '음성 설정', value: `${s.voiceMode === 'natural' ? '자연스러운 음성' : '기기 음성'} · 모두 저장 ${s.audioOffline ? '켬' : '끔'}` },
+    { label: '녹음 속도', value: `영어 ${s.clipRate.en} · 일본어 ${s.clipRate.ja}` },
   ];
 }
 
@@ -193,15 +225,17 @@ function claudeRows(): DiagRow[] {
 }
 
 export async function collectDiagnostics(): Promise<DiagSection[]> {
-  const [device, voices, storage, app] = await Promise.all([
+  const [device, recordings, tts, storage, app] = await Promise.all([
     guard('기기', deviceRows),
+    guard('녹음 파일', recordingRows),
     guard('음성', voiceRows),
     guard('저장 공간', storageRows),
     guard('앱', appRows),
   ]);
   return [
     { title: '기기·브라우저', rows: device },
-    { title: '음성(TTS)', rows: voices },
+    { title: '녹음된 음성', rows: recordings },
+    { title: '음성(TTS)', rows: tts },
     { title: '저장 공간', rows: storage },
     { title: '녹음·음성 인식', rows: await guard('녹음', mediaRows) },
     { title: '앱·서비스 워커', rows: app },

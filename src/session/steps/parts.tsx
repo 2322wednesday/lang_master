@@ -2,8 +2,8 @@
 import { useState, type ReactNode } from 'react';
 import type { Dialogue, Lang } from '../../types/content';
 import type { TextLang } from '../../engine/types';
-import { audioText } from '../../engine/build';
 import { plain } from '../../lib/ruby';
+import { dialogueLines, type Line } from '../../lib/spoken';
 import { TargetText } from '../../components/ui';
 import { GlossText, useGlossEntries } from '../../components/GlossText';
 import { Icon } from '../../components/Icon';
@@ -52,7 +52,7 @@ export function TargetPrompt({
 }: {
   text: string;
   lang: Lang;
-  audio?: readonly string[];
+  audio?: readonly Line[];
   onPlay?: () => void;
   gloss?: boolean | string;
 }) {
@@ -65,7 +65,7 @@ export function TargetPrompt({
 }
 
 /** Audio-only prompt: a big speaker (the text appears after answering). */
-export function ListenPrompt({ lines, lang, caption, onPlay }: { lines: readonly string[]; lang: Lang; caption?: string; onPlay?: () => void }) {
+export function ListenPrompt({ lines, lang, caption, onPlay }: { lines: readonly Line[]; lang: Lang; caption?: string; onPlay?: () => void }) {
   return (
     <div className="ss-listen">
       <AudioPair lines={lines} lang={lang} size="lg" onPlay={onPlay} />
@@ -136,7 +136,7 @@ function speakerOrder(d: Dialogue): string[] {
   return out;
 }
 
-/** Dialogue lines as chat bubbles, each with ▶ (`gloss`: tap-to-gloss on the lines). */
+/** Dialogue lines as chat bubbles, each with ▶ in its speaker's voice (`gloss`: tap-to-gloss on the lines). */
 export function DialogueLines({
   dialogue,
   lang,
@@ -153,6 +153,7 @@ export function DialogueLines({
   gloss?: boolean;
 }) {
   const order = speakerOrder(dialogue);
+  const said = dialogueLines(dialogue, lang);
   return (
     <div className="ss-dialogue">
       {dialogue.lines.slice(0, count ?? dialogue.lines.length).map((line, i) => {
@@ -163,7 +164,7 @@ export function DialogueLines({
             <div className="ss-line-bubble">
               <div className="ss-line-main">
                 <TargetText text={line.text} lang={lang} className="ss-line-text" gloss={gloss} />
-                <SpeakButton lines={[audioText(line.text, lang)]} lang={lang} label="이 대사 듣기" />
+                <SpeakButton lines={[said[i]]} lang={lang} label="이 대사 듣기" />
               </div>
               {showKoPron && line.koPron && <div className="ss-kopron">{line.koPron}</div>}
               {showTranslation && <div className="ss-line-tr">{line.translation}</div>}

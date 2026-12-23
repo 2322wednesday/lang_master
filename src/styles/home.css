@@ -195,7 +195,7 @@
   color: var(--ink-2);
 }
 
-/* ---------------------------------------------------------------- notice cards (repair, weekly report, backup) */
+/* ---------------------------------------------------------------- notice cards (repair, weekly report, voices, backup) */
 .td-note {
   display: flex;
   align-items: center;
@@ -280,6 +280,33 @@
   right: 4px;
   transform: translateY(-50%);
   color: var(--ink-3);
+}
+/* the voices card: its bar and buttons take the whole width under the text */
+.td-voice {
+  flex-wrap: wrap;
+}
+.td-voice .td-note-ic {
+  background: var(--ok-soft);
+  color: var(--ok-ink);
+}
+.td-voice .td-note-sub {
+  font-variant-numeric: tabular-nums;
+}
+.td-voice > .progress,
+.td-voice-acts {
+  flex: 1 0 100%;
+}
+.td-voice-acts {
+  display: flex;
+  gap: 8px;
+}
+.td-voice-acts .btn {
+  min-height: 46px;
+  padding: 8px 14px;
+  font-size: 15px;
+}
+.td-voice-acts .btn:first-child {
+  flex: 1;
 }
 .td-steps {
   display: flex;

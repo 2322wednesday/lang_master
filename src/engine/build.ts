@@ -16,10 +16,11 @@ import type {
 } from '../types/content';
 import type { CardState, MistakeEntry, PracticeItemV1, PracticePack } from '../types/state';
 import { plain, segments } from '../lib/ruby';
+import { itemSpeech, spokenText as audioText } from '../lib/spoken';
+import { detectLang, joinChunks, normKey, orderTokens } from '../lib/text';
 import { sample, shuffle } from '../lib/id';
 import { kanaItem } from '../lib/items';
 import { stageFormat } from '../lib/srs';
-import { joinChunks } from './grade';
 import { kanaPartTitle, silentKana, soundsSame, splitKanaParts } from './kana';
 import type {
   BuildStep,
@@ -53,30 +54,8 @@ export const LANG_NAME: Record<Lang, string> = { en: '영어', ja: '일본어' }
 
 // ---------------------------------------------------------------- text helpers
 
-const HANGUL = /[\uac00-\ud7a3\u3131-\u318e]/;
-const JAPANESE = /[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uff66-\uff9f]/;
-
-/** Language of a display string: any Hangul → Korean, else any kana/kanji → Japanese, else English. */
-export function detectLang(s: string): TextLang {
-  if (HANGUL.test(s)) return 'ko';
-  if (JAPANESE.test(s)) return 'ja';
-  return 'en';
-}
-
-/** Comparison key for de-duplicating choices. */
-export function normKey(s: string): string {
-  return plain(s)
-    .normalize('NFKC')
-    .toLowerCase()
-    .replace(/[\s.,!?;:'"“”‘’。、！？「」『』（）()〜~…・-]/g, '');
-}
-
-/** Text to speak: drops pattern placeholders (〜, ~, (notes)) and expands sb/sth. */
-export function audioText(text: string, lang: Lang): string {
-  let t = plain(text).replace(/[（(][^）)]*[）)]/g, ' ').replace(/[〜～~]/g, '');
-  if (lang === 'en') t = t.replace(/\bsb\b/g, 'someone').replace(/\bsth\b/g, 'something').replace(/\//g, ' or ');
-  return t.replace(/\s+/g, ' ').trim();
-}
+// shared with the voice scripts, which record what these make the app say (lib/audioLines.ts)
+export { audioText, detectLang, normKey, orderTokens };
 
 /** EN items with placeholders cannot be typed or blanked verbatim. */
 function hasPlaceholder(text: string): boolean {
@@ -326,7 +305,7 @@ export function meaningStep(item: Item, pool: Item[]): ChoiceStep | null {
     instruction: '알맞은 뜻을 고르세요',
     prompt: item.text,
     promptLang: item.lang,
-    audio: [audioText(item.text, item.lang)],
+    audio: [itemSpeech(item)],
     choices,
     answer,
     explanation: item.note,
@@ -347,7 +326,7 @@ export function reverseStep(item: Item, pool: Item[]): ChoiceStep | null {
     instruction: `${LANG_NAME[item.lang]}로 어떻게 말할까요?`,
     prompt: item.meaning,
     promptLang: 'ko',
-    answerAudio: audioText(item.text, item.lang),
+    answerAudio: itemSpeech(item),
     choices,
     answer,
     explanation: item.note,
@@ -369,7 +348,8 @@ export function listenStep(item: Item, pool: Item[]): ChoiceStep | null {
     prompt: item.text,
     promptLang: item.lang,
     hidePromptUntilAnswered: true,
-    audio: [audioText(item.text, item.lang)],
+    audio: [itemSpeech(item)],
+    answerAudio: itemSpeech(item),
     choices,
     answer,
   };
@@ -391,7 +371,7 @@ export function kanjiReadStep(item: Item, pool: Item[]): ChoiceStep | null {
     instruction: '읽는 법을 고르세요',
     prompt: plain(item.text),
     promptLang: 'ja',
-    answerAudio: audioText(item.text, 'ja'),
+    answerAudio: itemSpeech(item),
     choices,
     answer,
     explanation: [item.hanja, item.meaning].filter(Boolean).join(' · '),
@@ -517,7 +497,7 @@ export function typeStep(item: Item): TypeStep | null {
     itemIds: [item.id],
     instruction: '영어로 입력하세요',
     prompt: item.meaning,
-    answerAudio: audioText(item.text, 'en'),
+    answerAudio: itemSpeech(item),
     answers: [item.text],
     hint: hintFor(item.text),
     explanation: item.note,
@@ -543,6 +523,7 @@ export function speakStep(item: Item, ctx: BuildCtx, mode?: SpeakStep['mode']): 
     itemIds: [item.id],
     instruction: m === 'shadow' ? '듣고 따라 말해 보세요' : `${LANG_NAME[item.lang]}로 말해 보세요`,
     text,
+    ...(!useEx && item.ttsText ? { say: itemSpeech(item) } : {}),
     translation: useEx ? ex!.translation : item.meaning,
     koPron: ctx.koPron ? (useEx ? ex!.koPron : item.koPron) : undefined,
   };
@@ -564,7 +545,7 @@ export function listenMeaningStep(item: Item, pool: Item[]): ChoiceStep | null {
     prompt: item.text,
     promptLang: item.lang,
     hidePromptUntilAnswered: true,
-    audio: [audioText(item.text, item.lang)],
+    audio: [itemSpeech(item)],
     choices,
     answer,
     explanation: item.note,
@@ -646,7 +627,7 @@ export function matchStep(items: Item[], key: string): MatchStep | null {
     picked.push(it);
     seenL.add(l);
     seenR.add(r);
-    pairs.push({ id: it.id, left: it.text, leftLang: it.lang, right, rightLang: 'ko' });
+    pairs.push({ id: it.id, left: it.text, leftLang: it.lang, right, rightLang: 'ko', ...(it.ttsText ? { say: itemSpeech(it) } : {}) });
     if (pairs.length >= 5) break;
   }
   if (pairs.length < 3) return null;
@@ -943,6 +924,7 @@ export function fromExercise(ex: Exercise, lang: Lang, opts: { mode?: ChoiceMode
         prompt: ex.question,
         promptLang: detectLang(ex.question),
         audio: ex.audio.map((a) => audioText(a, lang)),
+        ...(ex.voices ? { voices: ex.voices } : {}),
         transcript: ex.audio,
         choices,
         answer,
@@ -1499,29 +1481,6 @@ export function buildReteach(entries: ReviewEntry[], ctx: BuildCtx, opts: { allK
     reviewItemIds: entries.map((e) => e.item.id),
     xpBase: 0,
   });
-}
-
-/** Reconstructs the token order that spells `answer` (practice "order" items list tokens shuffled). */
-export function orderTokens(tokens: string[], answer: string, lang: Lang): string[] | null {
-  const target = normKey(answer);
-  const used = new Array(tokens.length).fill(false);
-  const out: string[] = [];
-  const go = (sofar: string): boolean => {
-    if (sofar === target) return out.length === tokens.length;
-    for (let i = 0; i < tokens.length; i++) {
-      if (used[i]) continue;
-      const next = sofar + normKey(tokens[i]);
-      if (!target.startsWith(next)) continue;
-      used[i] = true;
-      out.push(tokens[i]);
-      if (go(next)) return true;
-      used[i] = false;
-      out.pop();
-    }
-    return false;
-  };
-  void lang;
-  return go('') ? [...out] : null;
 }
 
 /** Step key of a Claude practice item: "practice:<unit id>:<item id>". */

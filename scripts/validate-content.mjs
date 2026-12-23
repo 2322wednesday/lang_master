@@ -271,6 +271,11 @@ function checkExercise(f, ctx, ex, lang, itemIds) {
       break;
     case 'listen':
       if (!Array.isArray(ex.audio) || !ex.audio.length || !ex.audio.every(isStr)) err(f, `${ctx}: audio must be non-empty string[]`);
+      // who says each line: without it two people talking could end up in one voice, or one person in two
+      if (ex.voices !== undefined) {
+        if (!Array.isArray(ex.voices) || ex.voices.length !== ex.audio?.length || !ex.voices.every((v) => v === 'f' || v === 'm'))
+          err(f, `${ctx}: voices must have "f" or "m" for each audio line`);
+      } else if (ex.audio?.length > 1) warn(f, `${ctx}: ${ex.audio.length} audio lines without voices ("f" / "m" per line)`);
       if (!isStr(ex.question)) err(f, `${ctx}: question required`);
       checkChoices(f, ctx, ex);
       break;

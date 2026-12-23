@@ -6,13 +6,12 @@ import type { Lang } from '../types/content';
 import { normKey } from '../engine/build';
 import { mistakeQuestion } from '../ai/templates';
 import { findUnitMeta } from '../lib/content';
-import { speak } from '../lib/tts';
 import { useStore } from '../state/store';
 import { AskClaudeLink } from '../components/AskClaude';
 import { Icon } from '../components/Icon';
 import { answerSpeech, exerciseLabel, expectedDisplay, extraContext, promptText } from './describe';
 import { answerDiff, type DiffPart } from './diff';
-import { AudioPair } from './audio';
+import { AudioPair, playLines } from './audio';
 import { RichText } from './RichText';
 import { TextIn } from './steps/parts';
 import type { StepResult } from './types';
@@ -81,7 +80,7 @@ export function FeedbackSheet({
   // chime first (played by the runner), then the voice of the answer
   useEffect(() => {
     if (!autoplay || tone === 'bad' || !voice?.auto) return;
-    const t = window.setTimeout(() => void speak(voice.text, voice.lang), 450);
+    const t = window.setTimeout(() => void playLines(voice.lines, voice.lang), 450);
     return () => window.clearTimeout(t);
   }, [autoplay, tone, voice]);
 
@@ -144,7 +143,7 @@ export function FeedbackSheet({
       <div className="ss-fb-head">
         <Icon name={tone === 'bad' ? 'xCircle' : 'checkCircle'} size={26} />
         <h2 className="ss-fb-title">{title}</h2>
-        {voice && <AudioPair lines={[voice.text]} lang={voice.lang} />}
+        {voice && <AudioPair lines={voice.lines} lang={voice.lang} />}
       </div>
 
       {/* answer and explanation scroll inside the sheet, which never takes more than about half the screen:

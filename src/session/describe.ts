@@ -1,7 +1,7 @@
 // Pure text helpers of the session player: prompt strings for the mistake log and Claude,
 // Korean labels, answer audio, empty-state copy, streak lines and the "다음 학습" pick.
 import type { Lang } from '../types/content';
-import type { ChoiceMode, GradedStep, Session, SessionType, Step, TextLang } from '../engine/types';
+import type { ChoiceMode, ChoiceStep, GradedStep, Session, SessionType, Step, TextLang } from '../engine/types';
 import type { StreakEvent } from '../lib/gamify';
 import type { PlanBlock, PlanTask, TodayPlan } from '../engine/plan';
 import type { IconName } from '../components/Icon';
@@ -9,6 +9,7 @@ import { audioText, buildAnswerText, normKey } from '../engine/build';
 import { silentKana } from '../engine/kana';
 import { levenshtein, normalizeAnswer } from '../engine/grade';
 import { plain } from '../lib/ruby';
+import { listenVoice, textOf, type Line } from '../lib/spoken';
 
 const squash = (s: string) => s.replace(/\s+/g, ' ').trim();
 
@@ -115,8 +116,15 @@ export function expectedDisplay(step: GradedStep): { text: string; lang: TextLan
   }
 }
 
+/** The prompt audio of a choice step; a listening exercise with several lines says who speaks each one. */
+export function promptLines(step: Pick<ChoiceStep, 'audio' | 'voices'>): Line[] {
+  const { audio = [], voices } = step;
+  return audio.map((text, i): Line => (voices?.[i] ? { text, voice: listenVoice(voices[i]) } : text)).filter((l) => textOf(l).trim());
+}
+
 export interface AnswerSpeech {
-  text: string;
+  /** said one after another: usually one line, several when ▶ repeats a listening exercise */
+  lines: Line[];
   lang: Lang;
   /** play automatically after a correct answer (false when it only repeats the prompt audio) */
   auto: boolean;
@@ -129,14 +137,14 @@ export function answerSpeech(step: GradedStep): AnswerSpeech | null {
     if (!raw) return null;
     const text = audioText(raw, lang);
     if (!text || (lang === 'ja' && silentKana(text))) return null;
-    return { text, lang, auto: auto && !prompted.has(normKey(text)) };
+    return { lines: [text], lang, auto: auto && !prompted.has(normKey(text)) };
   };
   switch (step.kind) {
     case 'choice': {
       const c = step.choices[step.answer];
       if (step.answerAudio) return make(step.answerAudio, step.lang);
       if (c && c.lang !== 'ko') return make(c.text, c.lang);
-      if (step.audio?.length) return { text: step.audio.join(' '), lang: step.lang, auto: false };
+      if (step.audio?.length) return { lines: promptLines(step), lang: step.lang, auto: false };
       if (step.prompt && step.promptLang && step.promptLang !== 'ko') return make(step.prompt, step.promptLang, false);
       return null;
     }
@@ -145,7 +153,7 @@ export function answerSpeech(step: GradedStep): AnswerSpeech | null {
     case 'type':
       return make(step.answerAudio ?? step.answers[0], step.lang);
     case 'speak':
-      return make(step.text, step.lang, false);
+      return make(step.say ?? step.text, step.lang, false);
     case 'match':
       return null;
   }

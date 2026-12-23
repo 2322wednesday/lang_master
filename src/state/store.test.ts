@@ -120,6 +120,25 @@ describe('migrate', () => {
     expect(bad.skinAsked).toBeUndefined();
     expect(load({}).settings.skin).toBeUndefined();
   });
+
+  it('gives saves from before the recorded voices the new defaults and leaves the device voice as it was set', () => {
+    const old = load({ settings: { onboarded: true, ttsRate: { en: 0.8 }, voiceURI: { ja: 'kyoko' } } }).settings;
+    expect(old).toMatchObject({ voiceMode: 'natural', clipRate: { en: 1, ja: 1 }, audioOffline: false, audioCardSeen: false });
+    expect(old).toMatchObject({ onboarded: true, ttsRate: { en: 0.8, ja: 0.9 }, voiceURI: { ja: 'kyoko' } });
+    expect(load({}).settings).toEqual(initialState().settings);
+  });
+
+  it('keeps the voice settings of a save, and ignores values it does not know', () => {
+    const set = { voiceMode: 'device', audioOffline: true, audioCardSeen: true };
+    expect(load({ settings: { ...set, clipRate: { ja: 0.85 } } }).settings).toMatchObject({ ...set, clipRate: { en: 1, ja: 0.85 } });
+    const bad = load({ settings: { voiceMode: 'robot', audioOffline: 'yes', audioCardSeen: 1, clipRate: null } }).settings;
+    expect(bad).toMatchObject({ voiceMode: 'natural', audioOffline: false, audioCardSeen: false, clipRate: { en: 1, ja: 1 } });
+    // what is saved now loads the same way
+    const s = initialState();
+    s.settings.voiceMode = 'device';
+    s.settings.clipRate.en = 1.1;
+    expect(load(JSON.parse(JSON.stringify(s))).settings).toEqual(s.settings);
+  });
 });
 
 describe('hydrate', () => {

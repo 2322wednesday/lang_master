@@ -9,6 +9,9 @@ import type { Outcome, Session, Step } from '../engine/types';
 import type { FinishReport } from '../engine/finish';
 
 const finish = vi.hoisted(() => ({ calls: [] as { session: Session; outcomes: Outcome[]; seconds: number }[], score: 50 }));
+/** speak(): what it was given, and when it is over */
+const speech = vi.hoisted(() => ({ said: [] as string[], over: Promise.resolve() as Promise<void> }));
+vi.mock('../lib/clips', () => ({ prefetch: vi.fn(async () => {}) }));
 
 vi.mock('../engine/finish', async (importOriginal) => {
   const real = await importOriginal<typeof import('../engine/finish')>();
@@ -45,7 +48,10 @@ vi.mock('../lib/tts', () => ({
   unlockTts: () => {},
   stopSpeaking: () => {},
   isSpeaking: () => false,
-  speak: () => Promise.resolve(),
+  speak: (text: string) => {
+    speech.said.push(text);
+    return speech.over;
+  },
   speakLines: () => Promise.resolve(),
 }));
 vi.mock('../lib/sfx', () => ({
@@ -55,6 +61,7 @@ vi.mock('../lib/sfx', () => ({
 
 import { initialState, useStore } from '../state/store';
 import { ConfirmHost } from '../components/common';
+import { prefetch } from '../lib/clips';
 import { sfx } from '../lib/sfx';
 import { SessionRunner } from './SessionRunner';
 import { INFLIGHT_KEY } from './inflight';
@@ -211,6 +218,9 @@ beforeAll(() => {
 beforeEach(() => {
   finish.calls.length = 0;
   finish.score = 50;
+  speech.said.length = 0;
+  speech.over = Promise.resolve();
+  vi.mocked(prefetch).mockReset().mockResolvedValue();
   localStorage.clear();
   sessionStorage.clear();
   vi.mocked(sfx.correct).mockClear();
@@ -222,6 +232,59 @@ beforeEach(() => {
 });
 
 afterEach(unmount);
+
+describe('recorded voices', () => {
+  it('fetches what the session says while its start card is on screen', async () => {
+    await render(runner(() => Promise.resolve(lesson())));
+    expect(find('button', '시작하기')).toBeTruthy();
+    const lines = vi.mocked(prefetch).mock.calls.at(-1)![0];
+    expect([...new Set(lines.map((l) => `${l.lang} ${l.text}`))]).toEqual([
+      'ja 水',
+      'ja 水をください。',
+      'ja みず',
+      'ja みずをください',
+      'en touch base', // (a generated step brings its whole sentence: answerAudio)
+      'ja ひ',
+      'ja 水をください',
+    ]);
+  });
+
+  it('not with 기기 음성, and trouble with it never keeps a session from starting', async () => {
+    useStore.getState().setSettings({ voiceMode: 'device' });
+    await render(runner(() => Promise.resolve(lesson())));
+    expect(prefetch).not.toHaveBeenCalled();
+    await unmount();
+    useStore.getState().setSettings({ voiceMode: 'natural' });
+    vi.mocked(prefetch).mockRejectedValue(new Error('no storage'));
+    await render(runner(() => Promise.resolve(lesson())));
+    expect(prefetch).toHaveBeenCalled();
+    await click(find('button', '시작하기'));
+    expect(host.textContent).toContain('미즈');
+  });
+
+  it('the response time starts when the prompt has been heard: an answer before that has none', async () => {
+    let end = () => {};
+    speech.over = new Promise((r) => (end = r));
+    const only = (key: string): Step => ({ ...choice, key }) as Step;
+    await render(runner(() => Promise.resolve(lesson({ steps: [only('a'), only('b')], retryWrong: false }))));
+    await click(find('button', '시작하기'));
+    await flush(100);
+    expect(speech.said).toEqual(['みず']);
+    await click(find('button.ss-choice', '물'));
+    await click(find('button', '확인', true)); // still talking
+    speech.over = Promise.resolve();
+    await click(find('button', '계속', true));
+    await flush(100);
+    await click(find('button.ss-choice', '물'));
+    await click(find('button', '확인', true)); // after the end
+    await click(find('button', '계속', true));
+    end();
+    const [a, b] = finish.calls[0].outcomes;
+    expect([a.key, a.rtMs]).toEqual(['a', null]);
+    expect(b.key).toBe('b');
+    expect(b.rtMs).toBeGreaterThanOrEqual(0);
+  });
+});
 
 describe('SessionRunner', () => {
   it('plays a lesson through every step kind and reports full outcomes', async () => {

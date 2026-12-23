@@ -3,6 +3,7 @@ import { useEffect, useState, type ReactNode } from 'react';
 import { create } from 'zustand';
 import type { Lang } from '../types/content';
 import type { CardState } from '../types/state';
+import type { VoiceId } from '../lib/spoken';
 import { speak, stopSpeaking, unlockTts } from '../lib/tts';
 import { unlockAudio } from '../lib/sfx';
 import { strength } from '../lib/srs';
@@ -11,7 +12,7 @@ import { Icon } from './Icon';
 
 // ---------------------------------------------------------------- audio
 
-/** Unlocks Web Audio + speech synthesis; call from the first tap of a flow. */
+/** Unlocks Web Audio, recorded voices and speech synthesis; call from the first tap of a flow. */
 export function unlockAllAudio() {
   unlockAudio();
   unlockTts();
@@ -24,7 +25,7 @@ export function AudioButton({
   label,
   size = 22,
   className = 'icon-btn',
-  preferKana,
+  voice,
   onPlay,
 }: {
   text: string;
@@ -33,7 +34,8 @@ export function AudioButton({
   label?: string;
   size?: number;
   className?: string;
-  preferKana?: boolean;
+  /** whose recording to play when there are several (dialogue lines) */
+  voice?: VoiceId;
   onPlay?: () => void;
 }) {
   const [busy, setBusy] = useState(false);
@@ -47,7 +49,7 @@ export function AudioButton({
         unlockAllAudio();
         onPlay?.();
         setBusy(true);
-        void speak(text, lang, { slow, preferKana }).finally(() => setBusy(false));
+        void speak(text, lang, { slow, voice }).finally(() => setBusy(false));
       }}
     >
       <Icon name={slow ? 'turtle' : 'speaker'} size={size} />

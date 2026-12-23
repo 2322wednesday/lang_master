@@ -33,11 +33,3 @@ export function segments(text: string): RubySegment[] {
   if (last < text.length) out.push({ base: text.slice(last) });
   return out;
 }
-
-/**
- * Text to feed to TTS. Japanese voices pitch-accent kanji words better than bare kana,
- * so the plain (kanji) text is spoken; pass preferKana for items whose kanji reading is ambiguous.
- */
-export function speakable(text: string, preferKana = false): string {
-  return preferKana ? kanaReading(text) : plain(text);
-}

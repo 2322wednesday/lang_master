@@ -91,9 +91,30 @@ describe('labels and answers', () => {
   });
 
   it('auto-plays the answer only when it was not the prompt audio', () => {
-    expect(answerSpeech(fill)).toEqual({ text: '水をください。', lang: 'ja', auto: true });
+    expect(answerSpeech(fill)).toEqual({ lines: ['水をください。'], lang: 'ja', auto: true });
     expect(answerSpeech(listen)?.auto).toBe(false);
-    expect(answerSpeech(build)).toEqual({ text: '水をください。', lang: 'ja', auto: true });
+    expect(answerSpeech(build)).toEqual({ lines: ['水をください。'], lang: 'ja', auto: true });
+  });
+
+  it('repeats a listening exercise line by line, each in its voice (no recording exists of the joined text)', () => {
+    const dialogue: ChoiceStep = {
+      ...base,
+      kind: 'choice',
+      mode: 'listen',
+      prompt: '지금 몇 시인가요?',
+      promptLang: 'ko',
+      audio: ['今何時ですか。', ' ', '四時半です。'],
+      choices: [
+        { text: '4시 반', lang: 'ko' },
+        { text: '9시 반', lang: 'ko' },
+      ],
+      answer: 0,
+    };
+    expect(answerSpeech(dialogue)).toEqual({ lines: ['今何時ですか。', '四時半です。'], lang: 'ja', auto: false });
+    expect(answerSpeech({ ...dialogue, audio: ['今何時ですか。', '四時半です。'], voices: ['m', 'f'] })?.lines).toEqual([
+      { text: '今何時ですか。', voice: 'm1' },
+      { text: '四時半です。', voice: 'f1' },
+    ]);
   });
 
   it('never plays っ, ッ or ー on their own (they make no sound)', () => {
@@ -115,10 +136,10 @@ describe('labels and answers', () => {
       expect(answerSpeech(read(c))).toBeNull();
       expect(answerSpeech(read(c, c))).toBeNull();
     }
-    expect(answerSpeech(read('つ', 'つ'))).toEqual({ text: 'つ', lang: 'ja', auto: true });
-    expect(answerSpeech(read('つ'))).toEqual({ text: 'つ', lang: 'ja', auto: false });
+    expect(answerSpeech(read('つ', 'つ'))).toEqual({ lines: ['つ'], lang: 'ja', auto: true });
+    expect(answerSpeech(read('つ'))).toEqual({ lines: ['つ'], lang: 'ja', auto: false });
     // a word with っ still has its sound
-    expect(answerSpeech(read('きって', 'きって'))?.text).toBe('きって');
+    expect(answerSpeech(read('きって', 'きって'))?.lines).toEqual(['きって']);
   });
 });
 

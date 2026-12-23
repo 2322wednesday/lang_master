@@ -4,15 +4,16 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { Lang } from '../types/content';
 import type { Route } from '../lib/router';
+import { lastSource } from '../lib/clips';
 import { speak, stopSpeaking, ttsSupported } from '../lib/tts';
 import { recognitionSupported, recognizeOnce, recordingSupported, startRecording, type Recording } from '../lib/speech';
 import { TopBar, toast } from '../components/ui';
 import { CopyButton } from '../components/AskClaude';
 import { unlockAllAudio } from '../components/common';
 import { Icon } from '../components/Icon';
-import { collectDiagnostics, formatDiagnostics, type DiagRow, type DiagSection } from '../me/diagnostics';
+import { collectDiagnostics, formatDiagnostics, SOURCE_KO, type DiagRow, type DiagSection } from '../me/diagnostics';
 import { formatBytes } from '../me/platform';
-import { VOICE_SAMPLES } from '../me/VoiceSettings';
+import { VOICE_SAMPLES } from '../lib/spoken';
 
 const LANG_NAME: Record<Lang, string> = { en: '영어', ja: '일본어' };
 const RECORD_MS = 3000;
@@ -68,14 +69,14 @@ export default function Diagnostics({ route: _route }: { route: Route }) {
     if (running) return;
     unlockAllAudio(); // inside the tap: iOS needs a gesture for the first utterance
     const label = `${LANG_NAME[lang]} 음성 재생`;
-    if (!ttsSupported()) {
-      addTest(label, '지원 안 함');
-      return;
-    }
     setRunning(label);
     const t0 = performance.now();
     speak(VOICE_SAMPLES[lang], lang).then(
-      () => addTest(label, `${Math.round(performance.now() - t0)} ms 뒤 끝남 (들렸는지 직접 확인해 주세요)`),
+      () => {
+        const from = lastSource() ?? 'device';
+        if (from === 'device' && !ttsSupported()) addTest(label, '지원 안 함');
+        else addTest(label, `${Math.round(performance.now() - t0)} ms 뒤 끝남 · ${SOURCE_KO[from]} (들렸는지 직접 확인해 주세요)`);
+      },
       (e: unknown) => addTest(label, `오류: ${errMessage(e)}`),
     ).finally(() => alive.current && setRunning(null));
   };

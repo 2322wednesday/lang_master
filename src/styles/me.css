@@ -339,7 +339,11 @@ a.me-row:active {
   font-weight: 800;
 }
 
-/* voices + rate */
+/* voices + rate (the choice between them uses the .me-order cards) */
+.me-mode-top {
+  gap: 8px;
+  min-height: 24px;
+}
 .me-voice-head {
   display: flex;
   align-items: center;
@@ -359,6 +363,41 @@ a.me-row:active {
   font-size: 17px;
   font-weight: 600;
   line-height: 1.7;
+}
+/* the sample in both recorded voices */
+.me-voice-picks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.me-voice-picks .btn {
+  justify-content: flex-start;
+  padding: 8px 12px;
+  font-size: 15px;
+  text-align: left;
+}
+.me-voice-picks .btn > svg {
+  flex: none;
+}
+.me-voice-pick {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.35;
+}
+.me-voice-name {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+/* the download of all recordings */
+.me-save {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+/* its question lies in a sheet, outside .me-page: Korean wraps between words there too */
+.me-words {
+  word-break: keep-all;
 }
 .me-rate {
   display: flex;

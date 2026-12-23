@@ -57,6 +57,15 @@ export interface Settings {
   koPronMode: 'auto' | 'always' | 'never';
   /** furigana over kanji */
   furigana: boolean;
+  /** 'natural' = recorded voices, with the device voice where there is no recording; 'device' = the device voice only */
+  voiceMode: 'natural' | 'device';
+  /** speed of the recorded voices (1 = as recorded) */
+  clipRate: { en: number; ja: number };
+  /** the learner asked to keep every recording on the phone: new ones are downloaded when the app starts online */
+  audioOffline: boolean;
+  /** the card about the recorded voices on 오늘 was closed */
+  audioCardSeen: boolean;
+  /** speed and voice of the device voice */
   ttsRate: { en: number; ja: number };
   voiceURI: { en?: string; ja?: string };
   sound: boolean;

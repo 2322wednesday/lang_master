@@ -10,7 +10,9 @@ import { navigate, type Route } from '../lib/router';
 import { manifest } from '../lib/content';
 import { kanaLessons } from '../engine/plan';
 import { TIERS } from '../lib/gamify';
-import { speak, stopSpeaking, ttsSupported, voicesFor } from '../lib/tts';
+import { findClip, lastSource, ready } from '../lib/clips';
+import { SOUND_SAMPLES } from '../lib/spoken';
+import { speak, stopSpeaking, voicesFor } from '../lib/tts';
 import { sfx } from '../lib/sfx';
 import { requestPersistence } from '../lib/storage';
 import { unlockAllAudio } from '../components/common';
@@ -26,10 +28,6 @@ import { useSkin } from '../petui/hooks';
 type StepId = 'welcome' | 'install' | 'goal' | 'order' | 'sound' | 'pet' | 'finish';
 const STEPS: StepId[] = ['welcome', 'install', 'goal', 'order', 'sound', 'pet', 'finish'];
 
-const SOUND_SAMPLES: Record<Lang, string> = {
-  en: 'Hello! Nice to meet you.',
-  ja: 'こんにちは。はじめまして。',
-};
 const LANG_NAME: Record<Lang, string> = { en: '영어', ja: '일본어' };
 
 type SoundState = 'idle' | 'playing' | 'done' | 'novoice';
@@ -142,18 +140,17 @@ export default function Onboarding({ route: _route }: { route: Route }) {
 
   const play = (lang: Lang) => {
     unlockAllAudio(); // inside the tap: unlocks Web Audio + speech on iOS
-    if (!ttsSupported()) {
-      setSound((s) => ({ ...s, [lang]: 'novoice' }));
-      return;
-    }
+    const text = SOUND_SAMPLES[lang];
+    const deviceVoices = voicesFor(lang).catch(() => []);
     setSound((s) => ({ ...s, [lang]: 'playing' }));
-    voicesFor(lang).then(
-      (vs) => {
-        if (!vs.length) setSound((s) => ({ ...s, [lang]: 'novoice' }));
-      },
-      () => undefined,
-    );
-    void speak(SOUND_SAMPLES[lang], lang).finally(() => setSound((s) => (s[lang] === 'playing' ? { ...s, [lang]: 'done' } : s)));
+    // neither a recording nor a voice on this phone: nothing to hear
+    void Promise.all([deviceVoices, ready()]).then(([own]) => {
+      if (!own.length && !findClip(lang, text)) setSound((s) => ({ ...s, [lang]: 'novoice' }));
+    });
+    void speak(text, lang).finally(async () => {
+      const silent = lastSource() === 'device' && !(await deviceVoices).length; // the recording could not be fetched
+      setSound((s) => (s[lang] === 'playing' ? { ...s, [lang]: silent ? 'novoice' : 'done' } : s));
+    });
   };
 
   const chime = () => {

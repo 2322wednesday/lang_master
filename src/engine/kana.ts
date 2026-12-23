@@ -5,10 +5,7 @@ import { kanaReading } from '../lib/ruby';
 
 // ---------------------------------------------------------------- sound
 
-/** Characters that make no sound on their own (small っ/ッ, the long-vowel mark ー): never asked by ear or spoken alone. */
-export function silentKana(text: string): boolean {
-  return /^[っッー]$/.test(text.trim());
-}
+export { silentKana } from '../lib/spoken';
 
 /** Katakana → hiragana (ー and other characters unchanged). */
 function hiragana(s: string): string {

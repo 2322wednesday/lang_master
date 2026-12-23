@@ -28,6 +28,7 @@ import {
   WeeklyReportCard,
   type TaskTap,
 } from '../home/TodayParts';
+import { VoiceCard } from '../home/VoiceCard';
 import {
   backupReminder,
   confirmedHref,
@@ -127,6 +128,8 @@ export default function Today({ route: _route }: { route: Route }) {
       {plan.repair && <RepairCard repair={plan.repair} />}
 
       {weekly && <WeeklyReportCard card={weekly} onDismiss={() => useStore.getState().markWeeklySeen(weekly.monday)} />}
+
+      <VoiceCard fresh={fresh} />
 
       {fresh ? (
         <FirstDayHero {...firstSteps()} />

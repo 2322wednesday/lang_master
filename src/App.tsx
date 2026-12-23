@@ -1,6 +1,7 @@
 import { useEffect, useLayoutEffect, useRef } from 'react';
 import { useStore } from './state/store';
 import { navigate, useRoute } from './lib/router';
+import { startClips } from './lib/clips';
 import { resolveSkin, seasonEndPatch, seasonOpenPatch, SEASON_END_COPY, shouldAskSeasonEnd } from './lib/season';
 import { TabBar, ToastHost } from './components/ui';
 import { UpdatePrompt } from './components/UpdatePrompt';
@@ -25,6 +26,13 @@ export default function App() {
   useEffect(() => {
     void useStore.getState().hydrate();
   }, []);
+
+  // recorded voices: load their index, tidy up after a deploy, fetch new ones when the learner keeps them all offline
+  useEffect(() => {
+    if (!hydrated) return;
+    const now = () => useStore.getState().settings;
+    if (now().voiceMode !== 'device') void startClips(() => now().audioOffline && now().voiceMode !== 'device');
+  }, [hydrated]);
 
   useEffect(() => {
     if (needsOnboarding) navigate('/onboarding', { replace: true });

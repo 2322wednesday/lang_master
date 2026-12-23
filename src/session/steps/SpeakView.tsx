@@ -57,6 +57,7 @@ function playElement(a: HTMLAudioElement): Promise<void> {
     };
     const guard = window.setTimeout(done, MAX_REC_MS + 3000);
     a.onended = done;
+    a.onpause = () => a.paused && done(); // ▶, 다시 녹음 or leaving the app stops it (the pause of primeAudio may arrive late)
     a.onerror = done;
     a.play().catch(done);
   });
@@ -79,7 +80,7 @@ export function SpeakView({
   onSubmit: (r: StepResult) => void;
 }) {
   const lang = step.lang;
-  const speech = audioText(step.text, lang);
+  const speech = audioText(step.say ?? step.text, lang);
   const shadow = step.mode === 'shadow';
   const [flipped, setFlipped] = useState(false);
   const [gaveUp, setGaveUp] = useState(false);
@@ -124,11 +125,17 @@ export function SpeakView({
     return () => window.clearTimeout(t);
   }, [autoplay, shadow, speech, lang]);
 
+  /** Stops the learner's own take, and one that compare() would play next. */
+  const hush = () => {
+    player.current?.pause();
+    player.current = null;
+  };
+
   // leaving the app closes the microphone
   useEffect(() => {
     const onVis = () => {
       if (!document.hidden) return;
-      player.current?.pause();
+      hush();
       if (recording.current) {
         recording.current.cancel();
         recording.current = null;
@@ -292,7 +299,7 @@ export function SpeakView({
   const sentence = (
     <div className="ss-target-prompt">
       <TargetText text={step.text} lang={lang} className={promptSize(step.text, lang)} gloss={shadow || flipped} />
-      <AudioPair lines={[speech]} lang={lang} disabled={micOpen} />
+      <AudioPair lines={[speech]} lang={lang} disabled={micOpen} onPlay={hush} />
     </div>
   );
 

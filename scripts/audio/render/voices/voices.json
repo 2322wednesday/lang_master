@@ -1,0 +1,38 @@
+{
+ "en": {
+  "f1": {
+   "file": "enf-2.flac",
+   "text": "Oh, I'm so glad you asked! Honestly, it took me a while to figure it out, but once it clicked, everything made sense. Do you want me to show you how it works?",
+   "word": {
+    "file": "enf-2-words.flac",
+    "text": "Oh, I'm so glad you asked! Honestly, it took me a while to figure it out, but once it clicked, everything made sense. Approve. Candidate. Preferred. Summer. Epoch."
+   }
+  },
+  "m1": {
+   "file": "enm-3.flac",
+   "text": "Oh, I'm so glad you asked! Honestly, it took me a while to figure it out, but once it clicked, everything made sense. Do you want me to show you how it works?",
+   "word": {
+    "file": "enm-3-words.flac",
+    "text": "Oh, I'm so glad you asked! Honestly, it took me a while to figure it out, but once it clicked, everything made sense. Lately. Compliance. Avoid. Common. Product."
+   }
+  },
+  "f2": {
+   "file": "en-f-calm-3.flac",
+   "text": "Oh, I'm so glad you asked! Honestly, it took me a while to figure it out, but once it clicked, everything made sense. Do you want me to show you how it works?"
+  },
+  "m2": {
+   "file": "en-m-friend-2.flac",
+   "text": "Oh, I'm so glad you asked! Honestly, it took me a while to figure it out, but once it clicked, everything made sense. Do you want me to show you how it works?"
+  }
+ },
+ "ja": {
+  "f1": {
+   "file": "ja-f-calm-5.flac",
+   "text": "こんにちは。今日はとてもいい天気ですね。よかったら、いっしょに散歩に行きませんか。駅の近くに、きれいな公園があるんですよ。"
+  },
+  "m1": {
+   "file": "ja-m-young-0.flac",
+   "text": "こんにちは。今日はとてもいい天気ですね。よかったら、いっしょに散歩に行きませんか。駅の近くに、きれいな公園があるんですよ。"
+  }
+ }
+}

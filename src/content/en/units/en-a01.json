@@ -1183,6 +1183,10 @@
         "Hi Dr. Chen, thank you so much for the quick reply.",
         "I've CC'd my advisor on this email, since she'd like to join our call."
       ],
+      "voices": [
+        "m",
+        "m"
+      ],
       "question": "메일을 쓴 사람이 한 일은?",
       "choices": [
         "지도교수님을 메일 참조(cc)에 넣었다",

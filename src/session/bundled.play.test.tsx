@@ -1,27 +1,34 @@
 // @vitest-environment jsdom
 // Plays EVERY bundled session (all lessons, unit reviews, kana lessons, deck sets) to the result view
 // with a generic driver (any answer) — catches content that crashes or blocks the session player.
-// Slow (~100 sessions): runs only with PLAY_ALL set to "all" or a comma list of ja,en,kana,deck,review
+// It also presses every ▶ on the way and looks up what is said: each line needs a recording (lib/audioLines.ts).
+// Slow (~100 sessions): apart from a few of them, it runs only with PLAY_ALL set to "all" or a comma list of ja,en,kana,deck,review
 // (e.g. PLAY_ALL=kana npx vitest run src/session/bundled.play.test.tsx; run one process per group to parallelize).
 import { StrictMode, act } from 'react';
 import { createRoot, type Root } from 'react-dom/client';
 import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';
+import type { Lang } from '../types/content';
+import type { Line, VoiceId } from '../lib/spoken';
 
+/** what was said: [language, line, voice] */
+const said = vi.hoisted(() => [] as [string, unknown, string | undefined][]);
 vi.mock('../lib/tts', () => ({
   ttsSupported: () => false,
   voicesFor: async () => [],
   unlockTts: () => {},
   stopSpeaking: () => {},
   isSpeaking: () => false,
-  speak: () => Promise.resolve(),
-  speakLines: () => Promise.resolve(),
+  speak: async (text: string, lang: string, o?: { voice?: string }) => void said.push([lang, text, o?.voice]),
+  speakLines: async (lines: readonly unknown[], lang: string) => void said.push(...lines.map((l): [string, unknown, undefined] => [lang, l, undefined])),
 }));
 vi.mock('../lib/sfx', () => ({ unlockAudio: () => {}, sfx: { correct: () => {}, wrong: () => {}, complete: () => {}, tap: () => {} } }));
 
 import { initialState, useStore } from '../state/store';
 import { prepareDeck, prepareKana, prepareLesson, prepareUnitReview } from '../engine/prepare';
+import { coverage } from '../lib/audioLines.fixture';
+import { textOf, voiceOf } from '../lib/spoken';
 import { SessionRunner } from './SessionRunner';
 
 const CONTENT = path.resolve(process.cwd(), 'src/content');
@@ -36,6 +43,13 @@ const on = (group: string) => PLAY.has('all') || PLAY.has('1') || PLAY.has(group
 
 const dupes: string[] = [];
 let current = '';
+const heard = coverage();
+/** Presses the ▶ buttons on screen (the 🐢 ones say the same). */
+async function listen() {
+  for (const b of buttons().filter((x) => /듣기$/.test(x.getAttribute('aria-label') ?? x.textContent?.trim() ?? '') && !/천천히/.test(x.getAttribute('aria-label') ?? '')))
+    if (b.isConnected) await act(async () => b.click());
+  for (const [lang, line, voice] of said.splice(0)) heard.say(lang as Lang, textOf(line as Line), voiceOf(line as Line) ?? (voice as VoiceId | undefined), current);
+}
 
 let root: Root | null = null;
 let host: HTMLDivElement;
@@ -57,6 +71,7 @@ async function click(el: HTMLElement, wait = 0) {
 
 /** Answers whatever step is on screen; returns false when no step control is left. */
 async function drive(): Promise<boolean> {
+  await listen();
   const next = button('계속');
   if (host.querySelector('.ss-feedback') && next) return click(next).then(() => true);
   const intro = button('알겠어요');
@@ -139,8 +154,8 @@ async function play(prepare: () => Promise<import('../engine/types').Session>, r
   while (guard++ < 900 && !host.querySelector('.ss-result') && (await drive()));
   await flush();
   if (!host.querySelector('.ss-result')) throw new Error(`stuck after ${guard} moves: ${host.textContent}`);
+  expectRecorded();
 }
-
 
 beforeAll(() => {
   (globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }).IS_REACT_ACT_ENVIRONMENT = true;
@@ -164,8 +179,30 @@ afterEach(async () => {
   host?.remove();
 });
 
+/** Every line that was said has a recording. */
+function expectRecorded() {
+  expect([...heard.missing].map(([line, where]) => `${line}   (${where})`)).toEqual([]);
+}
+
 afterAll(() => {
+  if (PLAY.size) console.log(`${heard.count()} lines said`);
   if (dupes.length) console.warn(`duplicate choice texts (${dupes.length}):\n` + dupes.join('\n'));
+});
+
+// quick ones: without a matching exercise, where this driver tries every wrong pair first
+describe.runIf(PLAY.size === 0)('a few of them, saying only recorded lines', () => {
+  const story = (lang: string) => units.filter((u) => u.id.startsWith(lang)).flatMap((u) => u.lessons.filter((l) => 'dialogue' in l))[0].id;
+  const list: [string, () => Promise<import('../engine/types').Session>][] = [
+    [`story ${story('ja')}`, () => prepareLesson(story('ja'))],
+    [`story ${story('en')}`, () => prepareLesson(story('en'))],
+    [`deck ${decks[0]}`, () => prepareDeck(decks[0])],
+  ];
+  it.each(list)('%s', async (what, prepare) => {
+    current = what;
+    const before = heard.count();
+    await play(prepare, `#/${what}`);
+    expect(heard.count() - before).toBeGreaterThan(5);
+  }, 60_000);
 });
 
 describe.skipIf(PLAY.size === 0)('every bundled session plays to the end', () => {

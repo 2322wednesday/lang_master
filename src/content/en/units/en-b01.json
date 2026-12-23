@@ -1174,6 +1174,10 @@
         "Hi Mark, circling back on this.",
         "We still haven't received the updated drawings. Any update on your end?"
       ],
+      "voices": [
+        "f",
+        "f"
+      ],
       "question": "메일을 쓴 사람이 묻는 것은?",
       "choices": [
         "수정 도면 작업이 어떻게 되어 가는지",

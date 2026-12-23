@@ -1,6 +1,8 @@
 node_modules
+__pycache__
 dist
 dev-dist
+public/audio
 .DS_Store
 *.log
 docs/curriculum/tmp

@@ -1,8 +1,8 @@
-// Story card: dialogue lines appear one by one ("다음 대사"), each with ▶ (new lines auto-play),
-// translation toggle; "전체 듣기" once every line is shown. EN lines are tap-to-gloss.
-import { useEffect, useRef, useState } from 'react';
+// Story card: dialogue lines appear one by one ("다음 대사"), each with ▶ in its speaker's voice (new lines
+// auto-play), translation toggle; "전체 듣기" once every line is shown. EN lines are tap-to-gloss.
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { StoryStep } from '../../engine/types';
-import { audioText } from '../../engine/build';
+import { dialogueLines } from '../../lib/spoken';
 import { speak, speakLines, stopSpeaking } from '../../lib/tts';
 import { unlockAllAudio } from '../../components/common';
 import { Icon } from '../../components/Icon';
@@ -12,6 +12,7 @@ import { DialogueLines } from './parts';
 export function StoryView({ step, autoplay, onContinue }: { step: StoryStep; autoplay: boolean; onContinue: () => void }) {
   const d = step.dialogue;
   const lang = step.lang;
+  const said = useMemo(() => dialogueLines(d, lang), [d, lang]);
   const [shown, setShown] = useState(Math.min(1, d.lines.length));
   const [translate, setTranslate] = useState(false);
   const [playingAll, setPlayingAll] = useState(false);
@@ -20,11 +21,11 @@ export function StoryView({ step, autoplay, onContinue }: { step: StoryStep; aut
 
   // the newest line plays automatically
   useEffect(() => {
-    const line = d.lines[shown - 1];
+    const line = said[shown - 1];
     if (!autoplay || !line) return;
-    const t = setTimeout(() => void speak(audioText(line.text, lang), lang), 280);
+    const t = setTimeout(() => void speak(line.text, lang, { voice: line.voice }), 280);
     return () => clearTimeout(t);
-  }, [shown, autoplay, d, lang]);
+  }, [shown, autoplay, said, lang]);
 
   useEffect(() => {
     if (shown > 1) endRef.current?.scrollIntoView({ block: 'end', behavior: 'smooth' });
@@ -38,11 +39,7 @@ export function StoryView({ step, autoplay, onContinue }: { step: StoryStep; aut
       return;
     }
     setPlayingAll(true);
-    void speakLines(
-      d.lines.map((l) => audioText(l.text, lang)),
-      lang,
-      { gapMs: 450 },
-    ).finally(() => setPlayingAll(false));
+    void speakLines(said, lang, { gapMs: 450 }).finally(() => setPlayingAll(false));
   };
 
   return (

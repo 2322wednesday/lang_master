@@ -1,0 +1,18 @@
+{
+ "close": "^k l oʊ z$",
+ "present": "^p ɹ \\S+ z ɛ n t$",
+ "record": "^ɹ ɛ k",
+ "estimate": "^\\S+ s t \\S+ m [ɪᵻəɛ] t$",
+ "use": "^j uː z$",
+ "read": "^ɹ iː d$",
+ "lead": "^l iː d$",
+ "minute": "^m [ɪi]",
+ "refuse": "j uː z$",
+ "data": "^d eɪ ",
+ "resign": "z aɪ n$",
+ "in duplicate": "k [əᵻɪ] t$",
+ "cost estimate": "m [əᵻɪ] t$",
+ "for your records": "ɹ ɛ k",
+ "patient record": "ɹ ɛ k",
+ "I'm a second-year PhD student at KAIST, working on hardware accelerators for LLMs.": "k aɪ s t w"
+}

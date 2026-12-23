@@ -59,6 +59,8 @@ export interface ChoiceStep extends StepBase {
   promptLang?: TextLang;
   /** lines spoken automatically (listening); prompt text may be hidden until answered */
   audio?: string[];
+  /** who says each line of `audio` when that matters (ListenExercise.voices) */
+  voices?: ('f' | 'm')[];
   hidePromptUntilAnswered?: boolean;
   /** Korean situation (respond) */
   situation?: string;
@@ -105,7 +107,8 @@ export interface BuildStep extends StepBase {
 export interface MatchStep extends StepBase {
   kind: 'match';
   instruction: string;
-  pairs: { id: string; left: string; leftLang: TextLang; right: string; rightLang: TextLang }[];
+  /** `say`: what the left side sounds like when that is not its text (Item.ttsText) */
+  pairs: { id: string; left: string; leftLang: TextLang; right: string; rightLang: TextLang; say?: string }[];
 }
 
 export interface TypeStep extends StepBase {
@@ -139,6 +142,8 @@ export interface SpeakStep extends StepBase {
   instruction: string;
   /** target sentence (ruby allowed) */
   text: string;
+  /** what it sounds like when that is not `text` (Item.ttsText) */
+  say?: string;
   /** Korean meaning (front side in recall mode) */
   translation: string;
   koPron?: string;

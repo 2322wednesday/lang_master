@@ -1246,6 +1246,10 @@
         "That talk was way too long.",
         "Right? I almost fell asleep."
       ],
+      "voices": [
+        "m",
+        "f"
+      ],
       "question": "두 번째 사람이 말한 Right?는 어떤 뜻인가요?",
       "choices": [
         "'그치?' 하며 맞장구치는 말",

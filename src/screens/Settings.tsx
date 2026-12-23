@@ -10,6 +10,7 @@ import { dayKey } from '../lib/dates';
 import { clearRevlog } from '../lib/revlog';
 import { recognitionSupported } from '../lib/speech';
 import { manifest } from '../lib/content';
+import { useRecordings, voiceCredits } from '../lib/recordings';
 import { skinChoicePatch } from '../lib/season';
 import { CAPS, LEARNER_PROFILE } from '../ai/templates';
 import { DEFAULT_PET_NAME, eggCrackFor, validatePetName } from '../pet/pet';
@@ -18,7 +19,7 @@ import { PetNameField } from '../petui/NameField';
 import { shownStage } from '../petui/model';
 import { useSkin } from '../petui/hooks';
 import { SkinPicker } from '../components/Seasonal';
-import { TopBar, TargetText, toast } from '../components/ui';
+import { TopBar, MixedText, TargetText, toast } from '../components/ui';
 import { confirmSheet } from '../components/common';
 import { Icon } from '../components/Icon';
 import { ControlRow, LangOrderPicker, LinkRow, Segmented, SettingsGroup, SwitchRow, TierPicker } from '../me/controls';
@@ -304,6 +305,8 @@ function ClaudeGroup() {
 
 function InfoGroup() {
   const generated = Date.parse(manifest.generatedAt);
+  const recorded = useRecordings((s) => !!s.status?.total); // read by 소리 above
+  const credits = recorded ? voiceCredits() : [];
   return (
     <SettingsGroup title="정보">
       <ControlRow title="앱 버전" desc={buildMode() === 'production' ? undefined : `빌드 모드: ${buildMode()}`}>
@@ -314,8 +317,13 @@ function InfoGroup() {
       </ControlRow>
       <div className="me-row stacked">
         <p className="me-row-desc">
-          복습 일정은 FSRS(ts-fsrs)로 계산하고, 소리는 기기에 들어 있는 음성을 써요. 콘텐츠와 앱은 Claude Code로 만들었어요. 기록은 서버 없이 이 기기에만 저장돼요.
+          {`복습 일정은 FSRS(ts-fsrs)로 계산하고, 소리는 ${recorded ? '미리 녹음한 AI 음성과 ' : ''}기기에 들어 있는 음성을 써요. 콘텐츠와 앱은 Claude Code로 만들었어요. 기록은 서버 없이 이 기기에만 저장돼요.`}
         </p>
+        {credits.length > 0 && (
+          <p className="me-row-desc">
+            <MixedText text={`음성: ${credits.join(' · ')}`} lang="ja" />
+          </p>
+        )}
       </div>
     </SettingsGroup>
   );

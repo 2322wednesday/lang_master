@@ -1,148 +1,124 @@
-// 설정 › 소리: per-language voice picker (voicesFor) with a preview sentence and a rate slider
-// (0.6–1.2). iOS exposes only the built-in compact voices to web apps (docs/research/ios-pwa.md §1).
-import { useEffect, useState, type CSSProperties } from 'react';
+// 설정 › 소리: which voice says the words and sentences. With recordings (lib/clips.ts) first the choice between
+// 자연스러운 음성 and 기기 음성, then per language a sample in both voices and the speed, and the download for offline.
+// Without any, or in a language that has none yet, the device voices (DeviceVoices.tsx).
+import { useEffect } from 'react';
 import type { Lang } from '../types/content';
+import type { Settings } from '../types/state';
 import { useStore } from '../state/store';
-import { speak, stopSpeaking, ttsSupported, voicesFor } from '../lib/tts';
-import { unlockAllAudio } from '../components/common';
-import { LangPill, TargetText } from '../components/ui';
-import { Icon } from '../components/Icon';
+import { cancelDownload, findClip, hasClips, voices } from '../lib/clips';
+import { loadRecordings, useRecordings } from '../lib/recordings';
+import { lineKey, VOICE_SAMPLES } from '../lib/spoken';
+import { stopSpeaking } from '../lib/tts';
+import { LangPill, MixedText, TargetText } from '../components/ui';
+import { Icon, type IconName } from '../components/Icon';
+import { ControlRow } from './controls';
+import { DeviceVoices } from './DeviceVoices';
+import { SaveRecordings } from './SaveRecordings';
+import { LANG_NAME, RateSlider, useSample } from './voiceParts';
 
-export const VOICE_SAMPLES: Record<Lang, string> = {
-  en: "Let's circle back on this after the meeting.",
-  ja: '{今日|きょう}はいい{天気|てんき}ですね。',
-};
+/** Around the speed of the recording (1), as far as it still sounds natural. */
+const RATE_MIN = 0.7;
+const RATE_MAX = 1.3;
 
-const LANG_NAME: Record<Lang, string> = { en: '영어', ja: '일본어' };
-export const RATE_MIN = 0.6;
-export const RATE_MAX = 1.2;
-const RATE_STEP = 0.05;
+const MODES: { value: Settings['voiceMode']; icon: IconName; title: string; desc: string }[] = [
+  { value: 'natural', icon: 'headphones', title: '자연스러운 음성', desc: '사람처럼 읽는 AI 음성이에요.' },
+  { value: 'device', icon: 'speaker', title: '기기 음성', desc: '휴대폰에 들어 있는 음성이에요.' },
+];
 
-type VoiceLists = Record<Lang, SpeechSynthesisVoice[]>;
+function VoiceModePicker({ value, onChange }: { value: Settings['voiceMode']; onChange: (v: Settings['voiceMode']) => void }) {
+  return (
+    <div className="me-order-grid" role="radiogroup" aria-label="음성">
+      {MODES.map((m) => {
+        const on = m.value === value;
+        return (
+          <button key={m.value} type="button" role="radio" aria-checked={on} className={`me-order ${on ? 'on' : ''}`} onClick={() => onChange(m.value)}>
+            <span className="me-order-flow me-mode-top">
+              <Icon name={m.icon} size={20} />
+              {m.value === 'natural' && <span className="pill ok me-tier-rec">추천</span>}
+            </span>
+            <span className="me-order-title">{m.title}</span>
+            <span className="me-order-desc">{m.desc}</span>
+            <span className="me-check" aria-hidden="true">
+              {on && <Icon name="check" size={16} />}
+            </span>
+          </button>
+        );
+      })}
+    </div>
+  );
+}
 
-function sortVoices(list: SpeechSynthesisVoice[]): SpeechSynthesisVoice[] {
-  return list.slice().sort((a, b) => a.lang.localeCompare(b.lang) || a.name.localeCompare(b.name));
+const VOICES = [
+  { id: 'f1', label: '여자 음성' },
+  { id: 'm1', label: '남자 음성' },
+] as const;
+
+function RecordedVoice({ lang, sample }: { lang: Lang; sample: ReturnType<typeof useSample> }) {
+  const rate = useStore((s) => s.settings.clipRate[lang]);
+  const names = voices()[lang];
+  const text = VOICE_SAMPLES[lang];
+  // only a sample in exactly this voice will do
+  const recorded = VOICES.filter((v) => findClip(lang, text, v.id)?.key === lineKey(lang, text, v.id));
+  const setRate = (v: number) => useStore.getState().setSettings({ clipRate: { ...useStore.getState().settings.clipRate, [lang]: v } });
+  return (
+    <div className="me-row stacked me-voice">
+      <div className="me-voice-head">
+        <LangPill lang={lang} />
+        <span className="me-row-title">{LANG_NAME[lang]} 음성</span>
+      </div>
+      {recorded.length > 0 && (
+        <>
+          <TargetText text={text} lang={lang} className="me-voice-text" />
+          <div className="me-voice-picks">
+            {recorded.map((v) => (
+              <button
+                key={v.id}
+                type="button"
+                className="btn ghost"
+                aria-label={[LANG_NAME[lang], v.label, names?.[v.id]?.name, '들어보기'].filter(Boolean).join(' ')}
+                onClick={() => sample.play(lang, v.id)}
+              >
+                <Icon name={sample.isPlaying(lang, v.id) ? 'wave' : 'speaker'} size={22} />
+                <span className="me-voice-pick">
+                  {v.label}
+                  {names?.[v.id]?.name && <MixedText text={names[v.id]!.name} lang={lang} className="me-voice-name" />}
+                </span>
+              </button>
+            ))}
+          </div>
+        </>
+      )}
+      <RateSlider id={`clip-rate-${lang}`} value={rate} min={RATE_MIN} max={RATE_MAX} onChange={setRate} />
+    </div>
+  );
 }
 
 export function VoiceSettings() {
-  const voiceURI = useStore((s) => s.settings.voiceURI);
-  const ttsRate = useStore((s) => s.settings.ttsRate);
   const langOrder = useStore((s) => s.settings.langOrder);
-  const supported = ttsSupported();
-  const [voices, setVoices] = useState<VoiceLists | null>(supported ? null : { en: [], ja: [] });
-  const [playing, setPlaying] = useState<Lang | null>(null);
+  const mode = useStore((s) => s.settings.voiceMode);
+  const recordings = useRecordings((s) => !!s.status?.total);
+  const sample = useSample();
+  useEffect(() => void loadRecordings(), []);
+  if (!recordings) return <DeviceVoices langs={langOrder} />;
 
-  useEffect(() => {
-    if (!supported) return;
-    let alive = true;
-    Promise.all([voicesFor('en'), voicesFor('ja')]).then(
-      ([en, ja]) => alive && setVoices({ en: sortVoices(en), ja: sortVoices(ja) }),
-      () => alive && setVoices({ en: [], ja: [] }),
-    );
-    return () => {
-      alive = false;
-      stopSpeaking();
-    };
-  }, [supported]);
-
-  const setVoice = (lang: Lang, uri: string) => {
-    const next = { ...useStore.getState().settings.voiceURI };
-    if (uri) next[lang] = uri;
-    else delete next[lang];
-    useStore.getState().setSettings({ voiceURI: next });
+  const natural = mode === 'natural';
+  const recorded = natural ? langOrder.filter(hasClips) : [];
+  const rest = langOrder.filter((l) => !recorded.includes(l));
+  const choose = (voiceMode: Settings['voiceMode']) => {
+    stopSpeaking();
+    if (voiceMode === 'device') cancelDownload(); // its progress and 취소 go away with the other voices
+    useStore.getState().setSettings({ voiceMode });
   };
-
-  const setRate = (lang: Lang, raw: string) => {
-    const v = Math.round(Math.min(RATE_MAX, Math.max(RATE_MIN, Number(raw))) * 100) / 100;
-    if (!Number.isFinite(v)) return;
-    useStore.getState().setSettings({ ttsRate: { ...useStore.getState().settings.ttsRate, [lang]: v } });
-  };
-
-  const preview = (lang: Lang) => {
-    unlockAllAudio();
-    setPlaying(lang);
-    void speak(VOICE_SAMPLES[lang], lang).finally(() => setPlaying((p) => (p === lang ? null : p)));
-  };
-
-  if (!supported) {
-    return (
-      <div className="me-row stacked">
-        <p className="me-row-desc">이 브라우저는 음성 재생을 지원하지 않아요. 글자로 학습할 수 있어요.</p>
-      </div>
-    );
-  }
-
   return (
     <>
-      {langOrder.map((lang) => {
-        const list = voices?.[lang] ?? [];
-        const saved = voiceURI[lang];
-        const value = saved && list.some((v) => v.voiceURI === saved) ? saved : '';
-        const rate = ttsRate[lang];
-        const selectId = `voice-${lang}`;
-        const rateId = `rate-${lang}`;
-        return (
-          <div key={lang} className="me-row stacked me-voice">
-            <div className="me-voice-head">
-              <LangPill lang={lang} />
-              <label className="me-row-title" htmlFor={selectId}>
-                {LANG_NAME[lang]} 음성
-              </label>
-            </div>
-            <select
-              id={selectId}
-              className="select"
-              value={value}
-              disabled={!voices || list.length === 0}
-              onChange={(e) => setVoice(lang, e.currentTarget.value)}
-            >
-              <option value="">{voices ? '기본 음성 (자동 선택)' : '음성 목록을 불러오는 중…'}</option>
-              {list.map((v, i) => (
-                <option key={`${v.voiceURI}-${i}`} value={v.voiceURI}>
-                  {v.name} · {v.lang}
-                </option>
-              ))}
-            </select>
-            {voices && list.length === 0 && (
-              <p className="me-row-desc">이 기기에서 고를 수 있는 {LANG_NAME[lang]} 음성이 없어요. 기본 음성으로 들려 드려요.</p>
-            )}
-            <div className="me-voice-sample">
-              <button
-                type="button"
-                className={`speaker small ${lang === 'ja' ? 'ja' : ''}`}
-                aria-label={`${LANG_NAME[lang]} 음성 들어보기`}
-                onClick={() => preview(lang)}
-              >
-                <Icon name={playing === lang ? 'wave' : 'speaker'} size={22} />
-              </button>
-              <TargetText text={VOICE_SAMPLES[lang]} lang={lang} className="me-voice-text" />
-            </div>
-            <div className="me-rate">
-              <label htmlFor={rateId} className="me-row-desc">
-                속도
-              </label>
-              <input
-                id={rateId}
-                type="range"
-                className="me-range"
-                style={{ '--fill': `${Math.round(((rate - RATE_MIN) / (RATE_MAX - RATE_MIN)) * 100)}%` } as CSSProperties}
-                min={RATE_MIN}
-                max={RATE_MAX}
-                step={RATE_STEP}
-                value={rate}
-                onChange={(e) => setRate(lang, e.currentTarget.value)}
-                aria-valuetext={`${rate.toFixed(2)}배`}
-              />
-              <output htmlFor={rateId} className="me-rate-value">
-                {rate.toFixed(2)}×
-              </output>
-            </div>
-          </div>
-        );
-      })}
-      <div className="me-row stacked">
-        <p className="me-row-desc">iPhone 설정에서 내려받은 고품질 음성은 웹 앱에서 쓸 수 없어요. 목록에 있는 음성 중에서 가장 자연스러운 것을 골라 주세요.</p>
-      </div>
+      <ControlRow stacked title="음성" desc="단어와 문장을 읽어 주는 목소리예요.">
+        <VoiceModePicker value={mode} onChange={choose} />
+      </ControlRow>
+      {recorded.map((lang) => (
+        <RecordedVoice key={lang} lang={lang} sample={sample} />
+      ))}
+      {natural && <SaveRecordings />}
+      {rest.length > 0 && <DeviceVoices langs={rest} />}
     </>
   );
 }

@@ -204,6 +204,11 @@ export interface ListenExercise extends ExerciseBase {
   type: 'listen';
   /** Lines to speak in order (target language). */
   audio: string[];
+  /**
+   * Two or more lines: who says each one, a woman ("f") or a man ("m"). Two people talking: different letters.
+   * One person saying several sentences: the same letter each time, so the voice does not change halfway.
+   */
+  voices?: ('f' | 'm')[];
   question: string;
   choices: string[];
   answer: number;

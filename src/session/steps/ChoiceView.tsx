@@ -12,6 +12,7 @@ import { MixedText, TargetText } from '../../components/ui';
 import { Icon } from '../../components/Icon';
 import { ActionBar } from '../ActionBar';
 import { AudioPair, useAutoplay } from '../audio';
+import { promptLines } from '../describe';
 import type { GradedViewProps } from '../types';
 import { RichText } from '../RichText';
 import { Cloze, DialogueRecall, Instruction, KoPrompt, ListenPrompt, TargetPrompt, TextIn, Transcript } from './parts';
@@ -39,7 +40,7 @@ export function ChoiceView({
 }: GradedViewProps<ChoiceStep> & { dialogue?: Dialogue }) {
   const [picked, setPicked] = useState<number | null>(null);
   const lang = step.lang;
-  const audio = step.audio?.filter((a) => a.trim()) ?? [];
+  const audio = promptLines(step);
   useAutoplay(audio, lang, autoplay, onPlay, onAutoplay);
 
   const promptLang: TextLang = step.promptLang ?? (step.prompt ? detectLang(step.prompt) : 'ko');

@@ -144,6 +144,25 @@ describe('validate-content', () => {
     expect(r.code).toBe(0);
   });
 
+  it('asks who speaks when a listening exercise has several lines', () => {
+    fs.rmSync(path.join(dir, 'ja'), { recursive: true, force: true });
+    const listen = (n: number, audio: string[], voices?: unknown) => ({
+      ...{ id: `en-t99-x0${n}`, type: 'listen', audio, question: '무엇에 대한 말인가요?', choices: ['계획', '날씨'], answer: 0 },
+      ...(voices === undefined ? {} : { voices }),
+    });
+    const two = ['Example 1.', 'Example 2.'];
+    const deck = (exercises: unknown[]) => write('en/deck/en-t99.json', { id: 'en-t99', title: '테스트', theme: 'Test', items, exercises: [fill('en-t99-x01'), ...exercises], glosses });
+    deck([listen(2, two, ['m', 'f']), listen(3, two, ['m', 'm']), listen(4, ['Example 3.']), listen(5, two)]);
+    let r = validate();
+    expect(r.out.match(/WARN.*/g)).toEqual([expect.stringContaining('en-t99.exercises[4]: 2 audio lines without voices')]);
+    expect(r.code).toBe(0);
+
+    deck([listen(2, two, ['m']), listen(3, two, ['m', 'x']), listen(4, two, 'mf')]);
+    r = validate();
+    for (const i of [1, 2, 3]) expect(r.out).toContain(`en-t99.exercises[${i}]: voices must have "f" or "m" for each audio line`);
+    expect(r.code).toBe(1);
+  });
+
   it('checks the Korean lines of pitfall pairs and warns about "!," separators', () => {
     const avoid = (rightKo?: unknown, wrongKo?: unknown) => [{ wrong: 'I word1 it.', right: 'I word1ed it.', why: '과거형', ...(rightKo === undefined ? {} : { rightKo }), ...(wrongKo === undefined ? {} : { wrongKo }) }];
     const ex = [{ ...fill('en-t99-x01'), choicesKo: ['좋아하다!, 즐기다!', '좋아했다'] }];
@@ -196,8 +215,13 @@ describe('validate-content', () => {
 });
 
 describe('package scripts', () => {
-  it('rebuilds the manifest before every build', () => {
-    const pkg = JSON.parse(fs.readFileSync(path.resolve(process.cwd(), 'package.json'), 'utf8')) as { scripts: Record<string, string> };
-    expect(pkg.scripts.prebuild).toBe('node scripts/build-manifest.mjs');
+  const { scripts } = JSON.parse(fs.readFileSync(path.resolve(process.cwd(), 'package.json'), 'utf8')) as { scripts: Record<string, string> };
+
+  it('rebuilds the manifest and the voice packs before every build', () => {
+    expect(scripts.prebuild.split(' && ')).toEqual(['node scripts/build-manifest.mjs', 'node scripts/audio/build-packs.mjs']);
+  });
+
+  it('has the voice packs in the dev server too', () => {
+    expect(scripts.predev).toBe('node scripts/audio/build-packs.mjs');
   });
 });
