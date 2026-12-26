@@ -172,15 +172,16 @@ export function repairProgress(d: DayStats | undefined): { rounds: number; lesso
 }
 
 /** Restores a broken streak: the old run continues through the missed days. */
-export function applyRepair(s: Streak, today: DayKey): { streak: Streak; events: StreakEvent[] } {
+export function applyRepair(s: Streak, today: DayKey, days: Record<DayKey, DayStats>): { streak: Streak; events: StreakEvent[] } {
   if (!s.broken || !repairOpen(s, today)) return { streak: s, events: [] };
-  const n: Streak = { ...s, frozenDays: [...s.frozenDays] };
-  // mark the gap before the restart as covered (at most a week back)
-  for (let i = 1; i <= 7; i++) {
+  // the gap before the restart counts as covered: back to the last study day, at most as far as frozenDays is kept
+  const gap: DayKey[] = [];
+  for (let i = 1; i <= 90; i++) {
     const d = addDays(s.broken.on, -i);
-    if (n.frozenDays.includes(d)) break;
-    n.frozenDays.push(d);
+    if (days[d]?.qualified || s.frozenDays.includes(d)) break;
+    gap.unshift(d);
   }
+  const n: Streak = { ...s, frozenDays: [...s.frozenDays, ...gap] };
   n.current = s.broken.value + s.current;
   n.longest = Math.max(n.longest, n.current);
   n.broken = undefined;
@@ -188,13 +189,26 @@ export function applyRepair(s: Streak, today: DayKey): { streak: Streak; events:
   return { streak: n, events: [{ type: 'streak-repaired', value: n.current }] };
 }
 
-/** Streak as displayed today. */
-export function liveStreak(streak: Streak, today: DayKey): { current: number; doneToday: boolean; atRisk: boolean } {
-  if (!streak.lastDay) return { current: 0, doneToday: false, atRisk: false };
-  const gap = diffDays(streak.lastDay, today);
-  if (gap === 0) return { current: streak.current, doneToday: true, atRisk: false };
-  if (gap - 1 <= streak.freezes) return { current: streak.current, doneToday: false, atRisk: true };
-  return { current: 0, doneToday: false, atRisk: false };
+/**
+ * Streak as displayed today. Missed days are bridged only with the next activity (touchStreak), which first credits
+ * the protection of a full week. Both are counted here already: a streak that activity will bridge never shows as 0
+ * before it, and `freezes` never offers a protection that a missed day has used up. The widget says the same (§3.22).
+ */
+export function liveStreak(
+  streak: Streak,
+  today: DayKey,
+  days: Record<DayKey, DayStats>,
+): { current: number; doneToday: boolean; atRisk: boolean; freezes: number } {
+  const { current, freezes, lastDay } = streak;
+  if (!lastDay) return { current: 0, doneToday: false, atRisk: false, freezes };
+  const gap = diffDays(lastDay, today);
+  if (gap <= 0) return { current, doneToday: true, atRisk: false, freezes }; // < 0: the clock was set back, a lesson adds nothing
+  const missed = gap - 1;
+  if (!missed) return { current, doneToday: false, atRisk: true, freezes };
+  const soon = { ...streak };
+  creditWeeks(soon, days, today, []);
+  if (missed <= soon.freezes) return { current, doneToday: false, atRisk: true, freezes: soon.freezes - missed };
+  return { current: 0, doneToday: false, atRisk: false, freezes };
 }
 
 /** Days with a qualifying activity among the last n days. */

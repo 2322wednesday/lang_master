@@ -35,6 +35,13 @@ export function formatKoShortDate(key: DayKey): string {
   return `${m}월 ${d}일`;
 }
 
+/** "오늘 15:12" / "12월 25일 15:12": the clock in Korea. */
+export function kstClock(at: number, now: number = Date.now()): string {
+  const kst = (t: number) => new Date(t + 9 * 3_600_000).toISOString();
+  const day = kst(at).slice(0, 10);
+  return `${day === kst(now).slice(0, 10) ? '오늘' : formatKoShortDate(day)} ${kst(at).slice(11, 16)}`;
+}
+
 /** "42분", "1시간 5분" (rounded to minutes; under a minute of study shows "1분 미만"). */
 export function formatMinutes(seconds: number): string {
   if (seconds <= 0) return '0분';

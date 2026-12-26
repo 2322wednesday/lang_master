@@ -57,7 +57,7 @@ function LevelCard({ totalXp }: { totalXp: number }) {
 function StreakTiles({ today }: { today: string }) {
   const streak = useStore((s) => s.stats.streak);
   const days = useStore((s) => s.stats.days);
-  const live = liveStreak(streak, today);
+  const live = liveStreak(streak, today, days);
   const studyDays = totalStudyDays(days);
   const last30 = consistency(days, today, 30);
   const sub = live.doneToday ? '오늘도 했어요' : live.atRisk ? `오늘 하면 ${live.current + 1}일째` : '오늘 시작해요';
@@ -79,10 +79,10 @@ function StreakTiles({ today }: { today: string }) {
         <div className="me-tile shield">
           <Icon name="shield" size={22} />
           <span className="me-tile-num">
-            {streak.freezes}/{MAX_FREEZES}
+            {live.freezes}/{MAX_FREEZES}
           </span>
           <span className="me-tile-label">보호권</span>
-          <span className="me-tile-sub">{streak.freezes >= MAX_FREEZES ? '가득 모였어요' : `한 주 ${FREEZE_WEEK_DAYS}일 공부하면 +1`}</span>
+          <span className="me-tile-sub">{live.freezes >= MAX_FREEZES ? '가득 모였어요' : `한 주 ${FREEZE_WEEK_DAYS}일 공부하면 +1`}</span>
         </div>
       </div>
       <p className="me-tiles-foot">

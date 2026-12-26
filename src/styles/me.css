@@ -186,6 +186,10 @@ a.me-row:active {
 .me-note.warn svg {
   color: var(--xp);
 }
+/* the answer to a tap: it moves, so that the same answer twice is seen twice */
+.me-again {
+  animation: ss-shake 0.32s ease;
+}
 
 .me-kv {
   display: grid;
@@ -202,6 +206,17 @@ a.me-row:active {
   font-weight: 650;
   text-align: right;
   overflow-wrap: anywhere;
+}
+
+/* longer values: read from the left like the text around them */
+.me-kv.wide {
+  gap: 4px 12px;
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+.me-kv.wide dd {
+  font-weight: 500;
+  text-align: left;
 }
 
 .me-beta {
@@ -461,7 +476,8 @@ a.me-row:active {
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   font-size: 16px;
 }
-.me-backup.flash .me-list {
+.me-backup.flash .me-list,
+.me-widget.flash .me-list {
   animation: me-flash 1.6s ease 0.25s 1;
 }
 @keyframes me-flash {
@@ -1347,7 +1363,8 @@ a.me-row:active {
 
 @media (prefers-reduced-motion: reduce) {
   .ob-body,
-  .me-backup.flash .me-list {
+  .me-backup.flash .me-list,
+  .me-widget.flash .me-list {
     animation: none;
   }
   .ob-dots li,

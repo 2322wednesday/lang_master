@@ -18,6 +18,9 @@ import {
   type TemplateId,
 } from './templates';
 import { extractJson, parsePractice, tokensSpell } from './practice';
+import { progressSummary } from './requests';
+import { manifest } from '../lib/content';
+import { initialState } from '../state/store';
 
 const ALL: TemplateId[] = ['jaQuestion', 'enExpression', 'mistake', 'mistakes', 'jaRoleplay', 'jaRoleplayVoice', 'enRoleplay', 'enRoleplayVoice', 'practice', 'mnemonic', 'writing'];
 const hangul = (n: number) => '가나다라마바사아자차카타파하'.repeat(Math.ceil(n / 14)).slice(0, n);
@@ -138,5 +141,14 @@ describe('pasted practice items', () => {
   it('checks that order tokens spell the answer', () => {
     expect(tokensSpell(['ください', 'を', '水'], '水をください。')).toBe(true);
     expect(tokensSpell(['a', 'b'], 'abc')).toBe(false);
+  });
+});
+
+describe('progress summary for Claude Code', () => {
+  it('tells the streak of today, not one that has ended', () => {
+    const s = initialState();
+    s.stats.streak = { ...s.stats.streak, current: 7, longest: 7, lastDay: '2026-12-25', freezes: 0 };
+    expect(progressSummary(manifest, s, { now: Date.parse('2026-12-26T12:00:00+09:00') })).toContain('연속 학습 7일');
+    expect(progressSummary(manifest, s, { now: Date.parse('2026-12-28T12:00:00+09:00') })).toContain('연속 학습 0일');
   });
 });

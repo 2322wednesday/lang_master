@@ -12,6 +12,7 @@ import { confirmSheet } from '../components/common';
 import { formatKoDate, kstHour } from '../lib/dates';
 import { normDay } from '../lib/gamify';
 import { resolveSkin } from '../lib/season';
+import { useWidgetLink } from '../lib/widgetLink';
 import { Garland, HolidayRibbon, Snowfall } from '../components/Seasonal';
 import { TodayPet } from '../petui/TodayPet';
 import type { Lang } from '../types/content';
@@ -26,6 +27,7 @@ import {
   Shortcuts,
   StreakChips,
   WeeklyReportCard,
+  WidgetCard,
   type TaskTap,
 } from '../home/TodayParts';
 import { VoiceCard } from '../home/VoiceCard';
@@ -82,6 +84,7 @@ export default function Today({ route: _route }: { route: Route }) {
   const next = fresh ? null : nextSuggested(plan);
   const nextBlock = next ? plan.blocks.find((b) => b.tasks.includes(next)) : undefined;
   const deckLeft = deckQuotaLeft();
+  const widget = useWidgetLink((s) => s.problem);
 
   const onTask = useCallback<TaskTap>((e, task, block) => {
     if (!block || !needsQuotaConfirm(task, block, deckQuotaLeft(), isStoryLesson)) return; // plain link
@@ -145,6 +148,8 @@ export default function Today({ route: _route }: { route: Route }) {
       {!day.bonus && <BonusHint order={settings.langOrder} studied={studied} />}
 
       <Shortcuts mistakes={openMistakes} leeches={leeches} />
+
+      {(widget === 'auth' || widget === 'gone') && <WidgetCard problem={widget} />}
 
       {backup && <BackupCard reminder={backup} onOpen={openBackup} />}
     </div>

@@ -283,7 +283,7 @@ export const useStore = create<AppStore>()((set, get) => ({
       d.xp = { ...d.xp, [lang]: d.xp[lang] + bonus };
     }
     if (repairOpen(streak, today) && repairProgress(d).done) {
-      const r = applyRepair(streak, today);
+      const r = applyRepair(streak, today, days);
       streak = r.streak;
       events = [...events, ...r.events];
     }

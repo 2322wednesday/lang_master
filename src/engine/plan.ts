@@ -371,7 +371,7 @@ export function todayPlan(m: CourseManifest, s: PersistedState, now = Date.now()
     }
     return { lang, due: due[lang], budget: budgets[lang], backlog, catchUp, catchUpDays, newOk, newLeft, tasks };
   });
-  const live = liveStreak(s.stats.streak, today);
+  const live = liveStreak(s.stats.streak, today, s.stats.days);
   const xp = dayXp(day);
   const rp = repairOpen(s.stats.streak, today) ? repairProgress(day) : null;
   return {
@@ -380,7 +380,7 @@ export function todayPlan(m: CourseManifest, s: PersistedState, now = Date.now()
     xp,
     goalMet: xp >= tier.xp,
     blocks,
-    streak: { ...live, freezes: s.stats.streak.freezes, longest: s.stats.streak.longest },
+    streak: { ...live, longest: s.stats.streak.longest },
     repair: rp && s.stats.streak.broken ? { rounds: rp.rounds, lesson: rp.lesson, value: s.stats.streak.broken.value } : null,
   };
 }

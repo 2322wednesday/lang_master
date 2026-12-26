@@ -2,6 +2,8 @@ import { useEffect, useLayoutEffect, useRef } from 'react';
 import { useStore } from './state/store';
 import { navigate, useRoute } from './lib/router';
 import { startClips } from './lib/clips';
+import { buildFeed } from './lib/widgetFeed';
+import { feedChanged, startWidgetLink } from './lib/widgetLink';
 import { resolveSkin, seasonEndPatch, seasonOpenPatch, SEASON_END_COPY, shouldAskSeasonEnd } from './lib/season';
 import { TabBar, ToastHost } from './components/ui';
 import { UpdatePrompt } from './components/UpdatePrompt';
@@ -32,6 +34,15 @@ export default function App() {
     if (!hydrated) return;
     const now = () => useStore.getState().settings;
     if (now().voiceMode !== 'device') void startClips(() => now().audioOffline && now().voiceMode !== 'device');
+  }, [hydrated]);
+
+  // the iPhone widget (설정 › 홈 화면 위젯): once connected, it hears about the streak, the cat and the skin
+  useEffect(() => {
+    if (!hydrated) return;
+    void startWidgetLink(() => buildFeed(useStore.getState()));
+    return useStore.subscribe((s, prev) => {
+      if (s.stats !== prev.stats || s.pet !== prev.pet || s.settings !== prev.settings) feedChanged();
+    });
   }, [hydrated]);
 
   useEffect(() => {

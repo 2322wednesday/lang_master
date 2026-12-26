@@ -10,6 +10,7 @@ import { manifest } from '../lib/content';
 import { formatMb } from '../lib/recordings';
 import { exportRevlog } from '../lib/revlog';
 import { ttsSupported, voicesFor } from '../lib/tts';
+import { useWidgetLink } from '../lib/widgetLink';
 import { recognitionSupported, recordingSupported } from '../lib/speech';
 import { dayKey } from '../lib/dates';
 import { appVersion, buildMode, formatBytes, isStandalone } from './platform';
@@ -192,6 +193,7 @@ async function appRows(): Promise<DiagRow[]> {
     { label: '빌드 모드', value: buildMode() },
     { label: 'BASE_URL', value: import.meta.env.BASE_URL },
     { label: '콘텐츠', value: `${manifest.version} · ${manifest.generatedAt}` },
+    widgetRow(),
   ];
   if (!('serviceWorker' in navigator)) return [...rows, { label: '서비스 워커', value: '지원 안 함' }];
   rows.push(
@@ -209,6 +211,15 @@ async function appRows(): Promise<DiagRow[]> {
     })),
   );
   return rows;
+}
+
+/** Never the token or the address of the file. */
+function widgetRow(): DiagRow {
+  const w = useWidgetLink.getState();
+  return {
+    label: '홈 화면 위젯',
+    value: w.status === 'on' ? `연결됨 · 마지막 전송 ${w.sentAt ? kstStamp(w.sentAt) : '없음'} · 문제 ${w.problem ?? '없음'}` : '연결 안 함',
+  };
 }
 
 function claudeRows(): DiagRow[] {

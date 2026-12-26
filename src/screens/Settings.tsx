@@ -1,4 +1,4 @@
-// 설정 (docs/SPEC.md §3.16): 학습 · 일본어 표시 · 소리 · 말하기 · 화면 (테마, 스킨) · 치즈냥이 (이름) · 백업 (#backup) ·
+// 설정 (docs/SPEC.md §3.16): 학습 · 일본어 표시 · 소리 · 말하기 · 화면 (테마, 스킨) · 치즈냥이 (이름) · 홈 화면 위젯 · 백업 ·
 // 나를 소개하기 (Claude 질문에 붙는 소개, settings.profile) · Claude · 진단 · 정보 · 초기화.
 // Every control writes straight to settings through setSettings (persisted by the store).
 import { useEffect, useId, useState } from 'react';
@@ -12,6 +12,7 @@ import { recognitionSupported } from '../lib/speech';
 import { manifest } from '../lib/content';
 import { useRecordings, voiceCredits } from '../lib/recordings';
 import { skinChoicePatch } from '../lib/season';
+import { disconnectWidget, useWidgetLink } from '../lib/widgetLink';
 import { CAPS, LEARNER_PROFILE } from '../ai/templates';
 import { DEFAULT_PET_NAME, eggCrackFor, validatePetName } from '../pet/pet';
 import { PixelPet } from '../pet/PixelPet';
@@ -25,6 +26,7 @@ import { Icon } from '../components/Icon';
 import { ControlRow, LangOrderPicker, LinkRow, Segmented, SettingsGroup, SwitchRow, TierPicker } from '../me/controls';
 import { BackupSection } from '../me/BackupSection';
 import { VoiceSettings } from '../me/VoiceSettings';
+import { WidgetSection } from '../me/WidgetSettings';
 import { appVersion, buildMode } from '../me/platform';
 import { formatKoFullDate, formatNumber } from '../me/stats';
 
@@ -307,6 +309,7 @@ function InfoGroup() {
   const generated = Date.parse(manifest.generatedAt);
   const recorded = useRecordings((s) => !!s.status?.total); // read by 소리 above
   const credits = recorded ? voiceCredits() : [];
+  const widget = useWidgetLink((s) => s.status === 'on');
   return (
     <SettingsGroup title="정보">
       <ControlRow title="앱 버전" desc={buildMode() === 'production' ? undefined : `빌드 모드: ${buildMode()}`}>
@@ -317,7 +320,7 @@ function InfoGroup() {
       </ControlRow>
       <div className="me-row stacked">
         <p className="me-row-desc">
-          {`복습 일정은 FSRS(ts-fsrs)로 계산하고, 소리는 ${recorded ? '미리 녹음한 AI 음성과 ' : ''}기기에 들어 있는 음성을 써요. 콘텐츠와 앱은 Claude Code로 만들었어요. 기록은 서버 없이 이 기기에만 저장돼요.`}
+          {`복습 일정은 FSRS(ts-fsrs)로 계산하고, 소리는 ${recorded ? '미리 녹음한 AI 음성과 ' : ''}기기에 들어 있는 음성을 써요. 콘텐츠와 앱은 Claude Code로 만들었어요. 기록은 서버 없이 이 기기에만 저장돼요.${widget ? ' 위젯에 보여 줄 연속 기록과 치즈냥이 단계, 스킨만 내 GitHub 파일로 보내요.' : ''}`}
         </p>
         {credits.length > 0 && (
           <p className="me-row-desc">
@@ -331,28 +334,43 @@ function InfoGroup() {
 
 function ResetGroup() {
   const [busy, setBusy] = useState(false);
+  const widget = useWidgetLink((s) => s.status === 'on');
   const reset = async () => {
     const first = await confirmSheet({
       title: '모든 기록을 지울까요?',
-      body: '카드, 연속 기록, XP, 오답 노트, 설정이 모두 지워지고 처음 화면으로 돌아가요. 치즈냥이도 새 알부터 다시 시작해요. 백업 파일이 있다면 나중에 다시 불러올 수 있어요.',
+      body: (
+        <span className="me-words">
+          카드, 연속 기록, XP, 오답 노트, 설정이 모두 지워지고 처음 화면으로 돌아가요. 치즈냥이도 새 알부터 다시 시작해요.
+          {widget && ' 홈 화면 위젯과의 연결도 끊겨요. GitHub에는 토큰과 파일의 예전 내용이 남으니, 그것까지 없애려면 GitHub에서 지워 주세요.'}{' '}
+          백업 파일이 있다면 나중에 다시 불러올 수 있어요.
+        </span>
+      ),
       ok: '다음',
       tone: 'bad',
     });
     if (!first) return;
-    const second = await confirmSheet({
-      title: '정말 지울까요?',
-      body: '지운 기록은 되돌릴 수 없어요.',
-      ok: '모두 지우기',
-      cancel: '그만두기',
-      tone: 'bad',
-    });
+    let second: boolean;
+    let asked: number;
+    do {
+      asked = Date.now();
+      second = await confirmSheet({
+        title: '정말 지울까요?',
+        body: '지운 기록은 되돌릴 수 없어요.',
+        ok: '모두 지우기',
+        cancel: '그만두기',
+        tone: 'bad',
+      });
+    } while (second && Date.now() - asked < 500); // it stands where 다음 was: the second tap of a double tap only asks again
     if (!second) return;
     setBusy(true);
     try {
+      // the token goes first: a phone that refuses this would keep all the rest too. GitHub is told while that is deleted.
+      const { told } = await disconnectWidget();
       await useStore.getState().resetAll();
       await clearRevlog();
       toast('모든 기록을 지웠어요');
       navigate('/onboarding', { replace: true });
+      if (!(await told)) toast('모든 기록을 지웠어요. 위젯의 GitHub 파일은 비우지 못해서 예전 연속 기록이 남아 있을 수 있어요.', 5000);
     } catch {
       toast('지우지 못했어요. 앱을 다시 열고 시도해 주세요.', 3500);
       setBusy(false);
@@ -371,12 +389,12 @@ function ResetGroup() {
 }
 
 export default function Settings({ route }: { route: Route }) {
-  // "#/settings?section=backup" (the hash router cannot carry a second "#backup" fragment)
+  // "#/settings?section=backup" or "…=widget" (the hash router cannot carry a second "#backup" fragment)
   const section = hashQuery().get('section');
 
   useEffect(() => {
-    if (section !== 'backup') return;
-    const t = window.setTimeout(() => document.getElementById('backup')?.scrollIntoView({ block: 'start', behavior: 'smooth' }), 60);
+    if (section !== 'backup' && section !== 'widget') return;
+    const t = window.setTimeout(() => document.getElementById(section)?.scrollIntoView({ block: 'start', behavior: 'smooth' }), 60);
     return () => window.clearTimeout(t);
   }, [section, route]);
 
@@ -390,6 +408,7 @@ export default function Settings({ route }: { route: Route }) {
         <SpeakingGroup />
         <ScreenGroup />
         <PetGroup />
+        <WidgetSection highlight={section === 'widget'} />
         <BackupSection highlight={section === 'backup'} />
         <ProfileGroup />
         <ClaudeGroup />

@@ -151,6 +151,22 @@ export function BackupCard({ reminder, onOpen }: { reminder: BackupReminder; onO
   );
 }
 
+/** The widget no longer hears from the app, and only the learner can mend it (설정 › 홈 화면 위젯). */
+export function WidgetCard({ problem }: { problem: 'auth' | 'gone' }) {
+  return (
+    <a href="#/settings?section=widget" className="td-note backup tap">
+      <span className="td-note-ic">
+        <Icon name="refresh" size={20} />
+      </span>
+      <span className="td-note-body">
+        <span className="td-note-title">위젯이 멈춰 있어요</span>
+        <span className="td-note-sub">{problem === 'auth' ? 'GitHub 토큰을 다시 연결해 주세요' : '위젯 파일을 찾지 못했어요'} · 설정 › 홈 화면 위젯</span>
+      </span>
+      <Icon name="chev" size={20} />
+    </a>
+  );
+}
+
 // ---------------------------------------------------------------- language blocks
 
 function TaskRow({ task, block, deckLeft, onTask }: { task: PlanTask; block: PlanBlock; deckLeft: number; onTask: TaskTap }) {

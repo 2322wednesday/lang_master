@@ -52,22 +52,57 @@ describe('streak', () => {
 
   it('breaks, then repairs within 2 days', () => {
     const s0: Streak = { ...emptyStats().streak, current: 12, longest: 12, lastDay: '2026-12-18', freezes: 0, weekChecked: '2026-12-14' };
-    let { streak } = touchStreak(s0, {}, '2026-12-22');
+    const days = { '2026-12-18': q() };
+    let { streak } = touchStreak(s0, days, '2026-12-22');
     expect(streak.current).toBe(1);
     expect(streak.broken).toEqual({ value: 12, on: '2026-12-22' });
     expect(repairOpen(streak, '2026-12-23')).toBe(true);
     expect(repairOpen(streak, '2026-12-25')).toBe(false);
-    ({ streak } = applyRepair(streak, '2026-12-22'));
+    ({ streak } = applyRepair(streak, '2026-12-22', days));
     expect(streak.current).toBe(13);
+    expect(streak.frozenDays).toEqual(['2026-12-19', '2026-12-20', '2026-12-21']); // the calendar has no hole, and no mark before the last study day
     expect(streak.broken).toBeUndefined();
     expect(repairOpen({ ...streak, broken: { value: 3, on: '2026-12-30' } }, '2026-12-30')).toBe(false); // cooldown
   });
 
   it('shows the live streak', () => {
     const s: Streak = { ...emptyStats().streak, current: 4, longest: 4, lastDay: '2026-12-21', freezes: 1 };
-    expect(liveStreak(s, '2026-12-21')).toEqual({ current: 4, doneToday: true, atRisk: false });
-    expect(liveStreak(s, '2026-12-23').atRisk).toBe(true);
-    expect(liveStreak(s, '2026-12-25').current).toBe(0);
+    expect(liveStreak(s, '2026-12-21', {})).toEqual({ current: 4, doneToday: true, atRisk: false, freezes: 1 });
+    expect(liveStreak(s, '2026-12-22', {})).toEqual({ current: 4, doneToday: false, atRisk: true, freezes: 1 });
+    expect(liveStreak(s, '2026-12-23', {})).toEqual({ current: 4, doneToday: false, atRisk: true, freezes: 0 }); // the missed day needs it
+    expect(liveStreak(s, '2026-12-25', {})).toEqual({ current: 0, doneToday: false, atRisk: false, freezes: 1 });
+  });
+
+  it('offers no protection that a missed day has used up: after the next activity as many are left', () => {
+    for (const freezes of [0, 1, 2])
+      for (let gap = 1; gap <= 4; gap++) {
+        const s: Streak = { ...emptyStats().streak, current: 4, longest: 4, lastDay: '2026-12-07', freezes, weekChecked: '2026-11-30' };
+        const today = `2026-12-${String(7 + gap).padStart(2, '0')}`; // within one week: none is added meanwhile
+        const live = liveStreak(s, today, {});
+        expect({ gap, freezes: live.freezes }).toEqual({ gap, freezes: touchStreak(s, {}, today).streak.freezes });
+        expect({ gap, n: live.current + 1 }).toEqual({ gap, n: touchStreak(s, {}, today).streak.current });
+      }
+  });
+
+  it('promises no further day while the clock is set back', () => {
+    const s: Streak = { ...emptyStats().streak, current: 10, longest: 10, lastDay: '2026-12-26', freezes: 1 };
+    expect(liveStreak(s, '2026-12-25', {})).toMatchObject({ current: 10, doneToday: true, atRisk: false });
+    expect(touchStreak(s, {}, '2026-12-25').streak.current).toBe(10);
+  });
+
+  it('never shows 0 for a streak that the next activity still bridges', () => {
+    // no protection in hand, but five study days last week: touchStreak credits one before it bridges Monday
+    const days: Record<string, DayStats> = {};
+    for (const d of ['2026-12-14', '2026-12-15', '2026-12-17', '2026-12-18', '2026-12-20']) days[d] = q();
+    const s: Streak = { ...emptyStats().streak, current: 9, longest: 9, lastDay: '2026-12-20', freezes: 0, weekChecked: '2026-12-07' };
+    expect(liveStreak(s, '2026-12-22', days)).toEqual({ current: 9, doneToday: false, atRisk: true, freezes: 0 });
+    expect(touchStreak(s, days, '2026-12-22').streak.current).toBe(10);
+    expect(liveStreak(s, '2026-12-23', days).current).toBe(0); // two days missed, one protection
+    expect(touchStreak(s, days, '2026-12-23').streak.current).toBe(1);
+    delete days['2026-12-14'];
+    expect(liveStreak(s, '2026-12-22', days).current).toBe(0); // four days earn none
+    expect(s.freezes).toBe(0); // reading changes nothing
+    expect(s.weekChecked).toBe('2026-12-07');
   });
 });
 

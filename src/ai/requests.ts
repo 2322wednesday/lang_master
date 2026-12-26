@@ -4,7 +4,7 @@ import type { CourseManifest } from '../types/content';
 import type { ContentRequest, PersistedState } from '../types/state';
 import { KANA_PREFIX } from '../lib/items';
 import { dayKey, formatKoDate } from '../lib/dates';
-import { TIERS } from '../lib/gamify';
+import { liveStreak, TIERS } from '../lib/gamify';
 import { unitDone } from '../engine/plan';
 
 export interface ProgressSummaryOpts {
@@ -51,7 +51,7 @@ export function progressSummary(m: CourseManifest, s: PersistedState, opts: Prog
   }
   const checkpoints = Object.entries(s.progress.checkpoints);
   if (checkpoints.length) lines.push(`- JLPT 점검: ${checkpoints.map(([id, r]) => `${id} 최고 ${r.best}점`).join(', ')}`);
-  lines.push(`- 하루 목표: ${TIERS[s.settings.goalTier].label} · 연속 학습 ${s.stats.streak.current}일`);
+  lines.push(`- 하루 목표: ${TIERS[s.settings.goalTier].label} · 연속 학습 ${liveStreak(s.stats.streak, dayKey(now), s.stats.days).current}일`);
   return lines.join('\n');
 }
 

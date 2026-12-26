@@ -10,3 +10,7 @@ test-results
 playwright-report
 .staging
 docs/curriculum/*.draft.json
+
+# working folders of the iPhone widget: they hold the address of the learner's file (docs/SPEC.md §3.22)
+/*widget*/
+/*streak*/

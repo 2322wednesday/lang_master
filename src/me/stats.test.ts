@@ -6,6 +6,7 @@ import {
   dayStartMs,
   dueWithin,
   formatMinutes,
+  kstClock,
   heatLevel,
   heatmapWeeks,
   langCardStats,
@@ -35,6 +36,13 @@ function card(p: Partial<CardState>): CardState {
 }
 
 describe('dates', () => {
+  it('says the clock in Korea, and the date when it is not today', () => {
+    const now = T('2026-12-26T15:30:00+09:00');
+    expect(kstClock(T('2026-12-26T00:05:00+09:00'), now)).toBe('오늘 00:05');
+    expect(kstClock(T('2026-12-25T23:59:00+09:00'), now)).toBe('12월 25일 23:59');
+    expect(kstClock(T('2027-01-01T09:00:00+09:00'), now)).toBe('1월 1일 09:00');
+  });
+
   it('maps a study day to its 04:00 KST start in any time zone', () => {
     expect(dayStartMs('2026-12-21')).toBe(T('2026-12-21T04:00:00+09:00'));
     expect(dayStartMs('2027-01-01')).toBe(T('2027-01-01T04:00:00+09:00'));
